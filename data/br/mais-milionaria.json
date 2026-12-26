@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-23",
+ "game": "mais-milionaria",
+ "game_name": "+Milionária",
+ "draw_no": 418,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    3,
+    13,
+    26,
+    37,
+    38,
+    43
+   ],
+   "extra": [
+    1,
+    5
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "6 acertos + 2 trevos",
+   "winners": 0,
+   "prize_per_winner": "R$ 0,00"
+  },
+  {
+   "tier": "5 acertos + 1 ou nenhum trevo",
+   "winners": 32,
+   "prize_per_winner": "R$ 21.536,37"
+  }
+ ],
+ "next_draw_date": "2026-12-27",
+ "next_jackpot": "R$ 130.000.000,00",
+ "next_draw_promo": null,
+ "acumulado": true,
+ "jackpot": "R$ 130.000.000,00",
+ "source_url": "https://loterias.caixa.gov.br/",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

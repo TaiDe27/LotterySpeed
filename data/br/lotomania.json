@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-23",
+ "game": "lotomania",
+ "game_name": "Lotomania",
+ "draw_no": 3015,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    9,
+    18,
+    21,
+    24,
+    31,
+    39,
+    42,
+    45,
+    50,
+    51,
+    61,
+    65,
+    74,
+    75,
+    79,
+    85,
+    88,
+    95,
+    96,
+    99
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2026-12-28",
+ "next_jackpot": "R$ 8.000.000,00",
+ "next_draw_promo": null,
+ "acumulado": true,
+ "jackpot": "R$ 8.000.000,00",
+ "source_url": "https://loterias.caixa.gov.br/",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

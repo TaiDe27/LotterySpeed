@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-24",
+ "game": "dia-de-sorte",
+ "game_name": "Dia de Sorte",
+ "draw_no": 1381,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    4,
+    8,
+    15,
+    20,
+    22,
+    26,
+    30
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2026-12-27",
+ "next_jackpot": "R$ 2.000.000,00",
+ "next_draw_promo": null,
+ "acumulado": true,
+ "jackpot": "R$ 2.000.000,00",
+ "source_url": "https://loterias.caixa.gov.br/",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports",
+ "extra_text": "Outubro"
+}

@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-23",
+ "game": "super-sete",
+ "game_name": "Super Sete",
+ "draw_no": 938,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    6,
+    7,
+    7,
+    0,
+    5,
+    4,
+    6
+   ],
+   "extra": [],
+   "digits": "6770546"
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2026-12-28",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": true,
+ "jackpot": null,
+ "source_url": "https://loterias.caixa.gov.br/",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

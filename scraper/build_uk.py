@@ -22,6 +22,10 @@ try:
     import build_mx
 except ImportError:  # Mexico section not present
     build_mx = None
+try:
+    import build_br
+except ImportError:  # Brazil section not present
+    build_br = None
 GAMES = ["lotto", "euromillions", "set-for-life", "thunderball"]
 DRAW_DAYS = {"lotto": [2, 5], "euromillions": [1, 4],
              "set-for-life": [0, 3], "thunderball": [1, 2, 4, 5]}
@@ -339,12 +343,12 @@ def build_game_page(lang, game, latest, history):
     ])
 
 
-COUNTRIES_SOON = ["India", "Brazil", "Nigeria", "France", "Japan",
+COUNTRIES_SOON = ["India", "Nigeria", "France", "Japan",
                   "Italy", "Germany", "Thailand", "Vietnam",
                   "Philippines", "Turkey"]
 
 
-def build_homepage(data, es_data=None, mx_data=None):
+def build_homepage(data, es_data=None, mx_data=None, br_data=None):
     cards = "\n".join(game_card("en", g, data[g][0]) for g in GAMES)
     es_cards = ""
     if es_data and build_es:
@@ -354,6 +358,10 @@ def build_homepage(data, es_data=None, mx_data=None):
     if mx_data and build_mx:
         mx_cards = ('<h2>Latest Mexico results</h2>\n' + "\n".join(
             build_mx.game_card("en", g, mx_data[g][0]) for g in build_mx.GAMES))
+    br_cards = ""
+    if br_data and build_br:
+        br_cards = ('<h2>Latest Brazil results</h2>\n' + "\n".join(
+            build_br.game_card("en", g, br_data[g][0]) for g in build_br.GAMES))
     soon = "\n".join(
         f'<div class="country soon">{esc(c)}<small>Coming soon</small></div>'
         for c in COUNTRIES_SOON)
@@ -363,7 +371,7 @@ def build_homepage(data, es_data=None, mx_data=None):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LotterySpeed — Lottery Results Around the World, Fast</title>
-<meta name="description" content="Lottery results from around the world in local languages, published fast after every draw. UK, Spain and Mexico lottery results now live: Lotto, EuroMillions, La Primitiva, Melate, Tris and more.">
+<meta name="description" content="Lottery results from around the world in local languages, published fast after every draw. UK, Spain, Mexico and Brazil lottery results now live: Lotto, EuroMillions, La Primitiva, Melate, Mega-Sena, Lotofácil and more.">
 <link rel="canonical" href="{SITE}/">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
@@ -377,12 +385,14 @@ def build_homepage(data, es_data=None, mx_data=None):
 <a class="country" href="/uk/">United Kingdom<small>Lotto · EuroMillions · Set For Life · Thunderball</small></a>
 <a class="country" href="/es/">España<small>Euromillones · La Primitiva · Bonoloto · El Gordo · Lotería Nacional</small></a>
 <a class="country" href="/mx/">México<small>Melate · Melate Retro · Chispazo · Tris · Sorteo Mayor</small></a>
+<a class="country" href="/br/">Brasil<small>Mega-Sena · Lotofácil · Quina · Lotomania · Timemania</small></a>
 {soon}
 </div>
 <h2>Latest UK results</h2>
 {cards}
 {es_cards}
 {mx_cards}
+{br_cards}
 </main>
 {footer_html("en")}
 """
@@ -426,11 +436,31 @@ def load_mx():
     return mx_data
 
 
+def load_country(module, country):
+    if not module:
+        return None
+    data = {}
+    for game in module.GAMES:
+        try:
+            with open(os.path.join(ROOT, "data", country, f"{game}.json"),
+                      encoding="utf-8") as f:
+                latest = json.load(f)
+            with open(os.path.join(ROOT, "data", country,
+                                   f"{game}-history.json"),
+                      encoding="utf-8") as f:
+                history = json.load(f)
+        except (OSError, ValueError):
+            return None
+        data[game] = (latest, history)
+    return data
+
+
 def main():
     data = {g: load(g) for g in GAMES}
     es_data = load_es()
     mx_data = load_mx()
-    paths = [write_page("", build_homepage(data, es_data, mx_data))]
+    br_data = load_country(build_br, "br")
+    paths = [write_page("", build_homepage(data, es_data, mx_data, br_data))]
     for lang in LANGS:
         paths.append(write_page(page_path(lang), build_uk_home(lang, data)))
         for game in GAMES:
@@ -452,6 +482,13 @@ def main():
                 f.write(content)
             paths.append(path[:-len("index.html")])
 
+    if br_data:
+        for path, content in build_br.build_br_files(br_data).items():
+            full = os.path.join(ROOT, path)
+            os.makedirs(os.path.dirname(full), exist_ok=True)
+            with open(full, "w", encoding="utf-8") as f:
+                f.write(content)
+            paths.append(path[:-len("index.html")])
     urls = []
     for p in paths:
         game = next((g for g in GAMES if p.endswith(f"{g}/")), None)
@@ -474,6 +511,13 @@ def main():
                 f'<xhtml:link rel="alternate" hreflang="{build_mx.HREFLANG[l]}" '
                 f'href="{SITE}/{build_mx.page_path(l, mx_game)}"/>'
                 for l in build_mx.LANGS)
+        elif p.startswith("br/") and build_br:
+            br_game = next((g for g in build_br.GAMES
+                            if p.endswith(f"{g}/")), None)
+            alts = "".join(
+                f'<xhtml:link rel="alternate" hreflang="{build_br.HREFLANG[l]}" '
+                f'href="{SITE}/{build_br.page_path(l, br_game)}"/>'
+                for l in build_br.LANGS)
         urls.append(f"<url><loc>{SITE}/{p}</loc>{alts}</url>")
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '

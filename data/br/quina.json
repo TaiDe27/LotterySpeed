@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-24",
+ "game": "quina",
+ "game_name": "Quina",
+ "draw_no": 7195,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    11,
+    27,
+    42,
+    51,
+    68
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "5 acertos",
+   "winners": 0,
+   "prize_per_winner": "R$ 0,00"
+  },
+  {
+   "tier": "4 acertos",
+   "winners": 22,
+   "prize_per_winner": "R$ 14.469,36"
+  }
+ ],
+ "next_draw_date": "2026-12-27",
+ "next_jackpot": "R$ 6.300.000,00",
+ "next_draw_promo": null,
+ "acumulado": true,
+ "jackpot": "R$ 6.300.000,00",
+ "source_url": "https://loterias.caixa.gov.br/",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

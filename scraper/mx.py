@@ -35,9 +35,17 @@ sorteo continuity (gap = warning), same-sorteo number conflict vs
 stored copy = hard failure, nothing published.
 """
 import html as _html
+import http.client
+import ipaddress
+import json
+import os
 import re
+import socket
+import ssl
+import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -82,19 +90,282 @@ class ScrapeError(Exception):
 _cache = {"at": 0.0, "html": None}
 
 
+# DNS-over-HTTPS fallback. Lambda's resolver (ap-southeast-2) cannot
+# resolve www.loterianacional.gob.mx A records (gaierror -2, diag
+# 2026-12-26) although the zone publishes A=201.144.153.154 and no
+# AAAA (verified via both DoH providers 2026-12-26). When getaddrinfo
+# AF_INET fails, ask Cloudflare/Google DoH for the A record and
+# connect IPv4 directly with the real hostname as SNI/Host.
+#
+# Last-resort hardcoded-IP fallback (added 2026-12-26): from Lambda
+# ap-southeast-2 the system resolver fails for gob.mx AND DoH
+# (Cloudflare + Google) returns SERVFAIL (status 2) for www/apex
+# A+AAAA, while locally DoH returns A=201.144.153.154 (both
+# providers agree, no AAAA) and TCP/TLS to that IP with SNI
+# www.loterianacional.gob.mx worked end-to-end. So when system DNS
+# and DoH both fail, connect to the fallback IPs below. Verified
+# 2026-12-26 via DoH from the local machine; if the official IP
+# changes, update the MX_FALLBACK_IPS env var (comma-separated)
+# without a code change — set it empty to disable the fallback.
+# Safety: TLS certificate validation against the SNI hostname
+# (www.loterianacional.gob.mx) still protects against connecting
+# to a wrong/reassigned host; a stale IP fails the handshake
+# instead of silently serving another site's content.
+DOH_PROVIDERS = (
+    ("cloudflare", "https://cloudflare-dns.com/dns-query", "1.1.1.1"),
+    ("google", "https://dns.google/resolve", "8.8.8.8"),
+)
+_DNS_TYPE = {"A": 1, "AAAA": 28, "CNAME": 5}
+DEFAULT_FALLBACK_IPS = ["201.144.153.154"]
+_FALLBACK_HOSTS = {"www.loterianacional.gob.mx",
+                   "loterianacional.gob.mx"}
+
+
+def _fallback_ips():
+    """Hardcoded last-resort IPs from MX_FALLBACK_IPS env
+    (comma-separated), defaulting to DEFAULT_FALLBACK_IPS.
+    Env set-but-empty disables the fallback. Invalid entries are
+    ignored with a warning."""
+    raw = os.environ.get("MX_FALLBACK_IPS")
+    if raw is None:
+        return list(DEFAULT_FALLBACK_IPS)
+    ips = []
+    for part in raw.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        try:
+            ips.append(str(ipaddress.IPv4Address(part)))
+        except ValueError:
+            print(f"WARNING: ignoring invalid MX_FALLBACK_IPS "
+                  f"entry {part!r}", file=sys.stderr)
+    return ips
+
+
+def _doh_get_json(url, host, ip):
+    """GET a DoH JSON URL. Plain urllib first; if resolving the DoH
+    hostname itself fails, connect to the provider's anycast IP with
+    SNI/Host = the DoH hostname (diag showed TCP 1.1.1.1:443 works
+    from Lambda even when its resolver fails)."""
+    headers = {"Accept": "application/dns-json",
+               "User-Agent": "lotteryspeed-scraper"}
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            return json.loads(resp.read().decode("utf-8", "replace"))
+    except (urllib.error.URLError, OSError):
+        parts = urllib.parse.urlsplit(url)
+        path = parts.path + ("?" + parts.query if parts.query else "")
+        ctx = ssl.create_default_context()
+        raw = socket.create_connection((ip, 443), timeout=10)
+        tls = ctx.wrap_socket(raw, server_hostname=host)
+        conn = http.client.HTTPSConnection(host, 443, timeout=10,
+                                           context=ctx)
+        conn.sock = tls
+        try:
+            conn.request("GET", path,
+                         headers={**headers, "Host": host,
+                                  "Connection": "close"})
+            resp = conn.getresponse()
+            body = resp.read()
+            if resp.status >= 400:
+                raise ScrapeError(f"DoH HTTP {resp.status} for {url}")
+            return json.loads(body.decode("utf-8", "replace"))
+        finally:
+            conn.close()
+
+
+def doh_query(name, qtype, provider=None):
+    """One DoH JSON query. Returns {provider, status, answers} with
+    the raw Answer list. Raises ScrapeError if the provider is
+    unreachable or returns unparseable JSON."""
+    providers = [p for p in DOH_PROVIDERS
+                 if provider is None or p[0] == provider]
+    last_err = None
+    for label, base, ip in providers:
+        url = (f"{base}?name={urllib.parse.quote(name)}"
+               f"&type={qtype}")
+        host = urllib.parse.urlsplit(base).hostname
+        try:
+            data = _doh_get_json(url, host, ip)
+        except Exception as e:  # try next provider
+            last_err = e
+            continue
+        return {"provider": label, "status": data.get("Status"),
+                "answers": data.get("Answer") or []}
+    raise ScrapeError(f"DoH query failed for {name} {qtype}: {last_err}")
+
+
+def _doh_addresses(name, qtype):
+    """All addresses of qtype for name across DoH providers
+    (CNAMEs in the answer are ignored; providers return the final
+    A/AAAA alongside)."""
+    want = _DNS_TYPE[qtype]
+    addrs, errors = [], []
+    for label, _base, _ip in DOH_PROVIDERS:
+        try:
+            result = doh_query(name, qtype, provider=label)
+        except ScrapeError as e:
+            errors.append(str(e))
+            continue
+        for ans in result["answers"]:
+            if ans.get("type") == want and ans.get("data") \
+                    and ans["data"] not in addrs:
+                addrs.append(ans["data"])
+        if addrs:
+            break
+    return addrs, errors
+
+
+def _resolve_ipv4_with_source(host):
+    """(IPv4 addresses, source) for host: system resolver first,
+    then DoH, then the hardcoded-IP last resort (Lambda/gob.mx
+    case, see DEFAULT_FALLBACK_IPS). Raises ScrapeError with a
+    clear diagnosis when every path fails."""
+    try:
+        infos = socket.getaddrinfo(host, 443, socket.AF_INET,
+                                   socket.SOCK_STREAM)
+        addrs = []
+        for info in infos:
+            if info[4][0] not in addrs:
+                addrs.append(info[4][0])
+        if addrs:
+            return addrs, "system"
+        dns_err = "getaddrinfo returned no IPv4 addresses"
+    except socket.gaierror as e:
+        dns_err = f"getaddrinfo AF_INET failed: {e}"
+    addrs, doh_errors = _doh_addresses(host, "A")
+    if addrs:
+        return addrs, "doh"
+    # System DNS and DoH both failed (from Lambda, DoH SERVFAILs
+    # for gob.mx): last resort is the hardcoded official IP.
+    if host in _FALLBACK_HOSTS:
+        fallback = _fallback_ips()
+        if fallback:
+            print(f"WARNING: DNS resolution failed for {host} "
+                  f"(system: {dns_err}; DoH errors: "
+                  f"{doh_errors or 'none'}) — using hardcoded "
+                  f"fallback IPs {fallback} (MX_FALLBACK_IPS)",
+                  file=sys.stderr)
+            return fallback, "fallback"
+    aaaa, _ = _doh_addresses(host, "AAAA")
+    if aaaa:
+        raise ScrapeError(
+            f"{host} is IPv6-only (DoH: no A record, AAAA={aaaa}); "
+            "Lambda has no IPv6 egress — an egress change is the "
+            f"only fix. System resolver: {dns_err}")
+    raise ScrapeError(
+        f"cannot resolve {host}: {dns_err}; DoH returned no A or "
+        f"AAAA records (errors: {doh_errors or 'none'})")
+
+
+def _resolve_ipv4(host):
+    return _resolve_ipv4_with_source(host)[0]
+
+
+def _fetch_ipv4(url, headers, timeout=30, _redirects=0):
+    """GET url over a forced-IPv4 connection.
+
+    Lambda (ap-southeast-2) has no IPv6 egress, and its resolver
+    cannot resolve loterianacional.gob.mx at all (gaierror -2;
+    Errno 16 via AF_UNSPEC — diag 2026-12-26). Resolve A records
+    only (system resolver, then DNS-over-HTTPS, then hardcoded-IP
+    last resort — see _resolve_ipv4_with_source), connect to the
+    IPv4 address, but keep TLS SNI / certificate hostname and the
+    Host header as the real hostname. Raises ScrapeError on
+    resolution failure, HTTP >= 400, or fallback-IP connect
+    failure; OSError on other network failure.
+    """
+    parts = urllib.parse.urlsplit(url)
+    host = parts.hostname
+    port = parts.port or 443
+    ips, source = _resolve_ipv4_with_source(host)
+    path = parts.path or "/"
+    if parts.query:
+        path += "?" + parts.query
+    last_err = None
+    for ip in ips:
+        conn = None
+        try:
+            raw = socket.create_connection((ip, port), timeout=timeout)
+            ctx = ssl.create_default_context()
+            tls = ctx.wrap_socket(raw, server_hostname=host)
+            conn = http.client.HTTPSConnection(host, port,
+                                               timeout=timeout,
+                                               context=ctx)
+            conn.sock = tls  # pre-connected; request() won't reconnect
+            conn.request("GET", path,
+                         headers={**headers, "Host": host,
+                                  "Connection": "close"})
+            resp = conn.getresponse()
+            body = resp.read()
+            status, location = resp.status, resp.getheader("Location")
+            conn.close()
+            if status in (301, 302, 303, 307, 308) and location:
+                if _redirects >= 3:
+                    raise ScrapeError(f"official source redirect loop "
+                                      f"for {url}")
+                return _fetch_ipv4(
+                    urllib.parse.urljoin(url, location), headers,
+                    timeout=timeout, _redirects=_redirects + 1)
+            if status >= 400:
+                via = (f" via hardcoded fallback IP {ip}"
+                        if source == "fallback" else "")
+                raise ScrapeError(f"official source HTTP {status} "
+                                  f"for {url}{via}")
+            return body.decode("utf-8", "replace")
+        except ScrapeError:
+            raise
+        except OSError as e:  # connect/TLS/read failure: try next A
+            last_err = e
+            if conn is not None:
+                conn.close()
+    if source == "fallback":
+        raise ScrapeError(
+            f"official source unreachable for {url}: system DNS "
+            f"and DoH failed and hardcoded fallback IPs {ips} "
+            f"were tried but connect/TLS failed: {last_err}. "
+            "The official IP may have changed — verify the "
+            "current A record and update MX_FALLBACK_IPS.")
+    raise last_err
+
+
+def _fetch_urllib(url, headers, timeout=30):
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
 def fetch_results_html():
     """Official results page, cached 60s so one Lambda invocation
-    checking 8 games fetches once."""
+    checking 8 games fetches once. Forced IPv4 with DoH fallback
+    (see _fetch_ipv4/_resolve_ipv4), 2 retries with backoff on
+    network errors. Resolution failure raises ScrapeError
+    immediately (next poll retries)."""
     if _cache["html"] and time.time() - _cache["at"] < 60:
         return _cache["html"]
-    req = urllib.request.Request(RESULTS_URL, headers=HEADERS)
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            body = resp.read().decode("utf-8", "replace")
-    except urllib.error.HTTPError as e:
-        raise ScrapeError(f"official source HTTP {e.code} for {RESULTS_URL}") from e
-    except urllib.error.URLError as e:
-        raise ScrapeError(f"official source unreachable: {e}") from e
+    body = None
+    last_err = None
+    for attempt in range(3):
+        if attempt:
+            time.sleep(attempt)  # 1s, then 2s backoff
+        try:
+            body = _fetch_ipv4(RESULTS_URL, HEADERS, timeout=30)
+            break
+        except OSError as e:
+            last_err = e
+    if body is None:
+        # IPv4 path exhausted: last-resort urllib (original behaviour;
+        # also the path that works behind the dev VM's proxy DNS,
+        # where direct TLS to the resolved address fails).
+        try:
+            body = _fetch_urllib(RESULTS_URL, HEADERS, timeout=30)
+        except urllib.error.HTTPError as e:
+            raise ScrapeError(f"official source HTTP {e.code} "
+                              f"for {RESULTS_URL}") from e
+        except urllib.error.URLError as e:
+            raise ScrapeError(f"official source unreachable: "
+                              f"ipv4={last_err}; urllib={e}") from e
     if "pnlResulMelates" not in body:
         raise ScrapeError("official results page missing game panels "
                           f"({len(body)} bytes) — layout changed?")

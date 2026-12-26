@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-24",
+ "game": "timemania",
+ "game_name": "Timemania",
+ "draw_no": 2485,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    3,
+    14,
+    15,
+    17,
+    42,
+    56,
+    70
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "5 acertos",
+   "winners": 57,
+   "prize_per_winner": "R$ 1.583,69"
+  }
+ ],
+ "next_draw_date": "2026-12-27",
+ "next_jackpot": "R$ 1.400.000,00",
+ "next_draw_promo": null,
+ "acumulado": true,
+ "jackpot": "R$ 1.400.000,00",
+ "source_url": "https://loterias.caixa.gov.br/",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports",
+ "extra_text": "CEARÁ/CE"
+}

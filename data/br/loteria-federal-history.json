@@ -1,0 +1,46 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 6128,
+  "rounds": [
+   {
+    "label": "1º prêmio",
+    "main": [],
+    "extra": [],
+    "digits": "033701"
+   },
+   {
+    "label": "2º prêmio",
+    "main": [],
+    "extra": [],
+    "digits": "079844"
+   },
+   {
+    "label": "3º prêmio",
+    "main": [],
+    "extra": [],
+    "digits": "007417"
+   },
+   {
+    "label": "4º prêmio",
+    "main": [],
+    "extra": [],
+    "digits": "080704"
+   },
+   {
+    "label": "5º prêmio",
+    "main": [],
+    "extra": [],
+    "digits": "069054"
+   }
+  ],
+  "jackpot": null,
+  "bilhetes": [
+   "033701",
+   "079844",
+   "007417",
+   "080704",
+   "069054"
+  ]
+ }
+]

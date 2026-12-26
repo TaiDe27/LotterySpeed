@@ -1,0 +1,44 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": 1381,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     8,
+     15,
+     20,
+     22,
+     26,
+     30
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "R$ 2.000.000,00",
+  "extra_text": "Outubro"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 1380,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     4,
+     9,
+     17,
+     23,
+     25,
+     26
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Outubro"
+ }
+]

@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-23",
+ "game": "loteria-federal",
+ "game_name": "Loteria Federal",
+ "draw_no": 6128,
+ "rounds": [
+  {
+   "label": "1º prêmio",
+   "main": [],
+   "extra": [],
+   "digits": "033701"
+  },
+  {
+   "label": "2º prêmio",
+   "main": [],
+   "extra": [],
+   "digits": "079844"
+  },
+  {
+   "label": "3º prêmio",
+   "main": [],
+   "extra": [],
+   "digits": "007417"
+  },
+  {
+   "label": "4º prêmio",
+   "main": [],
+   "extra": [],
+   "digits": "080704"
+  },
+  {
+   "label": "5º prêmio",
+   "main": [],
+   "extra": [],
+   "digits": "069054"
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "1º prêmio",
+   "winners": 1,
+   "prize_per_winner": "R$ 1.350.000,00"
+  },
+  {
+   "tier": "2º prêmio",
+   "winners": 1,
+   "prize_per_winner": "R$ 35.000,00"
+  },
+  {
+   "tier": "3º prêmio",
+   "winners": 1,
+   "prize_per_winner": "R$ 31.000,00"
+  },
+  {
+   "tier": "4º prêmio",
+   "winners": 1,
+   "prize_per_winner": "R$ 26.000,00"
+  },
+  {
+   "tier": "5º prêmio",
+   "winners": 1,
+   "prize_per_winner": "R$ 23.100,00"
+  }
+ ],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": null,
+ "source_url": "https://loterias.caixa.gov.br/",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports",
+ "bilhetes": [
+  "033701",
+  "079844",
+  "007417",
+  "080704",
+  "069054"
+ ]
+}
