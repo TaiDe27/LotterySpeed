@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-20",
+ "draw_time": "21:42",
+ "draw_no": 2026051,
+ "numero": 51,
+ "anyo": 2026,
+ "id_sorteo": null,
+ "rounds": [
+  {
+   "main": [
+    19,
+    30,
+    35,
+    46,
+    51
+   ],
+   "extra": [
+    5
+   ]
+  }
+ ],
+ "jackpot": "25.900.000 €",
+ "game": "el-gordo",
+ "game_name": "El Gordo de la Primitiva",
+ "extra_label": "Clave",
+ "extra_labels": [
+  "Clave"
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "1ª (5 + 1)",
+   "winners": 0,
+   "prize_per_winner": "0 €"
+  },
+  {
+   "tier": "2ª (5 + 0)",
+   "winners": 1,
+   "prize_per_winner": "210.865,58 €"
+  },
+  {
+   "tier": "3ª (4 + 1)",
+   "winners": 24,
+   "prize_per_winner": "1.597,47 €"
+  },
+  {
+   "tier": "4ª (4 + 0)",
+   "winners": 170,
+   "prize_per_winner": "263,11 €"
+  },
+  {
+   "tier": "5ª (3 + 1)",
+   "winners": 1105,
+   "prize_per_winner": "46,26 €"
+  },
+  {
+   "tier": "6ª (3 + 0)",
+   "winners": 8460,
+   "prize_per_winner": "19,64 €"
+  },
+  {
+   "tier": "7ª (2 + 1)",
+   "winners": 18172,
+   "prize_per_winner": "7,03 €"
+  },
+  {
+   "tier": "8ª (2 + 0)",
+   "winners": 143356,
+   "prize_per_winner": "3 €"
+  },
+  {
+   "tier": "Reintegro",
+   "winners": 354516,
+   "prize_per_winner": "1,50 €"
+  }
+ ],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.loteriasyapuestas.es/es/gordo-primitiva/resultados",
+ "scraped_at": "2026-12-26T11:04:00+00:00"
+}

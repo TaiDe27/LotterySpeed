@@ -13,6 +13,11 @@ from datetime import date, timedelta
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SITE = "https://lotteryspeed.com"
+
+try:
+    import build_es
+except ImportError:  # Spain section not present
+    build_es = None
 GAMES = ["lotto", "euromillions", "set-for-life", "thunderball"]
 DRAW_DAYS = {"lotto": [2, 5], "euromillions": [1, 4],
              "set-for-life": [0, 3], "thunderball": [1, 2, 4, 5]}
@@ -330,13 +335,17 @@ def build_game_page(lang, game, latest, history):
     ])
 
 
-COUNTRIES_SOON = ["India", "Brazil", "Nigeria", "France", "Spain", "Japan",
+COUNTRIES_SOON = ["India", "Brazil", "Nigeria", "France", "Japan",
                   "Italy", "Germany", "Mexico", "Thailand", "Vietnam",
                   "Philippines", "Turkey"]
 
 
-def build_homepage(data):
+def build_homepage(data, es_data=None):
     cards = "\n".join(game_card("en", g, data[g][0]) for g in GAMES)
+    es_cards = ""
+    if es_data and build_es:
+        es_cards = ('<h2>Latest Spain results</h2>\n' + "\n".join(
+            build_es.game_card("en", g, es_data[g][0]) for g in build_es.GAMES))
     soon = "\n".join(
         f'<div class="country soon">{esc(c)}<small>Coming soon</small></div>'
         for c in COUNTRIES_SOON)
@@ -346,7 +355,7 @@ def build_homepage(data):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LotterySpeed — Lottery Results Around the World, Fast</title>
-<meta name="description" content="Lottery results from around the world in local languages, published fast after every draw. UK Lotto, EuroMillions, Set For Life and Thunderball results now live.">
+<meta name="description" content="Lottery results from around the world in local languages, published fast after every draw. UK and Spain lottery results now live: Lotto, EuroMillions, La Primitiva, Bonoloto and more.">
 <link rel="canonical" href="{SITE}/">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
@@ -358,24 +367,53 @@ def build_homepage(data):
 <h2>Countries</h2>
 <div class="countries">
 <a class="country" href="/uk/">United Kingdom<small>Lotto · EuroMillions · Set For Life · Thunderball</small></a>
+<a class="country" href="/es/">España<small>Euromillones · La Primitiva · Bonoloto · El Gordo · Lotería Nacional</small></a>
 {soon}
 </div>
 <h2>Latest UK results</h2>
 {cards}
+{es_cards}
 </main>
 {footer_html("en")}
 """
 
 
+def load_es():
+    if not build_es:
+        return None
+    es_data = {}
+    for game in build_es.GAMES:
+        try:
+            with open(os.path.join(ROOT, "data", "es", f"{game}.json"),
+                      encoding="utf-8") as f:
+                latest = json.load(f)
+            with open(os.path.join(ROOT, "data", "es",
+                                   f"{game}-history.json"),
+                      encoding="utf-8") as f:
+                history = json.load(f)
+        except (FileNotFoundError, json.JSONDecodeError):
+            return None
+        es_data[game] = (latest, history)
+    return es_data
+
+
 def main():
     data = {g: load(g) for g in GAMES}
-    paths = [write_page("", build_homepage(data))]
+    es_data = load_es()
+    paths = [write_page("", build_homepage(data, es_data))]
     for lang in LANGS:
         paths.append(write_page(page_path(lang), build_uk_home(lang, data)))
         for game in GAMES:
             latest, history = data[game]
             paths.append(write_page(page_path(lang, game),
                                     build_game_page(lang, game, latest, history)))
+    if es_data:
+        for path, content in build_es.build_es_files(es_data).items():
+            full = os.path.join(ROOT, path)
+            os.makedirs(os.path.dirname(full), exist_ok=True)
+            with open(full, "w", encoding="utf-8") as f:
+                f.write(content)
+            paths.append(path[:-len("index.html")])
 
     urls = []
     for p in paths:
@@ -385,6 +423,13 @@ def main():
             alts = "".join(
                 f'<xhtml:link rel="alternate" hreflang="{HREFLANG[l]}" '
                 f'href="{SITE}/{page_path(l, game)}"/>' for l in LANGS)
+        elif p.startswith("es/") and build_es:
+            es_game = next((g for g in build_es.GAMES
+                            if p.endswith(f"{g}/")), None)
+            alts = "".join(
+                f'<xhtml:link rel="alternate" hreflang="{build_es.HREFLANG[l]}" '
+                f'href="{SITE}/{build_es.page_path(l, es_game)}"/>'
+                for l in build_es.LANGS)
         urls.append(f"<url><loc>{SITE}/{p}</loc>{alts}</url>")
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
