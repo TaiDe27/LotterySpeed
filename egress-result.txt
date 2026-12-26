@@ -1,0 +1,5 @@
+run 2026-12-26T12:05:49Z runner-ip 48.216.250.167
+UK 200 356135B https://www.national-lottery.co.uk/results/lotto/draw-history
+ES 403 412B https://www.loteriasyapuestas.es/servicios/buscadorSorteos?game_id=EMIL&celebrados=true&fechaInicioInclusiva=20251220&fechaFinInclusiva=20251226
+MX 200 178794B https://www.loterianacional.gob.mx/Home/Resultados
+BR 403 10413B https://servicebus2.caixa.gov.br/portaldeloterias/api/megasena
