@@ -334,6 +334,24 @@ def footer_html(lang, source_url=None):
 </html>"""
 
 
+PROVISIONAL_NOTE = {
+    'fil': 'Mga numero mula sa live na TV draw, naghihintay ng opisyal na kumpirmasyon',
+    'en': 'Numbers from the live TV draw, pending official confirmation',
+    'es': 'Números del sorteo en directo por televisión, pendiente de confirmación oficial',
+    'pt': 'Números do sorteio ao vivo na televisão, aguardando confirmação oficial',
+    'fr': 'Numéros du tirage en direct à la télévision, en attente de confirmation officielle',
+}
+
+
+def provisional_html(lang, draw):
+    """Plain note under live-read provisional numbers (TD 2026-12-26:
+    publish live TV draw numbers first, no badge/highlight; official
+    scrape confirms and clears provisional/source)."""
+    if not draw.get("provisional"):
+        return ""
+    return f'<p class="meta">{esc(PROVISIONAL_NOTE[lang])}</p>'
+
+
 def game_card(lang, game, latest, link=True):
     t = T[lang]
     nd_date, nd_time = next_draw(game, latest)
@@ -342,7 +360,7 @@ def game_card(lang, game, latest, link=True):
     return f"""<section class="card">
 <h3>{esc(latest["game_name"])} {esc(t["results_word"])}</h3>
 <p class="meta">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(fmt_time(latest.get("time") or "21:00", lang))} · {esc(t["draw_no"])} {latest["draw_no"]}</p>
-{balls_html(latest)}
+{balls_html(latest)}{provisional_html(lang, latest)}
 {jackpot_html(lang, latest)}
 <p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd_date, lang))} · {esc(fmt_time(nd_time, lang))} ({esc(t["manila_time"])})</p>
 {btn}
@@ -400,7 +418,8 @@ def build_game_page(lang, game, latest, history):
         f'<main><p class="meta"><a href="/{page_path(lang)}">{esc(t["ph_h1"])}</a></p>',
         f'<h1>{esc(t["game_h1"].format(game=latest["game_name"]))}</h1>',
         f'<p class="lede">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(fmt_time(latest.get("time") or "21:00", lang))} · {esc(t["draw_no"])} {latest["draw_no"]}</p>',
-        f'<section class="card">{balls_html(latest)}{jackpot_html(lang, latest)}'
+        f'<section class="card">{balls_html(latest)}'
+        f'{provisional_html(lang, latest)}{jackpot_html(lang, latest)}'
         f'<p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd_date, lang))} · '
         f'{esc(fmt_time(nd_time, lang))} ({esc(t["manila_time"])}) · '
         f'{esc(t["draw_days"])}: {esc(draw_days)} · {esc(draw_times)}</p></section>',

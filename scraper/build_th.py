@@ -337,6 +337,24 @@ def draw_meta_html(lang, latest):
             f'<p class="meta">{esc(t["be_note"])}</p>')
 
 
+PROVISIONAL_NOTE = {
+    'th': 'ตัวเลขจากการถ่ายทอดสดทางโทรทัศน์ รอการยืนยันอย่างเป็นทางการ',
+    'en': 'Numbers from the live TV draw, pending official confirmation',
+    'es': 'Números del sorteo en directo por televisión, pendiente de confirmación oficial',
+    'pt': 'Números do sorteio ao vivo na televisão, aguardando confirmação oficial',
+    'fr': 'Numéros du tirage en direct à la télévision, en attente de confirmation officielle',
+}
+
+
+def provisional_html(lang, draw):
+    """Plain note under live-read provisional numbers (TD 2026-12-26:
+    publish live TV draw numbers first, no badge/highlight; official
+    scrape confirms and clears provisional/source)."""
+    if not draw.get("provisional"):
+        return ""
+    return f'<p class="meta">{esc(PROVISIONAL_NOTE[lang])}</p>'
+
+
 def game_card(lang, game, latest, link=True):
     """Homepage/coordinator card (same content as the /th/ home card)."""
     t = T[lang]
@@ -346,7 +364,7 @@ def game_card(lang, game, latest, link=True):
     return f"""<section class="card">
 <h3>{esc(name)}</h3>
 <p class="meta">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))}</p>
-{summary_html(latest, lang)}
+{summary_html(latest, lang)}{provisional_html(lang, latest)}
 {draw_meta_html(lang, latest)}
 {btn}
 </section>"""
@@ -358,7 +376,7 @@ def build_th_home(lang, data):
     card = f"""<section class="card">
 <h2>{esc(latest["game_name"] if lang == "th" else latest["game_name_en"])}</h2>
 <p class="meta">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))}</p>
-{summary_html(latest, lang)}
+{summary_html(latest, lang)}{provisional_html(lang, latest)}
 {draw_meta_html(lang, latest)}
 <a class="btn" href="/{page_path(lang, GAMES[0])}">{esc(t["view_results"])}</a>
 </section>"""
@@ -413,6 +431,7 @@ def build_game_page(lang, game, latest, history):
         f'<h1>{esc(t["game_h1"])}</h1>',
         f'<p class="lede">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))}</p>',
         f'<section class="card">{summary_html(latest, lang)}'
+        f'{provisional_html(lang, latest)}'
         f'{draw_meta_html(lang, latest)}</section>',
         prize_html,
         f'<h2>{esc(t["how"])}</h2><p>{esc(t["how_text"])}</p>',

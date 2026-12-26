@@ -472,6 +472,25 @@ def ending_tiers_html(lang, latest):
     return "\n".join(parts)
 
 
+PROVISIONAL_NOTE = {
+    'hi': 'टीवी लाइव ड्रॉ के नंबर, आधिकारिक पुष्टि की प्रतीक्षा है',
+    'en': 'Numbers from the live TV draw, pending official confirmation',
+    'es': 'Números del sorteo en directo por televisión, pendiente de confirmación oficial',
+    'pt': 'Números do sorteio ao vivo na televisão, aguardando confirmação oficial',
+    'fr': 'Numéros du tirage en direct à la télévision, en attente de confirmation officielle',
+    'ml': 'ടിവി ലൈവ് ഡ്രോയിലെ നമ്പറുകൾ, ഔദ്യോഗിക സ്ഥിരീകരണം കാത്തിരിക്കുന്നു',
+}
+
+
+def provisional_html(lang, draw):
+    """Plain note under live-read provisional numbers (TD 2026-12-26:
+    publish live TV draw numbers first, no badge/highlight; official
+    scrape confirms and clears provisional/source)."""
+    if not draw.get("provisional"):
+        return ""
+    return f'<p class="meta">{esc(PROVISIONAL_NOTE[lang])}</p>'
+
+
 def game_card(lang, game, latest, link=True):
     t = T[lang]
     nd = next_draw_date(game, latest)
@@ -484,7 +503,7 @@ def game_card(lang, game, latest, link=True):
 <h3>{esc(local)} ({esc(sub)}) — {esc(latest["draw_code"])}</h3>
 <p class="meta">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · 15:00 {esc(t["ist"])}</p>
 <p class="meta">{esc(t["first_prize"])}: {esc(fmt_amount(latest["first_prize"]["amount_inr"], lang))}</p>
-{ticket_html(latest["first_prize"]["ticket"])}
+{ticket_html(latest["first_prize"]["ticket"])}{provisional_html(lang, latest)}
 <p class="meta">{esc(latest["first_prize"].get("place") or "")}</p>
 <p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))} · 15:00 {esc(t["ist"])}</p>
 {btn}
@@ -555,6 +574,7 @@ def build_kerala_page(lang, data):
         f'<section class="card"><p class="meta">{esc(t["first_prize"])}: '
         f'{esc(fmt_amount(latest["first_prize"]["amount_inr"], lang))}</p>'
         f'{ticket_html(latest["first_prize"]["ticket"])}'
+        f'{provisional_html(lang, latest)}'
         f'<p class="meta">{esc(latest["first_prize"].get("place") or "")}</p></section>',
         top_prizes_html(lang, latest),
         ending_tiers_html(lang, latest),
@@ -630,6 +650,7 @@ def build_game_page(lang, game, latest, history):
         f'<section class="card"><p class="meta">{esc(t["first_prize"])}: '
         f'{esc(fmt_amount(latest["first_prize"]["amount_inr"], lang))}</p>'
         f'{ticket_html(latest["first_prize"]["ticket"])}'
+        f'{provisional_html(lang, latest)}'
         f'<p class="meta">{esc(latest["first_prize"].get("place") or "")}</p>'
         f'<p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))} · '
         f'15:00 {esc(t["ist"])} · {esc(t["draw_day"])}: '

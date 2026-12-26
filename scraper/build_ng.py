@@ -359,6 +359,26 @@ def schedule_text(game, lang):
                      for wd, hhmm in SCHEDULE[game])
 
 
+PROVISIONAL_NOTE = {
+    'ha': 'Lambobin caca daga watsa shiryen talabijin kai tsaye, ana jiran tabbaci na hukuma',
+    'yo': 'Àwọn nọ́mbà láti inú ìfàwọ́rán tẹlifíṣọ̀n lọ́wọ́lọ́wọ́, a ń dúró de ìjẹ́rìí ìjọba',
+    'ig': 'Nọmba ndị sitere na nlele telivishọn dị ndụ, na-echere nkwenye gọọmentị',
+    'en': 'Numbers from the live TV draw, pending official confirmation',
+    'es': 'Números del sorteo en directo por televisión, pendiente de confirmación oficial',
+    'pt': 'Números do sorteio ao vivo na televisão, aguardando confirmação oficial',
+    'fr': 'Numéros du tirage en direct à la télévision, en attente de confirmation officielle',
+}
+
+
+def provisional_html(lang, draw):
+    """Plain note under live-read provisional numbers (TD 2026-12-26:
+    publish live TV draw numbers first, no badge/highlight; official
+    scrape confirms and clears provisional/source)."""
+    if not draw.get("provisional"):
+        return ""
+    return f'<p class="meta">{esc(PROVISIONAL_NOTE[lang])}</p>'
+
+
 def game_card(lang, game, latest, link=True):
     t = T[lang]
     nd, nt = next_draw(game)
@@ -367,7 +387,7 @@ def game_card(lang, game, latest, link=True):
     return f"""<section class="card">
 <h3>Baba Ijebu {esc(latest["game_name"])} {esc(t["results_word"])}</h3>
 <p class="meta">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(latest["draw_time"])} (Africa/Lagos)</p>
-{balls_html(latest, lang)}
+{balls_html(latest, lang)}{provisional_html(lang, latest)}
 <p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))} · {nt} (Africa/Lagos)</p>
 {btn}
 </section>"""
@@ -421,6 +441,7 @@ def build_game_page(lang, game, latest, history):
         f'{esc(latest["draw_time"])} (Africa/Lagos)</p>',
         stale_notice(lang, latest["date"]),
         f'<section class="card">{balls_html(latest, lang)}'
+        f'{provisional_html(lang, latest)}'
         f'<p class="meta">{esc(t["next_draw"])}: '
         f'{esc(fmt_date(nd, lang))} · {nt} (Africa/Lagos) · '
         f'{esc(t["draw_days"])}: {esc(schedule_text(game, lang))} '
