@@ -1,17 +1,17 @@
 {
- "date": "2026-12-25",
- "draw_no": 4032,
+ "date": "2026-12-26",
+ "draw_no": 4033,
  "rounds": [
   {
    "main": [
-    5,
-    15,
-    34,
-    36,
+    6,
+    11,
+    16,
+    18,
     38
    ],
    "extra": [
-    5
+    3
    ]
   }
  ],
@@ -34,48 +34,48 @@
   },
   {
    "tier": "Match 4 + Thunderball",
-   "winners": 26,
+   "winners": 36,
    "prize_per_winner": "£250",
-   "prize_fund": "£6,500"
+   "prize_fund": "£9,000"
   },
   {
    "tier": "Match 4",
-   "winners": 282,
+   "winners": 377,
    "prize_per_winner": "£100",
-   "prize_fund": "£28,200"
+   "prize_fund": "£37,700"
   },
   {
    "tier": "Match 3 + Thunderball",
-   "winners": 781,
+   "winners": 1172,
    "prize_per_winner": "£20",
-   "prize_fund": "£15,620"
+   "prize_fund": "£23,440"
   },
   {
    "tier": "Match 3",
-   "winners": 9316,
+   "winners": 14933,
    "prize_per_winner": "£10",
-   "prize_fund": "£93,160"
+   "prize_fund": "£149,330"
   },
   {
    "tier": "Match 2 + Thunderball",
-   "winners": 9489,
+   "winners": 12695,
    "prize_per_winner": "£10",
-   "prize_fund": "£94,890"
+   "prize_fund": "£126,950"
   },
   {
    "tier": "Match 1 + Thunderball",
-   "winners": 39446,
+   "winners": 48869,
    "prize_per_winner": "£5",
-   "prize_fund": "£197,230"
+   "prize_fund": "£244,345"
   },
   {
    "tier": "Match 0 + Thunderball",
-   "winners": 50823,
+   "winners": 55854,
    "prize_per_winner": "£3",
-   "prize_fund": "£152,469"
+   "prize_fund": "£167,562"
   }
  ],
- "next_draw_promo": "Tonight £1 could win you £500K",
- "source_url": "https://www.national-lottery.co.uk/results/thunderball/draw-details?drawNo=4032",
- "scraped_at": "2026-12-26T10:33:06+00:00"
+ "next_draw_promo": null,
+ "source_url": "https://www.national-lottery.co.uk/results/thunderball/draw-details?drawNo=4033",
+ "scraped_at": "2026-12-26T20:40:11+00:00"
 }

@@ -1,77 +1,77 @@
 {
- "date": "2026-12-23",
- "draw_no": 3235,
+ "date": "2026-12-26",
+ "draw_no": 3236,
  "rounds": [
   {
    "main": [
-    6,
-    11,
-    14,
-    17,
-    22,
-    39
+    21,
+    23,
+    24,
+    32,
+    40,
+    46
    ],
    "extra": [
-    4
+    12
    ]
   },
   {
    "main": [
-    7,
-    11,
-    17,
-    40,
-    47,
+    6,
+    14,
+    20,
+    31,
+    52,
     58
    ],
    "extra": [
-    21
+    48
    ]
   }
  ],
  "game": "lotto",
  "game_name": "Lotto",
  "extra_label": "Bonus",
- "jackpot": "£12,000,000",
+ "jackpot": "£2,000,000",
  "prize_breakdown": [
   {
    "tier": "Match 6",
-   "winners": 2,
-   "prize_per_winner": "£6,000,000",
-   "prize_fund": "£12,000,000"
+   "winners": 0,
+   "prize_per_winner": "£0",
+   "prize_fund": "£0"
   },
   {
    "tier": "Match 5 + Bonus",
-   "winners": 2,
-   "prize_per_winner": "£1,000,000",
-   "prize_fund": "£2,000,000"
+   "winners": 0,
+   "prize_per_winner": "£0",
+   "prize_fund": "£0"
   },
   {
    "tier": "Match 5",
-   "winners": 187,
+   "winners": 82,
    "prize_per_winner": "£1,000",
-   "prize_fund": "£187,000"
+   "prize_fund": "£82,000"
   },
   {
    "tier": "Match 4",
-   "winners": 12551,
+   "winners": 6305,
    "prize_per_winner": "£50",
-   "prize_fund": "£627,550"
+   "prize_fund": "£315,250"
   },
   {
    "tier": "Match 3",
-   "winners": 264312,
+   "winners": 158457,
    "prize_per_winner": "£10",
-   "prize_fund": "£2,643,120"
+   "prize_fund": "£1,584,570"
   },
   {
    "tier": "Match 2",
-   "winners": 2220067,
+   "winners": 1568382,
    "prize_per_winner": "£1",
-   "prize_fund": "£2,220,067"
+   "prize_fund": "£1,568,382"
   }
  ],
- "next_draw_promo": "Tonight £2M",
- "source_url": "https://www.national-lottery.co.uk/results/lotto/draw-details?drawNo=3235",
- "scraped_at": "2026-12-26T10:33:02+00:00"
+ "next_draw_promo": null,
+ "source_url": "https://www.national-lottery.co.uk/results/lotto/draw-details?drawNo=3236",
+ "scraped_at": "2026-12-26T20:40:09+00:00"
 }
