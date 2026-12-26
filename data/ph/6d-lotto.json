@@ -1,30 +1,30 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-26",
  "time": "21:00",
  "game": "6d-lotto",
  "game_name": "6D Lotto",
- "draw_no": 329,
- "draw_id": "6DLS0000329",
+ "draw_no": 330,
+ "draw_id": "6DLS0000330",
  "rounds": [
   {
    "label": null,
    "main": [
-    2,
-    6,
-    9,
-    0,
     1,
-    4
+    0,
+    0,
+    3,
+    5,
+    9
    ],
    "extra": [],
-   "digits": "269014"
+   "digits": "100359"
   }
  ],
  "prize_breakdown": [],
- "jackpot": "₱1,490,593.32",
- "winners": 0,
+ "jackpot": null,
+ "winners": null,
  "next_draw_date": null,
  "next_jackpot": null,
  "source_url": "https://www.pcso.gov.ph/searchlottoresult.aspx",
- "scraped_at": "2026-12-26T12:16:09+00:00"
+ "scraped_at": "2026-12-26T13:25:35+00:00"
 }

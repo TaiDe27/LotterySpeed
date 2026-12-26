@@ -1,29 +1,29 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-26",
  "time": "21:00",
  "game": "grand-lotto-6-55",
  "game_name": "Grand Lotto 6/55",
- "draw_no": 331,
- "draw_id": "GL55S0000331",
+ "draw_no": 332,
+ "draw_id": "GL55S0000332",
  "rounds": [
   {
    "label": null,
    "main": [
-    7,
+    15,
     20,
-    23,
-    30,
-    34,
-    46
+    21,
+    32,
+    37,
+    41
    ],
    "extra": []
   }
  ],
  "prize_breakdown": [],
- "jackpot": "₱64,837,544.99",
- "winners": 0,
+ "jackpot": null,
+ "winners": null,
  "next_draw_date": null,
  "next_jackpot": null,
  "source_url": "https://www.pcso.gov.ph/searchlottoresult.aspx",
- "scraped_at": "2026-12-26T12:16:09+00:00"
+ "scraped_at": "2026-12-26T13:25:33+00:00"
 }

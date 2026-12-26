@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-26",
+  "time": "21:00",
+  "draw_no": 332,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     15,
+     20,
+     21,
+     32,
+     37,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "winners": null
+ },
+ {
   "date": "2026-12-23",
   "time": "21:00",
   "draw_no": 331,

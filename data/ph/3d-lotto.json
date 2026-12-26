@@ -1,20 +1,20 @@
 {
  "date": "2026-12-26",
- "time": "17:00",
+ "time": "21:00",
  "game": "3d-lotto",
  "game_name": "3D Lotto (Swertres)",
- "draw_no": 2315,
- "draw_id": "3DLS0002315",
+ "draw_no": 2316,
+ "draw_id": "3DLS0002316",
  "rounds": [
   {
    "label": null,
    "main": [
-    3,
-    9,
-    7
+    4,
+    1,
+    6
    ],
    "extra": [],
-   "digits": "397"
+   "digits": "416"
   }
  ],
  "prize_breakdown": [],
@@ -23,5 +23,5 @@
  "next_draw_date": null,
  "next_jackpot": null,
  "source_url": "https://www.pcso.gov.ph/searchlottoresult.aspx",
- "scraped_at": "2026-12-26T12:16:09+00:00"
+ "scraped_at": "2026-12-26T13:25:36+00:00"
 }
