@@ -1,0 +1,156 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 26002,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     9,
+     10,
+     17,
+     33
+    ],
+    "extra": [
+     4
+    ]
+   }
+  ],
+  "jackpot": "20 000 000 €",
+  "extra_text": "100 codes gagnants à 20 000 €",
+  "fdj_game_name": "grandloto"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 26153,
+  "rounds": [
+   {
+    "label": "1er tirage",
+    "main": [
+     4,
+     7,
+     24,
+     33,
+     45
+    ],
+    "extra": [
+     2
+    ]
+   },
+   {
+    "label": "2e tirage",
+    "main": [
+     5,
+     13,
+     16,
+     37,
+     40
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "6 000 000 €",
+  "extra_text": "10 codes gagnants à 20 000 €",
+  "fdj_game_name": "loto"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 26152,
+  "rounds": [
+   {
+    "label": "1er tirage",
+    "main": [
+     8,
+     30,
+     34,
+     41,
+     46
+    ],
+    "extra": [
+     10
+    ]
+   },
+   {
+    "label": "2e tirage",
+    "main": [
+     11,
+     16,
+     18,
+     41,
+     49
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "5 000 000 €",
+  "extra_text": "10 codes gagnants à 20 000 €",
+  "fdj_game_name": "loto"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 26151,
+  "rounds": [
+   {
+    "label": "1er tirage",
+    "main": [
+     8,
+     10,
+     27,
+     39,
+     43
+    ],
+    "extra": [
+     5
+    ]
+   },
+   {
+    "label": "2e tirage",
+    "main": [
+     5,
+     31,
+     40,
+     45,
+     49
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "4 000 000 €",
+  "extra_text": "10 codes gagnants à 20 000 €",
+  "fdj_game_name": "loto"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 26150,
+  "rounds": [
+   {
+    "label": "1er tirage",
+    "main": [
+     3,
+     22,
+     33,
+     35,
+     37
+    ],
+    "extra": [
+     6
+    ]
+   },
+   {
+    "label": "2e tirage",
+    "main": [
+     9,
+     19,
+     21,
+     47,
+     49
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "3 000 000 €",
+  "extra_text": "10 codes gagnants à 20 000 €",
+  "fdj_game_name": "loto"
+ }
+]

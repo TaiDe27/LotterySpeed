@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-25",
+ "draw_time": "20:40",
+ "game": "loto",
+ "game_name": "Loto",
+ "fdj_game_name": "grandloto",
+ "draw_no": 26002,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    7,
+    9,
+    10,
+    17,
+    33
+   ],
+   "extra": [
+    4
+   ]
+  }
+ ],
+ "extra_label": "Numéro Chance",
+ "extra_text": "100 codes gagnants à 20 000 €",
+ "prize_breakdown": [
+  {
+   "tier": "5 + Chance",
+   "winners": 1,
+   "prize_per_winner": "20 000 000 €"
+  },
+  {
+   "tier": "5",
+   "winners": 8,
+   "prize_per_winner": "93 832 €"
+  },
+  {
+   "tier": "4 + Chance",
+   "winners": 123,
+   "prize_per_winner": "3 726,80 €"
+  },
+  {
+   "tier": "4",
+   "winners": 1038,
+   "prize_per_winner": "1 592,10 €"
+  },
+  {
+   "tier": "3 + Chance",
+   "winners": 5080,
+   "prize_per_winner": "155,30 €"
+  },
+  {
+   "tier": "3",
+   "winners": 46229,
+   "prize_per_winner": "76,80 €"
+  },
+  {
+   "tier": "2 + Chance",
+   "winners": 65661,
+   "prize_per_winner": "25,20 €"
+  },
+  {
+   "tier": "2",
+   "winners": 584108,
+   "prize_per_winner": "10,20 €"
+  },
+  {
+   "tier": "0/1 + Chance",
+   "winners": 741253,
+   "prize_per_winner": "5 €"
+  },
+  {
+   "tier": "Codes gagnants",
+   "winners": 100,
+   "prize_per_winner": "20 000 €"
+  }
+ ],
+ "jackpot": "20 000 000 €",
+ "next_draw_date": "2026-12-26",
+ "next_jackpot": "2 000 000 €",
+ "next_draw_promo": null,
+ "source_url": "https://www.fdj.fr/jeux-de-tirage/loto/resultats",
+ "scraped_at": "seed-2026-12-26-fdj-official-page"
+}

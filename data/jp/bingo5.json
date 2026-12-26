@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-23",
+ "game": "bingo5",
+ "game_name": "ビンゴ5",
+ "draw_no": 502,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    4,
+    6,
+    12,
+    19,
+    21,
+    28,
+    32,
+    40
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "1等",
+   "winners": 1,
+   "prize_per_winner": "19,614,200円"
+  },
+  {
+   "tier": "2等",
+   "winners": 51,
+   "prize_per_winner": "304,300円"
+  },
+  {
+   "tier": "3等",
+   "winners": 146,
+   "prize_per_winner": "47,800円"
+  },
+  {
+   "tier": "4等",
+   "winners": 621,
+   "prize_per_winner": "18,100円"
+  },
+  {
+   "tier": "5等",
+   "winners": 4497,
+   "prize_per_winner": "2,200円"
+  },
+  {
+   "tier": "6等",
+   "winners": 22764,
+   "prize_per_winner": "600円"
+  },
+  {
+   "tier": "7等",
+   "winners": 189139,
+   "prize_per_winner": "200円"
+  }
+ ],
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "carryover": null,
+ "jackpot": null,
+ "source_url": "https://www.mizuhobank.co.jp/retail/takarakuji/check/bingo/index.html",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

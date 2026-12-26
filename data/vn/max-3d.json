@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-25",
+ "game": "max-3d",
+ "game_name": "Max 3D",
+ "draw_no": 1176,
+ "draw_time": "18:00",
+ "rounds": [
+  {
+   "label": "Giải Đặc biệt",
+   "main": [],
+   "extra": [],
+   "sets": [
+    "713",
+    "943"
+   ]
+  },
+  {
+   "label": "Giải Nhất",
+   "main": [],
+   "extra": [],
+   "sets": [
+    "215",
+    "931",
+    "171",
+    "111"
+   ]
+  },
+  {
+   "label": "Giải Nhì",
+   "main": [],
+   "extra": [],
+   "sets": [
+    "021",
+    "972",
+    "460",
+    "414",
+    "382",
+    "085"
+   ]
+  },
+  {
+   "label": "Giải Ba",
+   "main": [],
+   "extra": [],
+   "sets": [
+    "380",
+    "837",
+    "087",
+    "131",
+    "955",
+    "722",
+    "627",
+    "127"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Giải Đặc biệt",
+   "winners": 110,
+   "prize_per_winner": "1.000.000 đồng"
+  },
+  {
+   "tier": "Giải Nhất",
+   "winners": 84,
+   "prize_per_winner": "350.000 đồng"
+  },
+  {
+   "tier": "Giải Nhì",
+   "winners": 72,
+   "prize_per_winner": "210.000 đồng"
+  },
+  {
+   "tier": "Giải Ba",
+   "winners": 213,
+   "prize_per_winner": "100.000 đồng"
+  }
+ ],
+ "next_draw_date": "2026-12-28",
+ "next_draw_time": "18:00",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "jackpot": null,
+ "jackpot_ty": null,
+ "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/max-3d",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

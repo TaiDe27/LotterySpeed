@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-26",
+ "game": "power-6-55",
+ "game_name": "Power 6/55",
+ "draw_no": 1442,
+ "draw_time": "18:00",
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    7,
+    20,
+    21,
+    44,
+    45,
+    51
+   ],
+   "extra": [
+    46
+   ]
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2026-12-29",
+ "next_draw_time": "18:00",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "jackpot": null,
+ "jackpot_ty": null,
+ "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/655",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

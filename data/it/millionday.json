@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-26",
+ "game": "millionday",
+ "game_name": "MillionDay",
+ "draw_no": 719,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    3,
+    10,
+    31,
+    38,
+    40
+   ],
+   "extra": []
+  },
+  {
+   "label": "Extra",
+   "main": [
+    5,
+    23,
+    27,
+    33,
+    47
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "5 numeri",
+   "winners": null,
+   "prize_per_winner": "1.000.000,00 €"
+  },
+  {
+   "tier": "4 numeri",
+   "winners": null,
+   "prize_per_winner": "1.000,00 €"
+  },
+  {
+   "tier": "3 numeri",
+   "winners": null,
+   "prize_per_winner": "50,00 €"
+  },
+  {
+   "tier": "2 numeri",
+   "winners": null,
+   "prize_per_winner": "2,00 €"
+  },
+  {
+   "tier": "Extra: 5 numeri",
+   "winners": null,
+   "prize_per_winner": "100.000,00 €"
+  },
+  {
+   "tier": "Extra: 4 numeri",
+   "winners": null,
+   "prize_per_winner": "1.000,00 €"
+  },
+  {
+   "tier": "Extra: 3 numeri",
+   "winners": null,
+   "prize_per_winner": "100,00 €"
+  },
+  {
+   "tier": "Extra: 2 numeri",
+   "winners": null,
+   "prize_per_winner": "4,00 €"
+  }
+ ],
+ "next_draw_date": "2026-12-26",
+ "next_jackpot": "1.000.000,00 €",
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": "1.000.000,00 €",
+ "source_url": "https://www.lotto-italia.it/millionday/estratti",
+ "extra_text": "Estrazione delle 13:00",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

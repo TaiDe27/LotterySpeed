@@ -1,0 +1,52 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 104,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     8,
+     29,
+     34,
+     44,
+     49
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "EuroNumeri",
+     "EuroNumeri"
+    ]
+   }
+  ],
+  "jackpot": "79.000.000,00 €"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 103,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     17,
+     19,
+     34,
+     43
+    ],
+    "extra": [
+     9,
+     12
+    ],
+    "extra_labels": [
+     "EuroNumeri",
+     "EuroNumeri"
+    ]
+   }
+  ],
+  "jackpot": null
+ }
+]

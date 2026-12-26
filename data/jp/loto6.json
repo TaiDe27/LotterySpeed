@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-24",
+ "game": "loto6",
+ "game_name": "ロト6",
+ "draw_no": 2166,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    11,
+    21,
+    22,
+    38,
+    41,
+    43
+   ],
+   "extra": [
+    39
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "1等",
+   "winners": 1,
+   "prize_per_winner": "273,908,300円"
+  },
+  {
+   "tier": "2等",
+   "winners": 2,
+   "prize_per_winner": "36,936,700円"
+  },
+  {
+   "tier": "3等",
+   "winners": 178,
+   "prize_per_winner": "448,200円"
+  },
+  {
+   "tier": "4等",
+   "winners": 9790,
+   "prize_per_winner": "8,600円"
+  },
+  {
+   "tier": "5等",
+   "winners": 156433,
+   "prize_per_winner": "1,000円"
+  }
+ ],
+ "next_draw_date": "2026-12-28",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "carryover": null,
+ "jackpot": null,
+ "source_url": "https://www.mizuhobank.co.jp/retail/takarakuji/check/loto/loto6/index.html",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

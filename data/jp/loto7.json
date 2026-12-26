@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-25",
+ "game": "loto7",
+ "game_name": "ロト7",
+ "draw_no": 709,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    2,
+    6,
+    12,
+    14,
+    28,
+    29,
+    33
+   ],
+   "extra": [
+    20,
+    34
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "1等",
+   "winners": 0,
+   "prize_per_winner": "該当なし"
+  },
+  {
+   "tier": "2等",
+   "winners": 11,
+   "prize_per_winner": "5,815,000円"
+  },
+  {
+   "tier": "3等",
+   "winners": 156,
+   "prize_per_winner": "472,300円"
+  },
+  {
+   "tier": "4等",
+   "winners": 6754,
+   "prize_per_winner": "6,600円"
+  },
+  {
+   "tier": "5等",
+   "winners": 107677,
+   "prize_per_winner": "1,300円"
+  },
+  {
+   "tier": "6等",
+   "winners": 168286,
+   "prize_per_winner": "1,100円"
+  }
+ ],
+ "next_draw_date": "2027-01-01",
+ "next_jackpot": "975,596,650円",
+ "next_draw_promo": null,
+ "carryover": "975,596,650円",
+ "jackpot": "975,596,650円",
+ "source_url": "https://www.mizuhobank.co.jp/retail/takarakuji/check/loto/loto7/index.html",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

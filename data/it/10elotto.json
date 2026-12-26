@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-24",
+ "game": "10elotto",
+ "game_name": "10eLotto",
+ "draw_no": 205,
+ "rounds": [
+  {
+   "label": "Estrazione serale",
+   "main": [
+    7,
+    9,
+    13,
+    16,
+    19,
+    26,
+    29,
+    36,
+    43,
+    47,
+    58,
+    59,
+    60,
+    64,
+    68,
+    70,
+    78,
+    85,
+    87,
+    88
+   ],
+   "extra": [
+    85,
+    29
+   ],
+   "extra_labels": [
+    "Numero Oro",
+    "Doppio Oro"
+   ]
+  },
+  {
+   "label": "Numeri Extra",
+   "main": [
+    8,
+    11,
+    21,
+    22,
+    24,
+    28,
+    30,
+    35,
+    37,
+    61,
+    67,
+    73,
+    77,
+    82,
+    89
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2026-12-28",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": null,
+ "source_url": "https://www.lotto-italia.it/10-e-lotto/estratti",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

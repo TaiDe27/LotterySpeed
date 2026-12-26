@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-23",
+ "game": "super-6",
+ "game_name": "SUPER 6",
+ "draw_no": 20261223,
+ "rounds": [
+  {
+   "label": null,
+   "main": [],
+   "extra": [],
+   "digits": "257228"
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Klasse 1: 6 richtige Endziffern",
+   "winners": 3,
+   "prize_per_winner": "100.000,00 €"
+  },
+  {
+   "tier": "Klasse 2: 5 richtige Endziffern",
+   "winners": 23,
+   "prize_per_winner": "6.666,00 €"
+  },
+  {
+   "tier": "Klasse 3: 4 richtige Endziffern",
+   "winners": 190,
+   "prize_per_winner": "666,00 €"
+  },
+  {
+   "tier": "Klasse 4: 3 richtige Endziffern",
+   "winners": 1825,
+   "prize_per_winner": "66,00 €"
+  },
+  {
+   "tier": "Klasse 5: 2 richtige Endziffern",
+   "winners": 19589,
+   "prize_per_winner": "6,00 €"
+  },
+  {
+   "tier": "Klasse 6: 1 richtige Endziffer",
+   "winners": 194687,
+   "prize_per_winner": "2,50 €"
+  }
+ ],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.lotto.de/lotto-6aus49/spiel77-super6/zahlen",
+ "jackpot": null,
+ "scraped_at": "2026-12-26T12:12:07+00:00"
+}

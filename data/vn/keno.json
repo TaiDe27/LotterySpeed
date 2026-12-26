@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-26",
+ "game": "keno",
+ "game_name": "Keno",
+ "draw_no": 307972,
+ "draw_time": "19:04",
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    1,
+    8,
+    15,
+    16,
+    18,
+    19,
+    20,
+    23,
+    29,
+    33,
+    39,
+    42,
+    45,
+    49,
+    61,
+    62,
+    67,
+    69,
+    74,
+    76
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2026-12-26",
+ "next_draw_time": "19:12",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "jackpot": null,
+ "jackpot_ty": null,
+ "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/keno",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

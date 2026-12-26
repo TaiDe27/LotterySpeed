@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-25",
+ "game": "eurojackpot",
+ "game_name": "Eurojackpot",
+ "draw_no": 104,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    8,
+    29,
+    34,
+    44,
+    49
+   ],
+   "extra": [
+    2,
+    6
+   ],
+   "extra_labels": [
+    "EuroNumeri",
+    "EuroNumeri"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "5 + 2 EuroNumeri",
+   "winners": 0,
+   "prize_per_winner": "0,00 €"
+  },
+  {
+   "tier": "5 + 1 EuroNumero",
+   "winners": 1,
+   "prize_per_winner": "2.277.645,40 €"
+  },
+  {
+   "tier": "5",
+   "winners": 4,
+   "prize_per_winner": "321.121,50 €"
+  },
+  {
+   "tier": "4 + 2 EuroNumeri",
+   "winners": 36,
+   "prize_per_winner": "5.885,30 €"
+  }
+ ],
+ "next_draw_date": "2026-12-29",
+ "next_jackpot": "79.000.000,00 €",
+ "next_draw_promo": null,
+ "acumulado": true,
+ "jackpot": "79.000.000,00 €",
+ "source_url": "https://www.sisal.it/eurojackpot/estrazioni",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

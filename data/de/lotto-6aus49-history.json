@@ -1,0 +1,212 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 20261223,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     8,
+     16,
+     33,
+     36,
+     37,
+     45
+    ],
+    "extra": [
+     5
+    ]
+   }
+  ],
+  "jackpot": "ca. 8 Mio. €"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 20261219,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     14,
+     19,
+     26,
+     32,
+     44,
+     49
+    ],
+    "extra": [
+     4
+    ]
+   }
+  ],
+  "jackpot": "ca. 5 Mio. €"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 20261216,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     6,
+     13,
+     22,
+     37,
+     42
+    ],
+    "extra": [
+     6
+    ]
+   }
+  ],
+  "jackpot": "ca. 3 Mio. €"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 20261212,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     13,
+     16,
+     24,
+     25,
+     41
+    ],
+    "extra": [
+     3
+    ]
+   }
+  ],
+  "jackpot": "ca. 12 Mio. €"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 20261209,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     25,
+     26,
+     32,
+     41,
+     49
+    ],
+    "extra": [
+     2
+    ]
+   }
+  ],
+  "jackpot": "ca. 10 Mio. €"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 20261205,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     25,
+     27,
+     28,
+     37,
+     40,
+     42
+    ],
+    "extra": [
+     6
+    ]
+   }
+  ],
+  "jackpot": "ca. 7 Mio. €"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 20261202,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     8,
+     11,
+     20,
+     26,
+     36
+    ],
+    "extra": [
+     5
+    ]
+   }
+  ],
+  "jackpot": "ca. 5 Mio. €"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 20261128,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     10,
+     13,
+     15,
+     27,
+     35,
+     45
+    ],
+    "extra": [
+     3
+    ]
+   }
+  ],
+  "jackpot": "ca. 1 Mio. €"
+ },
+ {
+  "date": "2026-11-25",
+  "draw_no": 20261125,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     6,
+     14,
+     16,
+     24,
+     43
+    ],
+    "extra": [
+     6
+    ]
+   }
+  ],
+  "jackpot": "ca. 17 Mio. €"
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": 20261121,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     9,
+     18,
+     36,
+     40,
+     41,
+     49
+    ],
+    "extra": [
+     1
+    ]
+   }
+  ],
+  "jackpot": "ca. 15 Mio. €"
+ }
+]

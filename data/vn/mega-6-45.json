@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-25",
+ "game": "mega-6-45",
+ "game_name": "Mega 6/45",
+ "draw_no": 1606,
+ "draw_time": "18:00",
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    8,
+    14,
+    17,
+    24,
+    27,
+    39
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Jackpot (trùng 6 số)",
+   "winners": 0,
+   "prize_per_winner": "21.251.185.000 đồng"
+  },
+  {
+   "tier": "Giải Nhất (trùng 5 số)",
+   "winners": 28,
+   "prize_per_winner": "10.000.000 đồng"
+  },
+  {
+   "tier": "Giải Nhì (trùng 4 số)",
+   "winners": 1359,
+   "prize_per_winner": "300.000 đồng"
+  },
+  {
+   "tier": "Giải Ba (trùng 3 số)",
+   "winners": 21865,
+   "prize_per_winner": "30.000 đồng"
+  }
+ ],
+ "next_draw_date": "2026-12-27",
+ "next_draw_time": "18:00",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "jackpot": "21.251.185.000 đồng",
+ "jackpot_ty": "≈21,3 tỷ đồng",
+ "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/645",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

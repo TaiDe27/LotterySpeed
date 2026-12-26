@@ -1,0 +1,132 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 20261223,
+  "rounds": [
+   {
+    "label": null,
+    "main": [],
+    "extra": [],
+    "digits": "7047640"
+   }
+  ],
+  "jackpot": "1.000.000,00 €"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 20261219,
+  "rounds": [
+   {
+    "label": null,
+    "main": [],
+    "extra": [],
+    "digits": "1965254"
+   }
+  ],
+  "jackpot": "1.000.000,00 €"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 20261216,
+  "rounds": [
+   {
+    "label": null,
+    "main": [],
+    "extra": [],
+    "digits": "3983132"
+   }
+  ],
+  "jackpot": "700.000,00 €"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 20261212,
+  "rounds": [
+   {
+    "label": null,
+    "main": [],
+    "extra": [],
+    "digits": "3005843"
+   }
+  ],
+  "jackpot": "2.000.000,00 €"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 20261209,
+  "rounds": [
+   {
+    "label": null,
+    "main": [],
+    "extra": [],
+    "digits": "5458542"
+   }
+  ],
+  "jackpot": "2.000.000,00 €"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 20261205,
+  "rounds": [
+   {
+    "label": null,
+    "main": [],
+    "extra": [],
+    "digits": "9249603"
+   }
+  ],
+  "jackpot": "1.000.000,00 €"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 20261202,
+  "rounds": [
+   {
+    "label": null,
+    "main": [],
+    "extra": [],
+    "digits": "4369248"
+   }
+  ],
+  "jackpot": "1.000.000,00 €"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 20261128,
+  "rounds": [
+   {
+    "label": null,
+    "main": [],
+    "extra": [],
+    "digits": "4624496"
+   }
+  ],
+  "jackpot": "300.000,00 €"
+ },
+ {
+  "date": "2026-11-25",
+  "draw_no": 20261125,
+  "rounds": [
+   {
+    "label": null,
+    "main": [],
+    "extra": [],
+    "digits": "5313304"
+   }
+  ],
+  "jackpot": "1.000.000,00 €"
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": 20261121,
+  "rounds": [
+   {
+    "label": null,
+    "main": [],
+    "extra": [],
+    "digits": "0797761"
+   }
+  ],
+  "jackpot": "1.000.000,00 €"
+ }
+]

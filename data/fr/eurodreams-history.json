@@ -1,0 +1,117 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": 26103,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     12,
+     13,
+     23,
+     32,
+     40
+    ],
+    "extra": [
+     1
+    ]
+   }
+  ],
+  "jackpot": "20 000 €/mois pendant 30 ans",
+  "extra_text": null,
+  "fdj_game_name": "eurodreams"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 26102,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     6,
+     11,
+     20,
+     32,
+     38
+    ],
+    "extra": [
+     1
+    ]
+   }
+  ],
+  "jackpot": "20 000 €/mois pendant 30 ans",
+  "extra_text": null,
+  "fdj_game_name": "eurodreams"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 26101,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     8,
+     13,
+     21,
+     29,
+     33,
+     34
+    ],
+    "extra": [
+     5
+    ]
+   }
+  ],
+  "jackpot": "20 000 €/mois pendant 30 ans",
+  "extra_text": null,
+  "fdj_game_name": "eurodreams"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 26100,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     12,
+     16,
+     20,
+     30,
+     37
+    ],
+    "extra": [
+     1
+    ]
+   }
+  ],
+  "jackpot": "20 000 €/mois pendant 30 ans",
+  "extra_text": null,
+  "fdj_game_name": "eurodreams"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 26099,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     10,
+     15,
+     21,
+     22,
+     36,
+     39
+    ],
+    "extra": [
+     4
+    ]
+   }
+  ],
+  "jackpot": "20 000 €/mois pendant 30 ans",
+  "extra_text": null,
+  "fdj_game_name": "eurodreams"
+ }
+]

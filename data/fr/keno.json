@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-25",
+ "draw_time": "20:35",
+ "game": "keno",
+ "game_name": "Keno",
+ "fdj_game_name": "keno",
+ "draw_no": 26449,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    3,
+    7,
+    12,
+    16,
+    17,
+    19,
+    25,
+    34,
+    37,
+    38,
+    40,
+    42,
+    43,
+    49,
+    52,
+    56
+   ],
+   "extra": []
+  }
+ ],
+ "extra_label": null,
+ "extra_text": "Multiplicateur x2",
+ "prize_breakdown": [],
+ "jackpot": null,
+ "next_draw_date": "2026-12-26",
+ "next_jackpot": "Jusqu'à 2 000 000 €",
+ "next_draw_promo": null,
+ "source_url": "https://www.fdj.fr/jeux-de-tirage/keno/resultats",
+ "scraped_at": "seed-2026-12-26-fdj-official-page"
+}
