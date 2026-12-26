@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-26",
+  "draw_no": 26154,
+  "rounds": [
+   {
+    "label": "1er tirage",
+    "main": [
+     1,
+     2,
+     33,
+     39,
+     48
+    ],
+    "extra": [
+     3
+    ]
+   },
+   {
+    "label": "2e tirage",
+    "main": [
+     2,
+     11,
+     17,
+     38,
+     49
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "2 000 000 €",
+  "extra_text": "10 codes gagnants à 20 000 €",
+  "fdj_game_name": "loto"
+ },
+ {
   "date": "2026-12-25",
   "draw_no": 26002,
   "rounds": [
