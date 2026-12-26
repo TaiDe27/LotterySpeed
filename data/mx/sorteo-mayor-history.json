@@ -1,0 +1,22 @@
+[
+ {
+  "date": "2026-12-15",
+  "draw_no": 4040,
+  "rounds": [
+   {
+    "main": [
+     5,
+     2,
+     4,
+     1,
+     4
+    ],
+    "extra": [],
+    "digits": "52414"
+   }
+  ],
+  "jackpot": null,
+  "billete": "52414",
+  "terminacion": "4"
+ }
+]

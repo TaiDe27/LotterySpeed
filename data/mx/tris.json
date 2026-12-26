@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-25",
+ "game": "tris",
+ "game_name": "Tris",
+ "prize_breakdown": [],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
+ "draw_no": 37147,
+ "rounds": [
+  {
+   "label": "Medio día",
+   "time": "13:00",
+   "draw_no": 37143,
+   "main": [
+    5,
+    2,
+    1,
+    2,
+    4
+   ],
+   "extra": [],
+   "digits": "52124"
+  },
+  {
+   "label": "De las 3",
+   "time": "15:00",
+   "draw_no": 37144,
+   "main": [
+    6,
+    7,
+    6,
+    2,
+    6
+   ],
+   "extra": [],
+   "digits": "67626"
+  },
+  {
+   "label": "Extra",
+   "time": "17:00",
+   "draw_no": 37145,
+   "main": [
+    8,
+    4,
+    8,
+    3,
+    4
+   ],
+   "extra": [],
+   "digits": "84834"
+  },
+  {
+   "label": "De las 7",
+   "time": "19:00",
+   "draw_no": 37146,
+   "main": [
+    3,
+    6,
+    6,
+    9,
+    2
+   ],
+   "extra": [],
+   "digits": "36692"
+  },
+  {
+   "label": "Clásico",
+   "time": "21:00",
+   "draw_no": 37147,
+   "main": [
+    5,
+    2,
+    5,
+    5,
+    1
+   ],
+   "extra": [],
+   "digits": "52551"
+  }
+ ],
+ "extra_label": null,
+ "jackpot": null,
+ "scraped_at": "2026-12-26T11:22:55+00:00"
+}

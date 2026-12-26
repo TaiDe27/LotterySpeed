@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-18",
+ "game": "sorteo-superior",
+ "game_name": "Sorteo Superior",
+ "prize_breakdown": [],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
+ "draw_no": 2907,
+ "rounds": [
+  {
+   "main": [
+    1,
+    0,
+    0,
+    4,
+    8
+   ],
+   "extra": [],
+   "digits": "10048"
+  }
+ ],
+ "extra_label": null,
+ "jackpot": null,
+ "billete": "10048",
+ "terminacion": "8",
+ "scraped_at": "2026-12-26T11:22:55+00:00"
+}

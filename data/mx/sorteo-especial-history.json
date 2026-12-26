@@ -1,0 +1,22 @@
+[
+ {
+  "date": "2026-12-12",
+  "draw_no": 319,
+  "rounds": [
+   {
+    "main": [
+     1,
+     2,
+     8,
+     6,
+     3
+    ],
+    "extra": [],
+    "digits": "12863"
+   }
+  ],
+  "jackpot": null,
+  "billete": "12863",
+  "terminacion": "3"
+ }
+]

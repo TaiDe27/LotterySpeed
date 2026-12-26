@@ -1,0 +1,50 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 4309,
+  "rounds": [
+   {
+    "label": "Melate",
+    "main": [
+     18,
+     25,
+     36,
+     38,
+     47,
+     48
+    ],
+    "extra": [
+     45
+    ],
+    "bolsa_millones": 59.4
+   },
+   {
+    "label": "Revancha",
+    "main": [
+     12,
+     14,
+     29,
+     36,
+     43,
+     49
+    ],
+    "extra": [],
+    "bolsa_millones": 46.5
+   },
+   {
+    "label": "Revanchita",
+    "main": [
+     6,
+     19,
+     20,
+     38,
+     42,
+     50
+    ],
+    "extra": [],
+    "bolsa_millones": 10.1
+   }
+  ],
+  "jackpot": "$116 millones"
+ }
+]

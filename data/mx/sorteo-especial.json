@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-12",
+ "game": "sorteo-especial",
+ "game_name": "Sorteo Especial",
+ "prize_breakdown": [],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
+ "draw_no": 319,
+ "rounds": [
+  {
+   "main": [
+    1,
+    2,
+    8,
+    6,
+    3
+   ],
+   "extra": [],
+   "digits": "12863"
+  }
+ ],
+ "extra_label": null,
+ "jackpot": null,
+ "billete": "12863",
+ "terminacion": "3",
+ "scraped_at": "2026-12-26T11:22:55+00:00"
+}

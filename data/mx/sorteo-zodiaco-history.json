@@ -1,0 +1,22 @@
+[
+ {
+  "date": "2026-11-22",
+  "draw_no": 1769,
+  "rounds": [
+   {
+    "main": [
+     1,
+     0,
+     7,
+     9
+    ],
+    "extra": [],
+    "digits": "1079"
+   }
+  ],
+  "jackpot": null,
+  "billete": "1079",
+  "terminacion": "9",
+  "signo": "Tauro"
+ }
+]

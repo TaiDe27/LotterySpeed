@@ -1,0 +1,29 @@
+{
+ "date": "2026-11-22",
+ "game": "sorteo-zodiaco",
+ "game_name": "Sorteo Zodiaco",
+ "prize_breakdown": [],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
+ "draw_no": 1769,
+ "rounds": [
+  {
+   "main": [
+    1,
+    0,
+    7,
+    9
+   ],
+   "extra": [],
+   "digits": "1079"
+  }
+ ],
+ "extra_label": null,
+ "jackpot": null,
+ "billete": "1079",
+ "terminacion": "9",
+ "signo": "Tauro",
+ "scraped_at": "2026-12-26T11:22:55+00:00"
+}

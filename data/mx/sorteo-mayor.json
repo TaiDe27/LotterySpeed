@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-15",
+ "game": "sorteo-mayor",
+ "game_name": "Sorteo Mayor",
+ "prize_breakdown": [],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
+ "draw_no": 4040,
+ "rounds": [
+  {
+   "main": [
+    5,
+    2,
+    4,
+    1,
+    4
+   ],
+   "extra": [],
+   "digits": "52414"
+  }
+ ],
+ "extra_label": null,
+ "jackpot": null,
+ "billete": "52414",
+ "terminacion": "4",
+ "scraped_at": "2026-12-26T11:22:55+00:00"
+}

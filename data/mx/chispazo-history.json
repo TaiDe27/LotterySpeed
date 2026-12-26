@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 12456,
+  "rounds": [
+   {
+    "label": "De las Tres",
+    "time": "15:00",
+    "draw_no": 12455,
+    "main": [
+     3,
+     5,
+     14,
+     21,
+     28
+    ],
+    "extra": []
+   },
+   {
+    "label": "Clásico",
+    "time": "21:00",
+    "draw_no": 12456,
+    "main": [
+     9,
+     16,
+     19,
+     22,
+     27
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ }
+]
