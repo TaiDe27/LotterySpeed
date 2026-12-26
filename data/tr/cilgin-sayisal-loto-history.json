@@ -1,0 +1,191 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 153,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     31,
+     34,
+     37,
+     64,
+     70
+    ],
+    "extra": [
+     49,
+     67
+    ],
+    "extra_labels": [
+     "Joker",
+     "SüperStar"
+    ]
+   }
+  ],
+  "jackpot": "360.484.612,09 TL",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 152,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     16,
+     31,
+     37,
+     58,
+     85
+    ],
+    "extra": [
+     32,
+     71
+    ],
+    "extra_labels": [
+     "Joker",
+     "SüperStar"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "devretti": null
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 151,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     31,
+     51,
+     62,
+     67,
+     69,
+     74
+    ],
+    "extra": [
+     24,
+     67
+    ],
+    "extra_labels": [
+     "Joker",
+     "SüperStar"
+    ]
+   }
+  ],
+  "jackpot": "346.833.942,03 TL",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 150,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     19,
+     31,
+     57,
+     59,
+     72,
+     73
+    ],
+    "extra": [
+     1,
+     68
+    ],
+    "extra_labels": [
+     "Joker",
+     "SüperStar"
+    ]
+   }
+  ],
+  "jackpot": "340.786.218,20 TL",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 149,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     18,
+     26,
+     48,
+     49,
+     55
+    ],
+    "extra": [
+     65,
+     3
+    ],
+    "extra_labels": [
+     "Joker",
+     "SüperStar"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "devretti": null
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 148,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     15,
+     27,
+     47,
+     62,
+     66,
+     89
+    ],
+    "extra": [
+     76,
+     14
+    ],
+    "extra_labels": [
+     "Joker",
+     "SüperStar"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "devretti": null
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 147,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     24,
+     38,
+     40,
+     63,
+     75,
+     80
+    ],
+    "extra": [
+     36,
+     34
+    ],
+    "extra_labels": [
+     "Joker",
+     "SüperStar"
+    ]
+   }
+  ],
+  "jackpot": "316.302.219,38 TL",
+  "devretti": true
+ }
+]

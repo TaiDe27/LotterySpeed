@@ -1,0 +1,78 @@
+[
+ {
+  "date": "2026-11-24",
+  "draw_time": "15:45",
+  "winning": [
+   26,
+   79,
+   4,
+   31,
+   7
+  ],
+  "machine": [
+   71,
+   11,
+   42,
+   15,
+   22
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     26,
+     79,
+     4,
+     31,
+     7
+    ],
+    "extra": [
+     71,
+     11,
+     42,
+     15,
+     22
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/jackpot-draw-results-1182/"
+ },
+ {
+  "date": "2026-11-20",
+  "draw_time": "20:15",
+  "winning": [
+   4,
+   8,
+   69,
+   66,
+   52
+  ],
+  "machine": [
+   58,
+   30,
+   40,
+   34,
+   81
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     8,
+     69,
+     66,
+     52
+    ],
+    "extra": [
+     58,
+     30,
+     40,
+     34,
+     81
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/jackpot-draw-results-1181/"
+ }
+]

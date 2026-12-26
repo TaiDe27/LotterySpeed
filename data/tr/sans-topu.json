@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-23",
+ "game": "sans-topu",
+ "game_name": "Şans Topu",
+ "draw_no": 102,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    2,
+    18,
+    19,
+    23,
+    30
+   ],
+   "extra": [
+    13
+   ],
+   "extra_labels": [
+    "Şans Topu (+)"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "5+1 bilen",
+   "winners": 0,
+   "prize_per_winner": "0,00 TL"
+  },
+  {
+   "tier": "5 bilen",
+   "winners": 7,
+   "prize_per_winner": "30.047,25 TL"
+  },
+  {
+   "tier": "4+1 bilen",
+   "winners": 58,
+   "prize_per_winner": "3.626,35 TL"
+  },
+  {
+   "tier": "4 bilen",
+   "winners": 813,
+   "prize_per_winner": "323,35 TL"
+  },
+  {
+   "tier": "3+1 bilen",
+   "winners": 1912,
+   "prize_per_winner": "165,00 TL"
+  },
+  {
+   "tier": "3 bilen",
+   "winners": 24055,
+   "prize_per_winner": "52,45 TL"
+  },
+  {
+   "tier": "2+1 bilen",
+   "winners": 17334,
+   "prize_per_winner": "66,70 TL"
+  },
+  {
+   "tier": "1+1 bilen",
+   "winners": 55809,
+   "prize_per_winner": "32,95 TL"
+  },
+  {
+   "tier": "0+1 bilen",
+   "winners": 54058,
+   "prize_per_winner": "34,00 TL"
+  }
+ ],
+ "jackpot": "3.423.226,29 TL",
+ "devretti": true,
+ "next_draw_date": null,
+ "next_jackpot": "3.423.226,29 TL",
+ "next_draw_promo": null,
+ "source_url": "https://www.millipiyangoonline.com/sans-topu/cekilis-sonuclari",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

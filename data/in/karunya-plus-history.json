@@ -1,0 +1,104 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": 655,
+  "draw_code": "KN-655",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "PE 355130"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "PE 355130",
+   "place": "Palakkad",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "PM 615509",
+   "place": "Ernakulam",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "PK 796677",
+   "place": "Kasaragod",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/2eb3a0c4-e1fc-48ca-9b59-d60d220c243b"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 654,
+  "draw_code": "KN-654",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "PN 997475"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "PN 997475",
+   "place": "Attingal",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "PS 181548",
+   "place": "Pathanamthitta",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "PP 102367",
+   "place": "Kayamkulam",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/7c2f4c18-a58d-e146-f4fe-3fa0c48d1b75"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 653,
+  "draw_code": "KN-653",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "PJ 594043"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "PJ 594043",
+   "place": "Wayanadu",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "PD 168075",
+   "place": "Kanhangad",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "PJ 391183",
+   "place": "Thrissur",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/ed30990d-e04a-7d16-3141-91b7d8c65c75"
+ }
+]

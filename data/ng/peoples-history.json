@@ -1,0 +1,78 @@
+[
+ {
+  "date": "2026-11-26",
+  "draw_time": "09:45",
+  "winning": [
+   77,
+   12,
+   21,
+   73,
+   20
+  ],
+  "machine": [
+   81,
+   41,
+   45,
+   58,
+   32
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     77,
+     12,
+     21,
+     73,
+     20
+    ],
+    "extra": [
+     81,
+     41,
+     45,
+     58,
+     32
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/peoples-draw-results-1185/"
+ },
+ {
+  "date": "2026-11-23",
+  "draw_time": "12:45",
+  "winning": [
+   11,
+   27,
+   82,
+   10,
+   39
+  ],
+  "machine": [
+   43,
+   38,
+   78,
+   26,
+   37
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     11,
+     27,
+     82,
+     10,
+     39
+    ],
+    "extra": [
+     43,
+     38,
+     78,
+     26,
+     37
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/peoples-draw-results-1184/"
+ }
+]

@@ -1,0 +1,43 @@
+{
+ "date": "2026-11-24",
+ "draw_time": "15:45",
+ "game": "jackpot",
+ "game_name": "Jackpot",
+ "draw_no": null,
+ "winning": [
+  26,
+  79,
+  4,
+  31,
+  7
+ ],
+ "machine": [
+  71,
+  11,
+  42,
+  15,
+  22
+ ],
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    26,
+    79,
+    4,
+    31,
+    7
+   ],
+   "extra": [
+    71,
+    11,
+    42,
+    15,
+    22
+   ]
+  }
+ ],
+ "source_url": "https://blog.babaijebu.ng/2026/11/jackpot-draw-results-1182/",
+ "source_name": "Premier Lotto (Baba Ijebu) operator blog",
+ "scraped_at": "seed-2026-12-26-operator-blog-posts-verified-firsthand"
+}

@@ -1,0 +1,78 @@
+[
+ {
+  "date": "2026-11-26",
+  "draw_time": "15:45",
+  "winning": [
+   6,
+   27,
+   75,
+   79,
+   58
+  ],
+  "machine": [
+   40,
+   30,
+   44,
+   87,
+   69
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     27,
+     75,
+     79,
+     58
+    ],
+    "extra": [
+     40,
+     30,
+     44,
+     87,
+     69
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/diamond-draw-results-1176/"
+ },
+ {
+  "date": "2026-11-23",
+  "draw_time": "09:45",
+  "winning": [
+   29,
+   32,
+   80,
+   40,
+   11
+  ],
+  "machine": [
+   86,
+   24,
+   25,
+   79,
+   8
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     29,
+     32,
+     80,
+     40,
+     11
+    ],
+    "extra": [
+     86,
+     24,
+     25,
+     79,
+     8
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/diamond-draw-results-1175/"
+ }
+]

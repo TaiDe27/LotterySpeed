@@ -1,0 +1,78 @@
+[
+ {
+  "date": "2026-11-26",
+  "draw_time": "22:45",
+  "winning": [
+   34,
+   33,
+   74,
+   45,
+   72
+  ],
+  "machine": [
+   5,
+   36,
+   64,
+   71,
+   51
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     34,
+     33,
+     74,
+     45,
+     72
+    ],
+    "extra": [
+     5,
+     36,
+     64,
+     71,
+     51
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/bingo-draw-results-1177/"
+ },
+ {
+  "date": "2026-11-23",
+  "draw_time": "15:45",
+  "winning": [
+   11,
+   4,
+   2,
+   44,
+   57
+  ],
+  "machine": [
+   21,
+   80,
+   59,
+   74,
+   87
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     11,
+     4,
+     2,
+     44,
+     57
+    ],
+    "extra": [
+     21,
+     80,
+     59,
+     74,
+     87
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/bingo-draw-results-1176/"
+ }
+]

@@ -1,0 +1,78 @@
+[
+ {
+  "date": "2026-11-24",
+  "draw_time": "12:45",
+  "winning": [
+   65,
+   86,
+   75,
+   4,
+   48
+  ],
+  "machine": [
+   35,
+   87,
+   71,
+   17,
+   10
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     65,
+     86,
+     75,
+     4,
+     48
+    ],
+    "extra": [
+     35,
+     87,
+     71,
+     17,
+     10
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/06-draw-results-1169/"
+ },
+ {
+  "date": "2026-11-21",
+  "draw_time": "20:15",
+  "winning": [
+   18,
+   61,
+   23,
+   85,
+   22
+  ],
+  "machine": [
+   89,
+   74,
+   73,
+   41,
+   14
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     18,
+     61,
+     23,
+     85,
+     22
+    ],
+    "extra": [
+     89,
+     74,
+     73,
+     41,
+     14
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/06-draw-results-1168/"
+ }
+]

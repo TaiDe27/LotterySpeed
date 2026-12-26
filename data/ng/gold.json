@@ -1,0 +1,43 @@
+{
+ "date": "2026-11-24",
+ "draw_time": "09:45",
+ "game": "gold",
+ "game_name": "Gold",
+ "draw_no": null,
+ "winning": [
+  72,
+  44,
+  12,
+  62,
+  57
+ ],
+ "machine": [
+  16,
+  51,
+  81,
+  61,
+  49
+ ],
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    72,
+    44,
+    12,
+    62,
+    57
+   ],
+   "extra": [
+    16,
+    51,
+    81,
+    61,
+    49
+   ]
+  }
+ ],
+ "source_url": "https://blog.babaijebu.ng/2026/11/gold-draw-results-1185/",
+ "source_name": "Premier Lotto (Baba Ijebu) operator blog",
+ "scraped_at": "seed-2026-12-26-operator-blog-posts-verified-firsthand"
+}

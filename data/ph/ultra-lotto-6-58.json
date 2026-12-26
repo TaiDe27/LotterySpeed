@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-25",
+ "time": "21:00",
+ "game": "ultra-lotto-6-58",
+ "game_name": "Ultra Lotto 6/58",
+ "draw_no": 331,
+ "draw_id": "UL58S0000331",
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    31,
+    45,
+    48,
+    51,
+    52,
+    55
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": "₱500,000,000.00",
+ "winners": 0,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "source_url": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+ "scraped_at": "2026-12-26T12:16:09+00:00"
+}

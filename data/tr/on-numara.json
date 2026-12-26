@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-25",
+ "game": "on-numara",
+ "game_name": "On Numara",
+ "draw_no": 103,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    1,
+    4,
+    18,
+    20,
+    23,
+    32,
+    33,
+    36,
+    40,
+    41,
+    43,
+    44,
+    46,
+    48,
+    50,
+    51,
+    52,
+    54,
+    61,
+    64,
+    72,
+    76
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "10 bilen",
+   "winners": 1,
+   "prize_per_winner": "2.716.852,00 TL"
+  },
+  {
+   "tier": "9 bilen",
+   "winners": 24,
+   "prize_per_winner": "35.212,30 TL"
+  },
+  {
+   "tier": "8 bilen",
+   "winners": 506,
+   "prize_per_winner": "2.087,65 TL"
+  },
+  {
+   "tier": "7 bilen",
+   "winners": 5086,
+   "prize_per_winner": "394,60 TL"
+  },
+  {
+   "tier": "6 bilen",
+   "winners": 31341,
+   "prize_per_winner": "67,40 TL"
+  },
+  {
+   "tier": "Hiç bilen",
+   "winners": 61162,
+   "prize_per_winner": "48,35 TL"
+  }
+ ],
+ "jackpot": "2.716.852,00 TL",
+ "devretti": false,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.millipiyangoonline.com/on-numara/cekilis-sonuclari",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

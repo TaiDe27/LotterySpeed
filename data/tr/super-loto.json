@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-24",
+ "game": "super-loto",
+ "game_name": "Süper Loto",
+ "draw_no": 154,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    13,
+    33,
+    41,
+    43,
+    51,
+    53
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "6 bilen",
+   "winners": 0,
+   "prize_per_winner": "0,00 TL"
+  },
+  {
+   "tier": "5 bilen",
+   "winners": 42,
+   "prize_per_winner": "127.423,25 TL"
+  },
+  {
+   "tier": "4 bilen",
+   "winners": 2616,
+   "prize_per_winner": "3.182,30 TL"
+  },
+  {
+   "tier": "3 bilen",
+   "winners": 44160,
+   "prize_per_winner": "228,90 TL"
+  },
+  {
+   "tier": "2 bilen",
+   "winners": 409730,
+   "prize_per_winner": "26,10 TL"
+  }
+ ],
+ "jackpot": "1.339.923.482,35 TL",
+ "devretti": true,
+ "next_draw_date": null,
+ "next_jackpot": "1.339.923.482,35 TL",
+ "next_draw_promo": null,
+ "source_url": "https://www.millipiyangoonline.com/super-loto/cekilis-sonuclari",
+ "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+}

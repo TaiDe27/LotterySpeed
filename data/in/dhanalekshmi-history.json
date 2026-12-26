@@ -1,0 +1,104 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 83,
+  "draw_code": "DL-83",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "DF 391366"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "DF 391366",
+   "place": "Ernakulam",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "DM 947977",
+   "place": "Kozhikkode",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "DE 462317",
+   "place": "Neyyattinkara",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/8da383ec-a85f-67f8-0d8b-fa39ca262828"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 82,
+  "draw_code": "DL-82",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "DN 814011"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "DN 814011",
+   "place": "Kozhikkode",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "DY 894978",
+   "place": "Alappuzha",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "DY 195822",
+   "place": "Pathanamthitta",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/d3f7c878-c6f5-216b-4a8d-2d3e5284513c"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 81,
+  "draw_code": "DL-81",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "DF 449529"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "DF 449529",
+   "place": "Moovattupuzha",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "DE 575378",
+   "place": "Cherthala",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "DB 205033",
+   "place": "Ernakulam",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/5fe0a2d0-2c56-2f6a-3974-67dd5c9728dc"
+ }
+]

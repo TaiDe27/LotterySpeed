@@ -1,0 +1,104 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 83,
+  "draw_code": "SK-83",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "RA 890156"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "RA 890156",
+   "place": "Kasaragod",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "RC 744673",
+   "place": "Kannur",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "RA 700752",
+   "place": "Kottayam",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/cad1eb3d-a7a2-bb03-5373-73d73776c8c3"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 82,
+  "draw_code": "SK-82",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "RZ 810864"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "RZ 810864",
+   "place": "Kottayam",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "RN 117525",
+   "place": "Cherthala",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "RZ 927420",
+   "place": "Malappuram",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/c222f700-d845-f4b0-f1a6-72cbe226e294"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 81,
+  "draw_code": "SK-81",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "RG 919492"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "RG 919492",
+   "place": "Thrissur",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "RF 992399",
+   "place": "Kannur",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "RC 132317",
+   "place": "Neyyattinkara",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/c0d44ad1-4307-0ac6-77cb-9f40696f5cbd"
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 781,
+  "draw_code": "KR-781",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "KS 322697"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "KS 322697",
+   "place": "Kanhangad",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "KT 131348",
+   "place": "Chittur",
+   "amount_inr": 2500000,
+   "amount": "₹25,00,000"
+  },
+  "third_prize": {
+   "ticket": "KR 988243",
+   "place": "Adimaly",
+   "amount_inr": 1000000,
+   "amount": "₹10,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/0102597d-6b0b-1528-482a-d3feb9bf2a50"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 780,
+  "draw_code": "KR-780",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "KM 426339"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "KM 426339",
+   "place": "Kottayam",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "KF 390756",
+   "place": "Wayanadu",
+   "amount_inr": 2500000,
+   "amount": "₹25,00,000"
+  },
+  "third_prize": {
+   "ticket": "KJ 642964",
+   "place": "Kottayam",
+   "amount_inr": 1000000,
+   "amount": "₹10,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/1ad474a1-7351-4be8-e33d-1498b3f252fa"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 779,
+  "draw_code": "KR-779",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "KU 662632"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "KU 662632",
+   "place": "Kayamkulam",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "KO 312339",
+   "place": "Punalur",
+   "amount_inr": 2500000,
+   "amount": "₹25,00,000"
+  },
+  "third_prize": {
+   "ticket": "KO 586956",
+   "place": "Idukki",
+   "amount_inr": 1000000,
+   "amount": "₹10,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/3208b5b1-4667-6d4a-3808-a985fa26faa6"
+ }
+]

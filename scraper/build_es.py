@@ -72,6 +72,7 @@ T = {
         "es_lede": "Combinaciones ganadoras de Loterías y Apuestas del Estado, publicadas rápidamente después de cada sorteo.",
         "results_word": "Resultados",
         "latest_draw": "Último sorteo", "draw_no": "Sorteo",
+        "provisional": "Resultado provisional — pendiente de confirmación oficial",
         "jackpot": "Bote", "top_prize": "Primer premio (por décimo)",
         "next_draw": "Próximo sorteo",
         "next_estimate": "Bote del próximo sorteo (estimación oficial)",
@@ -101,6 +102,7 @@ T = {
         "es_lede": "Winning numbers from Loterías y Apuestas del Estado, published fast after every draw.",
         "results_word": "Results",
         "latest_draw": "Latest draw", "draw_no": "Draw",
+        "provisional": "Provisional result — pending official confirmation",
         "jackpot": "Jackpot", "top_prize": "First prize (per décimo)",
         "next_draw": "Next draw",
         "next_estimate": "Next jackpot (official estimate)",
@@ -130,6 +132,7 @@ T = {
         "es_lede": "Números vencedores da Loterías y Apuestas del Estado, publicados rapidamente após cada sorteio.",
         "results_word": "Resultados",
         "latest_draw": "Último sorteio", "draw_no": "Sorteio",
+        "provisional": "Resultado provisório — aguardando confirmação oficial",
         "jackpot": "Jackpot", "top_prize": "Primeiro prémio (por décimo)",
         "next_draw": "Próximo sorteio",
         "next_estimate": "Próximo jackpot (estimativa oficial)",
@@ -159,6 +162,7 @@ T = {
         "es_lede": "Numéros gagnants de Loterías y Apuestas del Estado, publiés rapidement après chaque tirage.",
         "results_word": "Résultats",
         "latest_draw": "Dernier tirage", "draw_no": "Tirage",
+        "provisional": "Résultat provisoire — en attente de confirmation officielle",
         "jackpot": "Jackpot", "top_prize": "Premier prix (par décimo)",
         "next_draw": "Prochain tirage",
         "next_estimate": "Prochain jackpot (estimation officielle)",
@@ -340,6 +344,15 @@ def draw_label(lang, draw):
     return f'{t["draw_no"]} {draw["draw_no"]}'
 
 
+def provisional_html(lang, draw):
+    """Pending-confirmation badge for live-read provisional draws
+    (TD 2026-12-26: publish stream-read numbers first, labeled;
+    flag removed once official source confirms)."""
+    if not draw.get("provisional"):
+        return ""
+    return f'<p class="provisional">⚠ {esc(T[lang]["provisional"])}</p>'
+
+
 def game_card(lang, game, latest, link=True):
     t = T[lang]
     nd = next_draw_date(game, latest)
@@ -351,6 +364,7 @@ def game_card(lang, game, latest, link=True):
     return f"""<section class="card">
 <h3>{esc(latest["game_name"])} {esc(t["results_word"])}</h3>
 <p class="meta">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(draw_label(lang, latest))}</p>
+{provisional_html(lang, latest)}
 {balls_html(latest, lang)}
 {jackpot}
 <p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))}</p>
@@ -460,7 +474,7 @@ def build_game_page(lang, game, latest, history):
         f'<main><p class="meta"><a href="/{page_path(lang)}">{esc(t["es_h1"])}</a></p>',
         f'<h1>{esc(t["game_h1"].format(game=latest["game_name"]))}</h1>',
         f'<p class="lede">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(draw_label(lang, latest))}</p>',
-        f'<section class="card">{balls_html(latest, lang)}{jackpot}{extras}'
+        f'<section class="card">{provisional_html(lang, latest)}{balls_html(latest, lang)}{jackpot}{extras}'
         f'<p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))} · '
         f'{esc(t["draw_days"])}: {esc(draw_days)}</p>{promo}</section>',
         nacional,

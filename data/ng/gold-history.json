@@ -1,0 +1,78 @@
+[
+ {
+  "date": "2026-11-24",
+  "draw_time": "09:45",
+  "winning": [
+   72,
+   44,
+   12,
+   62,
+   57
+  ],
+  "machine": [
+   16,
+   51,
+   81,
+   61,
+   49
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     72,
+     44,
+     12,
+     62,
+     57
+    ],
+    "extra": [
+     16,
+     51,
+     81,
+     61,
+     49
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/gold-draw-results-1185/"
+ },
+ {
+  "date": "2026-11-20",
+  "draw_time": "15:45",
+  "winning": [
+   39,
+   7,
+   36,
+   75,
+   64
+  ],
+  "machine": [
+   67,
+   63,
+   73,
+   5,
+   57
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     39,
+     7,
+     36,
+     75,
+     64
+    ],
+    "extra": [
+     67,
+     63,
+     73,
+     5,
+     57
+    ]
+   }
+  ],
+  "source_url": "https://blog.babaijebu.ng/2026/11/gold-draw-results-1184/"
+ }
+]

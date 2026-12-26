@@ -76,6 +76,7 @@ T = {
         "br_h1": "Resultados das loterias do Brasil",
         "br_lede": "Dezenas sorteadas das Loterias Caixa, publicadas rapidamente após cada sorteio.",
         "results_word": "Resultado", "latest_draw": "Último concurso",
+        "provisional": "Resultado provisório — aguardando confirmação oficial",
         "draw_no": "Concurso", "next_draw": "Próximo sorteio",
         "next_estimate": "Prêmio estimado do próximo concurso",
         "draw_days": "Dias de sorteio", "history": "Resultados anteriores",
@@ -99,6 +100,7 @@ T = {
         "br_h1": "Brazil Lottery Results",
         "br_lede": "Winning numbers from Loterias Caixa, published fast after every draw.",
         "results_word": "Results", "latest_draw": "Latest draw",
+        "provisional": "Provisional result — pending official confirmation",
         "draw_no": "Draw", "next_draw": "Next draw",
         "next_estimate": "Next draw prize estimate (official)",
         "draw_days": "Draw days", "history": "Previous results",
@@ -122,6 +124,7 @@ T = {
         "br_h1": "Resultados de la lotería de Brasil",
         "br_lede": "Números ganadores de las Loterias Caixa, publicados rápidamente después de cada sorteo.",
         "results_word": "Resultados", "latest_draw": "Último sorteo",
+        "provisional": "Resultado provisional — pendiente de confirmación oficial",
         "draw_no": "Concurso", "next_draw": "Próximo sorteo",
         "next_estimate": "Premio estimado del próximo concurso (oficial)",
         "draw_days": "Días de sorteo", "history": "Resultados anteriores",
@@ -145,6 +148,7 @@ T = {
         "br_h1": "Résultats de la loterie brésilienne",
         "br_lede": "Numéros gagnants des Loterias Caixa, publiés rapidement après chaque tirage.",
         "results_word": "Résultats", "latest_draw": "Dernier tirage",
+        "provisional": "Résultat provisoire — en attente de confirmation officielle",
         "draw_no": "Concours", "next_draw": "Prochain tirage",
         "next_estimate": "Estimation officielle du prochain tirage",
         "draw_days": "Jours de tirage", "history": "Résultats précédents",
@@ -296,6 +300,15 @@ def footer_html(lang, source_url=None):
 </html>"""
 
 
+def provisional_html(lang, draw):
+    """Pending-confirmation badge for live-read provisional draws
+    (TD 2026-12-26: publish stream-read numbers first, labeled;
+    flag removed once official source confirms)."""
+    if not draw.get("provisional"):
+        return ""
+    return f'<p class="provisional">⚠ {esc(T[lang]["provisional"])}</p>'
+
+
 def game_card(lang, game, latest, link=True):
     t = T[lang]
     nd = next_draw_date(game, latest)
@@ -307,6 +320,7 @@ def game_card(lang, game, latest, link=True):
     return f"""<section class="card">
 <h3>{esc(latest["game_name"])} {esc(t["results_word"])}</h3>
 <p class="meta">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(t["draw_no"])} {latest["draw_no"]}</p>
+{provisional_html(lang, latest)}
 {balls_html(latest, lang)}
 {estimate}
 <p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))}</p>
@@ -367,7 +381,7 @@ def build_game_page(lang, game, latest, history):
         f'<main><p class="meta"><a href="/{page_path(lang)}">{esc(t["br_h1"])}</a></p>',
         f'<h1>{esc(t["game_h1"].format(game=latest["game_name"]))}</h1>',
         f'<p class="lede">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(t["draw_no"])} {latest["draw_no"]}</p>',
-        f'<section class="card">{balls_html(latest, lang)}{estimate}'
+        f'<section class="card">{provisional_html(lang, latest)}{balls_html(latest, lang)}{estimate}'
         f'<p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))} · '
         f'{esc(t["draw_days"])}: {esc(draw_days)} · {esc(DRAW_TIMES[game])} '
         f'(horário de Brasília)</p></section>',

@@ -83,6 +83,7 @@ T = {
         "mx_lede": "Números ganadores de Lotería Nacional, publicados rápidamente después de cada sorteo.",
         "results_word": "Resultados",
         "latest_draw": "Último sorteo", "draw_no": "Sorteo",
+        "provisional": "Resultado provisional — pendiente de confirmación oficial",
         "jackpot": "Bolsa acumulada total", "bolsa": "Bolsa acumulada",
         "next_draw": "Próximo sorteo", "draw_days": "Días de sorteo",
         "history": "Resultados anteriores", "date": "Fecha",
@@ -105,6 +106,7 @@ T = {
         "mx_lede": "Winning numbers from Lotería Nacional, published fast after every draw.",
         "results_word": "Results",
         "latest_draw": "Latest draw", "draw_no": "Draw",
+        "provisional": "Provisional result — pending official confirmation",
         "jackpot": "Total accumulated jackpot", "bolsa": "Accumulated jackpot",
         "next_draw": "Next draw", "draw_days": "Draw days",
         "history": "Previous results", "date": "Date",
@@ -127,6 +129,7 @@ T = {
         "mx_lede": "Números vencedores da Lotería Nacional, publicados rapidamente após cada sorteio.",
         "results_word": "Resultados",
         "latest_draw": "Último sorteio", "draw_no": "Sorteio",
+        "provisional": "Resultado provisório — aguardando confirmação oficial",
         "jackpot": "Jackpot acumulado total", "bolsa": "Jackpot acumulado",
         "next_draw": "Próximo sorteio", "draw_days": "Dias de sorteio",
         "history": "Resultados anteriores", "date": "Data",
@@ -149,6 +152,7 @@ T = {
         "mx_lede": "Numéros gagnants de la Lotería Nacional, publiés rapidement après chaque tirage.",
         "results_word": "Résultats",
         "latest_draw": "Dernier tirage", "draw_no": "Tirage",
+        "provisional": "Résultat provisoire — en attente de confirmation officielle",
         "jackpot": "Jackpot cumulé total", "bolsa": "Jackpot cumulé",
         "next_draw": "Prochain tirage", "draw_days": "Jours de tirage",
         "history": "Résultats précédents", "date": "Date",
@@ -300,6 +304,15 @@ def footer_html(lang, source_url=None):
 </html>"""
 
 
+def provisional_html(lang, draw):
+    """Pending-confirmation badge for live-read provisional draws
+    (TD 2026-12-26: publish stream-read numbers first, labeled;
+    flag removed once official source confirms)."""
+    if not draw.get("provisional"):
+        return ""
+    return f'<p class="provisional">⚠ {esc(T[lang]["provisional"])}</p>'
+
+
 def game_card(lang, game, latest, link=True):
     t = T[lang]
     nd = next_draw_date(game, latest)
@@ -312,6 +325,7 @@ def game_card(lang, game, latest, link=True):
     return f"""<section class="card">
 <h3>{esc(latest["game_name"])} {esc(t["results_word"])}</h3>
 <p class="meta">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(t["draw_no"])} {latest["draw_no"]}</p>
+{provisional_html(lang, latest)}
 {balls_html(latest, lang)}
 {jackpot}
 {next_html}
@@ -366,7 +380,7 @@ def build_game_page(lang, game, latest, history):
         f'<main><p class="meta"><a href="/{page_path(lang)}">{esc(t["mx_h1"])}</a></p>',
         f'<h1>{esc(t["game_h1"].format(game=latest["game_name"]))}</h1>',
         f'<p class="lede">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(t["draw_no"])} {latest["draw_no"]}</p>',
-        f'<section class="card">{balls_html(latest, lang)}{jackpot}'
+        f'<section class="card">{provisional_html(lang, latest)}{balls_html(latest, lang)}{jackpot}'
         f'<p class="meta">{next_html}'
         f'{esc(t["draw_days"])}: {esc(draw_days)} · {esc(DRAW_TIMES[game])} '
         f'(hora del centro de México)</p></section>',

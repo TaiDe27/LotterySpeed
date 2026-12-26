@@ -1,0 +1,104 @@
+[
+ {
+  "date": "2026-12-20",
+  "draw_no": 86,
+  "draw_code": "SM-86",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "MN 608673"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "MN 608673",
+   "place": "Idukki",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "MY 216600",
+   "place": "Kollam",
+   "amount_inr": 2500000,
+   "amount": "₹25,00,000"
+  },
+  "third_prize": {
+   "ticket": "MT 501609",
+   "place": "Kannur",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/b3cb547b-6983-13d1-682d-95ab54fe48a9"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 85,
+  "draw_code": "SM-85",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "MD 749795"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "MD 749795",
+   "place": "Alappuzha",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "MG 941187",
+   "place": "Punalur",
+   "amount_inr": 2500000,
+   "amount": "₹25,00,000"
+  },
+  "third_prize": {
+   "ticket": "MG 826501",
+   "place": "Kottayam",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/6cd8e71d-8e80-8788-8d67-f0c8bbac53d4"
+ },
+ {
+  "date": "2026-12-06",
+  "draw_no": 84,
+  "draw_code": "SM-84",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "MX 649132"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "MX 649132",
+   "place": "Palakkad",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "MV 372494",
+   "place": "Kannur",
+   "amount_inr": 2500000,
+   "amount": "₹25,00,000"
+  },
+  "third_prize": {
+   "ticket": "MN 984572",
+   "place": "Kannur",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/932c3cb7-8562-23ac-e9ec-41fa21aa98f0"
+ }
+]

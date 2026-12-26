@@ -1,0 +1,104 @@
+[
+ {
+  "date": "2026-12-21",
+  "draw_no": 85,
+  "draw_code": "BT-85",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "BJ 834015"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "BJ 834015",
+   "place": "Palakkad",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "BM 705057",
+   "place": "Neyyattinkara",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "BG 819853",
+   "place": "Ernakulam",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/8d51c2a6-8fd9-e7fa-0cc1-180a80389668"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 84,
+  "draw_code": "BT-84",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "BP 306658"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "BP 306658",
+   "place": "Mananthavady",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "BT 630478",
+   "place": "Irinjalakuda",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "BO 416775",
+   "place": "Ernakulam",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/8d9df196-ba66-d946-60da-ba306f2b9d5e"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 83,
+  "draw_code": "BT-83",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "BL 350970"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "BL 350970",
+   "place": "Neyyattinkara",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "BE 673973",
+   "place": "Neyyattinkara",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "BC 324712",
+   "place": "Pattambi",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/7f207eb5-3026-3843-a970-fe73af028cbe"
+ }
+]

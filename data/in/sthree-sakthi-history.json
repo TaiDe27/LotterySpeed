@@ -1,0 +1,104 @@
+[
+ {
+  "date": "2026-12-22",
+  "draw_no": 551,
+  "draw_code": "SS-551",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "SR 655163"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "SR 655163",
+   "place": "Chittur",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "SU 950304",
+   "place": "Mananthavady",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "SV 359965",
+   "place": "Alappuzha",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/ac693cb3-e240-721b-1703-e4a56a5a5c21"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 550,
+  "draw_code": "SS-550",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "SH 976644"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "SH 976644",
+   "place": "Kollam",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "SG 848468",
+   "place": "Kollam",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "SL 389017",
+   "place": "Kollam",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/63d0fedf-0081-017c-d8a3-46529f2c2630"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 549,
+  "draw_code": "SS-549",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "SS 905504"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "SS 905504",
+   "place": "Attingal",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "SX 412507",
+   "place": "Kozhikkode",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "SZ 650042",
+   "place": "Kozhikkode",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/5ef38185-cdf9-57b4-f82b-a72b29270cf4"
+ }
+]

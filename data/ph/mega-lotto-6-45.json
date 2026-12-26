@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-25",
+ "time": "21:00",
+ "game": "mega-lotto-6-45",
+ "game_name": "Mega Lotto 6/45",
+ "draw_no": 331,
+ "draw_id": "ML45S0000331",
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    2,
+    6,
+    20,
+    27,
+    31,
+    36
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": "₱52,246,901.52",
+ "winners": 0,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "source_url": "https://www.pcso.gov.ph/searchlottoresult.aspx",
+ "scraped_at": "2026-12-26T12:16:09+00:00"
+}

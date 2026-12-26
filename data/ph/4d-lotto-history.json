@@ -1,0 +1,482 @@
+[
+ {
+  "date": "2026-12-25",
+  "time": "21:00",
+  "draw_no": 331,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     2,
+     2,
+     1
+    ],
+    "extra": [],
+    "digits": "5221"
+   }
+  ],
+  "jackpot": "₱10,000.00",
+  "winners": 115
+ },
+ {
+  "date": "2026-12-23",
+  "time": "21:00",
+  "draw_no": 330,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     9,
+     2,
+     5,
+     2
+    ],
+    "extra": [],
+    "digits": "9252"
+   }
+  ],
+  "jackpot": "₱40,338.00",
+  "winners": 21
+ },
+ {
+  "date": "2026-12-21",
+  "time": "21:00",
+  "draw_no": 329,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     8,
+     1,
+     5,
+     9
+    ],
+    "extra": [],
+    "digits": "8159"
+   }
+  ],
+  "jackpot": "₱25,699.00",
+  "winners": 36
+ },
+ {
+  "date": "2026-12-18",
+  "time": "21:00",
+  "draw_no": 328,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     9,
+     0,
+     6
+    ],
+    "extra": [],
+    "digits": "5906"
+   }
+  ],
+  "jackpot": "₱109,619.00",
+  "winners": 9
+ },
+ {
+  "date": "2026-12-16",
+  "time": "21:00",
+  "draw_no": 327,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     8,
+     7,
+     6
+    ],
+    "extra": [],
+    "digits": "5876"
+   }
+  ],
+  "jackpot": "₱71,856.00",
+  "winners": 14
+ },
+ {
+  "date": "2026-12-14",
+  "time": "21:00",
+  "draw_no": 326,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     0,
+     9,
+     2
+    ],
+    "extra": [],
+    "digits": "7092"
+   }
+  ],
+  "jackpot": "₱59,485.00",
+  "winners": 18
+ },
+ {
+  "date": "2026-12-11",
+  "time": "21:00",
+  "draw_no": 325,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     5,
+     3,
+     5
+    ],
+    "extra": [],
+    "digits": "3535"
+   }
+  ],
+  "jackpot": "₱21,861.00",
+  "winners": 46
+ },
+ {
+  "date": "2026-12-09",
+  "time": "21:00",
+  "draw_no": 324,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     7,
+     8,
+     0
+    ],
+    "extra": [],
+    "digits": "4780"
+   }
+  ],
+  "jackpot": "₱25,881.00",
+  "winners": 38
+ },
+ {
+  "date": "2026-12-07",
+  "time": "21:00",
+  "draw_no": 323,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     9,
+     0,
+     2,
+     1
+    ],
+    "extra": [],
+    "digits": "9021"
+   }
+  ],
+  "jackpot": "₱10,152.00",
+  "winners": 42
+ },
+ {
+  "date": "2026-12-04",
+  "time": "21:00",
+  "draw_no": 322,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     9,
+     3,
+     8
+    ],
+    "extra": [],
+    "digits": "5938"
+   }
+  ],
+  "jackpot": "₱117,681.00",
+  "winners": 8
+ },
+ {
+  "date": "2026-12-02",
+  "time": "21:00",
+  "draw_no": 321,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     7,
+     1,
+     4
+    ],
+    "extra": [],
+    "digits": "1714"
+   }
+  ],
+  "jackpot": "₱10,741.00",
+  "winners": 56
+ },
+ {
+  "date": "2026-11-30",
+  "time": "21:00",
+  "draw_no": 320,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     2,
+     8,
+     7
+    ],
+    "extra": [],
+    "digits": "1287"
+   }
+  ],
+  "jackpot": "₱49,810.00",
+  "winners": 19
+ },
+ {
+  "date": "2026-11-27",
+  "time": "21:00",
+  "draw_no": 319,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     9,
+     0,
+     2
+    ],
+    "extra": [],
+    "digits": "2902"
+   }
+  ],
+  "jackpot": "₱40,601.00",
+  "winners": 22
+ },
+ {
+  "date": "2026-11-25",
+  "time": "21:00",
+  "draw_no": 318,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     9,
+     5,
+     3
+    ],
+    "extra": [],
+    "digits": "6953"
+   }
+  ],
+  "jackpot": "₱46,910.00",
+  "winners": 17
+ },
+ {
+  "date": "2026-11-23",
+  "time": "21:00",
+  "draw_no": 317,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     5,
+     9,
+     5
+    ],
+    "extra": [],
+    "digits": "3595"
+   }
+  ],
+  "jackpot": "₱223,436.00",
+  "winners": 4
+ },
+ {
+  "date": "2026-11-20",
+  "time": "21:00",
+  "draw_no": 316,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     0,
+     9,
+     2
+    ],
+    "extra": [],
+    "digits": "2092"
+   }
+  ],
+  "jackpot": "₱34,207.00",
+  "winners": 30
+ },
+ {
+  "date": "2026-11-18",
+  "time": "21:00",
+  "draw_no": 315,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     6,
+     1,
+     6
+    ],
+    "extra": [],
+    "digits": "6616"
+   }
+  ],
+  "jackpot": "₱27,367.00",
+  "winners": 23
+ },
+ {
+  "date": "2026-11-16",
+  "time": "21:00",
+  "draw_no": 314,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     4,
+     9,
+     3
+    ],
+    "extra": [],
+    "digits": "7493"
+   }
+  ],
+  "jackpot": "₱152,946.00",
+  "winners": 7
+ },
+ {
+  "date": "2026-11-13",
+  "time": "21:00",
+  "draw_no": 313,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     9,
+     8,
+     1
+    ],
+    "extra": [],
+    "digits": "6981"
+   }
+  ],
+  "jackpot": "₱39,703.00",
+  "winners": 23
+ },
+ {
+  "date": "2026-11-11",
+  "time": "21:00",
+  "draw_no": 312,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     0,
+     5,
+     0,
+     5
+    ],
+    "extra": [],
+    "digits": "0505"
+   }
+  ],
+  "jackpot": "₱13,713.00",
+  "winners": 60
+ },
+ {
+  "date": "2026-11-09",
+  "time": "21:00",
+  "draw_no": 311,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     9,
+     7,
+     9
+    ],
+    "extra": [],
+    "digits": "1979"
+   }
+  ],
+  "jackpot": "₱10,000.00",
+  "winners": 154
+ },
+ {
+  "date": "2026-11-06",
+  "time": "21:00",
+  "draw_no": 310,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     5,
+     0,
+     5
+    ],
+    "extra": [],
+    "digits": "2505"
+   }
+  ],
+  "jackpot": "₱38,542.00",
+  "winners": 22
+ },
+ {
+  "date": "2026-11-04",
+  "time": "21:00",
+  "draw_no": 309,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     2,
+     3,
+     2
+    ],
+    "extra": [],
+    "digits": "6232"
+   }
+  ],
+  "jackpot": "₱73,946.00",
+  "winners": 12
+ },
+ {
+  "date": "2026-11-02",
+  "time": "21:00",
+  "draw_no": 308,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     1,
+     8,
+     3
+    ],
+    "extra": [],
+    "digits": "1183"
+   }
+  ],
+  "jackpot": "₱33,142.00",
+  "winners": 26
+ }
+]

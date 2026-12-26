@@ -1,0 +1,122 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 102,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     18,
+     19,
+     23,
+     30
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Şans Topu (+)"
+    ]
+   }
+  ],
+  "jackpot": "3.423.226,29 TL",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 101,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     13,
+     16,
+     27,
+     31
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Şans Topu (+)"
+    ]
+   }
+  ],
+  "jackpot": "5.692.613,40 TL",
+  "devretti": false
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 100,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     22,
+     25,
+     29,
+     32
+    ],
+    "extra": [
+     14
+    ],
+    "extra_labels": [
+     "Şans Topu (+)"
+    ]
+   }
+  ],
+  "jackpot": "16.744.701,84 TL",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 99,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     12,
+     18,
+     26,
+     31
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Şans Topu (+)"
+    ]
+   }
+  ],
+  "jackpot": "11.414.057,19 TL",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 98,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     13,
+     14,
+     20,
+     33
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Şans Topu (+)"
+    ]
+   }
+  ],
+  "jackpot": "6.993.689,89 TL",
+  "devretti": true
+ }
+]
