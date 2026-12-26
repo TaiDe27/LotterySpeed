@@ -1,0 +1,33 @@
+name: egress-test
+on:
+  push:
+    paths: [".github/workflows/egress-test.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe official lottery sources
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          probe() {
+            code=$(curl -s -o /tmp/body -w "%{http_code}" --max-time 30 -A "$UA" "$2" || echo "ERR")
+            size=$(wc -c < /tmp/body)
+            echo "$1 $code ${size}B $2" >> egress-result.txt
+          }
+          echo "run $(date -u +%FT%TZ) runner-ip $(curl -s --max-time 10 https://api.ipify.org)" > egress-result.txt
+          probe UK "https://www.national-lottery.co.uk/results/lotto/draw-history"
+          probe ES "https://www.loteriasyapuestas.es/servicios/buscadorSorteos?game_id=EMIL&celebrados=true&fechaInicioInclusiva=20251220&fechaFinInclusiva=20251226"
+          probe MX "https://www.loterianacional.gob.mx/Home/Resultados"
+          probe BR "https://servicebus2.caixa.gov.br/portaldeloterias/api/megasena"
+          cat egress-result.txt
+      - name: Commit result
+        run: |
+          git config user.name "egress-test"
+          git config user.email "egress-test@users.noreply.github.com"
+          git add egress-result.txt
+          git commit -m "egress test result" || exit 0
+          git push
