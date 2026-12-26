@@ -111,6 +111,7 @@ T = {
         "game_desc": "Latest {game} results for {date}: winning numbers {numbers}. Jackpot, prize breakdown, next draw and previous results.",
         "game_title": "{game} Results — Latest Winning Numbers",
         "match_word": "Match", "game_h1": "{game} Results",
+        "provisional": "Numbers from the live TV draw, pending official confirmation",
     },
     "es": {
         "uk_title": "Resultados de la lotería del Reino Unido — Lotto, EuroMillions, Set For Life, Thunderball",
@@ -131,6 +132,7 @@ T = {
         "game_desc": "Últimos resultados de {game} del {date}: números ganadores {numbers}. Bote, reparto de premios, próximo sorteo y resultados anteriores.",
         "game_title": "Resultados de {game} — Últimos números ganadores",
         "match_word": "Aciertos", "game_h1": "Resultados de {game}",
+        "provisional": "Números del sorteo en directo por televisión, pendiente de confirmación oficial",
     },
     "pt": {
         "uk_title": "Resultados da loteria do Reino Unido — Lotto, EuroMillions, Set For Life, Thunderball",
@@ -151,6 +153,7 @@ T = {
         "game_desc": "Últimos resultados do {game} de {date}: números vencedores {numbers}. Jackpot, repartição de prémios, próximo sorteio e resultados anteriores.",
         "game_title": "Resultados do {game} — Últimos números vencedores",
         "match_word": "Acertos", "game_h1": "Resultados do {game}",
+        "provisional": "Números do sorteio ao vivo na televisão, aguardando confirmação oficial",
     },
     "fr": {
         "uk_title": "Résultats de la loterie britannique — Lotto, EuroMillions, Set For Life, Thunderball",
@@ -171,6 +174,7 @@ T = {
         "game_desc": "Derniers résultats {game} du {date} : numéros gagnants {numbers}. Jackpot, répartition des gains, prochain tirage et résultats précédents.",
         "game_title": "Résultats {game} — Derniers numéros gagnants",
         "match_word": "Bons numéros", "game_h1": "Résultats {game}",
+        "provisional": "Numéros du tirage en direct à la télévision, en attente de confirmation officielle",
     },
 }
 
@@ -217,6 +221,15 @@ def balls_html(draw, lang):
                 balls += f'<span class="ball-label">{esc(draw["extra_label"])}</span>'
         out.append(f'<div class="balls">{balls}</div>')
     return "\n".join(out)
+
+
+def provisional_html(lang, draw):
+    """Plain note under live-read provisional numbers (TD 2026-12-26:
+    no badge/highlight - just say TV live draw, pending official
+    confirmation; removed automatically once official scrape matches)."""
+    if not draw.get("provisional"):
+        return ""
+    return f'<p class="meta">{esc(T[lang]["provisional"])}</p>'
 
 
 def numbers_text(draw):
@@ -299,6 +312,7 @@ def game_card(lang, game, latest, link=True):
 <h3>{esc(latest["game_name"])} {esc(t["results_word"])}</h3>
 <p class="meta">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(t["draw_no"])} {latest["draw_no"]}</p>
 {balls_html(latest, lang)}
+{provisional_html(lang, latest)}
 {jackpot}
 <p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))}</p>
 {btn}
@@ -373,7 +387,8 @@ def build_game_page(lang, game, latest, history):
         f'<main><p class="meta"><a href="/{page_path(lang)}">{esc(t["uk_h1"])}</a></p>',
         f'<h1>{esc(t["game_h1"].format(game=latest["game_name"]))}</h1>',
         f'<p class="lede">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(t["draw_no"])} {latest["draw_no"]}</p>',
-        f'<section class="card">{balls_html(latest, lang)}{jackpot}'
+        f'<section class="card">{balls_html(latest, lang)}'
+        f'{provisional_html(lang, latest)}{jackpot}'
         f'<p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))} · '
         f'{esc(t["draw_days"])}: {esc(draw_days)}</p>{promo}</section>',
         prize_html,
