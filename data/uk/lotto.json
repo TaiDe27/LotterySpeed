@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-23",
+ "draw_no": 3235,
+ "rounds": [
+  {
+   "main": [
+    6,
+    11,
+    14,
+    17,
+    22,
+    39
+   ],
+   "extra": [
+    4
+   ]
+  },
+  {
+   "main": [
+    7,
+    11,
+    17,
+    40,
+    47,
+    58
+   ],
+   "extra": [
+    21
+   ]
+  }
+ ],
+ "game": "lotto",
+ "game_name": "Lotto",
+ "extra_label": "Bonus",
+ "jackpot": "£12,000,000",
+ "prize_breakdown": [
+  {
+   "tier": "Match 6",
+   "winners": 2,
+   "prize_per_winner": "£6,000,000",
+   "prize_fund": "£12,000,000"
+  },
+  {
+   "tier": "Match 5 + Bonus",
+   "winners": 2,
+   "prize_per_winner": "£1,000,000",
+   "prize_fund": "£2,000,000"
+  },
+  {
+   "tier": "Match 5",
+   "winners": 187,
+   "prize_per_winner": "£1,000",
+   "prize_fund": "£187,000"
+  },
+  {
+   "tier": "Match 4",
+   "winners": 12551,
+   "prize_per_winner": "£50",
+   "prize_fund": "£627,550"
+  },
+  {
+   "tier": "Match 3",
+   "winners": 264312,
+   "prize_per_winner": "£10",
+   "prize_fund": "£2,643,120"
+  },
+  {
+   "tier": "Match 2",
+   "winners": 2220067,
+   "prize_per_winner": "£1",
+   "prize_fund": "£2,220,067"
+  }
+ ],
+ "next_draw_promo": "Tonight £2M",
+ "source_url": "https://www.national-lottery.co.uk/results/lotto/draw-details?drawNo=3235",
+ "scraped_at": "2026-12-26T10:33:02+00:00"
+}
