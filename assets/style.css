@@ -36,4 +36,3 @@ footer.site{max-width:880px;margin:2rem auto 0;padding:1rem;color:var(--muted);f
 .btn{display:inline-block;background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-weight:700;margin-top:.4rem}
 .btn:hover{text-decoration:none;opacity:.92}
 @media(max-width:560px){.ball{width:2.3rem;height:2.3rem}h1{font-size:1.45rem}}
-.provisional{display:inline-block;background:#fff3cd;border:1px solid #e0a800;color:#664d03;border-radius:8px;padding:.35rem .7rem;font-weight:700;font-size:.92rem;margin:.4rem 0}

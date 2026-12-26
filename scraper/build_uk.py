@@ -46,6 +46,26 @@ try:
     import build_vn
 except ImportError:  # Vietnam section not present
     build_vn = None
+try:
+    import build_th
+except ImportError:  # Thailand section not present
+    build_th = None
+try:
+    import build_tr
+except ImportError:  # Turkey section not present
+    build_tr = None
+try:
+    import build_ph
+except ImportError:  # Philippines section not present
+    build_ph = None
+try:
+    import build_in
+except ImportError:  # India section not present
+    build_in = None
+try:
+    import build_ng
+except ImportError:  # Nigeria section not present
+    build_ng = None
 GAMES = ["lotto", "euromillions", "set-for-life", "thunderball"]
 DRAW_DAYS = {"lotto": [2, 5], "euromillions": [1, 4],
              "set-for-life": [0, 3], "thunderball": [1, 2, 4, 5]}
@@ -363,8 +383,7 @@ def build_game_page(lang, game, latest, history):
     ])
 
 
-COUNTRIES_SOON = ["India", "Nigeria", "Thailand",
-                  "Philippines", "Turkey"]
+COUNTRIES_SOON = []  # all 14 planned countries are live
 
 # (code, builder module, homepage English label, country card name,
 #  country card game line) for sections added after Brazil.
@@ -379,12 +398,25 @@ EXTRA_SECTIONS = [
      "ロト7 · ロト6 · ミニロト · ビンゴ5 · ナンバーズ"),
     ("vn", build_vn, "Vietnam", "Việt Nam",
      "Mega 6/45 · Power 6/55 · Lotto 5/35 · Max 3D · Keno"),
+    ("th", build_th, "Thailand", "Thailand",
+     "สลากกินแบ่งรัฐบาล · Government Lottery"),
+    ("tr", build_tr, "Türkiye", "Türkiye",
+     "Çılgın Sayısal Loto · Süper Loto · Şans Topu · On Numara"),
+    ("ph", build_ph, "Philippines", "Pilipinas",
+     "Ultra Lotto 6/58 · Grand Lotto 6/55 · Super Lotto 6/49 · "
+     "Mega Lotto 6/45 · 2D/3D Lotto"),
+    ("in", build_in, "India", "भारत",
+     "Kerala Lottery · Bhagyathara · Karunya · Samrudhi"),
+    ("ng", build_ng, "Nigeria", "Nigeria",
+     "Diamond · Peoples · Bingo · Gold · 06 · Jackpot"),
 ]
 
 
 def build_homepage(data, es_data=None, mx_data=None, br_data=None,
                    fr_data=None, de_data=None, it_data=None,
-                   jp_data=None, vn_data=None):
+                   jp_data=None, vn_data=None, th_data=None,
+                   tr_data=None, ph_data=None, in_data=None,
+                   ng_data=None):
     cards = "\n".join(game_card("en", g, data[g][0]) for g in GAMES)
     es_cards = ""
     if es_data and build_es:
@@ -399,7 +431,9 @@ def build_homepage(data, es_data=None, mx_data=None, br_data=None,
         br_cards = ('<h2>Latest Brazil results</h2>\n' + "\n".join(
             build_br.game_card("en", g, br_data[g][0]) for g in build_br.GAMES))
     extra_data = {"fr": fr_data, "de": de_data, "it": it_data,
-                  "jp": jp_data, "vn": vn_data}
+                  "jp": jp_data, "vn": vn_data, "th": th_data,
+                  "tr": tr_data, "ph": ph_data, "in": in_data,
+                  "ng": ng_data}
     extra_cards = ""
     for code, module, label, _name, _line in EXTRA_SECTIONS:
         section_data = extra_data[code]
@@ -413,16 +447,13 @@ def build_homepage(data, es_data=None, mx_data=None, br_data=None,
         f'<small>{esc(line)}</small></a>'
         for code, module, _label, name, line in EXTRA_SECTIONS
         if module and extra_data[code])
-    soon = "\n".join(
-        f'<div class="country soon">{esc(c)}<small>Coming soon</small></div>'
-        for c in COUNTRIES_SOON)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LotterySpeed — Lottery Results Around the World, Fast</title>
-<meta name="description" content="Lottery results from around the world in local languages, published fast after every draw. UK, Spain, Mexico, Brazil, France, Germany, Italy, Japan and Vietnam lottery results now live: Lotto, EuroMillions, La Primitiva, Melate, Mega-Sena, SuperEnalotto and more.">
+<meta name="description" content="Lottery results from around the world in local languages, published fast after every draw. UK, Spain, Mexico, Brazil, France, Germany, Italy, Japan, Vietnam, Thailand, Türkiye, Philippines, India and Nigeria lottery results now live: Lotto, EuroMillions, La Primitiva, Melate, Mega-Sena, SuperEnalotto and more.">
 <link rel="canonical" href="{SITE}/">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
@@ -438,7 +469,6 @@ def build_homepage(data, es_data=None, mx_data=None, br_data=None,
 <a class="country" href="/mx/">México<small>Melate · Melate Retro · Chispazo · Tris · Sorteo Mayor</small></a>
 <a class="country" href="/br/">Brasil<small>Mega-Sena · Lotofácil · Quina · Lotomania · Timemania</small></a>
 {extra_country_cards}
-{soon}
 </div>
 <h2>Latest UK results</h2>
 {cards}
@@ -517,7 +547,8 @@ def main():
     paths = [write_page("", build_homepage(
         data, es_data, mx_data, br_data, extra_data["fr"],
         extra_data["de"], extra_data["it"], extra_data["jp"],
-        extra_data["vn"]))]
+        extra_data["vn"], extra_data["th"], extra_data["tr"],
+        extra_data["ph"], extra_data["in"], extra_data["ng"]))]
     for lang in LANGS:
         paths.append(write_page(page_path(lang), build_uk_home(lang, data)))
         for game in GAMES:
@@ -588,9 +619,14 @@ def main():
         else:
             for code, module, _label, _name, _line in EXTRA_SECTIONS:
                 if p.startswith(code + "/") and module:
-                    section_game = next(
-                        (g for g in module.GAMES if p.endswith(f"{g}/")),
-                        None)
+                    # Slug = segment after /<code>/ and any non-local
+                    # language prefix (covers game pages and India's
+                    # kerala-lottery / nagaland-dear-lottery pages).
+                    parts = p.strip("/").split("/")[1:]
+                    if (parts and parts[0] in module.LANGS
+                            and parts[0] != module.LANGS[0]):
+                        parts = parts[1:]
+                    section_game = parts[0] if parts else None
                     alts = "".join(
                         f'<xhtml:link rel="alternate" '
                         f'hreflang="{module.HREFLANG[l]}" '

@@ -337,6 +337,21 @@ def draw_meta_html(lang, latest):
             f'<p class="meta">{esc(t["be_note"])}</p>')
 
 
+def game_card(lang, game, latest, link=True):
+    """Homepage/coordinator card (same content as the /th/ home card)."""
+    t = T[lang]
+    btn = (f'<a class="btn" href="/{page_path(lang, game)}">'
+           f'{esc(t["view_results"])}</a>' if link else "")
+    name = latest["game_name"] if lang == "th" else latest["game_name_en"]
+    return f"""<section class="card">
+<h3>{esc(name)}</h3>
+<p class="meta">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))}</p>
+{summary_html(latest, lang)}
+{draw_meta_html(lang, latest)}
+{btn}
+</section>"""
+
+
 def build_th_home(lang, data):
     t = T[lang]
     latest, _history = data[GAMES[0]]
