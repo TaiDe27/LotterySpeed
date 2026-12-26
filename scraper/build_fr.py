@@ -314,6 +314,23 @@ def jackpot_lines(lang, latest):
     return out
 
 
+PROVISIONAL_NOTE = {
+    'fr': 'Numéros du tirage en direct à la télévision, en attente de confirmation officielle',
+    'en': 'Numbers from the live TV draw, pending official confirmation',
+    'es': 'Números del sorteo en directo por televisión, pendiente de confirmación oficial',
+    'pt': 'Números do sorteio ao vivo na televisão, aguardando confirmação oficial',
+}
+
+
+def provisional_html(lang, draw):
+    """Plain note under live-read provisional numbers (TD 2026-12-26:
+    publish live TV draw numbers first, no badge/highlight; official
+    scrape confirms and clears provisional/source)."""
+    if not draw.get("provisional"):
+        return ""
+    return f'<p class="meta">{esc(PROVISIONAL_NOTE[lang])}</p>'
+
+
 def game_card(lang, game, latest, link=True):
     t = T[lang]
     nd = next_draw_date(game, latest)
@@ -323,7 +340,7 @@ def game_card(lang, game, latest, link=True):
     return f"""<section class="card">
 <h3>{esc(latest["game_name"])} {esc(t["results_word"])}</h3>
 <p class="meta">{esc(t["latest_draw"])}{C(lang)} {esc(fmt_date(latest["date"], lang))}{f' · {esc(variant)}' if variant else ''}</p>
-{balls_html(latest, lang)}
+{balls_html(latest, lang)}{provisional_html(lang, latest)}
 {jackpot_lines(lang, latest)}
 <p class="meta">{esc(t["next_draw"])}{C(lang)} {esc(fmt_date(nd, lang))}</p>
 {btn}
@@ -394,7 +411,7 @@ def build_game_page(lang, game, latest, history):
         f'<h1>{esc(t["game_h1"].format(game=latest["game_name"]))}</h1>',
         f'<p class="lede">{esc(t["latest_draw"])}{C(lang)} {esc(fmt_date(latest["date"], lang))}'
         f'{f" · {esc(variant)}" if variant else ""}</p>',
-        f'<section class="card">{balls_html(latest, lang)}'
+        f'<section class="card">{balls_html(latest, lang)}{provisional_html(lang, latest)}'
         f'{jackpot_lines(lang, latest)}'
         f'<p class="meta">{esc(t["next_draw"])}{C(lang)} {esc(fmt_date(nd, lang))} · '
         f'{esc(t["draw_days"])}: {esc(draw_days)} · {esc(DRAW_TIMES[game])} '

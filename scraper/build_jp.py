@@ -345,6 +345,24 @@ def footer_html(lang, source_url=None):
 </html>"""
 
 
+PROVISIONAL_NOTE = {
+    'ja': 'テレビ生中継で発表された番号です。公式確認待ちです',
+    'en': 'Numbers from the live TV draw, pending official confirmation',
+    'es': 'Números del sorteo en directo por televisión, pendiente de confirmación oficial',
+    'pt': 'Números do sorteio ao vivo na televisão, aguardando confirmação oficial',
+    'fr': 'Numéros du tirage en direct à la télévision, en attente de confirmation officielle',
+}
+
+
+def provisional_html(lang, draw):
+    """Plain note under live-read provisional numbers (TD 2026-12-26:
+    publish live TV draw numbers first, no badge/highlight; official
+    scrape confirms and clears provisional/source)."""
+    if not draw.get("provisional"):
+        return ""
+    return f'<p class="meta">{esc(PROVISIONAL_NOTE[lang])}</p>'
+
+
 def game_card(lang, game, latest, link=True):
     t = T[lang]
     nd = next_draw_date(game, latest)
@@ -356,7 +374,7 @@ def game_card(lang, game, latest, link=True):
     return f"""<section class="card">
 <h3>{esc(GAME_NAMES[lang][game])} {esc(t["results_word"])}</h3>
 <p class="meta">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(t["draw_no"].format(no=latest["draw_no"]))}</p>
-{balls_html(latest, lang)}
+{balls_html(latest, lang)}{provisional_html(lang, latest)}
 {carry}
 <p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))}</p>
 {btn}
@@ -419,7 +437,7 @@ def build_game_page(lang, game, latest, history):
         f'<main><p class="meta"><a href="/{page_path(lang)}">{esc(t["jp_h1"])}</a></p>',
         f'<h1>{esc(t["game_h1"].format(game=name))}</h1>',
         f'<p class="lede">{esc(t["latest_draw"])}: {esc(fmt_date(latest["date"], lang))} · {esc(t["draw_no"].format(no=latest["draw_no"]))}</p>',
-        f'<section class="card">{balls_html(latest, lang)}{carry}'
+        f'<section class="card">{balls_html(latest, lang)}{provisional_html(lang, latest)}{carry}'
         f'<p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))} · '
         f'{esc(t["draw_days"])}: {esc(draw_days)} · {DRAW_TIME} '
         f'({esc(t["tz"])})</p></section>',

@@ -313,6 +313,24 @@ def draw_meta(lang, latest):
             f'{esc(t["draw_no"])} {latest["draw_no"]:05d}')
 
 
+PROVISIONAL_NOTE = {
+    'vi': 'Số từ buổi quay trực tiếp trên truyền hình, đang chờ xác nhận chính thức',
+    'en': 'Numbers from the live TV draw, pending official confirmation',
+    'es': 'Números del sorteo en directo por televisión, pendiente de confirmación oficial',
+    'pt': 'Números do sorteio ao vivo na televisão, aguardando confirmação oficial',
+    'fr': 'Numéros du tirage en direct à la télévision, en attente de confirmation officielle',
+}
+
+
+def provisional_html(lang, draw):
+    """Plain note under live-read provisional numbers (TD 2026-12-26:
+    publish live TV draw numbers first, no badge/highlight; official
+    scrape confirms and clears provisional/source)."""
+    if not draw.get("provisional"):
+        return ""
+    return f'<p class="meta">{esc(PROVISIONAL_NOTE[lang])}</p>'
+
+
 def game_card(lang, game, latest, link=True):
     t = T[lang]
     nd = next_draw_date(game, latest)
@@ -323,7 +341,7 @@ def game_card(lang, game, latest, link=True):
     return f"""<section class="card">
 <h3>{esc(heading)}</h3>
 <p class="meta">{draw_meta(lang, latest)}</p>
-{balls_html(latest, lang)}
+{balls_html(latest, lang)}{provisional_html(lang, latest)}
 {jackpot_html(lang, latest)}
 <p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))}{esc(nt)}</p>
 {btn}
@@ -383,7 +401,7 @@ def build_game_page(lang, game, latest, history):
         f'<main><p class="meta"><a href="/{page_path(lang)}">{esc(t["vn_h1"])}</a></p>',
         f'<h1>{esc(t["game_h1"].format(game=latest["game_name"]))}</h1>',
         f'<p class="lede">{draw_meta(lang, latest)}</p>',
-        f'<section class="card">{balls_html(latest, lang)}{jackpot_html(lang, latest)}'
+        f'<section class="card">{balls_html(latest, lang)}{provisional_html(lang, latest)}{jackpot_html(lang, latest)}'
         f'<p class="meta">{esc(t["next_draw"])}: {esc(fmt_date(nd, lang))}{esc(nt)} · '
         f'{esc(t["draw_days"])}: {esc(draw_days)} · {esc(DRAW_TIMES[game])} '
         f'({esc(t["tz"])})</p></section>',
