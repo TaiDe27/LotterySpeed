@@ -1,22 +1,22 @@
 {
  "date": "2026-12-28",
- "draw_no": 202612281500,
+ "draw_no": 202612281900,
  "game": "pick-5",
  "game_name": "Pick 5",
  "rounds": [
   {
    "main": [
-    1,
-    0,
-    1,
-    0,
-    4
+    4,
+    7,
+    9,
+    3,
+    5
    ],
    "extra": []
   }
  ],
- "extra_text": "Draw time: 15:00 CAT",
+ "extra_text": "Draw time: 19:00 CAT",
  "source_url": "https://lotto.com.zm/results/gg-world-pick-5-zambia",
  "next_jackpot": "K1,000,000",
- "scraped_at": "2026-12-28T14:37:04+00:00"
+ "scraped_at": "2026-12-28T18:50:51+00:00"
 }
