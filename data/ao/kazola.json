@@ -1,20 +1,20 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "draw_no": null,
  "game": "kazola",
  "game_name": "Loto 5/90 Kazola",
  "rounds": [
   {
    "main": [
-    3,
     6,
-    9,
-    17,
-    47
+    14,
+    22,
+    58,
+    89
    ],
    "extra": []
   }
  ],
  "source_url": "https://www.lotarianacional.co.ao/",
- "scraped_at": "2026-12-28T13:41:06+00:00"
+ "scraped_at": "2026-12-28T19:50:38+00:00"
 }
