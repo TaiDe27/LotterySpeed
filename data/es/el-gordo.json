@@ -1,25 +1,25 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-27",
  "draw_time": "21:42",
- "draw_no": 2026051,
- "numero": 51,
+ "draw_no": 2026052,
+ "numero": 52,
  "anyo": 2026,
  "id_sorteo": null,
  "rounds": [
   {
    "main": [
-    19,
+    6,
     30,
-    35,
-    46,
+    34,
+    36,
     51
    ],
    "extra": [
-    5
+    1
    ]
   }
  ],
- "jackpot": "25.900.000 €",
+ "jackpot": "26.700.000 €",
  "game": "el-gordo",
  "game_name": "El Gordo de la Primitiva",
  "extra_label": "Clave",
@@ -34,48 +34,48 @@
   },
   {
    "tier": "2ª (5 + 0)",
-   "winners": 1,
-   "prize_per_winner": "210.865,58 €"
+   "winners": 0,
+   "prize_per_winner": "0 €"
   },
   {
    "tier": "3ª (4 + 1)",
-   "winners": 24,
-   "prize_per_winner": "1.597,47 €"
+   "winners": 25,
+   "prize_per_winner": "9.533,95 €"
   },
   {
    "tier": "4ª (4 + 0)",
-   "winners": 170,
-   "prize_per_winner": "263,11 €"
+   "winners": 218,
+   "prize_per_winner": "196,24 €"
   },
   {
    "tier": "5ª (3 + 1)",
-   "winners": 1105,
-   "prize_per_winner": "46,26 €"
+   "winners": 922,
+   "prize_per_winner": "53,03 €"
   },
   {
    "tier": "6ª (3 + 0)",
-   "winners": 8460,
-   "prize_per_winner": "19,64 €"
+   "winners": 9055,
+   "prize_per_winner": "17,55 €"
   },
   {
    "tier": "7ª (2 + 1)",
-   "winners": 18172,
-   "prize_per_winner": "7,03 €"
+   "winners": 14707,
+   "prize_per_winner": "8,31 €"
   },
   {
    "tier": "8ª (2 + 0)",
-   "winners": 143356,
+   "winners": 150540,
    "prize_per_winner": "3 €"
   },
   {
    "tier": "Reintegro",
-   "winners": 354516,
+   "winners": 265659,
    "prize_per_winner": "1,50 €"
   }
  ],
- "next_draw_date": null,
- "next_jackpot": null,
- "next_draw_promo": null,
- "source_url": "https://www.loteriasyapuestas.es/es/gordo-primitiva/resultados",
- "scraped_at": "2026-12-26T11:04:00+00:00"
+ "next_draw_date": "2027-01-03",
+ "next_jackpot": "27.500.000 €",
+ "next_draw_promo": "2027-01-03 · Bote 27.500.000 €",
+ "source_url": "https://www.loteriasyapuestas.es/es/resultados/el-gordo-de-la-primitiva",
+ "scraped_at": "2026-12-27T21:06:26+00:00"
 }

@@ -31,17 +31,19 @@
   "rounds": [
    {
     "main": [
-     11076
+     4074
     ],
     "extra": []
    }
   ],
   "draw_name": "Sorteo extraordinario de navidad",
   "nacional": {
-   "primer": "11076",
-   "segundo": "41078",
+   "primer": "04074",
+   "segundo": "78454",
    "reintegros": [
-    "6"
+    "4",
+    "7",
+    "9"
    ]
   }
  },

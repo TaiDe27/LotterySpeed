@@ -1,28 +1,28 @@
 {
- "date": "2026-12-24",
- "draw_time": "19:42",
- "draw_no": 2026154,
- "numero": 154,
+ "date": "2026-12-26",
+ "draw_time": "21:40",
+ "draw_no": 2026155,
+ "numero": 155,
  "anyo": 2026,
- "id_sorteo": null,
+ "id_sorteo": "1332604155",
  "rounds": [
   {
    "main": [
-    3,
-    7,
-    8,
-    22,
-    23,
-    27
+    14,
+    33,
+    38,
+    41,
+    45,
+    46
    ],
    "extra": [
-    47,
-    7
+    32,
+    3
    ]
   }
  ],
- "jackpot": "23.000.000 €",
- "joker": "9395880",
+ "jackpot": "24.000.000 €",
+ "joker": "2265715",
  "game": "la-primitiva",
  "game_name": "La Primitiva",
  "extra_label": "Complementario",
@@ -38,38 +38,38 @@
   },
   {
    "tier": "1ª (6 Aciertos)",
-   "winners": 5,
-   "prize_per_winner": "201.819,63 €"
+   "winners": 0,
+   "prize_per_winner": "0 €"
   },
   {
    "tier": "2ª (5 Aciertos + C)",
    "winners": 4,
-   "prize_per_winner": "40.909,39 €"
+   "prize_per_winner": "47.245,48 €"
   },
   {
    "tier": "3ª (5 Aciertos)",
-   "winners": 380,
-   "prize_per_winner": "789,48 €"
+   "winners": 149,
+   "prize_per_winner": "2.325,28 €"
   },
   {
    "tier": "4ª (4 Aciertos)",
-   "winners": 16649,
-   "prize_per_winner": "26,21 €"
+   "winners": 7923,
+   "prize_per_winner": "63,61 €"
   },
   {
    "tier": "5ª (3 Aciertos)",
-   "winners": 268986,
+   "winners": 153415,
    "prize_per_winner": "8 €"
   },
   {
    "tier": "Reintegro",
-   "winners": 1214947,
+   "winners": 1005036,
    "prize_per_winner": "1 €"
   }
  ],
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
- "source_url": "https://www.loteriasyapuestas.es/es/la-primitiva/resultados",
- "scraped_at": "2026-12-26T11:04:00+00:00"
+ "source_url": "https://www.loteriasyapuestas.es/es/resultados",
+ "scraped_at": "2026-12-27T02:43:00+00:00"
 }
