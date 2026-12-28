@@ -1,8 +1,8 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "game": "max-3d",
  "game_name": "Max 3D",
- "draw_no": 1176,
+ "draw_no": 1177,
  "draw_time": "18:00",
  "rounds": [
   {
@@ -10,8 +10,8 @@
    "main": [],
    "extra": [],
    "sets": [
-    "713",
-    "943"
+    "606",
+    "662"
    ]
   },
   {
@@ -19,10 +19,10 @@
    "main": [],
    "extra": [],
    "sets": [
-    "215",
-    "931",
-    "171",
-    "111"
+    "590",
+    "029",
+    "810",
+    "509"
    ]
   },
   {
@@ -30,12 +30,12 @@
    "main": [],
    "extra": [],
    "sets": [
-    "021",
-    "972",
-    "460",
-    "414",
-    "382",
-    "085"
+    "526",
+    "749",
+    "001",
+    "281",
+    "676",
+    "494"
    ]
   },
   {
@@ -43,45 +43,48 @@
    "main": [],
    "extra": [],
    "sets": [
-    "380",
-    "837",
-    "087",
-    "131",
-    "955",
-    "722",
-    "627",
-    "127"
+    "453",
+    "814",
+    "316",
+    "705",
+    "896",
+    "997",
+    "210",
+    "867"
    ]
   }
  ],
  "prize_breakdown": [
   {
    "tier": "Giải Đặc biệt",
-   "winners": 110,
+   "winners": null,
    "prize_per_winner": "1.000.000 đồng"
   },
   {
    "tier": "Giải Nhất",
-   "winners": 84,
+   "winners": null,
    "prize_per_winner": "350.000 đồng"
   },
   {
    "tier": "Giải Nhì",
-   "winners": 72,
+   "winners": null,
    "prize_per_winner": "210.000 đồng"
   },
   {
    "tier": "Giải Ba",
-   "winners": 213,
+   "winners": null,
    "prize_per_winner": "100.000 đồng"
   }
  ],
- "next_draw_date": "2026-12-28",
+ "next_draw_date": "2026-12-30",
  "next_draw_time": "18:00",
  "next_jackpot": null,
  "next_draw_promo": null,
  "jackpot": null,
  "jackpot_ty": null,
  "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/max-3d",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+ "scraped_at": "live-2026-12-28-vietlott-facebook-verified-page",
+ "provisional": true,
+ "provisional_at": "2026-12-28T11:22:00+00:00",
+ "live_source_url": "https://www.facebook.com/vietlott.vn/videos/1819135852710536/"
 }
