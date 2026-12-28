@@ -1,59 +1,27 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "draw_no": null,
  "game": "eurodreams",
  "game_name": "EuroDreams",
  "rounds": [
   {
    "main": [
-    1,
-    12,
-    13,
-    23,
+    14,
+    19,
+    21,
+    31,
     32,
-    40
+    35
    ],
    "extra": [
-    1
+    4
    ],
    "extra_labels": [
     "Dream Number"
    ]
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "Match 6+1",
-   "winners": 0,
-   "prize_per_winner": "€20,000/month for 30 years"
-  },
-  {
-   "tier": "Match 6",
-   "winners": 1,
-   "prize_per_winner": "€2,000/month for 5 years"
-  },
-  {
-   "tier": "Match 5",
-   "winners": 132,
-   "prize_per_winner": "€463"
-  },
-  {
-   "tier": "Match 4",
-   "winners": 5451,
-   "prize_per_winner": "€31"
-  },
-  {
-   "tier": "Match 3",
-   "winners": 73515,
-   "prize_per_winner": "€5"
-  },
-  {
-   "tier": "Match 2",
-   "winners": 430386,
-   "prize_per_winner": "€2.50"
-  }
- ],
+ "prize_breakdown": [],
  "source_url": "https://www.lottery.ie/results",
- "jackpot": "€7,200,000",
- "scraped_at": "2026-12-28T08:32:58+00:00"
+ "scraped_at": "2026-12-28T20:15:17+00:00"
 }
