@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-23",
+ "draw_no": 7481,
+ "game": "loteria-nacional",
+ "game_name": "Lotería Nacional",
+ "source_url": "https://www.loteria.com.ec/",
+ "rounds": [
+  {
+   "label": "Primera suerte",
+   "main": [
+    7,
+    7,
+    3,
+    9,
+    0
+   ],
+   "extra": []
+  }
+ ],
+ "jackpot": "$3.000.000,00",
+ "next_draw_date": "2026-12-28",
+ "scraped_at": "2026-12-28T13:47:39+00:00"
+}

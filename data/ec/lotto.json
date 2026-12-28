@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-24",
+ "draw_no": 3508,
+ "game": "lotto",
+ "game_name": "Lotto",
+ "source_url": "https://www.loteria.com.ec/",
+ "rounds": [
+  {
+   "label": "Primera suerte",
+   "main": [
+    1,
+    2,
+    4,
+    0,
+    8,
+    1
+   ],
+   "extra": []
+  },
+  {
+   "label": "Segunda Suerte",
+   "main": [
+    4,
+    1,
+    4,
+    3,
+    8,
+    2
+   ],
+   "extra": []
+  },
+  {
+   "label": "Tercera Suerte",
+   "main": [
+    6,
+    4,
+    8,
+    6,
+    3,
+    2
+   ],
+   "extra": []
+  },
+  {
+   "label": "Cuarta Suerte",
+   "main": [
+    0,
+    9,
+    1,
+    0,
+    8,
+    3
+   ],
+   "extra": []
+  },
+  {
+   "label": "Quinta Suerte",
+   "main": [
+    8,
+    0,
+    1,
+    7,
+    9,
+    0
+   ],
+   "extra": []
+  },
+  {
+   "label": "Sexta Suerte",
+   "main": [
+    6,
+    7,
+    4,
+    5,
+    9,
+    6
+   ],
+   "extra": []
+  },
+  {
+   "label": "Septima Suerte",
+   "main": [
+    0,
+    9,
+    5,
+    8,
+    3,
+    9
+   ],
+   "extra": []
+  },
+  {
+   "label": "Octava Suerte",
+   "main": [
+    0,
+    9,
+    1,
+    7,
+    5,
+    4
+   ],
+   "extra": []
+  },
+  {
+   "label": "Novena Suerte",
+   "main": [
+    2,
+    0,
+    4,
+    0,
+    5,
+    5
+   ],
+   "extra": []
+  },
+  {
+   "label": "Decima Suerte",
+   "main": [
+    9,
+    8,
+    3,
+    2,
+    2,
+    9
+   ],
+   "extra": []
+  }
+ ],
+ "jackpot": "$200.000,00",
+ "next_draw_date": "2026-12-29",
+ "next_jackpot": "$200.000,00",
+ "scraped_at": "2026-12-28T13:47:39+00:00"
+}

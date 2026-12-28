@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-24",
+ "draw_no": 270,
+ "game": "pozo-revancha",
+ "game_name": "Pozo Revancha",
+ "source_url": "https://www.loteria.com.ec/",
+ "rounds": [
+  {
+   "main": [
+    1,
+    5,
+    8,
+    11,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    25
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Mascota: 04",
+ "jackpot": "$325.000,00",
+ "next_draw_date": "2026-12-28",
+ "next_jackpot": "$345.000,00",
+ "scraped_at": "2026-12-28T13:47:39+00:00"
+}
