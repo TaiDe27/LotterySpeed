@@ -1,7 +1,26 @@
 [
  {
   "date": "2026-12-28",
+  "draw_no": 14477,
+  "rounds": [
+   {
+    "main": [
+     4,
+     16,
+     23,
+     28,
+     30
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
   "draw_no": 14476,
+  "game": "extra-5",
+  "game_name": "EXTRA 5",
   "rounds": [
    {
     "main": [
@@ -14,7 +33,25 @@
     "extra": [],
     "extra_labels": []
    }
-  ]
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "4",
+    "winners": 2,
+    "prize_per_winner": "€125,00"
+   },
+   {
+    "tier": "3",
+    "winners": 147,
+    "prize_per_winner": "€5,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/extra-5/"
  },
  {
   "date": "2026-12-27",
