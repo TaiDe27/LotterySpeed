@@ -1,22 +1,22 @@
 {
- "date": "2026-12-27",
- "draw_no": 4161,
+ "date": "2026-12-28",
+ "draw_no": 4162,
  "game": "set-for-life",
  "game_name": "Set for Life",
  "rounds": [
   {
    "main": [
-    6,
-    17,
+    9,
+    10,
+    15,
+    16,
+    20,
     25,
-    28,
-    35,
-    43,
-    44
+    40
    ],
    "extra": [
-    2,
-    19
+    22,
+    18
    ],
    "extra_labels": [
     "Supplementary",
@@ -37,37 +37,37 @@
   },
   {
    "tier": "Division 3 — 6 Winning Numbers",
-   "winners": 9,
-   "prize_per_winner": "$1,153.70"
+   "winners": 13,
+   "prize_per_winner": "$779.35"
   },
   {
    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
-   "winners": 53,
-   "prize_per_winner": "$178.10"
+   "winners": 66,
+   "prize_per_winner": "$139.55"
   },
   {
    "tier": "Division 5 — 5 Winning Numbers",
-   "winners": 502,
-   "prize_per_winner": "$43.25"
+   "winners": 629,
+   "prize_per_winner": "$33.70"
   },
   {
    "tier": "Division 6 — 4 Winning Numbers + 1 or 2 Supplementary Numbers",
-   "winners": 1880,
-   "prize_per_winner": "$26.60"
+   "winners": 1961,
+   "prize_per_winner": "$24.90"
   },
   {
    "tier": "Division 7 — 4 Winning Numbers",
-   "winners": 9650,
-   "prize_per_winner": "$13.80"
+   "winners": 10950,
+   "prize_per_winner": "$11.85"
   },
   {
    "tier": "Division 8 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
-   "winners": 21212,
-   "prize_per_winner": "$11.65"
+   "winners": 22961,
+   "prize_per_winner": "$10.50"
   }
  ],
  "source_url": "https://www.lotterywest.wa.gov.au/results",
  "next_jackpot": "$20K a mth for 20 yrs + $200K",
- "next_draw_date": "2026-12-28",
- "scraped_at": "2026-12-28T10:51:10+00:00"
+ "next_draw_date": "2026-12-29",
+ "scraped_at": "2026-12-28T17:11:02+00:00"
 }
