@@ -21,8 +21,8 @@
    ]
   }
  ],
- "jackpot": null,
- "joker": null,
+ "jackpot": "25.500.000 €",
+ "joker": "2714853",
  "game": "la-primitiva",
  "game_name": "La Primitiva",
  "extra_label": "Complementario",
@@ -30,10 +30,46 @@
   "Complementario",
   "Reintegro"
  ],
- "prize_breakdown": [],
- "next_draw_date": null,
- "next_jackpot": null,
- "next_draw_promo": null,
+ "prize_breakdown": [
+  {
+   "tier": "Especial (6 Aciertos + R)",
+   "winners": 0,
+   "prize_per_winner": "0 €"
+  },
+  {
+   "tier": "1ª (6 Aciertos)",
+   "winners": 0,
+   "prize_per_winner": "0 €"
+  },
+  {
+   "tier": "2ª (5 Aciertos + C)",
+   "winners": 2,
+   "prize_per_winner": "64.109,13 €"
+  },
+  {
+   "tier": "3ª (5 Aciertos)",
+   "winners": 87,
+   "prize_per_winner": "2.701,92 €"
+  },
+  {
+   "tier": "4ª (4 Aciertos)",
+   "winners": 6257,
+   "prize_per_winner": "54,65 €"
+  },
+  {
+   "tier": "5ª (3 Aciertos)",
+   "winners": 119972,
+   "prize_per_winner": "8 €"
+  },
+  {
+   "tier": "Reintegro",
+   "winners": 781185,
+   "prize_per_winner": "1 €"
+  }
+ ],
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": "27.500.000 €",
+ "next_draw_promo": "2026-12-31 · Bote 27.500.000 €",
  "source_url": "https://www.loteriasyapuestas.es/es/resultados/primitiva",
  "scraped_at": "2026-12-28T21:05:04+00:00"
 }
