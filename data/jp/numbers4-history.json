@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_no": 7145,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     9,
+     8,
+     7,
+     4
+    ],
+    "extra": [],
+    "digits": "9874"
+   }
+  ],
+  "jackpot": null
+ },
+ {
   "date": "2026-12-25",
   "draw_no": 7144,
   "rounds": [
