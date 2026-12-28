@@ -1,0 +1,215 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 417,
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     1,
+     4,
+     2,
+     5
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     8,
+     0
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     5,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 1425 · Letras DACB · Serie 9 · Folio 15 · Segundo 80 · Tercero 54"
+ },
+ {
+  "date": "2026-11-13",
+  "draw_no": 416,
+  "game": "gordito-del-zodiaco",
+  "game_name": "Gordito del Zodiaco",
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     8,
+     9,
+     2,
+     8
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     9,
+     0
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     8,
+     1
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 8928 · Letras DBBC · Serie 1 · Folio 1 · Segundo 90 · Tercero 81",
+  "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=Z&numero=416"
+ },
+ {
+  "date": "2026-10-30",
+  "draw_no": 415,
+  "game": "gordito-del-zodiaco",
+  "game_name": "Gordito del Zodiaco",
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     5,
+     3,
+     1,
+     2
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     6,
+     2
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     8,
+     8
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 5312 · Letras CABD · Serie 8 · Folio 23 · Segundo 62 · Tercero 88",
+  "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=Z&numero=415"
+ },
+ {
+  "date": "2026-09-25",
+  "draw_no": 414,
+  "game": "gordito-del-zodiaco",
+  "game_name": "Gordito del Zodiaco",
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     0,
+     0,
+     2,
+     0
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     7,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     1,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 0020 · Letras CCCC · Serie 6 · Folio 20 · Segundo 76 · Tercero 10",
+  "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=Z&numero=414"
+ },
+ {
+  "date": "2026-08-28",
+  "draw_no": 413,
+  "game": "gordito-del-zodiaco",
+  "game_name": "Gordito del Zodiaco",
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     6,
+     8,
+     6,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     5,
+     5
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     2,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 6866 · Letras DBBA · Serie 8 · Folio 22 · Segundo 55 · Tercero 24",
+  "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=Z&numero=413"
+ },
+ {
+  "date": "2026-07-31",
+  "draw_no": 412,
+  "game": "gordito-del-zodiaco",
+  "game_name": "Gordito del Zodiaco",
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     4,
+     4,
+     5,
+     9
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     4,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     6,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 4459 · Letras BDDB · Serie 3 · Folio 12 · Segundo 47 · Tercero 60",
+  "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=Z&numero=412"
+ }
+]

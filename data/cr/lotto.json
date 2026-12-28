@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 2954,
+ "game": "lotto",
+ "game_name": "Lotto",
+ "rounds": [
+  {
+   "main": [
+    0,
+    2,
+    7,
+    29,
+    33
+   ],
+   "extra": []
+  }
+ ],
+ "next_jackpot": "₡109.700.000",
+ "source_url": "https://jps.go.cr/",
+ "scraped_at": "2026-12-28T12:02:22+00:00"
+}

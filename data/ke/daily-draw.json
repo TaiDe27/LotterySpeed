@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 46663,
+ "game": "daily-draw",
+ "game_name": "Daily Draw",
+ "rounds": [
+  {
+   "main": [
+    9,
+    10,
+    13,
+    20,
+    23,
+    35
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://mylottokenya.co.ke/results",
+ "next_draw_date": "2026-12-28",
+ "scraped_at": "2026-12-28T12:16:01+00:00"
+}

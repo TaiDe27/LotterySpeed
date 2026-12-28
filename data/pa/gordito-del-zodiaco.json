@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-25",
+ "draw_no": 417,
+ "game": "gordito-del-zodiaco",
+ "game_name": "Gordito del Zodiaco",
+ "rounds": [
+  {
+   "label": "Primer premio",
+   "main": [
+    1,
+    4,
+    2,
+    5
+   ],
+   "extra": []
+  },
+  {
+   "label": "Segundo premio",
+   "main": [
+    8,
+    0
+   ],
+   "extra": []
+  },
+  {
+   "label": "Tercer premio",
+   "main": [
+    5,
+    4
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Primer premio 1425 · Letras DACB · Serie 9 · Folio 15 · Segundo 80 · Tercero 54",
+ "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=Z&numero=417",
+ "next_draw_date": "2027-01-29",
+ "scraped_at": "2026-12-28T12:03:56+00:00"
+}

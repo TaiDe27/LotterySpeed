@@ -1,0 +1,171 @@
+[
+ {
+  "date": "2026-12-19",
+  "draw_no": 3147,
+  "rounds": [
+   {
+    "label": "Primer premio · Q1,500,000.00",
+    "main": [
+     1,
+     8,
+     9,
+     9,
+     3
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Q200,000.00",
+    "main": [
+     5,
+     2,
+     8,
+     8,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Q100,000.00",
+    "main": [
+     4,
+     3,
+     4,
+     6,
+     6
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 18993 · Segundo 52884 · Tercero 43466 · Reintegros: 3, 4, 6"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 3146,
+  "game": "ordinario",
+  "game_name": "Sorteo Ordinario",
+  "rounds": [
+   {
+    "label": "Primer premio · Q1,500,000.00",
+    "main": [
+     2,
+     9,
+     3,
+     1,
+     3
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Q200,000.00",
+    "main": [
+     1,
+     9,
+     4,
+     2,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Q100,000.00",
+    "main": [
+     7,
+     3,
+     6,
+     3,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 29313 · Segundo 19427 · Tercero 73630 · Reintegros: 3, 7, 0",
+  "source_url": "https://prociegosysordos.org.gt/resultados/ordinario/3146/"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 3145,
+  "game": "ordinario",
+  "game_name": "Sorteo Ordinario",
+  "rounds": [
+   {
+    "label": "Primer premio · Q1,500,000.00",
+    "main": [
+     7,
+     2,
+     9,
+     2,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Q200,000.00",
+    "main": [
+     2,
+     3,
+     2,
+     0,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Q100,000.00",
+    "main": [
+     7,
+     1,
+     5,
+     4,
+     2
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 72926 · Segundo 23207 · Tercero 71542 · Reintegros: 6, 7, 2",
+  "source_url": "https://prociegosysordos.org.gt/resultados/ordinario/3145/"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 3144,
+  "game": "ordinario",
+  "game_name": "Sorteo Ordinario",
+  "rounds": [
+   {
+    "label": "Primer premio · Q1,500,100.00",
+    "main": [
+     7,
+     7,
+     3,
+     9,
+     9
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Q200,100.00",
+    "main": [
+     6,
+     1,
+     8,
+     9,
+     9
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Q100,000.00",
+    "main": [
+     6,
+     8,
+     9,
+     9,
+     3
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 77399 · Segundo 61899 · Tercero 68993 · Reintegros: 9, 3",
+  "source_url": "https://prociegosysordos.org.gt/resultados/ordinario/3144/"
+ }
+]

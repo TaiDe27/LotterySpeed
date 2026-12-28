@@ -1,0 +1,34 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 1363,
+  "rounds": [
+   {
+    "label": "Pozo Millonario",
+    "main": [
+     6,
+     8,
+     18,
+     34,
+     44,
+     47
+    ],
+    "extra": [
+     40
+    ],
+    "extra_labels": [
+     "Boliyapa"
+    ]
+   },
+   {
+    "label": "Sí o Sí",
+    "main": [
+     28,
+     29,
+     36
+    ],
+    "extra": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 5584,
+ "game": "dominical",
+ "game_name": "Sorteo Dominical",
+ "rounds": [
+  {
+   "label": "Primer premio",
+   "main": [
+    1,
+    3,
+    3,
+    0
+   ],
+   "extra": []
+  },
+  {
+   "label": "Segundo premio",
+   "main": [
+    5,
+    7,
+    6,
+    6
+   ],
+   "extra": []
+  },
+  {
+   "label": "Tercer premio",
+   "main": [
+    0,
+    5,
+    4,
+    2
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Primer premio 1330 · Letras AACB · Serie 16 · Folio 1 · Segundo 5766 · Tercero 0542",
+ "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=D&numero=5584",
+ "scraped_at": "2026-12-28T12:03:56+00:00"
+}

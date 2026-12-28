@@ -1,0 +1,305 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 4933,
+  "rounds": [
+   {
+    "label": "Primer premio · Serie 300 · ₡400.000.000",
+    "main": [
+     4,
+     0
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Serie 770 · ₡70.000.000",
+    "main": [
+     0,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Serie 193 · ₡35.000.000",
+    "main": [
+     5,
+     1
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio: número 40, serie 300 · Segundo premio: número 04, serie 770 · Tercer premio: número 51, serie 193"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 4932,
+  "game": "loteria-nacional",
+  "game_name": "Lotería Nacional",
+  "rounds": [
+   {
+    "label": "Primer premio · Serie 260 · ₡2.000.000.000",
+    "main": [
+     9,
+     0
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Serie 231 · ₡200.000.000",
+    "main": [
+     6,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Serie 718 · ₡100.000.000",
+    "main": [
+     0,
+     8
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio: número 90, serie 260 · Segundo premio: número 66, serie 231 · Tercer premio: número 08, serie 718",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 4931,
+  "game": "loteria-nacional",
+  "game_name": "Lotería Nacional",
+  "rounds": [
+   {
+    "label": "Primer premio · Serie 849 · ₡150.000.000",
+    "main": [
+     0,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Serie 707 · ₡22.000.000",
+    "main": [
+     0,
+     2
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Serie 986 · ₡10.000.000",
+    "main": [
+     6,
+     8
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio: número 06, serie 849 · Segundo premio: número 02, serie 707 · Tercer premio: número 68, serie 986",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-12-06",
+  "draw_no": 4930,
+  "game": "loteria-nacional",
+  "game_name": "Lotería Nacional",
+  "rounds": [
+   {
+    "label": "Primer premio · Serie 397 · ₡150.000.000",
+    "main": [
+     7,
+     1
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Serie 818 · ₡22.000.000",
+    "main": [
+     6,
+     2
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Serie 107 · ₡10.000.000",
+    "main": [
+     2,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio: número 71, serie 397 · Segundo premio: número 62, serie 818 · Tercer premio: número 20, serie 107",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-11-29",
+  "draw_no": 4929,
+  "game": "loteria-nacional",
+  "game_name": "Lotería Nacional",
+  "rounds": [
+   {
+    "label": "Primer premio · Serie 273 · ₡175.000.000",
+    "main": [
+     9,
+     0
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Serie 6 · ₡30.000.000",
+    "main": [
+     3,
+     1
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Serie 507 · ₡14.000.000",
+    "main": [
+     3,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio: número 90, serie 273 · Segundo premio: número 31, serie 6 · Tercer premio: número 30, serie 507",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-11-22",
+  "draw_no": 4928,
+  "game": "loteria-nacional",
+  "game_name": "Lotería Nacional",
+  "rounds": [
+   {
+    "label": "Primer premio · Serie 24 · ₡175.000.000",
+    "main": [
+     4,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Serie 261 · ₡30.000.000",
+    "main": [
+     6,
+     9
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Serie 591 · ₡14.000.000",
+    "main": [
+     4,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio: número 46, serie 24 · Segundo premio: número 69, serie 261 · Tercer premio: número 44, serie 591",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-11-15",
+  "draw_no": 4927,
+  "game": "loteria-nacional",
+  "game_name": "Lotería Nacional",
+  "rounds": [
+   {
+    "label": "Primer premio · Serie 245 · ₡175.000.000",
+    "main": [
+     7,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Serie 246 · ₡30.000.000",
+    "main": [
+     4,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Serie 266 · ₡14.000.000",
+    "main": [
+     1,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio: número 76, serie 245 · Segundo premio: número 46, serie 246 · Tercer premio: número 10, serie 266",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-11-08",
+  "draw_no": 4926,
+  "game": "loteria-nacional",
+  "game_name": "Lotería Nacional",
+  "rounds": [
+   {
+    "label": "Primer premio · Serie 660 · ₡175.000.000",
+    "main": [
+     2,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Serie 535 · ₡30.000.000",
+    "main": [
+     7,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Serie 848 · ₡14.000.000",
+    "main": [
+     5,
+     5
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio: número 26, serie 660 · Segundo premio: número 74, serie 535 · Tercer premio: número 55, serie 848",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-11-01",
+  "draw_no": 4925,
+  "game": "loteria-nacional",
+  "game_name": "Lotería Nacional",
+  "rounds": [
+   {
+    "label": "Primer premio · Serie 130 · ₡175.000.000",
+    "main": [
+     2,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio · Serie 47 · ₡30.000.000",
+    "main": [
+     4,
+     9
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio · Serie 710 · ₡14.000.000",
+    "main": [
+     7,
+     7
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio: número 27, serie 130 · Segundo premio: número 49, serie 47 · Tercer premio: número 77, serie 710",
+  "source_url": "https://jps.go.cr/"
+ }
+]

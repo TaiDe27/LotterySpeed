@@ -1,0 +1,113 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 4808,
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     10,
+     15,
+     28
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 4807,
+  "game": "gana-diario",
+  "game_name": "Gana Diario",
+  "rounds": [
+   {
+    "main": [
+     1,
+     13,
+     15,
+     16,
+     27
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.latinka.com.pe/"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 4806,
+  "game": "gana-diario",
+  "game_name": "Gana Diario",
+  "rounds": [
+   {
+    "main": [
+     7,
+     14,
+     17,
+     24,
+     30
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.latinka.com.pe/"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 4805,
+  "game": "gana-diario",
+  "game_name": "Gana Diario",
+  "rounds": [
+   {
+    "main": [
+     3,
+     9,
+     12,
+     13,
+     24
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.latinka.com.pe/"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 4804,
+  "game": "gana-diario",
+  "game_name": "Gana Diario",
+  "rounds": [
+   {
+    "main": [
+     1,
+     2,
+     8,
+     15,
+     30
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.latinka.com.pe/"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 4803,
+  "game": "gana-diario",
+  "game_name": "Gana Diario",
+  "rounds": [
+   {
+    "main": [
+     6,
+     13,
+     23,
+     26,
+     30
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.latinka.com.pe/"
+ }
+]

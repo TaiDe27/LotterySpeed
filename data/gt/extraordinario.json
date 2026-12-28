@@ -1,0 +1,45 @@
+{
+ "date": "2026-11-21",
+ "draw_no": 417,
+ "game": "extraordinario",
+ "game_name": "Sorteo Extraordinario",
+ "rounds": [
+  {
+   "label": "Primer premio · Q3,000,000.00",
+   "main": [
+    5,
+    9,
+    4,
+    9,
+    0
+   ],
+   "extra": []
+  },
+  {
+   "label": "Segundo premio · Q400,000.00",
+   "main": [
+    1,
+    6,
+    2,
+    1,
+    5
+   ],
+   "extra": []
+  },
+  {
+   "label": "Tercer premio · Q200,000.00",
+   "main": [
+    7,
+    3,
+    1,
+    1,
+    2
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Primer premio 59490 · Segundo 16215 · Tercero 73112 · Reintegros: 5, 2",
+ "source_url": "https://prociegosysordos.org.gt/resultados/extraordinario/417/",
+ "next_draw_date": "2026-12-19",
+ "scraped_at": "2026-12-28T12:12:52+00:00"
+}

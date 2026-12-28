@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-23",
+ "draw_no": 3096,
+ "game": "miercolito",
+ "game_name": "Sorteo Miercolito",
+ "rounds": [
+  {
+   "label": "Primer premio",
+   "main": [
+    6,
+    9,
+    5,
+    0
+   ],
+   "extra": []
+  },
+  {
+   "label": "Segundo premio",
+   "main": [
+    4,
+    1,
+    5,
+    2
+   ],
+   "extra": []
+  },
+  {
+   "label": "Tercer premio",
+   "main": [
+    3,
+    6,
+    3,
+    0
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Primer premio 6950 · Letras CBCD · Serie 14 · Folio 15 · Segundo 4152 · Tercero 3630",
+ "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=I&numero=3096",
+ "scraped_at": "2026-12-28T12:03:56+00:00"
+}

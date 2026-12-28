@@ -1,0 +1,238 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 2954,
+  "rounds": [
+   {
+    "main": [
+     0,
+     2,
+     7,
+     29,
+     33
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 2953,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     11,
+     25,
+     38
+    ],
+    "extra": []
+   }
+  ],
+  "next_jackpot": "₡101.400.000",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 2952,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     22,
+     30,
+     36
+    ],
+    "extra": []
+   }
+  ],
+  "next_jackpot": "₡93.500.000",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 2951,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     11,
+     32,
+     37
+    ],
+    "extra": []
+   }
+  ],
+  "next_jackpot": "₡85.500.000",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 2950,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     1,
+     15,
+     24,
+     34,
+     39
+    ],
+    "extra": []
+   }
+  ],
+  "next_jackpot": "₡76.300.000",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 2949,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     0,
+     3,
+     4,
+     12,
+     19
+    ],
+    "extra": []
+   }
+  ],
+  "next_jackpot": "₡67.600.000",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 2948,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     7,
+     11,
+     27,
+     28
+    ],
+    "extra": []
+   }
+  ],
+  "next_jackpot": "₡59.600.000",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 2947,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     11,
+     15,
+     22,
+     24
+    ],
+    "extra": []
+   }
+  ],
+  "next_jackpot": "₡50.000.000",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 2946,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     8,
+     13,
+     22,
+     27,
+     31
+    ],
+    "extra": []
+   }
+  ],
+  "next_jackpot": "₡102.500.000",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 2945,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     15,
+     19,
+     27,
+     34
+    ],
+    "extra": []
+   }
+  ],
+  "next_jackpot": "₡93.800.000",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 2944,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     4,
+     31,
+     36,
+     38,
+     39
+    ],
+    "extra": []
+   }
+  ],
+  "next_jackpot": "₡83.500.000",
+  "source_url": "https://jps.go.cr/"
+ },
+ {
+  "date": "2026-11-30",
+  "draw_no": 2943,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     17,
+     18,
+     20,
+     27
+    ],
+    "extra": []
+   }
+  ],
+  "next_jackpot": "₡74.900.000",
+  "source_url": "https://jps.go.cr/"
+ }
+]

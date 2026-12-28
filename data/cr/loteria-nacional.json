@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 4933,
+ "game": "loteria-nacional",
+ "game_name": "Lotería Nacional",
+ "rounds": [
+  {
+   "label": "Primer premio · Serie 300 · ₡400.000.000",
+   "main": [
+    4,
+    0
+   ],
+   "extra": []
+  },
+  {
+   "label": "Segundo premio · Serie 770 · ₡70.000.000",
+   "main": [
+    0,
+    4
+   ],
+   "extra": []
+  },
+  {
+   "label": "Tercer premio · Serie 193 · ₡35.000.000",
+   "main": [
+    5,
+    1
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Primer premio: número 40, serie 300 · Segundo premio: número 04, serie 770 · Tercer premio: número 51, serie 193",
+ "source_url": "https://jps.go.cr/",
+ "scraped_at": "2026-12-28T12:02:22+00:00"
+}

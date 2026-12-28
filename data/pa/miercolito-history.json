@@ -1,0 +1,239 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 3096,
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     6,
+     9,
+     5,
+     0
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     4,
+     1,
+     5,
+     2
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     3,
+     6,
+     3,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 6950 · Letras CBCD · Serie 14 · Folio 15 · Segundo 4152 · Tercero 3630"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 3095,
+  "game": "miercolito",
+  "game_name": "Sorteo Miercolito",
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     7,
+     1,
+     2,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     3,
+     5,
+     7,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     4,
+     9,
+     3,
+     5
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 7124 · Letras BCDA · Serie 10 · Folio 5 · Segundo 3577 · Tercero 4935",
+  "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=I&numero=3095"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 3094,
+  "game": "miercolito",
+  "game_name": "Sorteo Miercolito",
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     4,
+     8,
+     0,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     4,
+     2,
+     8,
+     2
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     7,
+     5,
+     3,
+     7
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 4804 · Letras BCDD · Serie 17 · Folio 4 · Segundo 4282 · Tercero 7537",
+  "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=I&numero=3094"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 3093,
+  "game": "miercolito",
+  "game_name": "Sorteo Miercolito",
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     9,
+     9,
+     6,
+     8
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     8,
+     9,
+     2,
+     1
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     5,
+     2,
+     0,
+     3
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 9968 · Letras BCBB · Serie 11 · Folio 8 · Segundo 8921 · Tercero 5203",
+  "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=I&numero=3093"
+ },
+ {
+  "date": "2026-11-25",
+  "draw_no": 3092,
+  "game": "miercolito",
+  "game_name": "Sorteo Miercolito",
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     3,
+     8,
+     4,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     1,
+     4,
+     4,
+     8
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     1,
+     0,
+     8,
+     6
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 3846 · Letras BBDA · Serie 19 · Folio 12 · Segundo 1448 · Tercero 1086",
+  "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=I&numero=3092"
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": 3091,
+  "game": "miercolito",
+  "game_name": "Sorteo Miercolito",
+  "rounds": [
+   {
+    "label": "Primer premio",
+    "main": [
+     8,
+     6,
+     6,
+     8
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segundo premio",
+    "main": [
+     4,
+     1,
+     4,
+     9
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercer premio",
+    "main": [
+     0,
+     4,
+     5,
+     3
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Primer premio 8668 · Letras CDDC · Serie 19 · Folio 12 · Segundo 4149 · Tercero 0453",
+  "source_url": "https://www.lnb.gob.pa/?Web=Sorteos_Jugados&tipo=I&numero=3091"
+ }
+]

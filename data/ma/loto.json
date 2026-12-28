@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 154,
+ "game": "loto",
+ "game_name": "Loto",
+ "rounds": [
+  {
+   "main": [
+    2,
+    16,
+    20,
+    35,
+    45,
+    48
+   ],
+   "extra": [
+    42
+   ],
+   "extra_labels": [
+    "Numéro complémentaire"
+   ]
+  }
+ ],
+ "source_url": "https://www.instagram.com/reel/DhbYW9Bk65h/"
+}
