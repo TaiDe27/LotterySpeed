@@ -1,0 +1,465 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 726,
+  "rounds": [
+   {
+    "main": [
+     8,
+     29,
+     34,
+     44,
+     49
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Stjärnnummer",
+     "Stjärnnummer"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 258,
+  "game": "eurojackpot",
+  "source_url": "https://www.svenskaspel.se/eurojackpot/resultat",
+  "game_name": "Eurojackpot",
+  "rounds": [
+   {
+    "main": [
+     3,
+     17,
+     19,
+     34,
+     43
+    ],
+    "extra": [
+     9,
+     12
+    ],
+    "extra_labels": [
+     "Stjärnnummer",
+     "Stjärnnummer"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5 rätt + 2",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5 rätt + 1",
+    "winners": 1,
+    "prize_per_winner": "3 264 368 kr"
+   },
+   {
+    "tier": "5 rätt",
+    "winners": 0,
+    "prize_per_winner": "868 933 kr"
+   },
+   {
+    "tier": "4 rätt + 2",
+    "winners": 1,
+    "prize_per_winner": "263 169 kr"
+   },
+   {
+    "tier": "4 rätt + 1",
+    "winners": 52,
+    "prize_per_winner": "9 370 kr"
+   },
+   {
+    "tier": "3 rätt + 2",
+    "winners": 89,
+    "prize_per_winner": "5 417 kr"
+   },
+   {
+    "tier": "4 rätt",
+    "winners": 140,
+    "prize_per_winner": "2 281 kr"
+   },
+   {
+    "tier": "2 rätt + 2",
+    "winners": 1337,
+    "prize_per_winner": "345 kr"
+   },
+   {
+    "tier": "3 rätt + 1",
+    "winners": 2052,
+    "prize_per_winner": "215 kr"
+   },
+   {
+    "tier": "3 rätt",
+    "winners": 4793,
+    "prize_per_winner": "171 kr"
+   },
+   {
+    "tier": "1 rätt + 2",
+    "winners": 6574,
+    "prize_per_winner": "171 kr"
+   },
+   {
+    "tier": "2 rätt + 1",
+    "winners": 28595,
+    "prize_per_winner": "112 kr"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 725,
+  "game": "eurojackpot",
+  "source_url": "https://www.svenskaspel.se/eurojackpot/resultat",
+  "game_name": "Eurojackpot",
+  "rounds": [
+   {
+    "main": [
+     2,
+     17,
+     26,
+     40,
+     46
+    ],
+    "extra": [
+     4,
+     6
+    ],
+    "extra_labels": [
+     "Stjärnnummer",
+     "Stjärnnummer"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5 rätt + 2",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5 rätt + 1",
+    "winners": 0,
+    "prize_per_winner": "8 154 212 kr"
+   },
+   {
+    "tier": "5 rätt",
+    "winners": 0,
+    "prize_per_winner": "1 532 865 kr"
+   },
+   {
+    "tier": "4 rätt + 2",
+    "winners": 6,
+    "prize_per_winner": "91 918 kr"
+   },
+   {
+    "tier": "4 rätt + 1",
+    "winners": 67,
+    "prize_per_winner": "10 133 kr"
+   },
+   {
+    "tier": "3 rätt + 2",
+    "winners": 134,
+    "prize_per_winner": "4 640 kr"
+   },
+   {
+    "tier": "4 rätt",
+    "winners": 138,
+    "prize_per_winner": "3 149 kr"
+   },
+   {
+    "tier": "2 rätt + 2",
+    "winners": 1954,
+    "prize_per_winner": "270 kr"
+   },
+   {
+    "tier": "3 rätt + 1",
+    "winners": 2474,
+    "prize_per_winner": "251 kr"
+   },
+   {
+    "tier": "3 rätt",
+    "winners": 5152,
+    "prize_per_winner": "221 kr"
+   },
+   {
+    "tier": "1 rätt + 2",
+    "winners": 10235,
+    "prize_per_winner": "128 kr"
+   },
+   {
+    "tier": "2 rätt + 1",
+    "winners": 36085,
+    "prize_per_winner": "118 kr"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 257,
+  "game": "eurojackpot",
+  "source_url": "https://www.svenskaspel.se/eurojackpot/resultat",
+  "game_name": "Eurojackpot",
+  "rounds": [
+   {
+    "main": [
+     2,
+     15,
+     17,
+     27,
+     33
+    ],
+    "extra": [
+     2,
+     9
+    ],
+    "extra_labels": [
+     "Stjärnnummer",
+     "Stjärnnummer"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5 rätt + 2",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5 rätt + 1",
+    "winners": 1,
+    "prize_per_winner": "6 320 235 kr"
+   },
+   {
+    "tier": "5 rätt",
+    "winners": 0,
+    "prize_per_winner": "1 970 762 kr"
+   },
+   {
+    "tier": "4 rätt + 2",
+    "winners": 4,
+    "prize_per_winner": "72 343 kr"
+   },
+   {
+    "tier": "4 rätt + 1",
+    "winners": 51,
+    "prize_per_winner": "7 652 kr"
+   },
+   {
+    "tier": "3 rätt + 2",
+    "winners": 93,
+    "prize_per_winner": "3 877 kr"
+   },
+   {
+    "tier": "4 rätt",
+    "winners": 93,
+    "prize_per_winner": "2 608 kr"
+   },
+   {
+    "tier": "2 rätt + 2",
+    "winners": 1400,
+    "prize_per_winner": "227 kr"
+   },
+   {
+    "tier": "3 rätt + 1",
+    "winners": 1868,
+    "prize_per_winner": "195 kr"
+   },
+   {
+    "tier": "3 rätt",
+    "winners": 4092,
+    "prize_per_winner": "173 kr"
+   },
+   {
+    "tier": "1 rätt + 2",
+    "winners": 7019,
+    "prize_per_winner": "123 kr"
+   },
+   {
+    "tier": "2 rätt + 1",
+    "winners": 25835,
+    "prize_per_winner": "102 kr"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 724,
+  "game": "eurojackpot",
+  "source_url": "https://www.svenskaspel.se/eurojackpot/resultat",
+  "game_name": "Eurojackpot",
+  "rounds": [
+   {
+    "main": [
+     1,
+     21,
+     22,
+     27,
+     43
+    ],
+    "extra": [
+     1,
+     2
+    ],
+    "extra_labels": [
+     "Stjärnnummer",
+     "Stjärnnummer"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5 rätt + 2",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5 rätt + 1",
+    "winners": 0,
+    "prize_per_winner": "7 493 143 kr"
+   },
+   {
+    "tier": "5 rätt",
+    "winners": 0,
+    "prize_per_winner": "2 112 892 kr"
+   },
+   {
+    "tier": "4 rätt + 2",
+    "winners": 2,
+    "prize_per_winner": "172 008 kr"
+   },
+   {
+    "tier": "4 rätt + 1",
+    "winners": 49,
+    "prize_per_winner": "12 031 kr"
+   },
+   {
+    "tier": "3 rätt + 2",
+    "winners": 114,
+    "prize_per_winner": "5 018 kr"
+   },
+   {
+    "tier": "4 rätt",
+    "winners": 100,
+    "prize_per_winner": "3 774 kr"
+   },
+   {
+    "tier": "2 rätt + 2",
+    "winners": 1524,
+    "prize_per_winner": "308 kr"
+   },
+   {
+    "tier": "3 rätt + 1",
+    "winners": 2226,
+    "prize_per_winner": "248 kr"
+   },
+   {
+    "tier": "3 rätt",
+    "winners": 5087,
+    "prize_per_winner": "214 kr"
+   },
+   {
+    "tier": "1 rätt + 2",
+    "winners": 8366,
+    "prize_per_winner": "156 kr"
+   },
+   {
+    "tier": "2 rätt + 1",
+    "winners": 34023,
+    "prize_per_winner": "115 kr"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 256,
+  "game": "eurojackpot",
+  "source_url": "https://www.svenskaspel.se/eurojackpot/resultat",
+  "game_name": "Eurojackpot",
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     17,
+     24,
+     47
+    ],
+    "extra": [
+     7,
+     8
+    ],
+    "extra_labels": [
+     "Stjärnnummer",
+     "Stjärnnummer"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5 rätt + 2",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5 rätt + 1",
+    "winners": 0,
+    "prize_per_winner": "15 774 592 kr"
+   },
+   {
+    "tier": "5 rätt",
+    "winners": 1,
+    "prize_per_winner": "1 915 925 kr"
+   },
+   {
+    "tier": "4 rätt + 2",
+    "winners": 4,
+    "prize_per_winner": "83 447 kr"
+   },
+   {
+    "tier": "4 rätt + 1",
+    "winners": 45,
+    "prize_per_winner": "9 179 kr"
+   },
+   {
+    "tier": "3 rätt + 2",
+    "winners": 80,
+    "prize_per_winner": "4 700 kr"
+   },
+   {
+    "tier": "4 rätt",
+    "winners": 86,
+    "prize_per_winner": "3 090 kr"
+   },
+   {
+    "tier": "2 rätt + 2",
+    "winners": 1262,
+    "prize_per_winner": "251 kr"
+   },
+   {
+    "tier": "3 rätt + 1",
+    "winners": 1898,
+    "prize_per_winner": "188 kr"
+   },
+   {
+    "tier": "3 rätt",
+    "winners": 3740,
+    "prize_per_winner": "188 kr"
+   },
+   {
+    "tier": "1 rätt + 2",
+    "winners": 6535,
+    "prize_per_winner": "131 kr"
+   },
+   {
+    "tier": "2 rätt + 1",
+    "winners": 26260,
+    "prize_per_winner": "97 kr"
+   }
+  ]
+ }
+]

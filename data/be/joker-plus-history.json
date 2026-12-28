@@ -1,0 +1,402 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 5168,
+  "rounds": [
+   {
+    "main": [
+     8,
+     8,
+     2,
+     9,
+     7,
+     8
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "extra_text": "Sterrenbeeld: Tweelingen",
+  "jackpot": "€600.000,00"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 5167,
+  "game": "joker-plus",
+  "game_name": "Joker+",
+  "rounds": [
+   {
+    "main": [
+     9,
+     0,
+     7,
+     3,
+     9,
+     3
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "JP(6/6+Z)",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "6/6",
+    "winners": 0,
+    "prize_per_winner": "€20.000,00"
+   },
+   {
+    "tier": "5/6",
+    "winners": 8,
+    "prize_per_winner": "€2.000,00"
+   },
+   {
+    "tier": "4+1/6",
+    "winners": 2,
+    "prize_per_winner": "€202,00"
+   },
+   {
+    "tier": "4/6",
+    "winners": 41,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "3+2/6",
+    "winners": 8,
+    "prize_per_winner": "€25,00"
+   },
+   {
+    "tier": "3+1/6",
+    "winners": 33,
+    "prize_per_winner": "€22,00"
+   },
+   {
+    "tier": "3/6",
+    "winners": 448,
+    "prize_per_winner": "€20,00"
+   },
+   {
+    "tier": "2+2/6",
+    "winners": 14,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "2+1/6",
+    "winners": 364,
+    "prize_per_winner": "€7,00"
+   },
+   {
+    "tier": "2/6",
+    "winners": 3800,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "1+1/6",
+    "winners": 1954,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "1/6",
+    "winners": 38933,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "Zodiac",
+    "winners": 20063,
+    "prize_per_winner": "€1,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/jokerplus/uitslagen-trekking/26-12-2026",
+  "extra_text": "Sterrenbeeld: Stier",
+  "jackpot": "€600.000,00"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 5166,
+  "game": "joker-plus",
+  "game_name": "Joker+",
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     0,
+     6,
+     1,
+     3
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "JP(6/6+Z)",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "6/6",
+    "winners": 0,
+    "prize_per_winner": "€20.000,00"
+   },
+   {
+    "tier": "5/6",
+    "winners": 8,
+    "prize_per_winner": "€2.000,00"
+   },
+   {
+    "tier": "4+1/6",
+    "winners": 5,
+    "prize_per_winner": "€202,00"
+   },
+   {
+    "tier": "4/6",
+    "winners": 34,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "3+2/6",
+    "winners": 2,
+    "prize_per_winner": "€25,00"
+   },
+   {
+    "tier": "3+1/6",
+    "winners": 35,
+    "prize_per_winner": "€22,00"
+   },
+   {
+    "tier": "3/6",
+    "winners": 336,
+    "prize_per_winner": "€20,00"
+   },
+   {
+    "tier": "2+2/6",
+    "winners": 13,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "2+1/6",
+    "winners": 293,
+    "prize_per_winner": "€7,00"
+   },
+   {
+    "tier": "2/6",
+    "winners": 3269,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "1+1/6",
+    "winners": 1527,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "1/6",
+    "winners": 31489,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "Zodiac",
+    "winners": 16553,
+    "prize_per_winner": "€1,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/jokerplus/uitslagen-trekking/25-12-2026",
+  "extra_text": "Sterrenbeeld: Stier",
+  "jackpot": "€600.000,00"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 5165,
+  "game": "joker-plus",
+  "game_name": "Joker+",
+  "rounds": [
+   {
+    "main": [
+     9,
+     3,
+     4,
+     4,
+     4,
+     3
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "JP(6/6+Z)",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "6/6",
+    "winners": 1,
+    "prize_per_winner": "€20.000,00"
+   },
+   {
+    "tier": "5/6",
+    "winners": 6,
+    "prize_per_winner": "€2.000,00"
+   },
+   {
+    "tier": "4+1/6",
+    "winners": 3,
+    "prize_per_winner": "€202,00"
+   },
+   {
+    "tier": "4/6",
+    "winners": 57,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "3+2/6",
+    "winners": 3,
+    "prize_per_winner": "€25,00"
+   },
+   {
+    "tier": "3+1/6",
+    "winners": 64,
+    "prize_per_winner": "€22,00"
+   },
+   {
+    "tier": "3/6",
+    "winners": 546,
+    "prize_per_winner": "€20,00"
+   },
+   {
+    "tier": "2+2/6",
+    "winners": 16,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "2+1/6",
+    "winners": 537,
+    "prize_per_winner": "€7,00"
+   },
+   {
+    "tier": "2/6",
+    "winners": 5360,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "1+1/6",
+    "winners": 2691,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "1/6",
+    "winners": 53764,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "Zodiac",
+    "winners": 27000,
+    "prize_per_winner": "€1,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/jokerplus/uitslagen-trekking/24-12-2026",
+  "extra_text": "Sterrenbeeld: Steenbok",
+  "jackpot": "€600.000,00"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 5164,
+  "game": "joker-plus",
+  "game_name": "Joker+",
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     6,
+     7,
+     4,
+     9
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "JP(6/6+Z)",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "6/6",
+    "winners": 1,
+    "prize_per_winner": "€20.000,00"
+   },
+   {
+    "tier": "5/6",
+    "winners": 6,
+    "prize_per_winner": "€2.000,00"
+   },
+   {
+    "tier": "4+1/6",
+    "winners": 2,
+    "prize_per_winner": "€202,00"
+   },
+   {
+    "tier": "4/6",
+    "winners": 25,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "3+2/6",
+    "winners": 2,
+    "prize_per_winner": "€25,00"
+   },
+   {
+    "tier": "3+1/6",
+    "winners": 28,
+    "prize_per_winner": "€22,00"
+   },
+   {
+    "tier": "3/6",
+    "winners": 277,
+    "prize_per_winner": "€20,00"
+   },
+   {
+    "tier": "2+2/6",
+    "winners": 19,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "2+1/6",
+    "winners": 284,
+    "prize_per_winner": "€7,00"
+   },
+   {
+    "tier": "2/6",
+    "winners": 2850,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "1+1/6",
+    "winners": 1343,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "1/6",
+    "winners": 28208,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "Zodiac",
+    "winners": 15905,
+    "prize_per_winner": "€1,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/jokerplus/uitslagen-trekking/23-12-2026",
+  "extra_text": "Sterrenbeeld: Leeuw",
+  "jackpot": "€600.000,00"
+ }
+]

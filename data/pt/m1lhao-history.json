@@ -1,0 +1,129 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 12,
+  "rounds": [
+   {
+    "main": [],
+    "extra": []
+   }
+  ],
+  "extra_text": "Código vencedor: SXL22702",
+  "jackpot": "€1.000.000"
+ },
+ {
+  "date": "2026-11-27",
+  "draw_no": 11,
+  "game": "m1lhao",
+  "game_name": "M1lhão",
+  "rounds": [
+   {
+    "main": [],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "1.º Prémio",
+    "winners": 1,
+    "prize_per_winner": "€ 1.000.000,00"
+   }
+  ],
+  "source_url": "https://www.jogossantacasa.pt/web/SCCartazResult/m1lhao",
+  "extra_text": "Código vencedor: RWR15405",
+  "jackpot": "€1.000.000",
+  "next_draw_date": "2026-12-25"
+ },
+ {
+  "date": "2026-10-30",
+  "draw_no": 10,
+  "game": "m1lhao",
+  "game_name": "M1lhão",
+  "rounds": [
+   {
+    "main": [],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "1.º Prémio",
+    "winners": 1,
+    "prize_per_winner": "€ 1.000.000,00"
+   }
+  ],
+  "source_url": "https://www.jogossantacasa.pt/web/SCCartazResult/m1lhao",
+  "extra_text": "Código vencedor: QRX13538",
+  "jackpot": "€1.000.000",
+  "next_draw_date": "2026-11-27"
+ },
+ {
+  "date": "2026-09-25",
+  "draw_no": 9,
+  "game": "m1lhao",
+  "game_name": "M1lhão",
+  "rounds": [
+   {
+    "main": [],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "1.º Prémio",
+    "winners": 1,
+    "prize_per_winner": "€ 1.000.000,00"
+   }
+  ],
+  "source_url": "https://www.jogossantacasa.pt/web/SCCartazResult/m1lhao",
+  "extra_text": "Código vencedor: PTM09893",
+  "jackpot": "€1.000.000",
+  "next_draw_date": "2026-10-30"
+ },
+ {
+  "date": "2026-08-28",
+  "draw_no": 8,
+  "game": "m1lhao",
+  "game_name": "M1lhão",
+  "rounds": [
+   {
+    "main": [],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "1.º Prémio",
+    "winners": 1,
+    "prize_per_winner": "€ 1.000.000,00"
+   }
+  ],
+  "source_url": "https://www.jogossantacasa.pt/web/SCCartazResult/m1lhao",
+  "extra_text": "Código vencedor: PCN33999",
+  "jackpot": "€1.000.000",
+  "next_draw_date": "2026-09-25"
+ },
+ {
+  "date": "2026-07-31",
+  "draw_no": 7,
+  "game": "m1lhao",
+  "game_name": "M1lhão",
+  "rounds": [
+   {
+    "main": [],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "1.º Prémio",
+    "winners": 1,
+    "prize_per_winner": "€ 1.000.000,00"
+   }
+  ],
+  "source_url": "https://www.jogossantacasa.pt/web/SCCartazResult/m1lhao",
+  "extra_text": "Código vencedor: NFN37781",
+  "jackpot": "€1.000.000",
+  "next_draw_date": "2026-08-28"
+ }
+]

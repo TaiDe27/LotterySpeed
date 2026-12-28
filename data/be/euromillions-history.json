@@ -1,0 +1,502 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 1976,
+  "rounds": [
+   {
+    "main": [
+     7,
+     16,
+     27,
+     39,
+     41
+    ],
+    "extra": [
+     1,
+     3
+    ],
+    "extra_labels": [
+     "Ster",
+     "Ster"
+    ]
+   }
+  ],
+  "jackpot": "€54.000.000,00"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 1975,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "rounds": [
+   {
+    "main": [
+     3,
+     14,
+     18,
+     19,
+     36
+    ],
+    "extra": [
+     4,
+     6
+    ],
+    "extra_labels": [
+     "Ster",
+     "Ster"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5+0",
+    "winners": 0,
+    "prize_per_winner": "€163.534,00"
+   },
+   {
+    "tier": "4+2",
+    "winners": 3,
+    "prize_per_winner": "€1.072,10"
+   },
+   {
+    "tier": "4+1",
+    "winners": 42,
+    "prize_per_winner": "€129,20"
+   },
+   {
+    "tier": "3+2",
+    "winners": 112,
+    "prize_per_winner": "€49,90"
+   },
+   {
+    "tier": "4+0",
+    "winners": 82,
+    "prize_per_winner": "€45,40"
+   },
+   {
+    "tier": "2+2",
+    "winners": 1471,
+    "prize_per_winner": "€12,50"
+   },
+   {
+    "tier": "3+1",
+    "winners": 1972,
+    "prize_per_winner": "€10,80"
+   },
+   {
+    "tier": "3+0",
+    "winners": 4049,
+    "prize_per_winner": "€9,10"
+   },
+   {
+    "tier": "1+2",
+    "winners": 8115,
+    "prize_per_winner": "€5,90"
+   },
+   {
+    "tier": "2+1",
+    "winners": 29276,
+    "prize_per_winner": "€5,20"
+   },
+   {
+    "tier": "2+0",
+    "winners": 63029,
+    "prize_per_winner": "€3,80"
+   },
+   {
+    "tier": "COD",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "COD",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "COD",
+    "winners": 100,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "COD",
+    "winners": 1000,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "COD",
+    "winners": 0,
+    "prize_per_winner": "—"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/euromillions/uitslagen-trekking/22-12-2026",
+  "jackpot": "€38.000.000,00"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 1974,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "rounds": [
+   {
+    "main": [
+     34,
+     36,
+     42,
+     44,
+     48
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Ster",
+     "Ster"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "€319.812,10"
+   },
+   {
+    "tier": "5+0",
+    "winners": 2,
+    "prize_per_winner": "€18.686,30"
+   },
+   {
+    "tier": "4+2",
+    "winners": 5,
+    "prize_per_winner": "€1.410,90"
+   },
+   {
+    "tier": "4+1",
+    "winners": 41,
+    "prize_per_winner": "€152,30"
+   },
+   {
+    "tier": "3+2",
+    "winners": 117,
+    "prize_per_winner": "€62,40"
+   },
+   {
+    "tier": "4+0",
+    "winners": 136,
+    "prize_per_winner": "€44,70"
+   },
+   {
+    "tier": "2+2",
+    "winners": 2011,
+    "prize_per_winner": "€14,10"
+   },
+   {
+    "tier": "3+1",
+    "winners": 2300,
+    "prize_per_winner": "€13,40"
+   },
+   {
+    "tier": "3+0",
+    "winners": 4894,
+    "prize_per_winner": "€11,60"
+   },
+   {
+    "tier": "1+2",
+    "winners": 10577,
+    "prize_per_winner": "€6,60"
+   },
+   {
+    "tier": "2+1",
+    "winners": 35450,
+    "prize_per_winner": "€6,00"
+   },
+   {
+    "tier": "2+0",
+    "winners": 72108,
+    "prize_per_winner": "€4,70"
+   },
+   {
+    "tier": "COD",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "COD",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "COD",
+    "winners": 200,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "COD",
+    "winners": 2000,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "COD",
+    "winners": 0,
+    "prize_per_winner": "—"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/euromillions/uitslagen-trekking/18-12-2026",
+  "jackpot": "€28.000.000,00"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 1973,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "rounds": [
+   {
+    "main": [
+     11,
+     19,
+     25,
+     43,
+     50
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Ster",
+     "Ster"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5+0",
+    "winners": 0,
+    "prize_per_winner": "€117.031,80"
+   },
+   {
+    "tier": "4+2",
+    "winners": 0,
+    "prize_per_winner": "€1.501,20"
+   },
+   {
+    "tier": "4+1",
+    "winners": 44,
+    "prize_per_winner": "€125,90"
+   },
+   {
+    "tier": "3+2",
+    "winners": 108,
+    "prize_per_winner": "€54,80"
+   },
+   {
+    "tier": "4+0",
+    "winners": 73,
+    "prize_per_winner": "€47,30"
+   },
+   {
+    "tier": "2+2",
+    "winners": 1513,
+    "prize_per_winner": "€12,40"
+   },
+   {
+    "tier": "3+1",
+    "winners": 1772,
+    "prize_per_winner": "€11,50"
+   },
+   {
+    "tier": "3+0",
+    "winners": 3667,
+    "prize_per_winner": "€9,80"
+   },
+   {
+    "tier": "1+2",
+    "winners": 7983,
+    "prize_per_winner": "€5,80"
+   },
+   {
+    "tier": "2+1",
+    "winners": 26319,
+    "prize_per_winner": "€5,40"
+   },
+   {
+    "tier": "2+0",
+    "winners": 55218,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "COD",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "COD",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "COD",
+    "winners": 100,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "COD",
+    "winners": 1000,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "COD",
+    "winners": 0,
+    "prize_per_winner": "—"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/euromillions/uitslagen-trekking/15-12-2026",
+  "jackpot": "€17.000.000,00"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 1972,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "rounds": [
+   {
+    "main": [
+     22,
+     25,
+     32,
+     37,
+     39
+    ],
+    "extra": [
+     3,
+     4
+    ],
+    "extra_labels": [
+     "Ster",
+     "Ster"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 0,
+    "prize_per_winner": "€157.606.502,00"
+   },
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "€246.297,00"
+   },
+   {
+    "tier": "5+0",
+    "winners": 1,
+    "prize_per_winner": "€46.050,90"
+   },
+   {
+    "tier": "4+2",
+    "winners": 5,
+    "prize_per_winner": "€1.494,10"
+   },
+   {
+    "tier": "4+1",
+    "winners": 106,
+    "prize_per_winner": "€134,20"
+   },
+   {
+    "tier": "3+2",
+    "winners": 195,
+    "prize_per_winner": "€67,50"
+   },
+   {
+    "tier": "4+0",
+    "winners": 197,
+    "prize_per_winner": "€48,60"
+   },
+   {
+    "tier": "2+2",
+    "winners": 2826,
+    "prize_per_winner": "€16,00"
+   },
+   {
+    "tier": "3+1",
+    "winners": 4470,
+    "prize_per_winner": "€12,20"
+   },
+   {
+    "tier": "3+0",
+    "winners": 8774,
+    "prize_per_winner": "€10,80"
+   },
+   {
+    "tier": "1+2",
+    "winners": 15469,
+    "prize_per_winner": "€7,30"
+   },
+   {
+    "tier": "2+1",
+    "winners": 65590,
+    "prize_per_winner": "€5,60"
+   },
+   {
+    "tier": "2+0",
+    "winners": 134882,
+    "prize_per_winner": "€4,40"
+   },
+   {
+    "tier": "COD",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "COD",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "COD",
+    "winners": 200,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "COD",
+    "winners": 2000,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "COD",
+    "winners": 30000,
+    "prize_per_winner": "€10,00"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/euromillions/uitslagen-trekking/11-12-2026",
+  "jackpot": "€157.000.000,00"
+ }
+]

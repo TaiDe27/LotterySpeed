@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 1591,
+ "game": "lotto",
+ "game_name": "Lotto",
+ "rounds": [
+  {
+   "main": [
+    4,
+    6,
+    7,
+    17,
+    27,
+    42
+   ],
+   "extra": [
+    43
+   ],
+   "extra_labels": [
+    "Bonusnummer"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "6",
+   "winners": 2,
+   "prize_per_winner": "€1.000.000,00"
+  },
+  {
+   "tier": "5+1",
+   "winners": 3,
+   "prize_per_winner": "€44.071,60"
+  },
+  {
+   "tier": "5",
+   "winners": 140,
+   "prize_per_winner": "€894,40"
+  },
+  {
+   "tier": "4+1",
+   "winners": 210,
+   "prize_per_winner": "€299,40"
+  },
+  {
+   "tier": "4",
+   "winners": 6992,
+   "prize_per_winner": "€16,60"
+  },
+  {
+   "tier": "3+1",
+   "winners": 5241,
+   "prize_per_winner": "€13,80"
+  },
+  {
+   "tier": "3",
+   "winners": 97968,
+   "prize_per_winner": "€7,50"
+  },
+  {
+   "tier": "2+1",
+   "winners": 45439,
+   "prize_per_winner": "€4,50"
+  },
+  {
+   "tier": "1+1",
+   "winners": 156805,
+   "prize_per_winner": "€1,50"
+  },
+  {
+   "tier": "COD",
+   "winners": 1,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "COD",
+   "winners": 500,
+   "prize_per_winner": "€300,00"
+  },
+  {
+   "tier": "COD",
+   "winners": 50000,
+   "prize_per_winner": "€1,50"
+  },
+  {
+   "tier": "COD",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "COD",
+   "winners": 0,
+   "prize_per_winner": "—"
+  }
+ ],
+ "source_url": "https://www.nationale-loterij.be/onze-spelen/lotto/uitslagen-trekking/26-12-2026",
+ "jackpot": "€2.000.000,00",
+ "scraped_at": "2026-12-28T08:29:46+00:00"
+}

@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-25",
+ "draw_no": 12,
+ "game": "m1lhao",
+ "game_name": "M1lhão",
+ "rounds": [
+  {
+   "main": [],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "1.º Prémio",
+   "winners": 1,
+   "prize_per_winner": "€ 1.000.000,00"
+  }
+ ],
+ "source_url": "https://www.jogossantacasa.pt/web/SCCartazResult/m1lhao",
+ "extra_text": "Código vencedor: SXL22702",
+ "jackpot": "€1.000.000",
+ "next_draw_date": "2027-01-29",
+ "scraped_at": "2026-12-28T08:30:17+00:00"
+}

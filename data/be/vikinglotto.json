@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-23",
+ "draw_no": 318,
+ "game": "vikinglotto",
+ "game_name": "Vikinglotto",
+ "rounds": [
+  {
+   "main": [
+    6,
+    15,
+    31,
+    39,
+    44,
+    48
+   ],
+   "extra": [
+    2
+   ],
+   "extra_labels": [
+    "Vikingnummer"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "6/",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "5+Fav",
+   "winners": 1,
+   "prize_per_winner": "€20.594,80"
+  },
+  {
+   "tier": "5",
+   "winners": 1,
+   "prize_per_winner": "€10.297,40"
+  },
+  {
+   "tier": "4+Fav",
+   "winners": 2,
+   "prize_per_winner": "€527,80"
+  },
+  {
+   "tier": "4",
+   "winners": 26,
+   "prize_per_winner": "€263,90"
+  },
+  {
+   "tier": "3+Fav",
+   "winners": 93,
+   "prize_per_winner": "€60,00"
+  },
+  {
+   "tier": "3",
+   "winners": 319,
+   "prize_per_winner": "€30,00"
+  },
+  {
+   "tier": "2+Fav",
+   "winners": 609,
+   "prize_per_winner": "€20,00"
+  },
+  {
+   "tier": "2",
+   "winners": 2342,
+   "prize_per_winner": "€10,00"
+  },
+  {
+   "tier": "1+Fav",
+   "winners": 1836,
+   "prize_per_winner": "€4,00"
+  },
+  {
+   "tier": "1",
+   "winners": 7615,
+   "prize_per_winner": "€2,00"
+  }
+ ],
+ "source_url": "https://www.nationale-loterij.be/onze-spelen/vikinglotto/uitslagen-trekking/23-12-2026",
+ "jackpot": "€20.700.000,00",
+ "scraped_at": "2026-12-28T08:29:46+00:00"
+}

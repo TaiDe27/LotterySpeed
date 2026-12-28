@@ -1,0 +1,244 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     4,
+     8,
+     0,
+     5,
+     1
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "€966.319,60"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "game": "joker",
+  "game_name": "Joker",
+  "rounds": [
+   {
+    "main": [
+     9,
+     1,
+     6,
+     3,
+     5,
+     3
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Richtige",
+    "winners": 0,
+    "prize_per_winner": "€807.573,90"
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Joker_2026.pdf",
+  "jackpot": "€807.573,90"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "game": "joker",
+  "game_name": "Joker",
+  "rounds": [
+   {
+    "main": [
+     3,
+     0,
+     8,
+     4,
+     9,
+     1
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Richtige",
+    "winners": 0,
+    "prize_per_winner": "€638.606,60"
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Joker_2026.pdf",
+  "jackpot": "€638.606,60"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "game": "joker",
+  "game_name": "Joker",
+  "rounds": [
+   {
+    "main": [
+     5,
+     5,
+     2,
+     9,
+     8,
+     7
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Richtige",
+    "winners": 0,
+    "prize_per_winner": "€425.513,30"
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Joker_2026.pdf",
+  "jackpot": "€425.513,30"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "joker",
+  "game_name": "Joker",
+  "rounds": [
+   {
+    "main": [
+     5,
+     4,
+     8,
+     6,
+     8,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Richtige",
+    "winners": 0,
+    "prize_per_winner": "€192.205,70"
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Joker_2026.pdf",
+  "jackpot": "€192.205,70"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": null,
+  "game": "joker",
+  "game_name": "Joker",
+  "rounds": [
+   {
+    "main": [
+     5,
+     4,
+     7,
+     6,
+     2,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Richtige",
+    "winners": 0,
+    "prize_per_winner": "€195.008,00"
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Joker_2026.pdf",
+  "jackpot": "€195.008,00"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": null,
+  "game": "joker",
+  "game_name": "Joker",
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     6,
+     9,
+     5,
+     7
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Richtige",
+    "winners": 0,
+    "prize_per_winner": "€409.132,80"
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Joker_2026.pdf",
+  "jackpot": "€409.132,80"
+ },
+ {
+  "date": "2026-11-29",
+  "draw_no": null,
+  "game": "joker",
+  "game_name": "Joker",
+  "rounds": [
+   {
+    "main": [
+     8,
+     4,
+     8,
+     9,
+     4,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Richtige",
+    "winners": 0,
+    "prize_per_winner": "€173.930,40"
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Joker_2026.pdf",
+  "jackpot": "€173.930,40"
+ },
+ {
+  "date": "2026-11-22",
+  "draw_no": null,
+  "game": "joker",
+  "game_name": "Joker",
+  "rounds": [
+   {
+    "main": [
+     6,
+     6,
+     2,
+     0,
+     2,
+     5
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Richtige",
+    "winners": 0,
+    "prize_per_winner": "€183.988,30"
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Joker_2026.pdf",
+  "jackpot": "€183.988,30"
+ }
+]

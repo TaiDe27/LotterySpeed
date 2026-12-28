@@ -1,0 +1,283 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 103,
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     19,
+     20,
+     22
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Nº da Sorte"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 102,
+  "game": "totoloto",
+  "game_name": "Totoloto",
+  "rounds": [
+   {
+    "main": [
+     8,
+     16,
+     23,
+     29,
+     47
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Nº da Sorte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "1.º Prémio · 5 Números + Nº da Sorte",
+    "winners": 0,
+    "prize_per_winner": "Jackpot (sem vencedor)"
+   },
+   {
+    "tier": "2.º Prémio · 5 Números",
+    "winners": 1,
+    "prize_per_winner": "€ 19.748,97"
+   },
+   {
+    "tier": "3.º Prémio · 4 Números",
+    "winners": 103,
+    "prize_per_winner": "€ 239,67"
+   },
+   {
+    "tier": "4.º Prémio · 3 Números",
+    "winners": 4873,
+    "prize_per_winner": "€ 5,06"
+   },
+   {
+    "tier": "5.º Prémio · 2 Números",
+    "winners": 68248,
+    "prize_per_winner": "€ 2,17"
+   }
+  ],
+  "source_url": "https://www.jogossantacasa.pt/web/SCCartazResult/totolotoNew",
+  "next_jackpot": "€ 2.400.000,00"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 101,
+  "game": "totoloto",
+  "game_name": "Totoloto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     8,
+     14,
+     21,
+     41
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Nº da Sorte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "1.º Prémio · 5 Números + Nº da Sorte",
+    "winners": 0,
+    "prize_per_winner": "Jackpot (sem vencedor)"
+   },
+   {
+    "tier": "2.º Prémio · 5 Números",
+    "winners": 0,
+    "prize_per_winner": "(2)"
+   },
+   {
+    "tier": "3.º Prémio · 4 Números",
+    "winners": 152,
+    "prize_per_winner": "€ 330,56"
+   },
+   {
+    "tier": "4.º Prémio · 3 Números",
+    "winners": 6318,
+    "prize_per_winner": "€ 4,41"
+   },
+   {
+    "tier": "5.º Prémio · 2 Números",
+    "winners": 82543,
+    "prize_per_winner": "€ 2,02"
+   }
+  ],
+  "source_url": "https://www.jogossantacasa.pt/web/SCCartazResult/totolotoNew",
+  "next_jackpot": "€ 2.200.000,00"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 100,
+  "game": "totoloto",
+  "game_name": "Totoloto",
+  "rounds": [
+   {
+    "main": [
+     2,
+     24,
+     38,
+     40,
+     43
+    ],
+    "extra": [
+     12
+    ],
+    "extra_labels": [
+     "Nº da Sorte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "1.º Prémio · 5 Números + Nº da Sorte",
+    "winners": 0,
+    "prize_per_winner": "Jackpot (sem vencedor)"
+   },
+   {
+    "tier": "2.º Prémio · 5 Números",
+    "winners": 0,
+    "prize_per_winner": "(2)"
+   },
+   {
+    "tier": "3.º Prémio · 4 Números",
+    "winners": 61,
+    "prize_per_winner": "€ 672,20"
+   },
+   {
+    "tier": "4.º Prémio · 3 Números",
+    "winners": 3786,
+    "prize_per_winner": "€ 6,01"
+   },
+   {
+    "tier": "5.º Prémio · 2 Números",
+    "winners": 56803,
+    "prize_per_winner": "€ 2,40"
+   }
+  ],
+  "source_url": "https://www.jogossantacasa.pt/web/SCCartazResult/totolotoNew",
+  "next_jackpot": "€ 2.000.000,00"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 99,
+  "game": "totoloto",
+  "game_name": "Totoloto",
+  "rounds": [
+   {
+    "main": [
+     13,
+     18,
+     21,
+     34,
+     35
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Nº da Sorte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "1.º Prémio · 5 Números + Nº da Sorte",
+    "winners": 0,
+    "prize_per_winner": "Jackpot (sem vencedor)"
+   },
+   {
+    "tier": "2.º Prémio · 5 Números",
+    "winners": 0,
+    "prize_per_winner": "(2)"
+   },
+   {
+    "tier": "3.º Prémio · 4 Números",
+    "winners": 119,
+    "prize_per_winner": "€ 429,76"
+   },
+   {
+    "tier": "4.º Prémio · 3 Números",
+    "winners": 5995,
+    "prize_per_winner": "€ 4,73"
+   },
+   {
+    "tier": "5.º Prémio · 2 Números",
+    "winners": 81950,
+    "prize_per_winner": "€ 2,08"
+   }
+  ],
+  "source_url": "https://www.jogossantacasa.pt/web/SCCartazResult/totolotoNew",
+  "next_jackpot": "€ 1.800.000,00"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 98,
+  "game": "totoloto",
+  "game_name": "Totoloto",
+  "rounds": [
+   {
+    "main": [
+     12,
+     18,
+     30,
+     36,
+     44
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Nº da Sorte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "1.º Prémio · 5 Números + Nº da Sorte",
+    "winners": 0,
+    "prize_per_winner": "Jackpot (sem vencedor)"
+   },
+   {
+    "tier": "2.º Prémio · 5 Números",
+    "winners": 0,
+    "prize_per_winner": "(2)"
+   },
+   {
+    "tier": "3.º Prémio · 4 Números",
+    "winners": 136,
+    "prize_per_winner": "€ 309,22"
+   },
+   {
+    "tier": "4.º Prémio · 3 Números",
+    "winners": 4109,
+    "prize_per_winner": "€ 5,68"
+   },
+   {
+    "tier": "5.º Prémio · 2 Números",
+    "winners": 60278,
+    "prize_per_winner": "€ 2,32"
+   }
+  ],
+  "source_url": "https://www.jogossantacasa.pt/web/SCCartazResult/totolotoNew",
+  "next_jackpot": "€ 1.600.000,00"
+ }
+]

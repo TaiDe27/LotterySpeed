@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 12416,
+ "game": "keno",
+ "source_url": "https://www.svenskaspel.se/keno/resultat",
+ "game_name": "Keno",
+ "rounds": [
+  {
+   "main": [
+    1,
+    7,
+    9,
+    15,
+    16,
+    19,
+    27,
+    29,
+    33,
+    34,
+    38,
+    41,
+    43,
+    49,
+    53,
+    55,
+    57,
+    58,
+    59,
+    67
+   ],
+   "extra": [
+    7
+   ],
+   "extra_labels": [
+    "Kung Keno"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Keno 11 · 11 rätt",
+   "winners": 0,
+   "prize_per_winner": "5 000 000 kr"
+  },
+  {
+   "tier": "Keno 11 · 10 rätt",
+   "winners": 0,
+   "prize_per_winner": "80 000 kr"
+  },
+  {
+   "tier": "Keno 11 · 9 rätt",
+   "winners": 1,
+   "prize_per_winner": "2 000 kr"
+  },
+  {
+   "tier": "Keno 11 · 8 rätt",
+   "winners": 30,
+   "prize_per_winner": "200 kr"
+  },
+  {
+   "tier": "Keno 11 · 7 rätt",
+   "winners": 291,
+   "prize_per_winner": "30 kr"
+  },
+  {
+   "tier": "Keno 11 · 6 rätt",
+   "winners": 1508,
+   "prize_per_winner": "10 kr"
+  },
+  {
+   "tier": "Keno 11 · 5 rätt",
+   "winners": 4918,
+   "prize_per_winner": "5 kr"
+  },
+  {
+   "tier": "Keno 10 · 10 rätt",
+   "winners": 0,
+   "prize_per_winner": "1 000 000 kr"
+  },
+  {
+   "tier": "Keno 10 · 9 rätt",
+   "winners": 0,
+   "prize_per_winner": "15 000 kr"
+  },
+  {
+   "tier": "Keno 10 · 8 rätt",
+   "winners": 3,
+   "prize_per_winner": "800 kr"
+  },
+  {
+   "tier": "Keno 10 · 7 rätt",
+   "winners": 61,
+   "prize_per_winner": "100 kr"
+  },
+  {
+   "tier": "Keno 10 · 6 rätt",
+   "winners": 431,
+   "prize_per_winner": "15 kr"
+  },
+  {
+   "tier": "Keno 10 · 5 rätt",
+   "winners": 1584,
+   "prize_per_winner": "5 kr"
+  },
+  {
+   "tier": "Keno 10 · 0 rätt",
+   "winners": 631,
+   "prize_per_winner": "5 kr"
+  },
+  {
+   "tier": "Keno 9 · 9 rätt",
+   "winners": 0,
+   "prize_per_winner": "250 000 kr"
+  },
+  {
+   "tier": "Keno 9 · 8 rätt",
+   "winners": 3,
+   "prize_per_winner": "5 000 kr"
+  },
+  {
+   "tier": "Keno 9 · 7 rätt",
+   "winners": 7,
+   "prize_per_winner": "250 kr"
+  },
+  {
+   "tier": "Keno 9 · 6 rätt",
+   "winners": 136,
+   "prize_per_winner": "50 kr"
+  },
+  {
+   "tier": "Keno 9 · 5 rätt",
+   "winners": 643,
+   "prize_per_winner": "5 kr"
+  },
+  {
+   "tier": "Keno 8 · 8 rätt",
+   "winners": 1,
+   "prize_per_winner": "45 000 kr"
+  },
+  {
+   "tier": "Keno 8 · 7 rätt",
+   "winners": 14,
+   "prize_per_winner": "1 000 kr"
+  },
+  {
+   "tier": "Keno 8 · 6 rätt",
+   "winners": 85,
+   "prize_per_winner": "100 kr"
+  },
+  {
+   "tier": "Keno 8 · 5 rätt",
+   "winners": 767,
+   "prize_per_winner": "15 kr"
+  },
+  {
+   "tier": "Keno 8 · 4 rätt",
+   "winners": 3010,
+   "prize_per_winner": "5 kr"
+  }
+ ],
+ "scraped_at": "2026-12-28T08:30:48+00:00"
+}

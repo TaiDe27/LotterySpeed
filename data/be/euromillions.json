@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-25",
+ "draw_no": 1976,
+ "game": "euromillions",
+ "game_name": "EuroMillions",
+ "rounds": [
+  {
+   "main": [
+    7,
+    16,
+    27,
+    39,
+    41
+   ],
+   "extra": [
+    1,
+    3
+   ],
+   "extra_labels": [
+    "Ster",
+    "Ster"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "5+2",
+   "winners": 0,
+   "prize_per_winner": "€53.926.034,00"
+  },
+  {
+   "tier": "5+1",
+   "winners": 2,
+   "prize_per_winner": "€189.424,60"
+  },
+  {
+   "tier": "5+0",
+   "winners": 1,
+   "prize_per_winner": "€12.649,00"
+  },
+  {
+   "tier": "4+2",
+   "winners": 4,
+   "prize_per_winner": "€1.313,20"
+  },
+  {
+   "tier": "4+1",
+   "winners": 90,
+   "prize_per_winner": "€98,80"
+  },
+  {
+   "tier": "3+2",
+   "winners": 105,
+   "prize_per_winner": "€61,50"
+  },
+  {
+   "tier": "4+0",
+   "winners": 196,
+   "prize_per_winner": "€32,80"
+  },
+  {
+   "tier": "2+2",
+   "winners": 1738,
+   "prize_per_winner": "€15,00"
+  },
+  {
+   "tier": "3+1",
+   "winners": 2955,
+   "prize_per_winner": "€10,60"
+  },
+  {
+   "tier": "3+0",
+   "winners": 6757,
+   "prize_per_winner": "€8,70"
+  },
+  {
+   "tier": "1+2",
+   "winners": 8940,
+   "prize_per_winner": "€7,00"
+  },
+  {
+   "tier": "2+1",
+   "winners": 39593,
+   "prize_per_winner": "€5,30"
+  },
+  {
+   "tier": "2+0",
+   "winners": 86038,
+   "prize_per_winner": "€3,80"
+  },
+  {
+   "tier": "COD",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "COD",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "COD",
+   "winners": 200,
+   "prize_per_winner": "€500,00"
+  },
+  {
+   "tier": "COD",
+   "winners": 2000,
+   "prize_per_winner": "€50,00"
+  },
+  {
+   "tier": "COD",
+   "winners": 0,
+   "prize_per_winner": "—"
+  }
+ ],
+ "source_url": "https://www.nationale-loterij.be/onze-spelen/euromillions/uitslagen-trekking/25-12-2026",
+ "jackpot": "€54.000.000,00",
+ "scraped_at": "2026-12-28T08:29:46+00:00"
+}

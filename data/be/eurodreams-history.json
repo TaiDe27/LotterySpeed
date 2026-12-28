@@ -1,0 +1,252 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": 328,
+  "rounds": [
+   {
+    "main": [
+     1,
+     12,
+     13,
+     23,
+     32,
+     40
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Droomnummer"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 327,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "rounds": [
+   {
+    "main": [
+     1,
+     6,
+     11,
+     20,
+     32,
+     38
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Droomnummer"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "6+0",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5/",
+    "winners": 9,
+    "prize_per_winner": "€507,60"
+   },
+   {
+    "tier": "4/",
+    "winners": 308,
+    "prize_per_winner": "€42,00"
+   },
+   {
+    "tier": "3/",
+    "winners": 5128,
+    "prize_per_winner": "€5,90"
+   },
+   {
+    "tier": "2/",
+    "winners": 30415,
+    "prize_per_winner": "€2,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/eurodreams/uitslagen-trekking/21-12-2026"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 326,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "rounds": [
+   {
+    "main": [
+     8,
+     13,
+     21,
+     29,
+     33,
+     34
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Droomnummer"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "6+0",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "5/",
+    "winners": 11,
+    "prize_per_winner": "€488,60"
+   },
+   {
+    "tier": "4/",
+    "winners": 366,
+    "prize_per_winner": "€33,00"
+   },
+   {
+    "tier": "3/",
+    "winners": 5125,
+    "prize_per_winner": "€4,90"
+   },
+   {
+    "tier": "2/",
+    "winners": 30166,
+    "prize_per_winner": "€2,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/eurodreams/uitslagen-trekking/17-12-2026"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 325,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "rounds": [
+   {
+    "main": [
+     6,
+     12,
+     16,
+     20,
+     30,
+     37
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Droomnummer"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "€20.000,00"
+   },
+   {
+    "tier": "6+0",
+    "winners": 0,
+    "prize_per_winner": "€2.000,00"
+   },
+   {
+    "tier": "5/",
+    "winners": 7,
+    "prize_per_winner": "€658,70"
+   },
+   {
+    "tier": "4/",
+    "winners": 408,
+    "prize_per_winner": "€36,50"
+   },
+   {
+    "tier": "3/",
+    "winners": 5688,
+    "prize_per_winner": "€5,30"
+   },
+   {
+    "tier": "2/",
+    "winners": 31560,
+    "prize_per_winner": "€2,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/eurodreams/uitslagen-trekking/14-12-2026"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 324,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "rounds": [
+   {
+    "main": [
+     10,
+     15,
+     21,
+     22,
+     36,
+     39
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Droomnummer"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "6+0",
+    "winners": 0,
+    "prize_per_winner": "€2.000,00"
+   },
+   {
+    "tier": "5/",
+    "winners": 12,
+    "prize_per_winner": "€611,20"
+   },
+   {
+    "tier": "4/",
+    "winners": 358,
+    "prize_per_winner": "€41,40"
+   },
+   {
+    "tier": "3/",
+    "winners": 5243,
+    "prize_per_winner": "€5,60"
+   },
+   {
+    "tier": "2/",
+    "winners": 31094,
+    "prize_per_winner": "€2,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/eurodreams/uitslagen-trekking/10-12-2026"
+ }
+]

@@ -1,0 +1,882 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 10170,
+  "rounds": [
+   {
+    "main": [
+     2,
+     10,
+     12,
+     13,
+     15,
+     20,
+     21,
+     26,
+     27,
+     33,
+     36,
+     43,
+     51,
+     53,
+     57,
+     59,
+     63,
+     64,
+     66,
+     70
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 10169,
+  "game": "keno",
+  "game_name": "Keno",
+  "rounds": [
+   {
+    "main": [
+     9,
+     15,
+     16,
+     17,
+     20,
+     25,
+     27,
+     29,
+     32,
+     34,
+     38,
+     43,
+     53,
+     55,
+     62,
+     63,
+     65,
+     66,
+     68,
+     70
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "10/10",
+    "winners": 0,
+    "prize_per_winner": "€250.000,00"
+   },
+   {
+    "tier": "9/10",
+    "winners": 0,
+    "prize_per_winner": "€2.000,00"
+   },
+   {
+    "tier": "8/10",
+    "winners": 1,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "7/10",
+    "winners": 51,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "6/10",
+    "winners": 278,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "5/10",
+    "winners": 1000,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "0/10",
+    "winners": 338,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "9/9",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "8/9",
+    "winners": 0,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "7/9",
+    "winners": 4,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "6/9",
+    "winners": 26,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "5/9",
+    "winners": 109,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "0/9",
+    "winners": 91,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "8/8",
+    "winners": 0,
+    "prize_per_winner": "€10.000,00"
+   },
+   {
+    "tier": "7/8",
+    "winners": 1,
+    "prize_per_winner": "€100,00"
+   },
+   {
+    "tier": "6/8",
+    "winners": 16,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "5/8",
+    "winners": 79,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "0/8",
+    "winners": 220,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "7/7",
+    "winners": 1,
+    "prize_per_winner": "€3.000,00"
+   },
+   {
+    "tier": "6/7",
+    "winners": 7,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "5/7",
+    "winners": 50,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "0/7",
+    "winners": 417,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "6/6",
+    "winners": 0,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "5/6",
+    "winners": 9,
+    "prize_per_winner": "€20,00"
+   },
+   {
+    "tier": "4/6",
+    "winners": 93,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "3/6",
+    "winners": 347,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "5/5",
+    "winners": 2,
+    "prize_per_winner": "€150,00"
+   },
+   {
+    "tier": "4/5",
+    "winners": 78,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "3/5",
+    "winners": 414,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "4/4",
+    "winners": 0,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "3/4",
+    "winners": 50,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2/4",
+    "winners": 261,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "3/3",
+    "winners": 2,
+    "prize_per_winner": "€16,00"
+   },
+   {
+    "tier": "2/3",
+    "winners": 265,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "2/2",
+    "winners": 47,
+    "prize_per_winner": "€6,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/keno/uitslagen-trekking/26-12-2026"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 10168,
+  "game": "keno",
+  "game_name": "Keno",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     9,
+     10,
+     16,
+     18,
+     20,
+     21,
+     23,
+     28,
+     32,
+     35,
+     39,
+     42,
+     43,
+     49,
+     53,
+     56,
+     59,
+     63
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "10/10",
+    "winners": 0,
+    "prize_per_winner": "€250.000,00"
+   },
+   {
+    "tier": "9/10",
+    "winners": 0,
+    "prize_per_winner": "€2.000,00"
+   },
+   {
+    "tier": "8/10",
+    "winners": 9,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "7/10",
+    "winners": 36,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "6/10",
+    "winners": 204,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "5/10",
+    "winners": 827,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "0/10",
+    "winners": 259,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "9/9",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "8/9",
+    "winners": 0,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "7/9",
+    "winners": 4,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "6/9",
+    "winners": 15,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "5/9",
+    "winners": 148,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "0/9",
+    "winners": 104,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "8/8",
+    "winners": 0,
+    "prize_per_winner": "€10.000,00"
+   },
+   {
+    "tier": "7/8",
+    "winners": 0,
+    "prize_per_winner": "€100,00"
+   },
+   {
+    "tier": "6/8",
+    "winners": 9,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "5/8",
+    "winners": 73,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "0/8",
+    "winners": 186,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "7/7",
+    "winners": 1,
+    "prize_per_winner": "€3.000,00"
+   },
+   {
+    "tier": "6/7",
+    "winners": 4,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "5/7",
+    "winners": 36,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "0/7",
+    "winners": 247,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "6/6",
+    "winners": 0,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "5/6",
+    "winners": 11,
+    "prize_per_winner": "€20,00"
+   },
+   {
+    "tier": "4/6",
+    "winners": 98,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "3/6",
+    "winners": 401,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "5/5",
+    "winners": 1,
+    "prize_per_winner": "€150,00"
+   },
+   {
+    "tier": "4/5",
+    "winners": 34,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "3/5",
+    "winners": 316,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "4/4",
+    "winners": 3,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "3/4",
+    "winners": 36,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2/4",
+    "winners": 186,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "3/3",
+    "winners": 16,
+    "prize_per_winner": "€16,00"
+   },
+   {
+    "tier": "2/3",
+    "winners": 363,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "2/2",
+    "winners": 66,
+    "prize_per_winner": "€6,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/keno/uitslagen-trekking/25-12-2026"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 10167,
+  "game": "keno",
+  "game_name": "Keno",
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     10,
+     12,
+     18,
+     21,
+     23,
+     28,
+     32,
+     33,
+     36,
+     38,
+     42,
+     45,
+     49,
+     56,
+     59,
+     63,
+     64,
+     69
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "10/10",
+    "winners": 0,
+    "prize_per_winner": "€250.000,00"
+   },
+   {
+    "tier": "9/10",
+    "winners": 0,
+    "prize_per_winner": "€2.000,00"
+   },
+   {
+    "tier": "8/10",
+    "winners": 5,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "7/10",
+    "winners": 47,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "6/10",
+    "winners": 260,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "5/10",
+    "winners": 1064,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "0/10",
+    "winners": 327,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "9/9",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "8/9",
+    "winners": 0,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "7/9",
+    "winners": 6,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "6/9",
+    "winners": 20,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "5/9",
+    "winners": 198,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "0/9",
+    "winners": 72,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "8/8",
+    "winners": 0,
+    "prize_per_winner": "€10.000,00"
+   },
+   {
+    "tier": "7/8",
+    "winners": 0,
+    "prize_per_winner": "€100,00"
+   },
+   {
+    "tier": "6/8",
+    "winners": 22,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "5/8",
+    "winners": 101,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "0/8",
+    "winners": 198,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "7/7",
+    "winners": 0,
+    "prize_per_winner": "€3.000,00"
+   },
+   {
+    "tier": "6/7",
+    "winners": 5,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "5/7",
+    "winners": 46,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "0/7",
+    "winners": 330,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "6/6",
+    "winners": 0,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "5/6",
+    "winners": 10,
+    "prize_per_winner": "€20,00"
+   },
+   {
+    "tier": "4/6",
+    "winners": 129,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "3/6",
+    "winners": 574,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "5/5",
+    "winners": 3,
+    "prize_per_winner": "€150,00"
+   },
+   {
+    "tier": "4/5",
+    "winners": 89,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "3/5",
+    "winners": 410,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "4/4",
+    "winners": 3,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "3/4",
+    "winners": 54,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2/4",
+    "winners": 270,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "3/3",
+    "winners": 134,
+    "prize_per_winner": "€16,00"
+   },
+   {
+    "tier": "2/3",
+    "winners": 362,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "2/2",
+    "winners": 63,
+    "prize_per_winner": "€6,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/keno/uitslagen-trekking/24-12-2026"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 10166,
+  "game": "keno",
+  "game_name": "Keno",
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     6,
+     11,
+     12,
+     20,
+     21,
+     24,
+     27,
+     29,
+     38,
+     39,
+     42,
+     45,
+     59,
+     62,
+     63,
+     64,
+     66,
+     67
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "10/10",
+    "winners": 0,
+    "prize_per_winner": "€250.000,00"
+   },
+   {
+    "tier": "9/10",
+    "winners": 0,
+    "prize_per_winner": "€2.000,00"
+   },
+   {
+    "tier": "8/10",
+    "winners": 12,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "7/10",
+    "winners": 50,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "6/10",
+    "winners": 277,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "5/10",
+    "winners": 950,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "0/10",
+    "winners": 266,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "9/9",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "8/9",
+    "winners": 0,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "7/9",
+    "winners": 3,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "6/9",
+    "winners": 35,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "5/9",
+    "winners": 164,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "0/9",
+    "winners": 90,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "8/8",
+    "winners": 0,
+    "prize_per_winner": "€10.000,00"
+   },
+   {
+    "tier": "7/8",
+    "winners": 0,
+    "prize_per_winner": "€100,00"
+   },
+   {
+    "tier": "6/8",
+    "winners": 15,
+    "prize_per_winner": "€10,00"
+   },
+   {
+    "tier": "5/8",
+    "winners": 101,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "0/8",
+    "winners": 168,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "7/7",
+    "winners": 0,
+    "prize_per_winner": "€3.000,00"
+   },
+   {
+    "tier": "6/7",
+    "winners": 5,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "5/7",
+    "winners": 66,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "0/7",
+    "winners": 268,
+    "prize_per_winner": "€3,00"
+   },
+   {
+    "tier": "6/6",
+    "winners": 1,
+    "prize_per_winner": "€200,00"
+   },
+   {
+    "tier": "5/6",
+    "winners": 12,
+    "prize_per_winner": "€20,00"
+   },
+   {
+    "tier": "4/6",
+    "winners": 152,
+    "prize_per_winner": "€4,00"
+   },
+   {
+    "tier": "3/6",
+    "winners": 430,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "5/5",
+    "winners": 11,
+    "prize_per_winner": "€150,00"
+   },
+   {
+    "tier": "4/5",
+    "winners": 102,
+    "prize_per_winner": "€5,00"
+   },
+   {
+    "tier": "3/5",
+    "winners": 485,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "4/4",
+    "winners": 22,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "3/4",
+    "winners": 98,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2/4",
+    "winners": 326,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "3/3",
+    "winners": 17,
+    "prize_per_winner": "€16,00"
+   },
+   {
+    "tier": "2/3",
+    "winners": 182,
+    "prize_per_winner": "€1,00"
+   },
+   {
+    "tier": "2/2",
+    "winners": 48,
+    "prize_per_winner": "€6,50"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/keno/uitslagen-trekking/23-12-2026"
+ }
+]

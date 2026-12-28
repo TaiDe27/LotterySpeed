@@ -1,0 +1,325 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Trekking",
+    "main": [
+     24,
+     26,
+     29,
+     34,
+     36,
+     41
+    ],
+    "extra": [
+     37
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   },
+   {
+    "label": "XL Trekking",
+    "main": [
+     14,
+     27,
+     34,
+     36,
+     38,
+     44
+    ],
+    "extra": [
+     28
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   },
+   {
+    "label": "Super Zaterdag",
+    "main": [
+     3,
+     8,
+     10,
+     19,
+     22,
+     38
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   },
+   {
+    "label": "XL Super Zaterdag",
+    "main": [
+     2,
+     10,
+     14,
+     17,
+     32,
+     39
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "label": "Trekking",
+    "main": [
+     9,
+     18,
+     22,
+     27,
+     37,
+     42
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   },
+   {
+    "label": "XL Trekking",
+    "main": [
+     6,
+     11,
+     13,
+     31,
+     35,
+     44
+    ],
+    "extra": [
+     23
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   }
+  ],
+  "source_url": "https://lotto.nederlandseloterij.nl/trekkingsuitslag"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "label": "Trekking",
+    "main": [
+     15,
+     30,
+     36,
+     37,
+     39,
+     41
+    ],
+    "extra": [
+     14
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   },
+   {
+    "label": "XL Trekking",
+    "main": [
+     6,
+     7,
+     8,
+     14,
+     32,
+     43
+    ],
+    "extra": [
+     24
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   }
+  ],
+  "source_url": "https://lotto.nederlandseloterij.nl/trekkingsuitslag"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "label": "Trekking",
+    "main": [
+     9,
+     23,
+     28,
+     36,
+     39,
+     42
+    ],
+    "extra": [
+     31
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   },
+   {
+    "label": "XL Trekking",
+    "main": [
+     15,
+     19,
+     22,
+     30,
+     32,
+     35
+    ],
+    "extra": [
+     44
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   }
+  ],
+  "source_url": "https://lotto.nederlandseloterij.nl/trekkingsuitslag"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "label": "Trekking",
+    "main": [
+     5,
+     8,
+     18,
+     32,
+     35,
+     36
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   },
+   {
+    "label": "XL Trekking",
+    "main": [
+     5,
+     9,
+     12,
+     15,
+     26,
+     31
+    ],
+    "extra": [
+     28
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   },
+   {
+    "label": "Super Zaterdag",
+    "main": [
+     20,
+     24,
+     26,
+     33,
+     40,
+     43
+    ],
+    "extra": [
+     14
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   },
+   {
+    "label": "XL Super Zaterdag",
+    "main": [
+     6,
+     8,
+     19,
+     20,
+     23,
+     35
+    ],
+    "extra": [
+     42
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   }
+  ],
+  "source_url": "https://lotto.nederlandseloterij.nl/trekkingsuitslag"
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "label": "Trekking",
+    "main": [
+     4,
+     20,
+     23,
+     31,
+     32,
+     39
+    ],
+    "extra": [
+     41
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   },
+   {
+    "label": "XL Trekking",
+    "main": [
+     2,
+     24,
+     31,
+     35,
+     37,
+     45
+    ],
+    "extra": [
+     20
+    ],
+    "extra_labels": [
+     "Reservegetal"
+    ]
+   }
+  ],
+  "source_url": "https://lotto.nederlandseloterij.nl/trekkingsuitslag"
+ }
+]

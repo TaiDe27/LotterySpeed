@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 2416,
+ "game": "lotto",
+ "source_url": "https://www.svenskaspel.se/lotto/resultat",
+ "game_name": "Lotto",
+ "rounds": [
+  {
+   "label": "Lotto 1",
+   "main": [
+    1,
+    3,
+    6,
+    13,
+    24,
+    26,
+    34
+   ],
+   "extra": [
+    4,
+    7,
+    11,
+    17
+   ],
+   "extra_labels": [
+    "Tilläggsnummer",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "label": "Lotto 2",
+   "main": [
+    6,
+    7,
+    14,
+    16,
+    19,
+    24,
+    34
+   ],
+   "extra": [
+    5,
+    8,
+    17,
+    31
+   ],
+   "extra_labels": [
+    "Tilläggsnummer",
+    "",
+    "",
+    ""
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Lotto 1 · 7 rätt",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "Lotto 1 · 6 rätt + tillägg",
+   "winners": 20,
+   "prize_per_winner": "32 841 kr"
+  },
+  {
+   "tier": "Lotto 1 · 6 rätt",
+   "winners": 108,
+   "prize_per_winner": "2 764 kr"
+  },
+  {
+   "tier": "Lotto 1 · 5 rätt + tillägg",
+   "winners": 1272,
+   "prize_per_winner": "516 kr"
+  },
+  {
+   "tier": "Lotto 1 · 5 rätt",
+   "winners": 3227,
+   "prize_per_winner": "203 kr"
+  },
+  {
+   "tier": "Lotto 1 · 4 rätt + tillägg",
+   "winners": 25509,
+   "prize_per_winner": "49 kr"
+  },
+  {
+   "tier": "Lotto 1 · 4 rätt",
+   "winners": 37873,
+   "prize_per_winner": "33 kr"
+  },
+  {
+   "tier": "Lotto 1 · Drömvinsten",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "Lotto 2 · 7 rätt",
+   "winners": 1,
+   "prize_per_winner": "1 031 405 kr"
+  },
+  {
+   "tier": "Lotto 2 · 6 rätt + tillägg",
+   "winners": 7,
+   "prize_per_winner": "81 039 kr"
+  },
+  {
+   "tier": "Lotto 2 · 6 rätt",
+   "winners": 72,
+   "prize_per_winner": "3 581 kr"
+  },
+  {
+   "tier": "Lotto 2 · 5 rätt + tillägg",
+   "winners": 908,
+   "prize_per_winner": "624 kr"
+  },
+  {
+   "tier": "Lotto 2 · 5 rätt",
+   "winners": 2702,
+   "prize_per_winner": "209 kr"
+  },
+  {
+   "tier": "Lotto 2 · 4 rätt + tillägg",
+   "winners": 19500,
+   "prize_per_winner": "55 kr"
+  },
+  {
+   "tier": "Lotto 2 · 4 rätt",
+   "winners": 32434,
+   "prize_per_winner": "33 kr"
+  },
+  {
+   "tier": "Lotto 2 · Drömvinsten",
+   "winners": 0,
+   "prize_per_winner": "—"
+  }
+ ],
+ "extra_text": "Joker: 1 5 4 0 1 1 2",
+ "scraped_at": "2026-12-28T08:30:48+00:00"
+}

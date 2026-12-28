@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "lotto",
+ "game_name": "Lotto",
+ "rounds": [
+  {
+   "label": "Trekking",
+   "main": [
+    24,
+    26,
+    29,
+    34,
+    36,
+    41
+   ],
+   "extra": [
+    37
+   ],
+   "extra_labels": [
+    "Reservegetal"
+   ]
+  },
+  {
+   "label": "XL Trekking",
+   "main": [
+    14,
+    27,
+    34,
+    36,
+    38,
+    44
+   ],
+   "extra": [
+    28
+   ],
+   "extra_labels": [
+    "Reservegetal"
+   ]
+  },
+  {
+   "label": "Super Zaterdag",
+   "main": [
+    3,
+    8,
+    10,
+    19,
+    22,
+    38
+   ],
+   "extra": [
+    9
+   ],
+   "extra_labels": [
+    "Reservegetal"
+   ]
+  },
+  {
+   "label": "XL Super Zaterdag",
+   "main": [
+    2,
+    10,
+    14,
+    17,
+    32,
+    39
+   ],
+   "extra": [
+    11
+   ],
+   "extra_labels": [
+    "Reservegetal"
+   ]
+  }
+ ],
+ "source_url": "https://lotto.nederlandseloterij.nl/trekkingsuitslag",
+ "scraped_at": "2026-12-28T08:39:40+00:00"
+}

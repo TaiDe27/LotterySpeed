@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-27",
+ "draw_no": null,
+ "game": "joker",
+ "game_name": "Joker",
+ "rounds": [
+  {
+   "main": [
+    7,
+    4,
+    8,
+    0,
+    5,
+    1
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "6 Richtige",
+   "winners": 0,
+   "prize_per_winner": "€966.319,60"
+  }
+ ],
+ "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Joker_2026.pdf",
+ "jackpot": "€966.319,60",
+ "scraped_at": "2026-12-28T08:40:09+00:00"
+}

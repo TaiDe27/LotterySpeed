@@ -1,0 +1,217 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 7964,
+  "rounds": [
+   {
+    "main": [
+     1,
+     9,
+     7
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 7963,
+  "game": "pick-3",
+  "game_name": "Pick3",
+  "rounds": [
+   {
+    "main": [
+     3,
+     1,
+     6
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Straight",
+    "winners": 4,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "Box 3",
+    "winners": 0,
+    "prize_per_winner": "€160,00"
+   },
+   {
+    "tier": "Box 6",
+    "winners": 23,
+    "prize_per_winner": "€80,00"
+   },
+   {
+    "tier": "Front 2",
+    "winners": 11,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "Back 2",
+    "winners": 14,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "Lst dig",
+    "winners": 1147,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/pick3/uitslagen-trekking/26-12-2026"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 7962,
+  "game": "pick-3",
+  "game_name": "Pick3",
+  "rounds": [
+   {
+    "main": [
+     5,
+     9,
+     0
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Straight",
+    "winners": 4,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "Box 3",
+    "winners": 0,
+    "prize_per_winner": "€160,00"
+   },
+   {
+    "tier": "Box 6",
+    "winners": 15,
+    "prize_per_winner": "€80,00"
+   },
+   {
+    "tier": "Front 2",
+    "winners": 10,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "Back 2",
+    "winners": 7,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "Lst dig",
+    "winners": 1316,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/pick3/uitslagen-trekking/25-12-2026"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 7961,
+  "game": "pick-3",
+  "game_name": "Pick3",
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     8
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Straight",
+    "winners": 10,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "Box 3",
+    "winners": 0,
+    "prize_per_winner": "€160,00"
+   },
+   {
+    "tier": "Box 6",
+    "winners": 70,
+    "prize_per_winner": "€80,00"
+   },
+   {
+    "tier": "Front 2",
+    "winners": 13,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "Back 2",
+    "winners": 5,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "Lst dig",
+    "winners": 1311,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/pick3/uitslagen-trekking/24-12-2026"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 7960,
+  "game": "pick-3",
+  "game_name": "Pick3",
+  "rounds": [
+   {
+    "main": [
+     4,
+     1,
+     3
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Straight",
+    "winners": 12,
+    "prize_per_winner": "€500,00"
+   },
+   {
+    "tier": "Box 3",
+    "winners": 0,
+    "prize_per_winner": "€160,00"
+   },
+   {
+    "tier": "Box 6",
+    "winners": 17,
+    "prize_per_winner": "€80,00"
+   },
+   {
+    "tier": "Front 2",
+    "winners": 13,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "Back 2",
+    "winners": 18,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "Lst dig",
+    "winners": 1354,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://www.nationale-loterij.be/onze-spelen/pick3/uitslagen-trekking/23-12-2026"
+ }
+]

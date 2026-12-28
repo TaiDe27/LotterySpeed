@@ -1,0 +1,170 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     15,
+     22,
+     44,
+     64
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "game": "zahlenlotto",
+  "game_name": "Zahlenlotto",
+  "rounds": [
+   {
+    "main": [
+     40,
+     46,
+     53,
+     74,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Zahlenlotto_2026.pdf"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "zahlenlotto",
+  "game_name": "Zahlenlotto",
+  "rounds": [
+   {
+    "main": [
+     12,
+     42,
+     63,
+     69,
+     85
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Zahlenlotto_2026.pdf"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": null,
+  "game": "zahlenlotto",
+  "game_name": "Zahlenlotto",
+  "rounds": [
+   {
+    "main": [
+     9,
+     43,
+     70,
+     80,
+     81
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Zahlenlotto_2026.pdf"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "game": "zahlenlotto",
+  "game_name": "Zahlenlotto",
+  "rounds": [
+   {
+    "main": [
+     12,
+     25,
+     34,
+     45,
+     58
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Zahlenlotto_2026.pdf"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": null,
+  "game": "zahlenlotto",
+  "game_name": "Zahlenlotto",
+  "rounds": [
+   {
+    "main": [
+     19,
+     54,
+     79,
+     86,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Zahlenlotto_2026.pdf"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": null,
+  "game": "zahlenlotto",
+  "game_name": "Zahlenlotto",
+  "rounds": [
+   {
+    "main": [
+     30,
+     41,
+     67,
+     80,
+     86
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Zahlenlotto_2026.pdf"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": null,
+  "game": "zahlenlotto",
+  "game_name": "Zahlenlotto",
+  "rounds": [
+   {
+    "main": [
+     21,
+     25,
+     30,
+     62,
+     84
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Zahlenlotto_2026.pdf"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": null,
+  "game": "zahlenlotto",
+  "game_name": "Zahlenlotto",
+  "rounds": [
+   {
+    "main": [
+     25,
+     43,
+     60,
+     64,
+     68
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Zahlenlotto_2026.pdf"
+ }
+]

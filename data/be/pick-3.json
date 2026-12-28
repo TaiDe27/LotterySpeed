@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 7964,
+ "game": "pick-3",
+ "game_name": "Pick3",
+ "rounds": [
+  {
+   "main": [
+    1,
+    9,
+    7
+   ],
+   "extra": [],
+   "extra_labels": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Straight",
+   "winners": 4,
+   "prize_per_winner": "€500,00"
+  },
+  {
+   "tier": "Box 3",
+   "winners": 0,
+   "prize_per_winner": "€160,00"
+  },
+  {
+   "tier": "Box 6",
+   "winners": 11,
+   "prize_per_winner": "€80,00"
+  },
+  {
+   "tier": "Front 2",
+   "winners": 27,
+   "prize_per_winner": "€50,00"
+  },
+  {
+   "tier": "Back 2",
+   "winners": 4,
+   "prize_per_winner": "€50,00"
+  },
+  {
+   "tier": "Lst dig",
+   "winners": 1088,
+   "prize_per_winner": "€1,00"
+  }
+ ],
+ "source_url": "https://www.nationale-loterij.be/onze-spelen/pick3/uitslagen-trekking/27-12-2026",
+ "scraped_at": "2026-12-28T08:29:46+00:00"
+}

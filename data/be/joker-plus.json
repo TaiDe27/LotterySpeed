@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 5168,
+ "game": "joker-plus",
+ "game_name": "Joker+",
+ "rounds": [
+  {
+   "main": [
+    8,
+    8,
+    2,
+    9,
+    7,
+    8
+   ],
+   "extra": [],
+   "extra_labels": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "JP(6/6+Z)",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "6/6",
+   "winners": 0,
+   "prize_per_winner": "€20.000,00"
+  },
+  {
+   "tier": "5/6",
+   "winners": 0,
+   "prize_per_winner": "€2.000,00"
+  },
+  {
+   "tier": "4+1/6",
+   "winners": 0,
+   "prize_per_winner": "€202,00"
+  },
+  {
+   "tier": "4/6",
+   "winners": 0,
+   "prize_per_winner": "€200,00"
+  },
+  {
+   "tier": "3+2/6",
+   "winners": 0,
+   "prize_per_winner": "€25,00"
+  },
+  {
+   "tier": "3+1/6",
+   "winners": 3,
+   "prize_per_winner": "€22,00"
+  },
+  {
+   "tier": "3/6",
+   "winners": 22,
+   "prize_per_winner": "€20,00"
+  },
+  {
+   "tier": "2+2/6",
+   "winners": 1,
+   "prize_per_winner": "€10,00"
+  },
+  {
+   "tier": "2+1/6",
+   "winners": 24,
+   "prize_per_winner": "€7,00"
+  },
+  {
+   "tier": "2/6",
+   "winners": 174,
+   "prize_per_winner": "€5,00"
+  },
+  {
+   "tier": "1+1/6",
+   "winners": 87,
+   "prize_per_winner": "€4,00"
+  },
+  {
+   "tier": "1/6",
+   "winners": 1623,
+   "prize_per_winner": "€2,00"
+  },
+  {
+   "tier": "Zodiac",
+   "winners": 888,
+   "prize_per_winner": "€1,50"
+  }
+ ],
+ "source_url": "https://www.nationale-loterij.be/onze-spelen/jokerplus/uitslagen-trekking/27-12-2026",
+ "extra_text": "Sterrenbeeld: Tweelingen",
+ "jackpot": "€600.000,00",
+ "scraped_at": "2026-12-28T08:29:46+00:00"
+}
