@@ -1,0 +1,46 @@
+{
+ "date": "2026-11-08",
+ "draw_no": 4447,
+ "game": "billetes-y-quinielas",
+ "game_name": "Billetes y Quinielas",
+ "rounds": [
+  {
+   "label": "1er premio",
+   "main": [
+    1,
+    4,
+    0,
+    9,
+    0,
+    8
+   ],
+   "extra": []
+  },
+  {
+   "label": "2do premio",
+   "main": [
+    1,
+    0,
+    9,
+    0,
+    7,
+    3
+   ],
+   "extra": []
+  },
+  {
+   "label": "3er premio",
+   "main": [
+    0,
+    8,
+    0,
+    0,
+    1,
+    1
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://loterianacional.gob.do/",
+ "scraped_at": "2026-12-28T13:44:01+00:00"
+}

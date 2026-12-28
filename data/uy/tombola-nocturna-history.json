@@ -1,0 +1,138 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     11,
+     17,
+     20,
+     24,
+     30,
+     31,
+     32,
+     48,
+     53,
+     62,
+     66,
+     72,
+     73,
+     82,
+     84,
+     85,
+     90,
+     92,
+     99
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "game": "tombola-nocturna",
+  "game_name": "Tómbola Nocturna",
+  "rounds": [
+   {
+    "main": [
+     0,
+     2,
+     5,
+     17,
+     28,
+     30,
+     34,
+     36,
+     47,
+     51,
+     55,
+     58,
+     60,
+     67,
+     68,
+     69,
+     79,
+     84,
+     86,
+     94
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.loteria.gub.uy/extractosweb/20261223n.pdf",
+  "next_draw_date": "2026-12-26"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "game": "tombola-nocturna",
+  "game_name": "Tómbola Nocturna",
+  "rounds": [
+   {
+    "main": [
+     12,
+     17,
+     18,
+     24,
+     25,
+     33,
+     36,
+     44,
+     48,
+     57,
+     60,
+     70,
+     71,
+     72,
+     78,
+     82,
+     85,
+     88,
+     91,
+     99
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.loteria.gub.uy/extractosweb/20261222n.pdf",
+  "next_draw_date": "2026-12-23"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "game": "tombola-nocturna",
+  "game_name": "Tómbola Nocturna",
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     11,
+     15,
+     24,
+     27,
+     29,
+     32,
+     38,
+     41,
+     45,
+     49,
+     62,
+     70,
+     71,
+     72,
+     73,
+     82,
+     85,
+     86
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.loteria.gub.uy/extractosweb/20261221n.pdf",
+  "next_draw_date": "2026-12-22"
+ }
+]

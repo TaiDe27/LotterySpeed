@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-22",
+ "draw_no": 617,
+ "game": "terminacion-2",
+ "game_name": "Terminación 2",
+ "source_url": "https://loto.com.ni/",
+ "rounds": [
+  {
+   "main": [
+    40
+   ],
+   "extra": []
+  }
+ ],
+ "scraped_at": "2026-12-28T13:48:49+00:00"
+}

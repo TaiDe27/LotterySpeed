@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-27",
+ "draw_no": null,
+ "game": "quiniela-nacional",
+ "game_name": "Quiniela Nacional (Noche)",
+ "rounds": [
+  {
+   "label": "1er · 2do · 3er",
+   "main": [
+    66,
+    35,
+    73
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://loterianacional.gob.do/",
+ "scraped_at": "2026-12-28T13:44:01+00:00"
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-24",
+ "draw_no": null,
+ "game": "tombola-vespertina",
+ "game_name": "Tómbola Vespertina",
+ "rounds": [
+  {
+   "main": [
+    0,
+    3,
+    4,
+    21,
+    30,
+    35,
+    43,
+    46,
+    47,
+    48,
+    49,
+    52,
+    65,
+    66,
+    68,
+    78,
+    82,
+    85,
+    92,
+    96
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://www.loteria.gub.uy/extractosweb/20261224v.pdf",
+ "next_draw_date": "2026-12-28",
+ "scraped_at": "2026-12-28T13:48:32+00:00"
+}

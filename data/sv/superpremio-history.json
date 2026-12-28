@@ -1,0 +1,113 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     23,
+     28,
+     36,
+     46
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "game": "superpremio",
+  "game_name": "SuperPremio",
+  "rounds": [
+   {
+    "main": [
+     6,
+     23,
+     32,
+     43,
+     46
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "superpremio",
+  "game_name": "SuperPremio",
+  "rounds": [
+   {
+    "main": [
+     20,
+     21,
+     28,
+     34,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "superpremio",
+  "game_name": "SuperPremio",
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     8,
+     10,
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "game": "superpremio",
+  "game_name": "SuperPremio",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     13,
+     30,
+     38
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": null,
+  "game": "superpremio",
+  "game_name": "SuperPremio",
+  "rounds": [
+   {
+    "main": [
+     3,
+     13,
+     19,
+     33,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ }
+]

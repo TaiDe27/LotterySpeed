@@ -1,0 +1,239 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "11:00",
+    "main": [
+     29
+    ],
+    "extra": []
+   },
+   {
+    "label": "18:00",
+    "main": [
+     18
+    ],
+    "extra": []
+   },
+   {
+    "label": "21:00",
+    "main": [
+     22
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "game": "la-diaria",
+  "game_name": "La Diaria",
+  "rounds": [
+   {
+    "label": "11:00",
+    "main": [
+     74
+    ],
+    "extra": []
+   },
+   {
+    "label": "18:00",
+    "main": [
+     39
+    ],
+    "extra": []
+   },
+   {
+    "label": "21:00",
+    "main": [
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "game": "la-diaria",
+  "game_name": "La Diaria",
+  "rounds": [
+   {
+    "label": "11:00",
+    "main": [
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "18:00",
+    "main": [
+     65
+    ],
+    "extra": []
+   },
+   {
+    "label": "21:00",
+    "main": [
+     94
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "game": "la-diaria",
+  "game_name": "La Diaria",
+  "rounds": [
+   {
+    "label": "11:00",
+    "main": [
+     71
+    ],
+    "extra": []
+   },
+   {
+    "label": "18:00",
+    "main": [
+     87
+    ],
+    "extra": []
+   },
+   {
+    "label": "21:00",
+    "main": [
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "game": "la-diaria",
+  "game_name": "La Diaria",
+  "rounds": [
+   {
+    "label": "11:00",
+    "main": [
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "18:00",
+    "main": [
+     20
+    ],
+    "extra": []
+   },
+   {
+    "label": "21:00",
+    "main": [
+     59
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "game": "la-diaria",
+  "game_name": "La Diaria",
+  "rounds": [
+   {
+    "label": "11:00",
+    "main": [
+     56
+    ],
+    "extra": []
+   },
+   {
+    "label": "18:00",
+    "main": [
+     78
+    ],
+    "extra": []
+   },
+   {
+    "label": "21:00",
+    "main": [
+     51
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "game": "la-diaria",
+  "game_name": "La Diaria",
+  "rounds": [
+   {
+    "label": "11:00",
+    "main": [
+     85
+    ],
+    "extra": []
+   },
+   {
+    "label": "18:00",
+    "main": [
+     31
+    ],
+    "extra": []
+   },
+   {
+    "label": "21:00",
+    "main": [
+     71
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "game": "la-diaria",
+  "game_name": "La Diaria",
+  "rounds": [
+   {
+    "label": "11:00",
+    "main": [
+     44
+    ],
+    "extra": []
+   },
+   {
+    "label": "18:00",
+    "main": [
+     53
+    ],
+    "extra": []
+   },
+   {
+    "label": "21:00",
+    "main": [
+     68
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.sv/"
+ }
+]

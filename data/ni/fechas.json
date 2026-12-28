@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 8127,
+ "game": "fechas",
+ "game_name": "Fechas",
+ "source_url": "https://loto.com.ni/",
+ "rounds": [
+  {
+   "main": [
+    6
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Mes: Mayo",
+ "scraped_at": "2026-12-28T13:48:49+00:00"
+}

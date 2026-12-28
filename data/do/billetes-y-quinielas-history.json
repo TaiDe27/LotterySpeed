@@ -1,0 +1,212 @@
+[
+ {
+  "date": "2026-11-08",
+  "draw_no": 4447,
+  "rounds": [
+   {
+    "label": "1er premio",
+    "main": [
+     1,
+     4,
+     0,
+     9,
+     0,
+     8
+    ],
+    "extra": []
+   },
+   {
+    "label": "2do premio",
+    "main": [
+     1,
+     0,
+     9,
+     0,
+     7,
+     3
+    ],
+    "extra": []
+   },
+   {
+    "label": "3er premio",
+    "main": [
+     0,
+     8,
+     0,
+     0,
+     1,
+     1
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-10-25",
+  "draw_no": 4446,
+  "rounds": [
+   {
+    "label": "1er premio",
+    "main": [
+     2,
+     3,
+     5,
+     0,
+     4,
+     3
+    ],
+    "extra": []
+   },
+   {
+    "label": "2do premio",
+    "main": [
+     3,
+     5,
+     1,
+     4,
+     7,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "3er premio",
+    "main": [
+     2,
+     5,
+     2,
+     9,
+     3,
+     3
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-10-11",
+  "draw_no": 4445,
+  "rounds": [
+   {
+    "label": "1er premio",
+    "main": [
+     1,
+     9,
+     6,
+     1,
+     7,
+     8
+    ],
+    "extra": []
+   },
+   {
+    "label": "2do premio",
+    "main": [
+     1,
+     6,
+     1,
+     6,
+     7,
+     2
+    ],
+    "extra": []
+   },
+   {
+    "label": "3er premio",
+    "main": [
+     3,
+     6,
+     0,
+     0,
+     4,
+     3
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-09-27",
+  "draw_no": 4444,
+  "rounds": [
+   {
+    "label": "1er premio",
+    "main": [
+     3,
+     2,
+     6,
+     8,
+     8,
+     3
+    ],
+    "extra": []
+   },
+   {
+    "label": "2do premio",
+    "main": [
+     3,
+     7,
+     8,
+     1,
+     3,
+     0
+    ],
+    "extra": []
+   },
+   {
+    "label": "3er premio",
+    "main": [
+     3,
+     8,
+     2,
+     1,
+     7,
+     3
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-09-13",
+  "draw_no": 4443,
+  "rounds": [
+   {
+    "label": "1er premio",
+    "main": [
+     3,
+     0,
+     7,
+     0,
+     0,
+     5
+    ],
+    "extra": []
+   },
+   {
+    "label": "2do premio",
+    "main": [
+     0,
+     5,
+     2,
+     6,
+     0,
+     3
+    ],
+    "extra": []
+   },
+   {
+    "label": "3er premio",
+    "main": [
+     1,
+     7,
+     9,
+     8,
+     0,
+     6
+    ],
+    "extra": []
+   }
+  ]
+ }
+]

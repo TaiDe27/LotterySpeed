@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 10236,
+ "game": "juga-3",
+ "game_name": "Jugá 3",
+ "source_url": "https://loto.com.ni/",
+ "rounds": [
+  {
+   "main": [
+    5,
+    7,
+    4
+   ],
+   "extra": []
+  }
+ ],
+ "scraped_at": "2026-12-28T13:48:49+00:00"
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     2,
+     34,
+     39,
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Pozo Revancha: 13.255.429,00"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "game": "5-de-oro-revancha",
+  "game_name": "5 de Oro Revancha",
+  "rounds": [
+   {
+    "main": [
+     5,
+     16,
+     41,
+     44,
+     46
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Pozo Revancha: 6.993.063,00",
+  "source_url": "https://www.loteria.gub.uy/extractosweb/20261220o.pdf",
+  "next_draw_date": "2026-12-23"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "5-de-oro-revancha",
+  "game_name": "5 de Oro Revancha",
+  "rounds": [
+   {
+    "main": [
+     2,
+     12,
+     13,
+     19,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Pozo Revancha: 5.448.542,00",
+  "source_url": "https://www.loteria.gub.uy/extractosweb/20261216o.pdf",
+  "next_draw_date": "2026-12-20"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": null,
+  "game": "5-de-oro-revancha",
+  "game_name": "5 de Oro Revancha",
+  "rounds": [
+   {
+    "main": [
+     10,
+     17,
+     28,
+     36,
+     47
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Pozo Revancha: 22.657.558,00",
+  "source_url": "https://www.loteria.gub.uy/extractosweb/20261213o.pdf",
+  "next_draw_date": "2026-12-16"
+ }
+]

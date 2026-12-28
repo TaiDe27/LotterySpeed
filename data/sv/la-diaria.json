@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-27",
+ "draw_no": null,
+ "game": "la-diaria",
+ "game_name": "La Diaria",
+ "rounds": [
+  {
+   "label": "11:00",
+   "main": [
+    29
+   ],
+   "extra": []
+  },
+  {
+   "label": "18:00",
+   "main": [
+    18
+   ],
+   "extra": []
+  },
+  {
+   "label": "21:00",
+   "main": [
+    22
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://loto.sv/",
+ "scraped_at": "2026-12-28T13:46:22+00:00"
+}

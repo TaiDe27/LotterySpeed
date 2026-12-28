@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-27",
+ "draw_no": null,
+ "game": "gana-mas",
+ "game_name": "Gana Más (Tarde)",
+ "rounds": [
+  {
+   "label": "1er · 2do · 3er",
+   "main": [
+    11,
+    76,
+    39
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://loterianacional.gob.do/",
+ "scraped_at": "2026-12-28T13:44:01+00:00"
+}

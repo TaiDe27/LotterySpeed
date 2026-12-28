@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 583,
+ "game": "juga-4",
+ "game_name": "Jugá 4",
+ "source_url": "https://loto.com.ni/",
+ "rounds": [
+  {
+   "main": [
+    1,
+    5,
+    6,
+    1
+   ],
+   "extra": []
+  }
+ ],
+ "scraped_at": "2026-12-28T13:48:49+00:00"
+}

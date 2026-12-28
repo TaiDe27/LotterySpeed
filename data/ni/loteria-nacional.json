@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-22",
+ "draw_no": 2309,
+ "game": "loteria-nacional",
+ "game_name": "Lotería Nacional",
+ "rounds": [
+  {
+   "label": "Premio mayor",
+   "main": [
+    4,
+    5,
+    9,
+    4,
+    0
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Sucursal: Managua",
+ "jackpot": "C$ 55,000,000",
+ "source_url": "https://loterianacional.com.ni/sorteo/",
+ "next_draw_date": "2026-12-28",
+ "next_jackpot": "C$ 18,000,000",
+ "scraped_at": "2026-12-28T13:48:49+00:00"
+}
