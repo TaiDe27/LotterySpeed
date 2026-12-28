@@ -19,14 +19,38 @@
    ]
   }
  ],
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "tier": "1等",
+   "winners": 2,
+   "prize_per_winner": "113,745,200円"
+  },
+  {
+   "tier": "2等",
+   "winners": 7,
+   "prize_per_winner": "9,749,900円"
+  },
+  {
+   "tier": "3等",
+   "winners": 238,
+   "prize_per_winner": "309,600円"
+  },
+  {
+   "tier": "4等",
+   "winners": 13261,
+   "prize_per_winner": "5,800円"
+  },
+  {
+   "tier": "5等",
+   "winners": 202691,
+   "prize_per_winner": "1,000円"
+  }
+ ],
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
  "carryover": null,
  "jackpot": null,
- "source_url": "https://www.mizuhobank.co.jp/retail/takarakuji/check/loto/loto6/index.html",
- "scraped_at": "2026-12-28T10:11:35+00:00",
- "provisional": true,
- "live_source_url": "https://takarakuji.webcdn.stream.ne.jp/www11/takarakuji/live/index.html"
+ "source_url": "https://www.mizuhobank.co.jp/takarakuji/check/loto/loto6/index.html",
+ "scraped_at": "2026-12-28T10:35:28+00:00"
 }
