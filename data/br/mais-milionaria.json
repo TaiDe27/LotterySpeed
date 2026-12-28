@@ -1,33 +1,82 @@
 {
- "date": "2026-12-27",
- "game": "mais-milionaria",
- "game_name": "+Milionária",
- "draw_no": 419,
- "rounds": [
-  {
-   "label": null,
-   "main": [
-    17,
-    21,
-    26,
-    34,
-    37,
-    41
-   ],
-   "extra": [
-    1,
-    6
-   ]
-  }
- ],
- "prize_breakdown": [],
- "next_draw_date": "2026-12-30",
- "next_jackpot": null,
- "next_draw_promo": null,
- "acumulado": false,
- "jackpot": "R$ 130.000.000,00",
- "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1224805199988824/",
- "scraped_at": "live-read-2026-12-27-facebook-loterias-caixa-double-frame",
- "provisional": true,
- "source": "live"
+  "date": "2026-12-27",
+  "game": "mais-milionaria",
+  "game_name": "+Milionária",
+  "draw_no": 419,
+  "rounds": [
+    {
+      "label": null,
+      "main": [
+        17,
+        21,
+        26,
+        34,
+        37,
+        41
+      ],
+      "extra": [
+        1,
+        6
+      ]
+    }
+  ],
+  "prize_breakdown": [
+    {
+      "tier": "6 acertos + 2 trevos",
+      "winners": 0,
+      "prize_per_winner": "—"
+    },
+    {
+      "tier": "6 acertos + 1 ou nenhum trevo",
+      "winners": 0,
+      "prize_per_winner": "—"
+    },
+    {
+      "tier": "5 acertos + 2 trevos",
+      "winners": 2,
+      "prize_per_winner": "R$ 158.835,75"
+    },
+    {
+      "tier": "5 acertos + 1 ou nenhum trevo",
+      "winners": 23,
+      "prize_per_winner": "R$ 6.138,58"
+    },
+    {
+      "tier": "4 acertos + 2 trevos",
+      "winners": 74,
+      "prize_per_winner": "R$ 2.044,21"
+    },
+    {
+      "tier": "4 acertos + 1 ou nenhum trevo",
+      "winners": 1099,
+      "prize_per_winner": "R$ 137,64"
+    },
+    {
+      "tier": "3 acertos + 2 trevos",
+      "winners": 1401,
+      "prize_per_winner": "R$ 50,00"
+    },
+    {
+      "tier": "3 acertos + 1 trevo",
+      "winners": 11176,
+      "prize_per_winner": "R$ 24,00"
+    },
+    {
+      "tier": "2 acertos + 2 trevos",
+      "winners": 11326,
+      "prize_per_winner": "R$ 12,00"
+    },
+    {
+      "tier": "2 acertos + 1 trevo",
+      "winners": 90709,
+      "prize_per_winner": "R$ 6,00"
+    }
+  ],
+  "next_draw_date": "2026-12-30",
+  "next_jackpot": "R$ 131.000.000,00",
+  "next_draw_promo": null,
+  "acumulado": true,
+  "jackpot": "R$ 130.000.000,00",
+  "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1224805199988824/",
+  "scraped_at": "third-party-dual-source-reconciled-2026-12-27-uol+resultadohoje"
 }

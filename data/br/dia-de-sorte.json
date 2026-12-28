@@ -1,32 +1,56 @@
 {
- "date": "2026-12-27",
- "game": "dia-de-sorte",
- "game_name": "Dia de Sorte",
- "draw_no": 1382,
- "rounds": [
-  {
-   "label": null,
-   "main": [
-    7,
-    10,
-    13,
-    17,
-    20,
-    25,
-    26
-   ],
-   "extra": []
-  }
- ],
- "prize_breakdown": [],
- "next_draw_date": "2026-12-28",
- "next_jackpot": null,
- "next_draw_promo": null,
- "acumulado": false,
- "jackpot": "R$ 2.000.000,00",
- "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1224805199988824/",
- "scraped_at": "live-read-2026-12-27-facebook-loterias-caixa-double-frame",
- "extra_text": "Outubro",
- "provisional": true,
- "source": "live"
+  "date": "2026-12-27",
+  "game": "dia-de-sorte",
+  "game_name": "Dia de Sorte",
+  "draw_no": 1382,
+  "rounds": [
+    {
+      "label": null,
+      "main": [
+        7,
+        10,
+        13,
+        17,
+        20,
+        25,
+        26
+      ],
+      "extra": []
+    }
+  ],
+  "prize_breakdown": [
+    {
+      "tier": "7 acertos",
+      "winners": 0,
+      "prize_per_winner": "—"
+    },
+    {
+      "tier": "6 acertos",
+      "winners": 59,
+      "prize_per_winner": "R$ 2.323,07"
+    },
+    {
+      "tier": "5 acertos",
+      "winners": 2466,
+      "prize_per_winner": "R$ 25,00"
+    },
+    {
+      "tier": "4 acertos",
+      "winners": 29663,
+      "prize_per_winner": "R$ 5,00"
+    },
+    {
+      "tier": "Mês de Sorte",
+      "winners": 90209,
+      "prize_per_winner": "R$ 2,50"
+    }
+  ],
+  "next_draw_date": "2026-12-28",
+  "next_jackpot": "R$ 2.400.000,00",
+  "next_draw_promo": null,
+  "acumulado": true,
+  "jackpot": "R$ 2.000.000,00",
+  "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1224805199988824/",
+  "scraped_at": "third-party-dual-source-reconciled-2026-12-27-uol+resultadohoje",
+  "extra_text": "Outubro"
 }

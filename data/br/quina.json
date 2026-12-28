@@ -1,29 +1,48 @@
 {
- "date": "2026-12-27",
- "game": "quina",
- "game_name": "Quina",
- "draw_no": 7196,
- "rounds": [
-  {
-   "label": null,
-   "main": [
-    18,
-    19,
-    20,
-    63,
-    75
-   ],
-   "extra": []
-  }
- ],
- "prize_breakdown": [],
- "next_draw_date": "2026-12-28",
- "next_jackpot": null,
- "next_draw_promo": null,
- "acumulado": false,
- "jackpot": "R$ 6.389.352,00",
- "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1224805199988824/",
- "scraped_at": "live-read-2026-12-27-facebook-loterias-caixa-double-frame",
- "provisional": true,
- "source": "live"
+  "date": "2026-12-27",
+  "game": "quina",
+  "game_name": "Quina",
+  "draw_no": 7196,
+  "rounds": [
+    {
+      "label": null,
+      "main": [
+        18,
+        19,
+        20,
+        63,
+        75
+      ],
+      "extra": []
+    }
+  ],
+  "prize_breakdown": [
+    {
+      "tier": "5 acertos",
+      "winners": 0,
+      "prize_per_winner": "—"
+    },
+    {
+      "tier": "4 acertos",
+      "winners": 41,
+      "prize_per_winner": "R$ 9.295,28"
+    },
+    {
+      "tier": "3 acertos",
+      "winners": 3984,
+      "prize_per_winner": "R$ 91,10"
+    },
+    {
+      "tier": "2 acertos",
+      "winners": 85329,
+      "prize_per_winner": "R$ 4,25"
+    }
+  ],
+  "next_draw_date": "2026-12-28",
+  "next_jackpot": "R$ 7.500.000,00",
+  "next_draw_promo": null,
+  "acumulado": true,
+  "jackpot": "R$ 6.389.352,00",
+  "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1224805199988824/",
+  "scraped_at": "third-party-dual-source-reconciled-2026-12-27-uol+resultadohoje"
 }

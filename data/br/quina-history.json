@@ -1,56 +1,56 @@
 [
- {
-  "date": "2026-12-27",
-  "draw_no": 7196,
-  "rounds": [
-   {
-    "label": null,
-    "main": [
-     18,
-     19,
-     20,
-     63,
-     75
+  {
+    "date": "2026-12-27",
+    "draw_no": 7196,
+    "rounds": [
+      {
+        "label": null,
+        "main": [
+          18,
+          19,
+          20,
+          63,
+          75
+        ],
+        "extra": []
+      }
     ],
-    "extra": []
-   }
-  ],
-  "jackpot": "R$ 6.389.352,00"
- },
- {
-  "date": "2026-12-24",
-  "draw_no": 7195,
-  "rounds": [
-   {
-    "label": null,
-    "main": [
-     11,
-     27,
-     42,
-     51,
-     68
+    "jackpot": "R$ 6.389.352,00"
+  },
+  {
+    "date": "2026-12-24",
+    "draw_no": 7195,
+    "rounds": [
+      {
+        "label": null,
+        "main": [
+          11,
+          27,
+          42,
+          51,
+          68
+        ],
+        "extra": []
+      }
     ],
-    "extra": []
-   }
-  ],
-  "jackpot": "R$ 6.300.000,00"
- },
- {
-  "date": "2026-12-23",
-  "draw_no": 7194,
-  "rounds": [
-   {
-    "label": null,
-    "main": [
-     13,
-     19,
-     31,
-     46,
-     61
+    "jackpot": "R$ 6.300.000,00"
+  },
+  {
+    "date": "2026-12-23",
+    "draw_no": 7194,
+    "rounds": [
+      {
+        "label": null,
+        "main": [
+          13,
+          19,
+          31,
+          46,
+          61
+        ],
+        "extra": []
+      }
     ],
-    "extra": []
-   }
-  ],
-  "jackpot": null
- }
+    "jackpot": null
+  }
 ]
