@@ -1,36 +1,32 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-27",
  "game": "timemania",
  "game_name": "Timemania",
- "draw_no": 2485,
+ "draw_no": 2486,
  "rounds": [
   {
    "label": null,
    "main": [
-    3,
-    14,
-    15,
+    7,
     17,
-    42,
-    56,
-    70
+    26,
+    31,
+    47,
+    51,
+    67
    ],
    "extra": []
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "5 acertos",
-   "winners": 57,
-   "prize_per_winner": "R$ 1.583,69"
-  }
- ],
- "next_draw_date": "2026-12-27",
- "next_jackpot": "R$ 1.400.000,00",
+ "prize_breakdown": [],
+ "next_draw_date": "2026-12-29",
+ "next_jackpot": null,
  "next_draw_promo": null,
- "acumulado": true,
+ "acumulado": false,
  "jackpot": "R$ 1.400.000,00",
- "source_url": "https://loterias.caixa.gov.br/",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports",
- "extra_text": "CEARÁ/CE"
+ "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1224805199988824/",
+ "scraped_at": "live-read-2026-12-27-facebook-loterias-caixa-double-frame",
+ "extra_text": "BARRA/SC",
+ "provisional": true,
+ "source": "live"
 }

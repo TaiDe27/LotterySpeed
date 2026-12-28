@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-27",
+  "draw_no": 2486,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     17,
+     26,
+     31,
+     47,
+     51,
+     67
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "R$ 1.400.000,00",
+  "extra_text": "BARRA/SC"
+ },
+ {
   "date": "2026-12-24",
   "draw_no": 2485,
   "rounds": [

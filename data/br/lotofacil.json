@@ -1,43 +1,39 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-27",
  "game": "lotofacil",
  "game_name": "Lotofácil",
- "draw_no": 3863,
+ "draw_no": 3864,
  "rounds": [
   {
    "label": null,
    "main": [
     1,
     2,
+    4,
     5,
     6,
     7,
     8,
-    9,
     10,
     11,
     12,
-    13,
+    18,
     19,
-    21,
-    23,
-    24
+    20,
+    22,
+    23
    ],
    "extra": []
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "15 acertos",
-   "winners": 1,
-   "prize_per_winner": "R$ 1.283.139,21"
-  }
- ],
- "next_draw_date": "2026-12-27",
- "next_jackpot": "R$ 2.000.000,00",
+ "prize_breakdown": [],
+ "next_draw_date": "2026-12-28",
+ "next_jackpot": null,
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": "R$ 2.000.000,00",
- "source_url": "https://loterias.caixa.gov.br/",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+ "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1224805199988824/",
+ "scraped_at": "live-read-2026-12-27-facebook-loterias-caixa-double-frame",
+ "provisional": true,
+ "source": "live"
 }

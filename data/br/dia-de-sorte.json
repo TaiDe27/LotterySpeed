@@ -1,30 +1,32 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-27",
  "game": "dia-de-sorte",
  "game_name": "Dia de Sorte",
- "draw_no": 1381,
+ "draw_no": 1382,
  "rounds": [
   {
    "label": null,
    "main": [
-    4,
-    8,
-    15,
+    7,
+    10,
+    13,
+    17,
     20,
-    22,
-    26,
-    30
+    25,
+    26
    ],
    "extra": []
   }
  ],
  "prize_breakdown": [],
- "next_draw_date": "2026-12-27",
- "next_jackpot": "R$ 2.000.000,00",
+ "next_draw_date": "2026-12-28",
+ "next_jackpot": null,
  "next_draw_promo": null,
- "acumulado": true,
+ "acumulado": false,
  "jackpot": "R$ 2.000.000,00",
- "source_url": "https://loterias.caixa.gov.br/",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports",
- "extra_text": "Outubro"
+ "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1224805199988824/",
+ "scraped_at": "live-read-2026-12-27-facebook-loterias-caixa-double-frame",
+ "extra_text": "Outubro",
+ "provisional": true,
+ "source": "live"
 }
