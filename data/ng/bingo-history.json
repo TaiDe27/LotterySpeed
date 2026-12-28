@@ -1,5 +1,43 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_time": "15:45",
+  "winning": [
+   75,
+   8,
+   63,
+   14,
+   2
+  ],
+  "machine": [
+   86,
+   90,
+   38,
+   83,
+   32
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     75,
+     8,
+     63,
+     14,
+     2
+    ],
+    "extra": [
+     86,
+     90,
+     38,
+     83,
+     32
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
+ },
+ {
   "date": "2026-12-24",
   "draw_time": "22:45",
   "winning": [

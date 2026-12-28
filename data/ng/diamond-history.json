@@ -1,5 +1,43 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_time": "09:45",
+  "winning": [
+   64,
+   89,
+   55,
+   9,
+   79
+  ],
+  "machine": [
+   4,
+   82,
+   45,
+   48,
+   47
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     64,
+     89,
+     55,
+     9,
+     79
+    ],
+    "extra": [
+     4,
+     82,
+     45,
+     48,
+     47
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/diamond-lotto"
+ },
+ {
   "date": "2026-12-24",
   "draw_time": "15:45",
   "winning": [

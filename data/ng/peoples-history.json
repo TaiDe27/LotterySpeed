@@ -1,5 +1,43 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_time": "12:45",
+  "winning": [
+   27,
+   67,
+   3,
+   89,
+   48
+  ],
+  "machine": [
+   59,
+   30,
+   21,
+   53,
+   7
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     27,
+     67,
+     3,
+     89,
+     48
+    ],
+    "extra": [
+     59,
+     30,
+     21,
+     53,
+     7
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/peoples-lotto"
+ },
+ {
   "date": "2026-12-24",
   "draw_time": "09:45",
   "winning": [
