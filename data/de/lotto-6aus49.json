@@ -1,75 +1,29 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-26",
  "game": "lotto-6aus49",
  "game_name": "LOTTO 6aus49",
- "draw_no": 20261223,
+ "draw_no": 20261226,
  "rounds": [
   {
    "label": null,
    "main": [
-    8,
-    16,
-    33,
-    36,
-    37,
-    45
+    13,
+    14,
+    17,
+    40,
+    45,
+    48
    ],
    "extra": [
-    5
+    0
    ]
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "Klasse 1: 6 Richtige + SZ",
-   "winners": 0,
-   "prize_per_winner": "—"
-  },
-  {
-   "tier": "Klasse 2: 6 Richtige",
-   "winners": 0,
-   "prize_per_winner": "—"
-  },
-  {
-   "tier": "Klasse 3: 5 Richtige + SZ",
-   "winners": 23,
-   "prize_per_winner": "20.333,10 €"
-  },
-  {
-   "tier": "Klasse 4: 5 Richtige",
-   "winners": 255,
-   "prize_per_winner": "5.466,60 €"
-  },
-  {
-   "tier": "Klasse 5: 4 Richtige + SZ",
-   "winners": 1625,
-   "prize_per_winner": "237,90 €"
-  },
-  {
-   "tier": "Klasse 6: 4 Richtige",
-   "winners": 14098,
-   "prize_per_winner": "65,00 €"
-  },
-  {
-   "tier": "Klasse 7: 3 Richtige + SZ",
-   "winners": 33794,
-   "prize_per_winner": "23,10 €"
-  },
-  {
-   "tier": "Klasse 8: 3 Richtige",
-   "winners": 282424,
-   "prize_per_winner": "13,00 €"
-  },
-  {
-   "tier": "Klasse 9: 2 Richtige + SZ",
-   "winners": 267644,
-   "prize_per_winner": "6,00 €"
-  }
- ],
+ "prize_breakdown": [],
  "next_draw_date": null,
- "next_jackpot": "ca. 8 Mio. €",
+ "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.lotto.de/lotto-6aus49/lottozahlen",
- "jackpot": "ca. 8 Mio. €",
- "scraped_at": "2026-12-26T12:12:03+00:00"
+ "jackpot": null,
+ "scraped_at": "2026-12-26T20:05:55+00:00"
 }
