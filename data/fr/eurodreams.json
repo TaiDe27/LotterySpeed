@@ -1,70 +1,33 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "draw_time": "21:00",
  "game": "eurodreams",
  "game_name": "EuroDreams",
  "fdj_game_name": "eurodreams",
- "draw_no": 26103,
+ "draw_no": 26104,
  "rounds": [
   {
    "label": null,
    "main": [
-    1,
-    12,
-    13,
-    23,
+    14,
+    19,
+    21,
+    31,
     32,
-    40
+    35
    ],
    "extra": [
-    1
+    4
    ]
   }
  ],
  "extra_label": "Numéro Dream",
  "extra_text": null,
- "prize_breakdown": [
-  {
-   "tier": "6+1",
-   "winners": 0,
-   "prize_per_winner": "—",
-   "france_winners": 0
-  },
-  {
-   "tier": "6+0",
-   "winners": 1,
-   "prize_per_winner": "2 000 €/mois pendant 5 ans",
-   "france_winners": 0
-  },
-  {
-   "tier": "5",
-   "winners": 132,
-   "prize_per_winner": "463,20 €",
-   "france_winners": 30
-  },
-  {
-   "tier": "4",
-   "winners": 5451,
-   "prize_per_winner": "31,40 €",
-   "france_winners": 1245
-  },
-  {
-   "tier": "3",
-   "winners": 73515,
-   "prize_per_winner": "4,80 €",
-   "france_winners": 17199
-  },
-  {
-   "tier": "2",
-   "winners": 430386,
-   "prize_per_winner": "2,50 €",
-   "france_winners": 104949
-  }
- ],
+ "prize_breakdown": [],
  "jackpot": "20 000 €/mois pendant 30 ans",
- "next_draw_date": "2026-12-28",
+ "next_draw_date": "2026-12-31",
  "next_jackpot": "Jusqu'à 20 000 €/mois pendant 30 ans",
  "next_draw_promo": null,
  "source_url": "https://www.fdj.fr/jeux-de-tirage/eurodreams/resultats",
- "scraped_at": "seed-2026-12-26-fdj-official-page"
+ "scraped_at": "2026-12-28T20:09:25+00:00"
 }
