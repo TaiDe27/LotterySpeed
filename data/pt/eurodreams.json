@@ -1,20 +1,20 @@
 {
- "date": "2026-12-24",
- "draw_no": 103,
+ "date": "2026-12-28",
+ "draw_no": 104,
  "game": "eurodreams",
  "game_name": "EuroDreams",
  "rounds": [
   {
    "main": [
-    1,
-    12,
-    13,
-    23,
+    14,
+    19,
+    21,
+    31,
     32,
-    40
+    35
    ],
    "extra": [
-    1
+    4
    ],
    "extra_labels": [
     "Nº de Sonho"
@@ -29,31 +29,31 @@
   },
   {
    "tier": "2.º Prémio · 6 Números",
-   "winners": 1,
+   "winners": 0,
    "prize_per_winner": "€ 2.000/mês x 5 anos"
   },
   {
    "tier": "3.º Prémio · 5 Números",
-   "winners": 132,
-   "prize_per_winner": "€ 463,26"
+   "winners": 80,
+   "prize_per_winner": "€ 697,06"
   },
   {
    "tier": "4.º Prémio · 4 Números",
-   "winners": 5451,
-   "prize_per_winner": "€ 31,44"
+   "winners": 3708,
+   "prize_per_winner": "€ 42,15"
   },
   {
    "tier": "5.º Prémio · 3 Números",
-   "winners": 73515,
-   "prize_per_winner": "€ 4,89"
+   "winners": 55390,
+   "prize_per_winner": "€ 5,92"
   },
   {
    "tier": "6.º Prémio · 2 Números",
-   "winners": 430386,
+   "winners": 339133,
    "prize_per_winner": "€ 2,50"
   }
  ],
  "source_url": "https://www.jogossantacasa.pt/web/ResultsBoard/EuroDreams",
  "jackpot": "€20.000/mês x 30 anos",
- "scraped_at": "2026-12-28T08:30:17+00:00"
+ "scraped_at": "2026-12-28T21:55:34+00:00"
 }
