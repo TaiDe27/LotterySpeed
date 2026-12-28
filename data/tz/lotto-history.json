@@ -1,0 +1,178 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 613,
+  "rounds": [
+   {
+    "main": [
+     7,
+     13,
+     14,
+     17,
+     36,
+     40
+    ],
+    "extra": [
+     29
+    ],
+    "extra_labels": [
+     "Mpira wa Bonasi"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 609,
+  "rounds": [
+   {
+    "main": [
+     13,
+     21,
+     26,
+     32,
+     41,
+     47
+    ],
+    "extra": [
+     23
+    ],
+    "extra_labels": [
+     "Mpira wa Bonasi"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 608,
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     13,
+     14,
+     40,
+     45
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "Mpira wa Bonasi"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 606,
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     5,
+     6,
+     12,
+     27
+    ],
+    "extra": [
+     43
+    ],
+    "extra_labels": [
+     "Mpira wa Bonasi"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 595,
+  "rounds": [
+   {
+    "main": [
+     13,
+     21,
+     23,
+     24,
+     29,
+     43
+    ],
+    "extra": [
+     46
+    ],
+    "extra_labels": [
+     "Mpira wa Bonasi"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 593,
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     7,
+     19,
+     44,
+     45
+    ],
+    "extra": [
+     27
+    ],
+    "extra_labels": [
+     "Mpira wa Bonasi"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 592,
+  "rounds": [
+   {
+    "main": [
+     17,
+     28,
+     35,
+     37,
+     42,
+     46
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Mpira wa Bonasi"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 590,
+  "rounds": [
+   {
+    "main": [
+     8,
+     24,
+     25,
+     29,
+     31,
+     36
+    ],
+    "extra": [
+     28
+    ],
+    "extra_labels": [
+     "Mpira wa Bonasi"
+    ]
+   }
+  ]
+ }
+]

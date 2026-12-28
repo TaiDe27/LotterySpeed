@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "aqueceu",
+ "game_name": "Loto 5/90 Aqueceu",
+ "rounds": [
+  {
+   "main": [
+    26,
+    36,
+    63,
+    68,
+    87
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://www.lotarianacional.co.ao/",
+ "scraped_at": "2026-12-28T13:41:06+00:00"
+}

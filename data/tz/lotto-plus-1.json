@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 613,
+ "game": "lotto-plus-1",
+ "game_name": "LOTTO PLUS 1",
+ "rounds": [
+  {
+   "main": [
+    3,
+    10,
+    27,
+    28,
+    30,
+    40
+   ],
+   "extra": [
+    42
+   ],
+   "extra_labels": [
+    "Mpira wa Bonasi"
+   ]
+  }
+ ],
+ "source_url": "https://www.instagram.com/p/Dha9YYxnJZN/"
+}

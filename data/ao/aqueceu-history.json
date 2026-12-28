@@ -1,0 +1,227 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     26,
+     36,
+     63,
+     68,
+     87
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "game": "aqueceu",
+  "game_name": "Loto 5/90 Aqueceu",
+  "rounds": [
+   {
+    "main": [
+     17,
+     33,
+     37,
+     51,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "game": "aqueceu",
+  "game_name": "Loto 5/90 Aqueceu",
+  "rounds": [
+   {
+    "main": [
+     11,
+     27,
+     40,
+     49,
+     76
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "game": "aqueceu",
+  "game_name": "Loto 5/90 Aqueceu",
+  "rounds": [
+   {
+    "main": [
+     15,
+     17,
+     38,
+     43,
+     69
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "game": "aqueceu",
+  "game_name": "Loto 5/90 Aqueceu",
+  "rounds": [
+   {
+    "main": [
+     31,
+     46,
+     63,
+     66,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "game": "aqueceu",
+  "game_name": "Loto 5/90 Aqueceu",
+  "rounds": [
+   {
+    "main": [
+     10,
+     38,
+     48,
+     52,
+     64
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "game": "aqueceu",
+  "game_name": "Loto 5/90 Aqueceu",
+  "rounds": [
+   {
+    "main": [
+     20,
+     32,
+     48,
+     50,
+     71
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "game": "aqueceu",
+  "game_name": "Loto 5/90 Aqueceu",
+  "rounds": [
+   {
+    "main": [
+     2,
+     17,
+     29,
+     67,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "aqueceu",
+  "game_name": "Loto 5/90 Aqueceu",
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     53,
+     57,
+     87
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": null,
+  "game": "aqueceu",
+  "game_name": "Loto 5/90 Aqueceu",
+  "rounds": [
+   {
+    "main": [
+     28,
+     30,
+     52,
+     60,
+     71
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "game": "aqueceu",
+  "game_name": "Loto 5/90 Aqueceu",
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     51,
+     57,
+     75
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "aqueceu",
+  "game_name": "Loto 5/90 Aqueceu",
+  "rounds": [
+   {
+    "main": [
+     11,
+     15,
+     22,
+     46,
+     87
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ }
+]

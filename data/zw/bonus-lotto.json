@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 202612261950,
+ "game": "bonus-lotto",
+ "game_name": "Bonus Lotto",
+ "rounds": [
+  {
+   "main": [
+    4,
+    8,
+    12,
+    20,
+    30,
+    33
+   ],
+   "extra": [
+    13
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "extra_text": "Draw time: 19:50 CAT",
+ "source_url": "https://www.africalotto.co.zw/en/result?controller=result_bonus",
+ "scraped_at": "2026-12-28T13:41:18+00:00"
+}

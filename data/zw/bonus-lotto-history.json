@@ -1,0 +1,25 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 202612261950,
+  "rounds": [
+   {
+    "main": [
+     4,
+     8,
+     12,
+     20,
+     30,
+     33
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw time: 19:50 CAT"
+ }
+]

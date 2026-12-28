@@ -1,0 +1,227 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     6,
+     9,
+     17,
+     47
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "game": "kazola",
+  "game_name": "Loto 5/90 Kazola",
+  "rounds": [
+   {
+    "main": [
+     8,
+     19,
+     25,
+     34,
+     82
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "game": "kazola",
+  "game_name": "Loto 5/90 Kazola",
+  "rounds": [
+   {
+    "main": [
+     21,
+     29,
+     65,
+     80,
+     84
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "game": "kazola",
+  "game_name": "Loto 5/90 Kazola",
+  "rounds": [
+   {
+    "main": [
+     1,
+     40,
+     41,
+     48,
+     72
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "game": "kazola",
+  "game_name": "Loto 5/90 Kazola",
+  "rounds": [
+   {
+    "main": [
+     12,
+     30,
+     43,
+     59,
+     68
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "game": "kazola",
+  "game_name": "Loto 5/90 Kazola",
+  "rounds": [
+   {
+    "main": [
+     6,
+     15,
+     25,
+     60,
+     63
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "game": "kazola",
+  "game_name": "Loto 5/90 Kazola",
+  "rounds": [
+   {
+    "main": [
+     30,
+     31,
+     40,
+     42,
+     64
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "kazola",
+  "game_name": "Loto 5/90 Kazola",
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     14,
+     70,
+     78
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": null,
+  "game": "kazola",
+  "game_name": "Loto 5/90 Kazola",
+  "rounds": [
+   {
+    "main": [
+     31,
+     42,
+     46,
+     60,
+     83
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "game": "kazola",
+  "game_name": "Loto 5/90 Kazola",
+  "rounds": [
+   {
+    "main": [
+     9,
+     20,
+     34,
+     43,
+     59
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "kazola",
+  "game_name": "Loto 5/90 Kazola",
+  "rounds": [
+   {
+    "main": [
+     19,
+     54,
+     77,
+     85,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": null,
+  "game": "kazola",
+  "game_name": "Loto 5/90 Kazola",
+  "rounds": [
+   {
+    "main": [
+     13,
+     28,
+     55,
+     72,
+     84
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
+ }
+]
