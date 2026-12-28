@@ -1,20 +1,20 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-27",
  "game": "sans-topu",
  "game_name": "Şans Topu",
- "draw_no": 102,
+ "draw_no": 103,
  "rounds": [
   {
    "label": null,
    "main": [
-    2,
-    18,
-    19,
-    23,
-    30
+    10,
+    13,
+    15,
+    22,
+    31
    ],
    "extra": [
-    13
+    9
    ],
    "extra_labels": [
     "Şans Topu (+)"
@@ -24,55 +24,55 @@
  "prize_breakdown": [
   {
    "tier": "5+1 bilen",
-   "winners": 0,
-   "prize_per_winner": "0,00 TL"
+   "winners": 2,
+   "prize_per_winner": "3.753.731,1 TL"
   },
   {
    "tier": "5 bilen",
-   "winners": 7,
-   "prize_per_winner": "30.047,25 TL"
+   "winners": 4,
+   "prize_per_winner": "62.758,9 TL"
   },
   {
    "tier": "4+1 bilen",
-   "winners": 58,
-   "prize_per_winner": "3.626,35 TL"
+   "winners": 81,
+   "prize_per_winner": "3.099,2 TL"
   },
   {
    "tier": "4 bilen",
-   "winners": 813,
-   "prize_per_winner": "323,35 TL"
+   "winners": 1011,
+   "prize_per_winner": "310,35 TL"
   },
   {
    "tier": "3+1 bilen",
-   "winners": 1912,
-   "prize_per_winner": "165,00 TL"
+   "winners": 2283,
+   "prize_per_winner": "164,9 TL"
   },
   {
    "tier": "3 bilen",
-   "winners": 24055,
-   "prize_per_winner": "52,45 TL"
+   "winners": 28529,
+   "prize_per_winner": "52,75 TL"
   },
   {
    "tier": "2+1 bilen",
-   "winners": 17334,
-   "prize_per_winner": "66,70 TL"
+   "winners": 20107,
+   "prize_per_winner": "68,65 TL"
   },
   {
    "tier": "1+1 bilen",
-   "winners": 55809,
-   "prize_per_winner": "32,95 TL"
+   "winners": 64093,
+   "prize_per_winner": "34,25 TL"
   },
   {
    "tier": "0+1 bilen",
-   "winners": 54058,
-   "prize_per_winner": "34,00 TL"
+   "winners": 64285,
+   "prize_per_winner": "34,15 TL"
   }
  ],
- "jackpot": "3.423.226,29 TL",
- "devretti": true,
+ "jackpot": "3.753.731,1 TL",
+ "devretti": false,
  "next_draw_date": null,
- "next_jackpot": "3.423.226,29 TL",
+ "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.millipiyangoonline.com/sans-topu/cekilis-sonuclari",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+ "scraped_at": "2026-12-27T22:33+03:00-official-millipiyangoonline-browser"
 }

@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-27",
+  "draw_no": 155,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     17,
+     21,
+     43,
+     48,
+     55
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.366.420.821,78 TL",
+  "devretti": true
+ },
+ {
   "date": "2026-12-24",
   "draw_no": 154,
   "rounds": [

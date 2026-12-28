@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-27",
+  "draw_no": 103,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     10,
+     13,
+     15,
+     22,
+     31
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Şans Topu (+)"
+    ]
+   }
+  ],
+  "jackpot": "3.753.731,1 TL",
+  "devretti": false
+ },
+ {
   "date": "2026-12-23",
   "draw_no": 102,
   "rounds": [

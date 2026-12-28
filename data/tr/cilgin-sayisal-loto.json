@@ -1,22 +1,22 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-26",
  "game": "cilgin-sayisal-loto",
  "game_name": "Çılgın Sayısal Loto",
- "draw_no": 153,
+ "draw_no": 154,
  "rounds": [
   {
    "label": null,
    "main": [
-    1,
+    8,
+    26,
     31,
-    34,
-    37,
-    64,
-    70
+    39,
+    44,
+    71
    ],
    "extra": [
-    49,
-    67
+    63,
+    37
    ],
    "extra_labels": [
     "Joker",
@@ -37,50 +37,70 @@
   },
   {
    "tier": "5 bilen",
+   "winners": 2,
+   "prize_per_winner": "1.882.500,40 TL"
+  },
+  {
+   "tier": "4 bilen",
+   "winners": 2000,
+   "prize_per_winner": "1.882,50 TL"
+  },
+  {
+   "tier": "3 bilen",
+   "winners": 11557,
+   "prize_per_winner": "814,40 TL"
+  },
+  {
+   "tier": "2 bilen",
+   "winners": 164906,
+   "prize_per_winner": "85,60 TL"
+  },
+  {
+   "tier": "6+SüperStar bilen",
    "winners": 0,
    "prize_per_winner": "0,00 TL"
   },
   {
-   "tier": "4 bilen",
-   "winners": 177,
-   "prize_per_winner": "31.947,10 TL"
+   "tier": "5+1 (Joker)+SüperStar bilen",
+   "winners": 0,
+   "prize_per_winner": "0,00 TL"
   },
   {
-   "tier": "3 bilen",
-   "winners": 7016,
-   "prize_per_winner": "1.007,45 TL"
+   "tier": "5+SüperStar bilen",
+   "winners": 0,
+   "prize_per_winner": "0,00 TL"
   },
   {
-   "tier": "2 bilen",
-   "winners": 112871,
-   "prize_per_winner": "93,90 TL"
+   "tier": "4+SüperStar bilen",
+   "winners": 3,
+   "prize_per_winner": "94.125,00 TL"
   },
   {
    "tier": "3+SüperStar bilen",
-   "winners": 15,
-   "prize_per_winner": "100.745,00 TL"
+   "winners": 23,
+   "prize_per_winner": "81.440,00 TL"
   },
   {
    "tier": "2+SüperStar bilen",
-   "winners": 315,
+   "winners": 392,
    "prize_per_winner": "2.500,00 TL"
   },
   {
    "tier": "1+SüperStar bilen",
-   "winners": 1881,
+   "winners": 2638,
    "prize_per_winner": "250,00 TL"
   },
   {
    "tier": "0+SüperStar bilen",
-   "winners": 4340,
+   "winners": 5630,
    "prize_per_winner": "125,00 TL"
   }
  ],
- "jackpot": "360.484.612,09 TL",
+ "jackpot": "369.661.801,54 TL",
  "devretti": true,
  "next_draw_date": null,
- "next_jackpot": "360.484.612,09 TL",
+ "next_jackpot": "369.661.801,54 TL",
  "next_draw_promo": null,
  "source_url": "https://www.millipiyangoonline.com/sayisal-loto/cekilis-sonuclari",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+ "scraped_at": "2026-12-26T21:54+03:00-official-millipiyangoonline-browser"
 }
