@@ -1,7 +1,49 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_no": 5621,
+  "rounds": [
+   {
+    "label": "1.º Prémio",
+    "main": [
+     3,
+     7,
+     2,
+     6,
+     1
+    ],
+    "extra": []
+   },
+   {
+    "label": "2.º Prémio",
+    "main": [
+     1,
+     1,
+     6,
+     2,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "3.º Prémio",
+    "main": [
+     5,
+     0,
+     1,
+     8,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Starter / Consolation: 47086 57713 59262 36208 59341 06571 43919 58143 04692 46946 25382 48038"
+ },
+ {
   "date": "2026-12-27",
   "draw_no": 5620,
+  "game": "pools",
+  "game_name": "Mozambique Pools",
   "rounds": [
    {
     "label": "1.º Prémio",
@@ -37,7 +79,8 @@
     "extra": []
    }
   ],
-  "extra_text": "Starter / Consolation: 04470 86794 22993 78072 25192 73608 17471 77399 08182 15684 03436 24226"
+  "extra_text": "Starter / Consolation: 04470 86794 22993 78072 25192 73608 17471 77399 08182 15684 03436 24226",
+  "source_url": "https://www.mozambiquepools.com/results"
  },
  {
   "date": "2026-12-26",
