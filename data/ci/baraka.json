@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-23",
+ "draw_no": null,
+ "game": "baraka",
+ "game_name": "Loto Bonheur Baraka",
+ "rounds": [
+  {
+   "label": "Gagnants",
+   "main": [
+    14,
+    20,
+    25,
+    48,
+    52
+   ],
+   "extra": []
+  },
+  {
+   "label": "Machine",
+   "main": [
+    16,
+    28,
+    37,
+    43,
+    72
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://lotobonheur.ci/resultats",
+ "scraped_at": "2026-12-28T14:33:16+00:00"
+}

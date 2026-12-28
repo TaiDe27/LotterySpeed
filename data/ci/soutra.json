@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "soutra",
+ "game_name": "Loto Bonheur Soutra",
+ "rounds": [
+  {
+   "label": "Gagnants",
+   "main": [
+    12,
+    14,
+    28,
+    46,
+    75
+   ],
+   "extra": []
+  },
+  {
+   "label": "Machine",
+   "main": [
+    36,
+    41,
+    44,
+    66,
+    89
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://lotobonheur.ci/resultats",
+ "scraped_at": "2026-12-28T14:33:16+00:00"
+}

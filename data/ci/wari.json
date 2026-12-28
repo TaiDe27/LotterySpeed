@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-25",
+ "draw_no": null,
+ "game": "wari",
+ "game_name": "Loto Bonheur Wari",
+ "rounds": [
+  {
+   "label": "Gagnants",
+   "main": [
+    18,
+    38,
+    49,
+    68,
+    80
+   ],
+   "extra": []
+  },
+  {
+   "label": "Machine",
+   "main": [
+    2,
+    45,
+    75,
+    81,
+    88
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://lotobonheur.ci/resultats",
+ "scraped_at": "2026-12-28T14:33:16+00:00"
+}

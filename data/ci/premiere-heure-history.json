@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     6,
+     8,
+     22,
+     36,
+     81
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     29,
+     51,
+     70,
+     77,
+     86
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "premiere-heure",
+  "game_name": "Loto Bonheur Premiere Heure",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     8,
+     17,
+     30,
+     31,
+     79
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     11,
+     24,
+     35,
+     71,
+     88
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": null,
+  "game": "premiere-heure",
+  "game_name": "Loto Bonheur Premiere Heure",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     9,
+     13,
+     16,
+     63,
+     67
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     4,
+     15,
+     23,
+     88,
+     89
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": null,
+  "game": "premiere-heure",
+  "game_name": "Loto Bonheur Premiere Heure",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     17,
+     22,
+     48,
+     57,
+     81
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     34,
+     37,
+     40,
+     47,
+     88
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

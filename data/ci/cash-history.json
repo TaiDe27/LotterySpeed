@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     7,
+     14,
+     15,
+     56,
+     79
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     32,
+     46,
+     76,
+     80,
+     86
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": null,
+  "game": "cash",
+  "game_name": "Loto Bonheur Cash",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     13,
+     18,
+     48,
+     67,
+     79
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     15,
+     21,
+     62,
+     78,
+     88
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": null,
+  "game": "cash",
+  "game_name": "Loto Bonheur Cash",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     9,
+     10,
+     34,
+     56,
+     61
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     49,
+     70,
+     74,
+     77,
+     85
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": null,
+  "game": "cash",
+  "game_name": "Loto Bonheur Cash",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     26,
+     35,
+     36,
+     80,
+     82
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     13,
+     42,
+     46,
+     83,
+     87
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

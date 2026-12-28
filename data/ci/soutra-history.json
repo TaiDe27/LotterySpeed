@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     12,
+     14,
+     28,
+     46,
+     75
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     36,
+     41,
+     44,
+     66,
+     89
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "soutra",
+  "game_name": "Loto Bonheur Soutra",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     4,
+     9,
+     23,
+     24,
+     38
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     20,
+     36,
+     44,
+     45,
+     87
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "game": "soutra",
+  "game_name": "Loto Bonheur Soutra",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     13,
+     26,
+     35,
+     44,
+     84
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     9,
+     22,
+     31,
+     73,
+     76
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": null,
+  "game": "soutra",
+  "game_name": "Loto Bonheur Soutra",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     7,
+     41,
+     46,
+     82,
+     89
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     8,
+     9,
+     13,
+     66,
+     83
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

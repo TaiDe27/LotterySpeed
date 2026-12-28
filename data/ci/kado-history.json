@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     23,
+     31,
+     36,
+     53,
+     71
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     9,
+     14,
+     16,
+     17,
+     34
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "game": "kado",
+  "game_name": "Loto Bonheur Kado",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     10,
+     14,
+     36,
+     49,
+     58
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     46,
+     60,
+     70,
+     86,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": null,
+  "game": "kado",
+  "game_name": "Loto Bonheur Kado",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     24,
+     33,
+     67,
+     84,
+     86
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     3,
+     8,
+     44,
+     46,
+     73
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": null,
+  "game": "kado",
+  "game_name": "Loto Bonheur Kado",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     2,
+     57,
+     69,
+     74,
+     80
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     25,
+     30,
+     40,
+     46,
+     52
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     12,
+     21,
+     50,
+     86,
+     89
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     9,
+     20,
+     31,
+     68,
+     88
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "game": "benediction",
+  "game_name": "Loto Bonheur Benediction",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     16,
+     39,
+     43,
+     47,
+     74
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     6,
+     49,
+     62,
+     64,
+     84
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": null,
+  "game": "benediction",
+  "game_name": "Loto Bonheur Benediction",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     7,
+     18,
+     27,
+     53,
+     57
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     4,
+     14,
+     39,
+     62,
+     69
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-06",
+  "draw_no": null,
+  "game": "benediction",
+  "game_name": "Loto Bonheur Benediction",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     12,
+     30,
+     34,
+     64,
+     73
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     37,
+     42,
+     56,
+     61,
+     69
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

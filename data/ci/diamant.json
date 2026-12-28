@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "diamant",
+ "game_name": "Loto Bonheur Diamant",
+ "rounds": [
+  {
+   "label": "Gagnants",
+   "main": [
+    20,
+    38,
+    61,
+    64,
+    75
+   ],
+   "extra": []
+  },
+  {
+   "label": "Machine",
+   "main": [
+    5,
+    33,
+    42,
+    55,
+    86
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://lotobonheur.ci/resultats",
+ "scraped_at": "2026-12-28T14:33:16+00:00"
+}

@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "etoile",
+ "game_name": "Loto Bonheur Etoile",
+ "rounds": [
+  {
+   "label": "Gagnants",
+   "main": [
+    30,
+    36,
+    52,
+    84,
+    90
+   ],
+   "extra": []
+  },
+  {
+   "label": "Machine",
+   "main": [
+    12,
+    31,
+    58,
+    76,
+    83
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://lotobonheur.ci/resultats",
+ "scraped_at": "2026-12-28T14:33:16+00:00"
+}

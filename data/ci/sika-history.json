@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     20,
+     41,
+     64,
+     81,
+     85
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     12,
+     19,
+     54,
+     66,
+     90
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": null,
+  "game": "sika",
+  "game_name": "Loto Bonheur Sika",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     2,
+     12,
+     18,
+     21,
+     61
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     7,
+     35,
+     52,
+     80,
+     85
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": null,
+  "game": "sika",
+  "game_name": "Loto Bonheur Sika",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     37,
+     77,
+     78,
+     79,
+     84
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     22,
+     40,
+     70,
+     73,
+     76
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": null,
+  "game": "sika",
+  "game_name": "Loto Bonheur Sika",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     6,
+     25,
+     34,
+     58,
+     75
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     5,
+     15,
+     40,
+     49,
+     85
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

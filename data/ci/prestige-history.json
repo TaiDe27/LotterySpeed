@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     10,
+     25,
+     37,
+     57,
+     72
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     8,
+     18,
+     49,
+     74,
+     89
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "game": "prestige",
+  "game_name": "Loto Bonheur Prestige",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     20,
+     21,
+     61,
+     64,
+     80
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     12,
+     28,
+     38,
+     48,
+     49
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": null,
+  "game": "prestige",
+  "game_name": "Loto Bonheur Prestige",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     36,
+     71,
+     79,
+     85,
+     88
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     14,
+     29,
+     34,
+     47,
+     73
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-06",
+  "draw_no": null,
+  "game": "prestige",
+  "game_name": "Loto Bonheur Prestige",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     20,
+     26,
+     55,
+     61,
+     62
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     2,
+     6,
+     42,
+     49,
+     69
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

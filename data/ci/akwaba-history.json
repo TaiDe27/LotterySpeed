@@ -1,0 +1,92 @@
+[
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     30,
+     34,
+     50,
+     74,
+     86
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     5,
+     20,
+     60,
+     67,
+     70
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": null,
+  "game": "akwaba",
+  "game_name": "Loto Bonheur Akwaba",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     12,
+     23,
+     66,
+     80,
+     85
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     4,
+     5,
+     32,
+     58,
+     69
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": null,
+  "game": "akwaba",
+  "game_name": "Loto Bonheur Akwaba",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     53,
+     63,
+     77,
+     81,
+     86
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     2,
+     4,
+     26,
+     37,
+     51
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

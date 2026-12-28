@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     30,
+     36,
+     52,
+     84,
+     90
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     12,
+     31,
+     58,
+     76,
+     83
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "game": "etoile",
+  "game_name": "Loto Bonheur Etoile",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     16,
+     28,
+     46,
+     51,
+     65
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     12,
+     21,
+     44,
+     76,
+     77
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": null,
+  "game": "etoile",
+  "game_name": "Loto Bonheur Etoile",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     29,
+     37,
+     38,
+     46,
+     87
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     2,
+     14,
+     60,
+     68,
+     78
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": null,
+  "game": "etoile",
+  "game_name": "Loto Bonheur Etoile",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     2,
+     17,
+     78,
+     80,
+     85
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     19,
+     28,
+     44,
+     58,
+     77
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

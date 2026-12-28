@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     20,
+     38,
+     61,
+     64,
+     75
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     5,
+     33,
+     42,
+     55,
+     86
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "diamant",
+  "game_name": "Loto Bonheur Diamant",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     16,
+     24,
+     67,
+     77,
+     80
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     11,
+     21,
+     45,
+     60,
+     63
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "game": "diamant",
+  "game_name": "Loto Bonheur Diamant",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     31,
+     37,
+     43,
+     51,
+     64
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     41,
+     44,
+     67,
+     87,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": null,
+  "game": "diamant",
+  "game_name": "Loto Bonheur Diamant",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     7,
+     43,
+     48,
+     66,
+     73
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     26,
+     37,
+     53,
+     59,
+     87
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

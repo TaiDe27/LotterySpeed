@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-27",
+ "draw_no": null,
+ "game": "prestige",
+ "game_name": "Loto Bonheur Prestige",
+ "rounds": [
+  {
+   "label": "Gagnants",
+   "main": [
+    10,
+    25,
+    37,
+    57,
+    72
+   ],
+   "extra": []
+  },
+  {
+   "label": "Machine",
+   "main": [
+    8,
+    18,
+    49,
+    74,
+    89
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://lotobonheur.ci/resultats",
+ "scraped_at": "2026-12-28T14:33:16+00:00"
+}

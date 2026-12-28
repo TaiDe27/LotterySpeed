@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     32,
+     46,
+     59,
+     62,
+     67
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     5,
+     8,
+     33,
+     55,
+     87
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "game": "privilege",
+  "game_name": "Loto Bonheur Privilege",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     2,
+     5,
+     57,
+     86,
+     90
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     11,
+     16,
+     60,
+     64,
+     85
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": null,
+  "game": "privilege",
+  "game_name": "Loto Bonheur Privilege",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     5,
+     14,
+     42,
+     51,
+     61
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     3,
+     6,
+     27,
+     31,
+     60
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": null,
+  "game": "privilege",
+  "game_name": "Loto Bonheur Privilege",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     3,
+     20,
+     36,
+     46,
+     73
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     50,
+     58,
+     71,
+     80,
+     84
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

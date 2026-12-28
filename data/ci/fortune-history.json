@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     3,
+     18,
+     69,
+     70,
+     90
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     12,
+     30,
+     46,
+     61,
+     73
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "fortune",
+  "game_name": "Loto Bonheur Fortune",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     19,
+     21,
+     24,
+     28,
+     41
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     13,
+     34,
+     43,
+     71,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": null,
+  "game": "fortune",
+  "game_name": "Loto Bonheur Fortune",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     21,
+     27,
+     42,
+     65,
+     90
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     5,
+     30,
+     57,
+     77,
+     83
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": null,
+  "game": "fortune",
+  "game_name": "Loto Bonheur Fortune",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     24,
+     33,
+     41,
+     55,
+     80
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     6,
+     82,
+     83,
+     84,
+     85
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

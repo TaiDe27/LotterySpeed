@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     1,
+     45,
+     64,
+     84,
+     85
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     28,
+     41,
+     57,
+     73,
+     76
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": null,
+  "game": "la-matinale",
+  "game_name": "Loto Bonheur La Matinale",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     28,
+     50,
+     56,
+     58,
+     66
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     5,
+     19,
+     25,
+     65,
+     74
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": null,
+  "game": "la-matinale",
+  "game_name": "Loto Bonheur La Matinale",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     4,
+     5,
+     20,
+     49,
+     63
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     1,
+     2,
+     8,
+     10,
+     17
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": null,
+  "game": "la-matinale",
+  "game_name": "Loto Bonheur La Matinale",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     3,
+     27,
+     47,
+     65,
+     76
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     14,
+     58,
+     59,
+     66,
+     81
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     9,
+     20,
+     58,
+     65,
+     79
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     1,
+     12,
+     38,
+     50,
+     53
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": null,
+  "game": "emergence",
+  "game_name": "Loto Bonheur Emergence",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     12,
+     18,
+     23,
+     28,
+     46
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     21,
+     52,
+     64,
+     67,
+     89
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": null,
+  "game": "emergence",
+  "game_name": "Loto Bonheur Emergence",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     14,
+     18,
+     53,
+     68,
+     87
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     20,
+     25,
+     39,
+     56,
+     60
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": null,
+  "game": "emergence",
+  "game_name": "Loto Bonheur Emergence",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     1,
+     7,
+     46,
+     49,
+     81
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     8,
+     24,
+     47,
+     54,
+     71
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]

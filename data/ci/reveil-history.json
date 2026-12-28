@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     5,
+     9,
+     61,
+     69,
+     88
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     1,
+     12,
+     67,
+     70,
+     86
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "game": "reveil",
+  "game_name": "Loto Bonheur Reveil",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     1,
+     15,
+     29,
+     41,
+     62
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     18,
+     30,
+     50,
+     73,
+     79
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": null,
+  "game": "reveil",
+  "game_name": "Loto Bonheur Reveil",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     19,
+     24,
+     58,
+     72,
+     73
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     20,
+     25,
+     34,
+     46,
+     54
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": null,
+  "game": "reveil",
+  "game_name": "Loto Bonheur Reveil",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     28,
+     31,
+     59,
+     60,
+     74
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     25,
+     43,
+     50,
+     55,
+     68
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
+ }
+]
