@@ -1,28 +1,52 @@
 {
- "date": "2026-12-28",
- "game": "numbers3",
- "game_name": "ナンバーズ3",
- "draw_no": 7145,
- "rounds": [
-  {
-   "label": null,
-   "main": [
-    4,
-    7,
-    7
-   ],
-   "extra": [],
-   "digits": "477"
-  }
- ],
- "prize_breakdown": [],
- "next_draw_date": null,
- "next_jackpot": null,
- "next_draw_promo": null,
- "carryover": null,
- "jackpot": null,
- "source_url": "https://www.mizuhobank.co.jp/retail/takarakuji/check/numbers/numbers3/index.html",
- "scraped_at": "2026-12-28T10:11:35+00:00",
- "provisional": true,
- "live_source_url": "https://takarakuji.webcdn.stream.ne.jp/www11/takarakuji/live/index.html"
+  "date": "2026-12-28",
+  "game": "numbers3",
+  "game_name": "ナンバーズ3",
+  "draw_no": 7145,
+  "rounds": [
+    {
+      "label": null,
+      "main": [
+        4,
+        7,
+        7
+      ],
+      "extra": [],
+      "digits": "477"
+    }
+  ],
+  "prize_breakdown": [
+    {
+      "tier": "ストレート",
+      "winners": 79,
+      "prize_per_winner": "119,200円"
+    },
+    {
+      "tier": "ボックス",
+      "winners": 200,
+      "prize_per_winner": "39,700円"
+    },
+    {
+      "tier": "セット（ストレート）",
+      "winners": 146,
+      "prize_per_winner": "79,400円"
+    },
+    {
+      "tier": "セット（ボックス）",
+      "winners": 322,
+      "prize_per_winner": "19,800円"
+    },
+    {
+      "tier": "ミニ",
+      "winners": 734,
+      "prize_per_winner": "11,900円"
+    }
+  ],
+  "next_draw_date": null,
+  "next_jackpot": null,
+  "next_draw_promo": null,
+  "carryover": null,
+  "jackpot": null,
+  "source_url": "https://www.mizuhobank.co.jp/takarakuji/check/numbers/numbers3/index.html",
+  "scraped_at": "2026-12-28T10:50:29.055410+00:00"
 }

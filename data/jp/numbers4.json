@@ -1,29 +1,48 @@
 {
- "date": "2026-12-28",
- "game": "numbers4",
- "game_name": "ナンバーズ4",
- "draw_no": 7145,
- "rounds": [
-  {
-   "label": null,
-   "main": [
-    9,
-    8,
-    7,
-    4
-   ],
-   "extra": [],
-   "digits": "9874"
-  }
- ],
- "prize_breakdown": [],
- "next_draw_date": null,
- "next_jackpot": null,
- "next_draw_promo": null,
- "carryover": null,
- "jackpot": null,
- "source_url": "https://www.mizuhobank.co.jp/retail/takarakuji/check/numbers/numbers4/index.html",
- "scraped_at": "2026-12-28T10:11:35+00:00",
- "provisional": true,
- "live_source_url": "https://takarakuji.webcdn.stream.ne.jp/www11/takarakuji/live/index.html"
+  "date": "2026-12-28",
+  "game": "numbers4",
+  "game_name": "ナンバーズ4",
+  "draw_no": 7145,
+  "rounds": [
+    {
+      "label": null,
+      "main": [
+        9,
+        8,
+        7,
+        4
+      ],
+      "extra": [],
+      "digits": "9874"
+    }
+  ],
+  "prize_breakdown": [
+    {
+      "tier": "ストレート",
+      "winners": 21,
+      "prize_per_winner": "1,149,900円"
+    },
+    {
+      "tier": "ボックス",
+      "winners": 308,
+      "prize_per_winner": "47,900円"
+    },
+    {
+      "tier": "セット（ストレート）",
+      "winners": 56,
+      "prize_per_winner": "598,900円"
+    },
+    {
+      "tier": "セット（ボックス）",
+      "winners": 1490,
+      "prize_per_winner": "23,900円"
+    }
+  ],
+  "next_draw_date": null,
+  "next_jackpot": null,
+  "next_draw_promo": null,
+  "carryover": null,
+  "jackpot": null,
+  "source_url": "https://www.mizuhobank.co.jp/takarakuji/check/numbers/numbers4/index.html",
+  "scraped_at": "2026-12-28T10:50:29.055410+00:00"
 }
