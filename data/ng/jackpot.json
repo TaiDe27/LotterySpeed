@@ -1,43 +1,43 @@
 {
- "date": "2026-11-24",
- "draw_time": "15:45",
+ "date": "2026-12-25",
+ "draw_time": "20:15",
  "game": "jackpot",
  "game_name": "Jackpot",
  "draw_no": null,
  "winning": [
-  26,
-  79,
-  4,
-  31,
-  7
+  82,
+  49,
+  18,
+  13,
+  43
  ],
  "machine": [
-  71,
-  11,
-  42,
-  15,
-  22
+  36,
+  7,
+  86,
+  44,
+  25
  ],
  "rounds": [
   {
    "label": null,
    "main": [
-    26,
-    79,
-    4,
-    31,
-    7
+    82,
+    49,
+    18,
+    13,
+    43
    ],
    "extra": [
-    71,
-    11,
-    42,
-    15,
-    22
+    36,
+    7,
+    86,
+    44,
+    25
    ]
   }
  ],
- "source_url": "https://blog.babaijebu.ng/2026/11/jackpot-draw-results-1182/",
- "source_name": "Premier Lotto (Baba Ijebu) operator blog",
- "scraped_at": "seed-2026-12-26-operator-blog-posts-verified-firsthand"
+ "source_url": "https://babaijebu.live/jackpot-lotto",
+ "source_name": "babaijebu.live",
+ "scraped_at": "2026-12-28-babaijebu-live"
 }

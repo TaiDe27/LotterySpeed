@@ -1,43 +1,43 @@
 {
- "date": "2026-11-26",
+ "date": "2026-12-24",
  "draw_time": "09:45",
  "game": "peoples",
  "game_name": "Peoples",
  "draw_no": null,
  "winning": [
-  77,
-  12,
-  21,
-  73,
-  20
+  17,
+  2,
+  68,
+  40,
+  25
  ],
  "machine": [
-  81,
-  41,
-  45,
-  58,
-  32
+  48,
+  79,
+  35,
+  50,
+  3
  ],
  "rounds": [
   {
    "label": null,
    "main": [
-    77,
-    12,
-    21,
-    73,
-    20
+    17,
+    2,
+    68,
+    40,
+    25
    ],
    "extra": [
-    81,
-    41,
-    45,
-    58,
-    32
+    48,
+    79,
+    35,
+    50,
+    3
    ]
   }
  ],
- "source_url": "https://blog.babaijebu.ng/2026/11/peoples-draw-results-1185/",
- "source_name": "Premier Lotto (Baba Ijebu) operator blog",
- "scraped_at": "seed-2026-12-26-operator-blog-posts-verified-firsthand"
+ "source_url": "https://babaijebu.live/peoples-lotto",
+ "source_name": "babaijebu.live",
+ "scraped_at": "2026-12-28-babaijebu-live"
 }

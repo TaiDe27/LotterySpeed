@@ -1,5 +1,309 @@
 [
  {
+  "date": "2026-12-24",
+  "draw_time": "22:45",
+  "winning": [
+   22,
+   1,
+   87,
+   40,
+   39
+  ],
+  "machine": [
+   64,
+   55,
+   24,
+   19,
+   50
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     22,
+     1,
+     87,
+     40,
+     39
+    ],
+    "extra": [
+     64,
+     55,
+     24,
+     19,
+     50
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_time": "15:45",
+  "winning": [
+   31,
+   83,
+   44,
+   59,
+   5
+  ],
+  "machine": [
+   42,
+   28,
+   36,
+   26,
+   60
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     31,
+     83,
+     44,
+     59,
+     5
+    ],
+    "extra": [
+     42,
+     28,
+     36,
+     26,
+     60
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_time": "22:45",
+  "winning": [
+   26,
+   15,
+   74,
+   24,
+   51
+  ],
+  "machine": [
+   71,
+   1,
+   9,
+   83,
+   84
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     26,
+     15,
+     74,
+     24,
+     51
+    ],
+    "extra": [
+     71,
+     1,
+     9,
+     83,
+     84
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_time": "15:45",
+  "winning": [
+   88,
+   17,
+   90,
+   30,
+   83
+  ],
+  "machine": [
+   76,
+   59,
+   62,
+   53,
+   86
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     88,
+     17,
+     90,
+     30,
+     83
+    ],
+    "extra": [
+     76,
+     59,
+     62,
+     53,
+     86
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_time": "22:45",
+  "winning": [
+   78,
+   45,
+   20,
+   47,
+   71
+  ],
+  "machine": [
+   28,
+   29,
+   83,
+   84,
+   13
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     78,
+     45,
+     20,
+     47,
+     71
+    ],
+    "extra": [
+     28,
+     29,
+     83,
+     84,
+     13
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_time": "15:45",
+  "winning": [
+   33,
+   55,
+   14,
+   10,
+   20
+  ],
+  "machine": [
+   61,
+   31,
+   54,
+   40,
+   37
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     33,
+     55,
+     14,
+     10,
+     20
+    ],
+    "extra": [
+     61,
+     31,
+     54,
+     40,
+     37
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
+ },
+ {
+  "date": "2026-12-03",
+  "draw_time": "22:45",
+  "winning": [
+   73,
+   17,
+   54,
+   78,
+   76
+  ],
+  "machine": [
+   50,
+   87,
+   14,
+   71,
+   67
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     73,
+     17,
+     54,
+     78,
+     76
+    ],
+    "extra": [
+     50,
+     87,
+     14,
+     71,
+     67
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
+ },
+ {
+  "date": "2026-11-30",
+  "draw_time": "15:45",
+  "winning": [
+   8,
+   62,
+   45,
+   12,
+   90
+  ],
+  "machine": [
+   10,
+   80,
+   70,
+   25,
+   30
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     8,
+     62,
+     45,
+     12,
+     90
+    ],
+    "extra": [
+     10,
+     80,
+     70,
+     25,
+     30
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
+ },
+ {
   "date": "2026-11-26",
   "draw_time": "22:45",
   "winning": [

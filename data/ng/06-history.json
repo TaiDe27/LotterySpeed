@@ -1,5 +1,347 @@
 [
  {
+  "date": "2026-12-26",
+  "draw_time": "20:15",
+  "winning": [
+   64,
+   2,
+   5,
+   14,
+   36
+  ],
+  "machine": [
+   35,
+   72,
+   54,
+   38,
+   25
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     64,
+     2,
+     5,
+     14,
+     36
+    ],
+    "extra": [
+     35,
+     72,
+     54,
+     38,
+     25
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_time": "12:45",
+  "winning": [
+   29,
+   48,
+   62,
+   8,
+   56
+  ],
+  "machine": [
+   64,
+   90,
+   53,
+   24,
+   13
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     29,
+     48,
+     62,
+     8,
+     56
+    ],
+    "extra": [
+     64,
+     90,
+     53,
+     24,
+     13
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_time": "20:15",
+  "winning": [
+   24,
+   55,
+   74,
+   78,
+   73
+  ],
+  "machine": [
+   38,
+   79,
+   69,
+   7,
+   28
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     24,
+     55,
+     74,
+     78,
+     73
+    ],
+    "extra": [
+     38,
+     79,
+     69,
+     7,
+     28
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_time": "12:45",
+  "winning": [
+   34,
+   24,
+   52,
+   69,
+   21
+  ],
+  "machine": [
+   78,
+   48,
+   88,
+   81,
+   45
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     34,
+     24,
+     52,
+     69,
+     21
+    ],
+    "extra": [
+     78,
+     48,
+     88,
+     81,
+     45
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_time": "20:15",
+  "winning": [
+   32,
+   4,
+   71,
+   21,
+   67
+  ],
+  "machine": [
+   64,
+   51,
+   39,
+   77,
+   1
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     32,
+     4,
+     71,
+     21,
+     67
+    ],
+    "extra": [
+     64,
+     51,
+     39,
+     77,
+     1
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_time": "12:45",
+  "winning": [
+   68,
+   81,
+   25,
+   66,
+   59
+  ],
+  "machine": [
+   20,
+   10,
+   30,
+   87,
+   36
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     68,
+     81,
+     25,
+     66,
+     59
+    ],
+    "extra": [
+     20,
+     10,
+     30,
+     87,
+     36
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_time": "20:15",
+  "winning": [
+   54,
+   74,
+   1,
+   24,
+   3
+  ],
+  "machine": [
+   57,
+   28,
+   17,
+   27,
+   43
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     54,
+     74,
+     1,
+     24,
+     3
+    ],
+    "extra": [
+     57,
+     28,
+     17,
+     27,
+     43
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_time": "12:45",
+  "winning": [
+   48,
+   54,
+   30,
+   82,
+   11
+  ],
+  "machine": [
+   90,
+   34,
+   9,
+   26,
+   19
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     48,
+     54,
+     30,
+     82,
+     11
+    ],
+    "extra": [
+     90,
+     34,
+     9,
+     26,
+     19
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_time": "20:15",
+  "winning": [
+   85,
+   28,
+   57,
+   27,
+   7
+  ],
+  "machine": [
+   29,
+   4,
+   80,
+   15,
+   51
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     85,
+     28,
+     57,
+     27,
+     7
+    ],
+    "extra": [
+     29,
+     4,
+     80,
+     15,
+     51
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
+ },
+ {
   "date": "2026-11-24",
   "draw_time": "12:45",
   "winning": [

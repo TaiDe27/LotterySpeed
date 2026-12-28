@@ -1,43 +1,43 @@
 {
- "date": "2026-11-26",
+ "date": "2026-12-24",
  "draw_time": "22:45",
  "game": "bingo",
  "game_name": "Bingo",
  "draw_no": null,
  "winning": [
-  34,
-  33,
-  74,
-  45,
-  72
+  22,
+  1,
+  87,
+  40,
+  39
  ],
  "machine": [
-  5,
-  36,
   64,
-  71,
-  51
+  55,
+  24,
+  19,
+  50
  ],
  "rounds": [
   {
    "label": null,
    "main": [
-    34,
-    33,
-    74,
-    45,
-    72
+    22,
+    1,
+    87,
+    40,
+    39
    ],
    "extra": [
-    5,
-    36,
     64,
-    71,
-    51
+    55,
+    24,
+    19,
+    50
    ]
   }
  ],
- "source_url": "https://blog.babaijebu.ng/2026/11/bingo-draw-results-1177/",
- "source_name": "Premier Lotto (Baba Ijebu) operator blog",
- "scraped_at": "seed-2026-12-26-operator-blog-posts-verified-firsthand"
+ "source_url": "https://babaijebu.live/bingo-lotto",
+ "source_name": "babaijebu.live",
+ "scraped_at": "2026-12-28-babaijebu-live"
 }

@@ -1,43 +1,43 @@
 {
- "date": "2026-11-26",
+ "date": "2026-12-24",
  "draw_time": "15:45",
  "game": "diamond",
  "game_name": "Diamond",
  "draw_no": null,
  "winning": [
-  6,
-  27,
-  75,
-  79,
-  58
+  86,
+  59,
+  50,
+  7,
+  19
  ],
  "machine": [
-  40,
-  30,
-  44,
-  87,
-  69
+  27,
+  89,
+  90,
+  15,
+  8
  ],
  "rounds": [
   {
    "label": null,
    "main": [
-    6,
-    27,
-    75,
-    79,
-    58
+    86,
+    59,
+    50,
+    7,
+    19
    ],
    "extra": [
-    40,
-    30,
-    44,
-    87,
-    69
+    27,
+    89,
+    90,
+    15,
+    8
    ]
   }
  ],
- "source_url": "https://blog.babaijebu.ng/2026/11/diamond-draw-results-1176/",
- "source_name": "Premier Lotto (Baba Ijebu) operator blog",
- "scraped_at": "seed-2026-12-26-operator-blog-posts-verified-firsthand"
+ "source_url": "https://babaijebu.live/diamond-lotto",
+ "source_name": "babaijebu.live",
+ "scraped_at": "2026-12-28-babaijebu-live"
 }
