@@ -1,28 +1,28 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "time": "21:00",
  "game": "4d-lotto",
  "game_name": "4D Lotto",
- "draw_no": 331,
- "draw_id": "4DLS0000331",
+ "draw_no": 332,
+ "draw_id": "4DLS0000332",
  "rounds": [
   {
    "label": null,
    "main": [
-    5,
-    2,
-    2,
-    1
+    8,
+    4,
+    3,
+    9
    ],
    "extra": [],
-   "digits": "5221"
+   "digits": "8439"
   }
  ],
  "prize_breakdown": [],
- "jackpot": "₱10,000.00",
- "winners": 115,
+ "jackpot": null,
+ "winners": null,
  "next_draw_date": null,
  "next_jackpot": null,
  "source_url": "https://www.pcso.gov.ph/searchlottoresult.aspx",
- "scraped_at": "2026-12-27T13:38:17+00:00"
+ "scraped_at": "2026-12-28T13:25:35+00:00"
 }
