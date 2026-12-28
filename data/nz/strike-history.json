@@ -1,0 +1,264 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 2650,
+  "rounds": [
+   {
+    "main": [
+     28,
+     7,
+     36,
+     8
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Strike numbers in draw order"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 2649,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "strike",
+  "game_name": "Strike",
+  "rounds": [
+   {
+    "main": [
+     25,
+     33,
+     36,
+     19
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Strike numbers in draw order",
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 0,
+    "prize_per_winner": "Rollover"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 82,
+    "prize_per_winner": "$649.00"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 4192,
+    "prize_per_winner": "$71.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 108578,
+    "prize_per_winner": "Bonus Ticket"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 2648,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "strike",
+  "game_name": "Strike",
+  "rounds": [
+   {
+    "main": [
+     31,
+     6,
+     13,
+     21
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Strike numbers in draw order",
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 1,
+    "prize_per_winner": "$400,000.00"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 74,
+    "prize_per_winner": "$775.00"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 4808,
+    "prize_per_winner": "$67.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 121736,
+    "prize_per_winner": "Bonus Ticket"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 2647,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "strike",
+  "game_name": "Strike",
+  "rounds": [
+   {
+    "main": [
+     20,
+     36,
+     6,
+     40
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Strike numbers in draw order",
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 0,
+    "prize_per_winner": "Rollover"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 59,
+    "prize_per_winner": "$737.00"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 3445,
+    "prize_per_winner": "$70.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 90960,
+    "prize_per_winner": "Bonus Ticket"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 2646,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "strike",
+  "game_name": "Strike",
+  "rounds": [
+   {
+    "main": [
+     15,
+     19,
+     25,
+     1
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Strike numbers in draw order",
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 1,
+    "prize_per_winner": "$400,000.00"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 76,
+    "prize_per_winner": "$590.00"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 3919,
+    "prize_per_winner": "$64.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 95274,
+    "prize_per_winner": "Bonus Ticket"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 2645,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "strike",
+  "game_name": "Strike",
+  "rounds": [
+   {
+    "main": [
+     29,
+     32,
+     8,
+     7
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Strike numbers in draw order",
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 0,
+    "prize_per_winner": "Rollover"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 50,
+    "prize_per_winner": "$713.00"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 2863,
+    "prize_per_winner": "$69.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 74683,
+    "prize_per_winner": "Bonus Ticket"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 2644,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "strike",
+  "game_name": "Strike",
+  "rounds": [
+   {
+    "main": [
+     32,
+     9,
+     40,
+     34
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Strike numbers in draw order",
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 1,
+    "prize_per_winner": "$700,000.00"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 99,
+    "prize_per_winner": "$748.00"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 5865,
+    "prize_per_winner": "$70.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 152434,
+    "prize_per_winner": "Bonus Ticket"
+   }
+  ]
+ }
+]

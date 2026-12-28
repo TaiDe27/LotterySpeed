@@ -1,0 +1,27 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     14,
+     16,
+     32,
+     45,
+     49,
+     50
+    ],
+    "extra": [
+     42
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Maxplus: 85 prizes of $100,000 (see official Loto-Québec results for the Maxplus selections)",
+  "jackpot": "$85,000,000.00"
+ }
+]

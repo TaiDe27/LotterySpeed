@@ -1,0 +1,426 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 2650,
+  "rounds": [
+   {
+    "main": [
+     7,
+     8,
+     21,
+     28,
+     35,
+     36
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 2649,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     19,
+     25,
+     33,
+     34,
+     36,
+     38
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 0,
+    "prize_per_winner": "Rollover"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 1,
+    "prize_per_winner": "$20,263.00"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 32,
+    "prize_per_winner": "$671.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 62,
+    "prize_per_winner": "$82.00"
+   },
+   {
+    "tier": "Division 5",
+    "winners": 935,
+    "prize_per_winner": "$46.00"
+   },
+   {
+    "tier": "Division 6",
+    "winners": 1300,
+    "prize_per_winner": "$31.00"
+   },
+   {
+    "tier": "Division 7",
+    "winners": 13861,
+    "prize_per_winner": "$20.00"
+   },
+   {
+    "tier": "Division 8",
+    "winners": 10161,
+    "prize_per_winner": "$12.00"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 2648,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     6,
+     13,
+     21,
+     26,
+     31,
+     38
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 0,
+    "prize_per_winner": "Rollover"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 1,
+    "prize_per_winner": "$21,161.00"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 29,
+    "prize_per_winner": "$773.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 56,
+    "prize_per_winner": "$94.00"
+   },
+   {
+    "tier": "Division 5",
+    "winners": 1156,
+    "prize_per_winner": "$39.00"
+   },
+   {
+    "tier": "Division 6",
+    "winners": 1569,
+    "prize_per_winner": "$26.00"
+   },
+   {
+    "tier": "Division 7",
+    "winners": 15404,
+    "prize_per_winner": "$20.00"
+   },
+   {
+    "tier": "Division 8",
+    "winners": 12226,
+    "prize_per_winner": "$12.00"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 2647,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     6,
+     8,
+     20,
+     21,
+     36,
+     40
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 0,
+    "prize_per_winner": "Rollover"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 1,
+    "prize_per_winner": "$15,973.00"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 16,
+    "prize_per_winner": "$1,058.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 47,
+    "prize_per_winner": "$85.00"
+   },
+   {
+    "tier": "Division 5",
+    "winners": 814,
+    "prize_per_winner": "$42.00"
+   },
+   {
+    "tier": "Division 6",
+    "winners": 1095,
+    "prize_per_winner": "$29.00"
+   },
+   {
+    "tier": "Division 7",
+    "winners": 11207,
+    "prize_per_winner": "$20.00"
+   },
+   {
+    "tier": "Division 8",
+    "winners": 8407,
+    "prize_per_winner": "$12.00"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 2646,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     12,
+     15,
+     19,
+     25
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 0,
+    "prize_per_winner": "Rollover"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 16,
+    "prize_per_winner": "$2,121.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 59,
+    "prize_per_winner": "$70.00"
+   },
+   {
+    "tier": "Division 5",
+    "winners": 795,
+    "prize_per_winner": "$44.00"
+   },
+   {
+    "tier": "Division 6",
+    "winners": 1007,
+    "prize_per_winner": "$32.00"
+   },
+   {
+    "tier": "Division 7",
+    "winners": 10593,
+    "prize_per_winner": "$20.00"
+   },
+   {
+    "tier": "Division 8",
+    "winners": 7680,
+    "prize_per_winner": "$12.00"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 2645,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     7,
+     8,
+     10,
+     28,
+     29,
+     32
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 0,
+    "prize_per_winner": "Rollover"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 11,
+    "prize_per_winner": "$2,221.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 43,
+    "prize_per_winner": "$69.00"
+   },
+   {
+    "tier": "Division 5",
+    "winners": 658,
+    "prize_per_winner": "$38.00"
+   },
+   {
+    "tier": "Division 6",
+    "winners": 833,
+    "prize_per_winner": "$28.00"
+   },
+   {
+    "tier": "Division 7",
+    "winners": 9255,
+    "prize_per_winner": "$20.00"
+   },
+   {
+    "tier": "Division 8",
+    "winners": 6747,
+    "prize_per_winner": "$12.00"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 2644,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     9,
+     29,
+     30,
+     32,
+     34,
+     40
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 1,
+    "prize_per_winner": "$30,000,000.00"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 3,
+    "prize_per_winner": "$9,751.00"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 35,
+    "prize_per_winner": "$886.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 98,
+    "prize_per_winner": "$75.00"
+   },
+   {
+    "tier": "Division 5",
+    "winners": 1545,
+    "prize_per_winner": "$40.00"
+   },
+   {
+    "tier": "Division 6",
+    "winners": 2137,
+    "prize_per_winner": "$27.00"
+   },
+   {
+    "tier": "Division 7",
+    "winners": 21840,
+    "prize_per_winner": "$20.00"
+   },
+   {
+    "tier": "Division 8",
+    "winners": 16928,
+    "prize_per_winner": "$12.00"
+   }
+  ]
+ }
+]

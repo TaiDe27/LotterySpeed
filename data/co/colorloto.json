@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-24",
+ "draw_no": 247,
+ "game": "colorloto",
+ "game_name": "ColorLOTO",
+ "rounds": [
+  {
+   "main": [
+    4,
+    7,
+    1,
+    6,
+    1,
+    6
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Colores: 4 amarillo, 7 amarillo, 1 rojo, 6 verde, 1 blanco, 6 blanco",
+ "source_url": "https://www.baloto.com/colorloto/resultados",
+ "next_jackpot": "$2.430 millones",
+ "scraped_at": "2026-12-28T08:25:02+00:00"
+}

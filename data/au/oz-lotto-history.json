@@ -1,0 +1,632 @@
+[
+ {
+  "date": "2026-12-22",
+  "draw_no": 1714,
+  "rounds": [
+   {
+    "main": [
+     13,
+     14,
+     21,
+     22,
+     23,
+     30,
+     47
+    ],
+    "extra": [
+     1,
+     46,
+     36
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 1713,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     1,
+     7,
+     11,
+     16,
+     18,
+     26,
+     40
+    ],
+    "extra": [
+     25,
+     2,
+     8
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 5,
+    "prize_per_winner": "$51,315.05"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 84,
+    "prize_per_winner": "$3,609.85"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 797,
+    "prize_per_winner": "$292.65"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 4210,
+    "prize_per_winner": "$44.30"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 99963,
+    "prize_per_winner": "$23.10"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 260863,
+    "prize_per_winner": "$14.20"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 1712,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     2,
+     3,
+     7,
+     16,
+     21,
+     41,
+     42
+    ],
+    "extra": [
+     23,
+     38,
+     6
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 5,
+    "prize_per_winner": "$41,668.35"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 60,
+    "prize_per_winner": "$4,103.70"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 475,
+    "prize_per_winner": "$398.75"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 2844,
+    "prize_per_winner": "$53.30"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 75190,
+    "prize_per_winner": "$24.95"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 195223,
+    "prize_per_winner": "$15.45"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": 1711,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     7,
+     16,
+     26,
+     27,
+     30,
+     32,
+     39
+    ],
+    "extra": [
+     22,
+     15,
+     24
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 4,
+    "prize_per_winner": "$35,834.20"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 35,
+    "prize_per_winner": "$4,839.95"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 337,
+    "prize_per_winner": "$386.65"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 1944,
+    "prize_per_winner": "$53.60"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 48611,
+    "prize_per_winner": "$26.55"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 132761,
+    "prize_per_winner": "$15.60"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-24",
+  "draw_no": 1710,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     19,
+     24,
+     29,
+     35,
+     36
+    ],
+    "extra": [
+     1,
+     33,
+     4
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 1,
+    "prize_per_winner": "$15,000,000.00"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 5,
+    "prize_per_winner": "$46,669.95"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 75,
+    "prize_per_winner": "$3,677.05"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 644,
+    "prize_per_winner": "$329.40"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 3676,
+    "prize_per_winner": "$46.15"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 89858,
+    "prize_per_winner": "$23.35"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 227459,
+    "prize_per_winner": "$14.85"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-17",
+  "draw_no": 1709,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     27,
+     32,
+     36,
+     45,
+     47
+    ],
+    "extra": [
+     24,
+     15,
+     35
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 7,
+    "prize_per_winner": "$26,737.60"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 42,
+    "prize_per_winner": "$5,266.50"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 368,
+    "prize_per_winner": "$462.35"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 2329,
+    "prize_per_winner": "$58.45"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 60334,
+    "prize_per_winner": "$27.90"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 157832,
+    "prize_per_winner": "$17.15"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-10",
+  "draw_no": 1708,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     4,
+     22,
+     25,
+     34,
+     38,
+     46,
+     47
+    ],
+    "extra": [
+     20,
+     17,
+     27
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 5,
+    "prize_per_winner": "$31,568.30"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 33,
+    "prize_per_winner": "$5,652.75"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 295,
+    "prize_per_winner": "$486.40"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 1817,
+    "prize_per_winner": "$63.20"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 43592,
+    "prize_per_winner": "$32.60"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 119770,
+    "prize_per_winner": "$19.05"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-03",
+  "draw_no": 1707,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     7,
+     18,
+     19,
+     22,
+     27,
+     30,
+     38
+    ],
+    "extra": [
+     3,
+     23,
+     45
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 1,
+    "prize_per_winner": "$60,000,000.00"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 13,
+    "prize_per_winner": "$53,404.20"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 203,
+    "prize_per_winner": "$4,041.80"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 1835,
+    "prize_per_winner": "$343.95"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 10583,
+    "prize_per_winner": "$47.70"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 260655,
+    "prize_per_winner": "$23.95"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 667273,
+    "prize_per_winner": "$15.05"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-10-27",
+  "draw_no": 1706,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     8,
+     13,
+     21,
+     34,
+     36,
+     40,
+     42
+    ],
+    "extra": [
+     10,
+     27,
+     15
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 11,
+    "prize_per_winner": "$57,815.90"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 150,
+    "prize_per_winner": "$5,010.70"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 1471,
+    "prize_per_winner": "$393.05"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 8466,
+    "prize_per_winner": "$54.65"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 213323,
+    "prize_per_winner": "$26.85"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 557482,
+    "prize_per_winner": "$16.50"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-10-20",
+  "draw_no": 1705,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     6,
+     12,
+     13,
+     19,
+     22,
+     33,
+     36
+    ],
+    "extra": [
+     38,
+     10,
+     27
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 14,
+    "prize_per_winner": "$37,243.00"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 163,
+    "prize_per_winner": "$3,780.40"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 1427,
+    "prize_per_winner": "$332.15"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 8002,
+    "prize_per_winner": "$47.40"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 195025,
+    "prize_per_winner": "$24.05"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 493670,
+    "prize_per_winner": "$15.25"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ }
+]

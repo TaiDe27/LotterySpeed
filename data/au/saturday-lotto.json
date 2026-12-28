@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 4741,
+ "game": "saturday-lotto",
+ "game_name": "Saturday Lotto",
+ "rounds": [
+  {
+   "main": [
+    2,
+    14,
+    18,
+    22,
+    31,
+    41
+   ],
+   "extra": [
+    27,
+    1
+   ],
+   "extra_labels": [
+    "Supplementary",
+    "Supplementary"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Division 1 — 6 Winning Numbers",
+   "winners": 3,
+   "prize_per_winner": "$2,124,197.30"
+  },
+  {
+   "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+   "winners": 45,
+   "prize_per_winner": "$13,593.45"
+  },
+  {
+   "tier": "Division 3 — 5 Winning Numbers",
+   "winners": 944,
+   "prize_per_winner": "$980.90"
+  },
+  {
+   "tier": "Division 4 — 4 Winning Numbers",
+   "winners": 49885,
+   "prize_per_winner": "$27.55"
+  },
+  {
+   "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+   "winners": 133071,
+   "prize_per_winner": "$16.15"
+  },
+  {
+   "tier": "Division 6 — 3 Winning Numbers",
+   "winners": 716541,
+   "prize_per_winner": "$10.15"
+  }
+ ],
+ "source_url": "https://www.lotterywest.wa.gov.au/results",
+ "next_jackpot": "$40 million",
+ "next_draw_date": "2027-01-02",
+ "scraped_at": "2026-12-28T08:24:27+00:00"
+}

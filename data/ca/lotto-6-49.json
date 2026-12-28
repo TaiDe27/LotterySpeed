@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "lotto-6-49",
+ "game_name": "Lotto 6/49",
+ "rounds": [
+  {
+   "label": "Classic Draw",
+   "main": [
+    8,
+    12,
+    18,
+    20,
+    43,
+    48
+   ],
+   "extra": [
+    46
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "jackpot": "$5,000,000.00",
+ "next_jackpot": "Classic $5,000,000 · Gold Ball $18,000,000",
+ "prize_breakdown": [
+  {
+   "tier": "6/6",
+   "winners": 0,
+   "prize_per_winner": "$5,000,000.00"
+  },
+  {
+   "tier": "5/6+B",
+   "winners": 1,
+   "prize_per_winner": "$198,200.00"
+  },
+  {
+   "tier": "5/6",
+   "winners": 90,
+   "prize_per_winner": "$924.70"
+  },
+  {
+   "tier": "4/6",
+   "winners": 4023,
+   "prize_per_winner": "$83.30"
+  },
+  {
+   "tier": "3/6",
+   "winners": 74596,
+   "prize_per_winner": "$10.00"
+  },
+  {
+   "tier": "2/6+B",
+   "winners": 45995,
+   "prize_per_winner": "$5.00"
+  },
+  {
+   "tier": "2/6",
+   "winners": 516341,
+   "prize_per_winner": "Free Play"
+  }
+ ],
+ "extra_text": "Gold Ball: 10639308-01 (prize $1,000,000)",
+ "source_url": "https://loteries.lotoquebec.com/en/lotteries/lotto-6-49-resultats",
+ "scraped_at": "2026-12-28T08:24:23+00:00"
+}

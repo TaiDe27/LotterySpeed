@@ -1,0 +1,557 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 4799,
+  "rounds": [
+   {
+    "main": [
+     3,
+     7,
+     14,
+     18,
+     27,
+     41
+    ],
+    "extra": [
+     6,
+     32
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 4798,
+  "game": "millionaire-medley",
+  "game_name": "Millionaire Medley",
+  "rounds": [
+   {
+    "main": [
+     7,
+     13,
+     20,
+     29,
+     33,
+     39
+    ],
+    "extra": [
+     45,
+     21
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 6 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 12,
+    "prize_per_winner": "$4,387.75"
+   },
+   {
+    "tier": "Division 3 — 5 Winning Numbers",
+    "winners": 241,
+    "prize_per_winner": "$338.10"
+   },
+   {
+    "tier": "Division 4 — 4 Winning Numbers",
+    "winners": 9114,
+    "prize_per_winner": "$25.45"
+   },
+   {
+    "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 21517,
+    "prize_per_winner": "$15.30"
+   },
+   {
+    "tier": "Division 6 — 1 or 2 Winning Numbers + 2 Supplementary Numbers",
+    "winners": 38771,
+    "prize_per_winner": "$14.40"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 4797,
+  "game": "millionaire-medley",
+  "game_name": "Millionaire Medley",
+  "rounds": [
+   {
+    "main": [
+     14,
+     18,
+     20,
+     23,
+     32,
+     38
+    ],
+    "extra": [
+     21,
+     7
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 6 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 6,
+    "prize_per_winner": "$8,091.15"
+   },
+   {
+    "tier": "Division 3 — 5 Winning Numbers",
+    "winners": 142,
+    "prize_per_winner": "$529.10"
+   },
+   {
+    "tier": "Division 4 — 4 Winning Numbers",
+    "winners": 7147,
+    "prize_per_winner": "$29.90"
+   },
+   {
+    "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 19362,
+    "prize_per_winner": "$15.70"
+   },
+   {
+    "tier": "Division 6 — 1 or 2 Winning Numbers + 2 Supplementary Numbers",
+    "winners": 53134,
+    "prize_per_winner": "$9.70"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 4796,
+  "game": "millionaire-medley",
+  "game_name": "Millionaire Medley",
+  "rounds": [
+   {
+    "main": [
+     15,
+     20,
+     23,
+     31,
+     36,
+     44
+    ],
+    "extra": [
+     13,
+     27
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 6 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 5,
+    "prize_per_winner": "$7,888.85"
+   },
+   {
+    "tier": "Division 3 — 5 Winning Numbers",
+    "winners": 145,
+    "prize_per_winner": "$421.00"
+   },
+   {
+    "tier": "Division 4 — 4 Winning Numbers",
+    "winners": 6156,
+    "prize_per_winner": "$28.20"
+   },
+   {
+    "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 15297,
+    "prize_per_winner": "$16.15"
+   },
+   {
+    "tier": "Division 6 — 1 or 2 Winning Numbers + 2 Supplementary Numbers",
+    "winners": 37105,
+    "prize_per_winner": "$11.25"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 4795,
+  "game": "millionaire-medley",
+  "game_name": "Millionaire Medley",
+  "rounds": [
+   {
+    "main": [
+     6,
+     17,
+     20,
+     21,
+     30,
+     31
+    ],
+    "extra": [
+     7,
+     16
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 6 Winning Numbers",
+    "winners": 1,
+    "prize_per_winner": "$1,000,000.00"
+   },
+   {
+    "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 10,
+    "prize_per_winner": "$5,196.55"
+   },
+   {
+    "tier": "Division 3 — 5 Winning Numbers",
+    "winners": 179,
+    "prize_per_winner": "$449.30"
+   },
+   {
+    "tier": "Division 4 — 4 Winning Numbers",
+    "winners": 9113,
+    "prize_per_winner": "$25.10"
+   },
+   {
+    "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 24284,
+    "prize_per_winner": "$13.40"
+   },
+   {
+    "tier": "Division 6 — 1 or 2 Winning Numbers + 2 Supplementary Numbers",
+    "winners": 51399,
+    "prize_per_winner": "$10.70"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 4794,
+  "game": "millionaire-medley",
+  "game_name": "Millionaire Medley",
+  "rounds": [
+   {
+    "main": [
+     6,
+     13,
+     22,
+     26,
+     30,
+     35
+    ],
+    "extra": [
+     32,
+     36
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 6 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 7,
+    "prize_per_winner": "$6,996.65"
+   },
+   {
+    "tier": "Division 3 — 5 Winning Numbers",
+    "winners": 169,
+    "prize_per_winner": "$448.50"
+   },
+   {
+    "tier": "Division 4 — 4 Winning Numbers",
+    "winners": 8441,
+    "prize_per_winner": "$25.55"
+   },
+   {
+    "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 18543,
+    "prize_per_winner": "$16.55"
+   },
+   {
+    "tier": "Division 6 — 1 or 2 Winning Numbers + 2 Supplementary Numbers",
+    "winners": 35527,
+    "prize_per_winner": "$14.60"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 4793,
+  "game": "millionaire-medley",
+  "game_name": "Millionaire Medley",
+  "rounds": [
+   {
+    "main": [
+     12,
+     23,
+     24,
+     36,
+     37,
+     41
+    ],
+    "extra": [
+     13,
+     16
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 6 Winning Numbers",
+    "winners": 2,
+    "prize_per_winner": "$1,000,000.00"
+   },
+   {
+    "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 5,
+    "prize_per_winner": "$7,986.75"
+   },
+   {
+    "tier": "Division 3 — 5 Winning Numbers",
+    "winners": 106,
+    "prize_per_winner": "$583.05"
+   },
+   {
+    "tier": "Division 4 — 4 Winning Numbers",
+    "winners": 5474,
+    "prize_per_winner": "$32.15"
+   },
+   {
+    "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 14097,
+    "prize_per_winner": "$17.75"
+   },
+   {
+    "tier": "Division 6 — 1 or 2 Winning Numbers + 2 Supplementary Numbers",
+    "winners": 32681,
+    "prize_per_winner": "$12.95"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 4792,
+  "game": "millionaire-medley",
+  "game_name": "Millionaire Medley",
+  "rounds": [
+   {
+    "main": [
+     11,
+     12,
+     18,
+     26,
+     31,
+     39
+    ],
+    "extra": [
+     7,
+     40
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 6 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 12,
+    "prize_per_winner": "$4,592.40"
+   },
+   {
+    "tier": "Division 3 — 5 Winning Numbers",
+    "winners": 155,
+    "prize_per_winner": "$550.25"
+   },
+   {
+    "tier": "Division 4 — 4 Winning Numbers",
+    "winners": 8418,
+    "prize_per_winner": "$28.85"
+   },
+   {
+    "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 22406,
+    "prize_per_winner": "$15.40"
+   },
+   {
+    "tier": "Division 6 — 1 or 2 Winning Numbers + 2 Supplementary Numbers",
+    "winners": 43488,
+    "prize_per_winner": "$13.45"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 4791,
+  "game": "millionaire-medley",
+  "game_name": "Millionaire Medley",
+  "rounds": [
+   {
+    "main": [
+     7,
+     16,
+     17,
+     21,
+     34,
+     41
+    ],
+    "extra": [
+     11,
+     23
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 6 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 9,
+    "prize_per_winner": "$5,927.45"
+   },
+   {
+    "tier": "Division 3 — 5 Winning Numbers",
+    "winners": 131,
+    "prize_per_winner": "$630.25"
+   },
+   {
+    "tier": "Division 4 — 4 Winning Numbers",
+    "winners": 8164,
+    "prize_per_winner": "$28.80"
+   },
+   {
+    "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 24617,
+    "prize_per_winner": "$13.55"
+   },
+   {
+    "tier": "Division 6 — 1 or 2 Winning Numbers + 2 Supplementary Numbers",
+    "winners": 56758,
+    "prize_per_winner": "$9.95"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 4790,
+  "game": "millionaire-medley",
+  "game_name": "Millionaire Medley",
+  "rounds": [
+   {
+    "main": [
+     7,
+     10,
+     16,
+     17,
+     39,
+     41
+    ],
+    "extra": [
+     44,
+     29
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 6 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 5,
+    "prize_per_winner": "$9,553.35"
+   },
+   {
+    "tier": "Division 3 — 5 Winning Numbers",
+    "winners": 151,
+    "prize_per_winner": "$489.55"
+   },
+   {
+    "tier": "Division 4 — 4 Winning Numbers",
+    "winners": 7111,
+    "prize_per_winner": "$29.60"
+   },
+   {
+    "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+    "winners": 17307,
+    "prize_per_winner": "$17.30"
+   },
+   {
+    "tier": "Division 6 — 1 or 2 Winning Numbers + 2 Supplementary Numbers",
+    "winners": 33835,
+    "prize_per_winner": "$14.95"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ }
+]

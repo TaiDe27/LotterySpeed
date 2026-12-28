@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 2753,
+ "game": "revancha",
+ "game_name": "Revancha",
+ "rounds": [
+  {
+   "main": [
+    17,
+    25,
+    28,
+    39,
+    42
+   ],
+   "extra": [
+    3
+   ],
+   "extra_labels": [
+    "Superbalota"
+   ]
+  }
+ ],
+ "source_url": "https://www.baloto.com/resultados",
+ "next_jackpot": "$5.600 Millones",
+ "scraped_at": "2026-12-28T08:25:02+00:00"
+}

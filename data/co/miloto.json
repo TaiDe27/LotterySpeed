@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-25",
+ "draw_no": 665,
+ "game": "miloto",
+ "game_name": "MiLoto",
+ "rounds": [
+  {
+   "main": [
+    15,
+    24,
+    29,
+    30,
+    33
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://www.baloto.com/miloto/resultados/",
+ "next_jackpot": "$300 millones",
+ "scraped_at": "2026-12-28T08:25:02+00:00"
+}

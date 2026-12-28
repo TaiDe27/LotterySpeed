@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     22,
+     28,
+     31,
+     44
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Grand Number"
+    ]
+   }
+  ],
+  "jackpot": "$1,000 a day for life"
+ }
+]

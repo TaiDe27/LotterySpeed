@@ -1,0 +1,694 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 3947,
+  "rounds": [
+   {
+    "label": "Tradicional",
+    "main": [
+     14,
+     19,
+     25,
+     33,
+     37,
+     40
+    ],
+    "extra": []
+   },
+   {
+    "label": "Match",
+    "main": [
+     0,
+     14,
+     15,
+     31,
+     37,
+     45
+    ],
+    "extra": []
+   },
+   {
+    "label": "Desquite",
+    "main": [
+     0,
+     20,
+     22,
+     33,
+     42,
+     44
+    ],
+    "extra": []
+   },
+   {
+    "label": "Sale o Sale",
+    "main": [
+     3,
+     7,
+     14,
+     16,
+     18,
+     23
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Número Plus: 4",
+  "jackpot": "$25.321.000.000"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 3946,
+  "game": "loto-plus",
+  "game_name": "Loto Plus",
+  "rounds": [
+   {
+    "label": "Tradicional",
+    "main": [
+     10,
+     13,
+     18,
+     26,
+     38,
+     43
+    ],
+    "extra": []
+   },
+   {
+    "label": "Match",
+    "main": [
+     4,
+     10,
+     11,
+     29,
+     37,
+     44
+    ],
+    "extra": []
+   },
+   {
+    "label": "Desquite",
+    "main": [
+     0,
+     8,
+     20,
+     27,
+     31,
+     40
+    ],
+    "extra": []
+   },
+   {
+    "label": "Sale o Sale",
+    "main": [
+     1,
+     10,
+     18,
+     31,
+     32,
+     33
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Número Plus: 3",
+  "jackpot": "$26.202.000.000",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 4,
+    "prize_per_winner": "$4.690.134,90"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 269,
+    "prize_per_winner": "$13.948,36"
+   },
+   {
+    "tier": "Match — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Match — 5 Aciertos",
+    "winners": 7,
+    "prize_per_winner": "$2.680.077,09"
+   },
+   {
+    "tier": "Match — 4 Aciertos",
+    "winners": 239,
+    "prize_per_winner": "$15.699,20"
+   },
+   {
+    "tier": "Desquite — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Sale o Sale — 5 Aciertos",
+    "winners": 6,
+    "prize_per_winner": "$8.053.767,00"
+   },
+   {
+    "tier": "Número Plus — Con Bolilla Plus",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 3945,
+  "game": "loto-plus",
+  "game_name": "Loto Plus",
+  "rounds": [
+   {
+    "label": "Tradicional",
+    "main": [
+     16,
+     19,
+     21,
+     24,
+     32,
+     33
+    ],
+    "extra": []
+   },
+   {
+    "label": "Match",
+    "main": [
+     0,
+     1,
+     3,
+     10,
+     12,
+     33
+    ],
+    "extra": []
+   },
+   {
+    "label": "Desquite",
+    "main": [
+     2,
+     8,
+     22,
+     23,
+     38,
+     41
+    ],
+    "extra": []
+   },
+   {
+    "label": "Sale o Sale",
+    "main": [
+     0,
+     9,
+     11,
+     23,
+     27,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Número Plus: 0",
+  "jackpot": "$25.821.000.000",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 19,
+    "prize_per_winner": "$1.314.975,32"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 704,
+    "prize_per_winner": "$7.097,88"
+   },
+   {
+    "tier": "Match — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Match — 5 Aciertos",
+    "winners": 12,
+    "prize_per_winner": "$2.082.044,25"
+   },
+   {
+    "tier": "Match — 4 Aciertos",
+    "winners": 602,
+    "prize_per_winner": "$8.300,51"
+   },
+   {
+    "tier": "Desquite — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Sale o Sale — 5 Aciertos",
+    "winners": 8,
+    "prize_per_winner": "$8.044.261,88"
+   },
+   {
+    "tier": "Número Plus — Con Bolilla Plus",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 3944,
+  "game": "loto-plus",
+  "game_name": "Loto Plus",
+  "rounds": [
+   {
+    "label": "Tradicional",
+    "main": [
+     13,
+     22,
+     23,
+     28,
+     32,
+     40
+    ],
+    "extra": []
+   },
+   {
+    "label": "Match",
+    "main": [
+     13,
+     19,
+     34,
+     40,
+     43,
+     45
+    ],
+    "extra": []
+   },
+   {
+    "label": "Desquite",
+    "main": [
+     0,
+     12,
+     25,
+     33,
+     38,
+     40
+    ],
+    "extra": []
+   },
+   {
+    "label": "Sale o Sale",
+    "main": [
+     3,
+     24,
+     29,
+     41,
+     43,
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Número Plus: 5",
+  "jackpot": "$25.316.000.000",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 7,
+    "prize_per_winner": "$2.463.920,49"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 464,
+    "prize_per_winner": "$7.434,24"
+   },
+   {
+    "tier": "Match — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Match — 5 Aciertos",
+    "winners": 5,
+    "prize_per_winner": "$3.449.488,68"
+   },
+   {
+    "tier": "Match — 4 Aciertos",
+    "winners": 109,
+    "prize_per_winner": "$31.646,69"
+   },
+   {
+    "tier": "Desquite — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Sale o Sale — 4 Aciertos",
+    "winners": 127,
+    "prize_per_winner": "$349.804,98"
+   },
+   {
+    "tier": "Número Plus — Con Bolilla Plus",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 3943,
+  "game": "loto-plus",
+  "game_name": "Loto Plus",
+  "rounds": [
+   {
+    "label": "Tradicional",
+    "main": [
+     14,
+     18,
+     22,
+     31,
+     35,
+     36
+    ],
+    "extra": []
+   },
+   {
+    "label": "Match",
+    "main": [
+     8,
+     9,
+     10,
+     12,
+     18,
+     42
+    ],
+    "extra": []
+   },
+   {
+    "label": "Desquite",
+    "main": [
+     2,
+     9,
+     18,
+     19,
+     24,
+     36
+    ],
+    "extra": []
+   },
+   {
+    "label": "Sale o Sale",
+    "main": [
+     0,
+     7,
+     36,
+     37,
+     41,
+     45
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Número Plus: 7",
+  "jackpot": "$24.965.000.000",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 8,
+    "prize_per_winner": "$2.817.327,15"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 567,
+    "prize_per_winner": "$7.950,13"
+   },
+   {
+    "tier": "Match — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Match — 5 Aciertos",
+    "winners": 32,
+    "prize_per_winner": "$704.331,79"
+   },
+   {
+    "tier": "Match — 4 Aciertos",
+    "winners": 638,
+    "prize_per_winner": "$7.065,40"
+   },
+   {
+    "tier": "Desquite — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Sale o Sale — 5 Aciertos",
+    "winners": 7,
+    "prize_per_winner": "$8.293.430,57"
+   },
+   {
+    "tier": "Número Plus — Con Bolilla Plus",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 3942,
+  "game": "loto-plus",
+  "game_name": "Loto Plus",
+  "rounds": [
+   {
+    "label": "Tradicional",
+    "main": [
+     2,
+     5,
+     6,
+     14,
+     26,
+     39
+    ],
+    "extra": []
+   },
+   {
+    "label": "Match",
+    "main": [
+     8,
+     9,
+     14,
+     22,
+     30,
+     31
+    ],
+    "extra": []
+   },
+   {
+    "label": "Desquite",
+    "main": [
+     0,
+     4,
+     25,
+     33,
+     36,
+     40
+    ],
+    "extra": []
+   },
+   {
+    "label": "Sale o Sale",
+    "main": [
+     5,
+     7,
+     16,
+     19,
+     40,
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Número Plus: 0",
+  "jackpot": "$24.510.000.000",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 3,
+    "prize_per_winner": "$5.052.544,20"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 363,
+    "prize_per_winner": "$8.351,31"
+   },
+   {
+    "tier": "Match — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Match — 5 Aciertos",
+    "winners": 14,
+    "prize_per_winner": "$1.082.688,04"
+   },
+   {
+    "tier": "Match — 4 Aciertos",
+    "winners": 592,
+    "prize_per_winner": "$5.120,82"
+   },
+   {
+    "tier": "Desquite — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Sale o Sale — 5 Aciertos",
+    "winners": 5,
+    "prize_per_winner": "$7.808.477,40"
+   },
+   {
+    "tier": "Número Plus — Con Bolilla Plus",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 3941,
+  "game": "loto-plus",
+  "game_name": "Loto Plus",
+  "rounds": [
+   {
+    "label": "Tradicional",
+    "main": [
+     0,
+     8,
+     11,
+     12,
+     19,
+     36
+    ],
+    "extra": []
+   },
+   {
+    "label": "Match",
+    "main": [
+     5,
+     10,
+     11,
+     25,
+     31,
+     44
+    ],
+    "extra": []
+   },
+   {
+    "label": "Desquite",
+    "main": [
+     9,
+     17,
+     32,
+     38,
+     39,
+     40
+    ],
+    "extra": []
+   },
+   {
+    "label": "Sale o Sale",
+    "main": [
+     7,
+     10,
+     17,
+     25,
+     31,
+     36
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Número Plus: 0",
+  "jackpot": "$24.202.000.000",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 11,
+    "prize_per_winner": "$2.027.246,40"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 494,
+    "prize_per_winner": "$9.028,22"
+   },
+   {
+    "tier": "Match — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Match — 5 Aciertos",
+    "winners": 7,
+    "prize_per_winner": "$3.185.672,91"
+   },
+   {
+    "tier": "Match — 4 Aciertos",
+    "winners": 461,
+    "prize_per_winner": "$9.674,49"
+   },
+   {
+    "tier": "Desquite — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Sale o Sale — 6 Aciertos",
+    "winners": 1,
+    "prize_per_winner": "$57.438.648,00"
+   },
+   {
+    "tier": "Número Plus — Con Bolilla Plus",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/"
+ }
+]

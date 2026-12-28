@@ -1,0 +1,143 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 2753,
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     36,
+     37,
+     38
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Superbalota"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "game": "baloto",
+  "game_name": "Baloto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     36,
+     37,
+     38
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Superbalota"
+    ]
+   }
+  ],
+  "source_url": "https://www.baloto.com/resultados"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "game": "baloto",
+  "game_name": "Baloto",
+  "rounds": [
+   {
+    "main": [
+     16,
+     20,
+     28,
+     29,
+     37
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Superbalota"
+    ]
+   }
+  ],
+  "source_url": "https://www.baloto.com/resultados"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "game": "baloto",
+  "game_name": "Baloto",
+  "rounds": [
+   {
+    "main": [
+     6,
+     10,
+     13,
+     26,
+     39
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Superbalota"
+    ]
+   }
+  ],
+  "source_url": "https://www.baloto.com/resultados"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "baloto",
+  "game_name": "Baloto",
+  "rounds": [
+   {
+    "main": [
+     12,
+     16,
+     18,
+     21,
+     29
+    ],
+    "extra": [
+     14
+    ],
+    "extra_labels": [
+     "Superbalota"
+    ]
+   }
+  ],
+  "source_url": "https://www.baloto.com/resultados"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "baloto",
+  "game_name": "Baloto",
+  "rounds": [
+   {
+    "main": [
+     6,
+     8,
+     15,
+     23,
+     33
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Superbalota"
+    ]
+   }
+  ],
+  "source_url": "https://www.baloto.com/resultados"
+ }
+]

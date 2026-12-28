@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 1386,
+  "rounds": [
+   {
+    "label": "Brinco",
+    "main": [
+     0,
+     5,
+     10,
+     11,
+     12,
+     33
+    ],
+    "extra": []
+   },
+   {
+    "label": "Brinco Junior Siempre Sale",
+    "main": [
+     9,
+     12,
+     16,
+     30,
+     32,
+     37
+    ],
+    "extra": []
+   }
+  ]
+ }
+]

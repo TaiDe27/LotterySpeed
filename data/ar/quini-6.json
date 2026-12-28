@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 3438,
+ "game": "quini-6",
+ "game_name": "Quini 6",
+ "rounds": [
+  {
+   "label": "Tradicional",
+   "main": [
+    2,
+    20,
+    24,
+    28,
+    32,
+    39
+   ],
+   "extra": []
+  },
+  {
+   "label": "La Segunda",
+   "main": [
+    1,
+    9,
+    17,
+    31,
+    32,
+    37
+   ],
+   "extra": []
+  },
+  {
+   "label": "Revancha",
+   "main": [
+    11,
+    14,
+    15,
+    16,
+    34,
+    45
+   ],
+   "extra": []
+  },
+  {
+   "label": "Siempre Sale",
+   "main": [
+    3,
+    9,
+    18,
+    26,
+    36,
+    44
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Tradicional — 1° Premio",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Tradicional — 2° Premio",
+   "winners": 29,
+   "prize_per_winner": "$1.816.126,76"
+  },
+  {
+   "tier": "Tradicional — 3° Premio",
+   "winners": 1564,
+   "prize_per_winner": "$10.102,50"
+  },
+  {
+   "tier": "Tradicional — Estímulo",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "La Segunda — 1° Premio",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "La Segunda — 2° Premio",
+   "winners": 14,
+   "prize_per_winner": "$3.761.976,86"
+  },
+  {
+   "tier": "La Segunda — 3° Premio",
+   "winners": 1681,
+   "prize_per_winner": "$9.399,35"
+  },
+  {
+   "tier": "La Segunda — Estímulo",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Revancha — 1° Premio",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Revancha — Estímulo",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Siempre Sale — 1° Premio",
+   "winners": 5,
+   "prize_per_winner": ""
+  },
+  {
+   "tier": "Siempre Sale — Estímulo",
+   "winners": 0,
+   "prize_per_winner": ""
+  }
+ ],
+ "extra_text": "Premio Extra (números de Tradicional, La Segunda y Revancha): 01 02 09 11 14 15 16 17 20 24 28 31 32 34 37 39 45",
+ "source_url": "https://apps.loteriasantafe.gov.ar/Extractos/paginas/mostrarQuini6.xhtml?display=0",
+ "scraped_at": "2026-12-28T08:25:12+00:00"
+}

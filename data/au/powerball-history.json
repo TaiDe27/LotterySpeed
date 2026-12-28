@@ -1,0 +1,682 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": 1597,
+  "rounds": [
+   {
+    "main": [
+     4,
+     7,
+     8,
+     9,
+     12,
+     18,
+     28
+    ],
+    "extra": [
+     12
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 1596,
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     9,
+     13,
+     14,
+     19,
+     20,
+     26,
+     28
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers + the Powerball",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 7 Winning Numbers",
+    "winners": 3,
+    "prize_per_winner": "$188,666.45"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers + the Powerball",
+    "winners": 57,
+    "prize_per_winner": "$12,281.60"
+   },
+   {
+    "tier": "Division 4 — 6 Winning Numbers",
+    "winners": 1137,
+    "prize_per_winner": "$537.10"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers + the Powerball",
+    "winners": 2151,
+    "prize_per_winner": "$214.65"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers + the Powerball",
+    "winners": 31471,
+    "prize_per_winner": "$91.35"
+   },
+   {
+    "tier": "Division 7 — 5 Winning Numbers",
+    "winners": 41396,
+    "prize_per_winner": "$53.95"
+   },
+   {
+    "tier": "Division 8 — 3 Winning Numbers + the Powerball",
+    "winners": 201974,
+    "prize_per_winner": "$23.60"
+   },
+   {
+    "tier": "Division 9 — 2 Winning Numbers + the Powerball",
+    "winners": 582492,
+    "prize_per_winner": "$14.05"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 1595,
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     4,
+     8,
+     12,
+     23,
+     31,
+     32,
+     35
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers + the Powerball",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers + the Powerball",
+    "winners": 39,
+    "prize_per_winner": "$25,477.15"
+   },
+   {
+    "tier": "Division 4 — 6 Winning Numbers",
+    "winners": 700,
+    "prize_per_winner": "$684.65"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers + the Powerball",
+    "winners": 1789,
+    "prize_per_winner": "$202.55"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers + the Powerball",
+    "winners": 25405,
+    "prize_per_winner": "$88.80"
+   },
+   {
+    "tier": "Division 7 — 5 Winning Numbers",
+    "winners": 31164,
+    "prize_per_winner": "$56.25"
+   },
+   {
+    "tier": "Division 8 — 3 Winning Numbers + the Powerball",
+    "winners": 158393,
+    "prize_per_winner": "$23.60"
+   },
+   {
+    "tier": "Division 9 — 2 Winning Numbers + the Powerball",
+    "winners": 456657,
+    "prize_per_winner": "$14.10"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": 1594,
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     1,
+     2,
+     5,
+     8,
+     10,
+     21,
+     33
+    ],
+    "extra": [
+     15
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers + the Powerball",
+    "winners": 2,
+    "prize_per_winner": "$75,000,000.00"
+   },
+   {
+    "tier": "Division 2 — 7 Winning Numbers",
+    "winners": 11,
+    "prize_per_winner": "$262,799.00"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers + the Powerball",
+    "winners": 297,
+    "prize_per_winner": "$12,038.55"
+   },
+   {
+    "tier": "Division 4 — 6 Winning Numbers",
+    "winners": 5402,
+    "prize_per_winner": "$577.40"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers + the Powerball",
+    "winners": 10981,
+    "prize_per_winner": "$214.75"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers + the Powerball",
+    "winners": 161930,
+    "prize_per_winner": "$90.65"
+   },
+   {
+    "tier": "Division 7 — 5 Winning Numbers",
+    "winners": 211824,
+    "prize_per_winner": "$53.85"
+   },
+   {
+    "tier": "Division 8 — 3 Winning Numbers + the Powerball",
+    "winners": 1010745,
+    "prize_per_winner": "$24.10"
+   },
+   {
+    "tier": "Division 9 — 2 Winning Numbers + the Powerball",
+    "winners": 2899217,
+    "prize_per_winner": "$14.45"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-26",
+  "draw_no": 1593,
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     18,
+     19,
+     24,
+     25,
+     31,
+     32,
+     34
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers + the Powerball",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 7 Winning Numbers",
+    "winners": 6,
+    "prize_per_winner": "$360,612.25"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers + the Powerball",
+    "winners": 211,
+    "prize_per_winner": "$12,683.05"
+   },
+   {
+    "tier": "Division 4 — 6 Winning Numbers",
+    "winners": 3701,
+    "prize_per_winner": "$630.75"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers + the Powerball",
+    "winners": 7900,
+    "prize_per_winner": "$223.45"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers + the Powerball",
+    "winners": 114808,
+    "prize_per_winner": "$95.70"
+   },
+   {
+    "tier": "Division 7 — 5 Winning Numbers",
+    "winners": 147177,
+    "prize_per_winner": "$58.05"
+   },
+   {
+    "tier": "Division 8 — 3 Winning Numbers + the Powerball",
+    "winners": 738777,
+    "prize_per_winner": "$24.65"
+   },
+   {
+    "tier": "Division 9 — 2 Winning Numbers + the Powerball",
+    "winners": 2184396,
+    "prize_per_winner": "$14.35"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-19",
+  "draw_no": 1592,
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     9,
+     16,
+     21,
+     32,
+     35
+    ],
+    "extra": [
+     16
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers + the Powerball",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 7 Winning Numbers",
+    "winners": 2,
+    "prize_per_winner": "$485,885.90"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers + the Powerball",
+    "winners": 142,
+    "prize_per_winner": "$8,464.30"
+   },
+   {
+    "tier": "Division 4 — 6 Winning Numbers",
+    "winners": 2836,
+    "prize_per_winner": "$369.70"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers + the Powerball",
+    "winners": 3639,
+    "prize_per_winner": "$217.85"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers + the Powerball",
+    "winners": 53219,
+    "prize_per_winner": "$92.75"
+   },
+   {
+    "tier": "Division 7 — 5 Winning Numbers",
+    "winners": 69566,
+    "prize_per_winner": "$55.15"
+   },
+   {
+    "tier": "Division 8 — 3 Winning Numbers + the Powerball",
+    "winners": 335722,
+    "prize_per_winner": "$24.40"
+   },
+   {
+    "tier": "Division 9 — 2 Winning Numbers + the Powerball",
+    "winners": 975686,
+    "prize_per_winner": "$14.40"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-12",
+  "draw_no": 1591,
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     11,
+     13,
+     25,
+     27,
+     31
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers + the Powerball",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 7 Winning Numbers",
+    "winners": 8,
+    "prize_per_winner": "$90,342.30"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers + the Powerball",
+    "winners": 112,
+    "prize_per_winner": "$7,981.35"
+   },
+   {
+    "tier": "Division 4 — 6 Winning Numbers",
+    "winners": 1824,
+    "prize_per_winner": "$427.50"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers + the Powerball",
+    "winners": 3295,
+    "prize_per_winner": "$178.95"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers + the Powerball",
+    "winners": 45597,
+    "prize_per_winner": "$80.50"
+   },
+   {
+    "tier": "Division 7 — 5 Winning Numbers",
+    "winners": 62435,
+    "prize_per_winner": "$45.70"
+   },
+   {
+    "tier": "Division 8 — 3 Winning Numbers + the Powerball",
+    "winners": 269616,
+    "prize_per_winner": "$22.55"
+   },
+   {
+    "tier": "Division 9 — 2 Winning Numbers + the Powerball",
+    "winners": 741043,
+    "prize_per_winner": "$14.10"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-05",
+  "draw_no": 1590,
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     9,
+     17,
+     22,
+     24,
+     30,
+     33,
+     35
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers + the Powerball",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 7 Winning Numbers",
+    "winners": 5,
+    "prize_per_winner": "$113,078.55"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers + the Powerball",
+    "winners": 53,
+    "prize_per_winner": "$13,194.35"
+   },
+   {
+    "tier": "Division 4 — 6 Winning Numbers",
+    "winners": 952,
+    "prize_per_winner": "$640.80"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers + the Powerball",
+    "winners": 2152,
+    "prize_per_winner": "$214.35"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers + the Powerball",
+    "winners": 31370,
+    "prize_per_winner": "$91.55"
+   },
+   {
+    "tier": "Division 7 — 5 Winning Numbers",
+    "winners": 40631,
+    "prize_per_winner": "$54.95"
+   },
+   {
+    "tier": "Division 8 — 3 Winning Numbers + the Powerball",
+    "winners": 199753,
+    "prize_per_winner": "$23.85"
+   },
+   {
+    "tier": "Division 9 — 2 Winning Numbers + the Powerball",
+    "winners": 580661,
+    "prize_per_winner": "$14.10"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-10-29",
+  "draw_no": 1589,
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     7,
+     14,
+     27,
+     31,
+     34
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers + the Powerball",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 7 Winning Numbers",
+    "winners": 4,
+    "prize_per_winner": "$116,534.80"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers + the Powerball",
+    "winners": 46,
+    "prize_per_winner": "$12,533.50"
+   },
+   {
+    "tier": "Division 4 — 6 Winning Numbers",
+    "winners": 1023,
+    "prize_per_winner": "$491.65"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers + the Powerball",
+    "winners": 1784,
+    "prize_per_winner": "$213.15"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers + the Powerball",
+    "winners": 25463,
+    "prize_per_winner": "$93.00"
+   },
+   {
+    "tier": "Division 7 — 5 Winning Numbers",
+    "winners": 35250,
+    "prize_per_winner": "$52.20"
+   },
+   {
+    "tier": "Division 8 — 3 Winning Numbers + the Powerball",
+    "winners": 158485,
+    "prize_per_winner": "$24.75"
+   },
+   {
+    "tier": "Division 9 — 2 Winning Numbers + the Powerball",
+    "winners": 456341,
+    "prize_per_winner": "$14.80"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-10-22",
+  "draw_no": 1588,
+  "game": "powerball",
+  "game_name": "Powerball",
+  "rounds": [
+   {
+    "main": [
+     4,
+     13,
+     20,
+     22,
+     26,
+     33,
+     34
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers + the Powerball",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 7 Winning Numbers",
+    "winners": 5,
+    "prize_per_winner": "$75,954.60"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers + the Powerball",
+    "winners": 31,
+    "prize_per_winner": "$15,152.25"
+   },
+   {
+    "tier": "Division 4 — 6 Winning Numbers",
+    "winners": 568,
+    "prize_per_winner": "$721.40"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers + the Powerball",
+    "winners": 1476,
+    "prize_per_winner": "$209.90"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers + the Powerball",
+    "winners": 21649,
+    "prize_per_winner": "$89.10"
+   },
+   {
+    "tier": "Division 7 — 5 Winning Numbers",
+    "winners": 25886,
+    "prize_per_winner": "$57.90"
+   },
+   {
+    "tier": "Division 8 — 3 Winning Numbers + the Powerball",
+    "winners": 135460,
+    "prize_per_winner": "$23.60"
+   },
+   {
+    "tier": "Division 9 — 2 Winning Numbers + the Powerball",
+    "winners": 391883,
+    "prize_per_winner": "$14.05"
+   }
+  ],
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ }
+]

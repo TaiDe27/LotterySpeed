@@ -1,0 +1,57 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 3438,
+  "rounds": [
+   {
+    "label": "Tradicional",
+    "main": [
+     2,
+     20,
+     24,
+     28,
+     32,
+     39
+    ],
+    "extra": []
+   },
+   {
+    "label": "La Segunda",
+    "main": [
+     1,
+     9,
+     17,
+     31,
+     32,
+     37
+    ],
+    "extra": []
+   },
+   {
+    "label": "Revancha",
+    "main": [
+     11,
+     14,
+     15,
+     16,
+     34,
+     45
+    ],
+    "extra": []
+   },
+   {
+    "label": "Siempre Sale",
+    "main": [
+     3,
+     9,
+     18,
+     26,
+     36,
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Premio Extra (números de Tradicional, La Segunda y Revancha): 01 02 09 11 14 15 16 17 20 24 28 31 32 34 37 39 45"
+ }
+]
