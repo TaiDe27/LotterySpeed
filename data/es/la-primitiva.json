@@ -1,41 +1,39 @@
 {
-  "date": "2026-12-28",
-  "draw_time": "21:40",
-  "draw_no": 2026156,
-  "numero": 156,
-  "anyo": 2026,
-  "id_sorteo": null,
-  "rounds": [
-    {
-      "main": [
-        4,
-        11,
-        18,
-        19,
-        33,
-        34
-      ],
-      "extra": [
-        17,
-        5
-      ]
-    }
-  ],
-  "jackpot": null,
-  "joker": null,
-  "game": "la-primitiva",
-  "game_name": "La Primitiva",
-  "extra_label": "Complementario",
-  "extra_labels": [
-    "Complementario",
-    "Reintegro"
-  ],
-  "prize_breakdown": [],
-  "next_draw_date": null,
-  "next_jackpot": null,
-  "next_draw_promo": null,
-  "source_url": "https://www.loteriasyapuestas.es/es/resultados",
-  "provisional": true,
-  "source": "live",
-  "scraped_at": "2026-12-28T20:43:00+00:00"
+ "date": "2026-12-28",
+ "draw_time": "21:40",
+ "draw_no": 2026156,
+ "numero": 156,
+ "anyo": 2026,
+ "id_sorteo": null,
+ "rounds": [
+  {
+   "main": [
+    4,
+    11,
+    18,
+    19,
+    33,
+    34
+   ],
+   "extra": [
+    17,
+    5
+   ]
+  }
+ ],
+ "jackpot": null,
+ "joker": null,
+ "game": "la-primitiva",
+ "game_name": "La Primitiva",
+ "extra_label": "Complementario",
+ "extra_labels": [
+  "Complementario",
+  "Reintegro"
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.loteriasyapuestas.es/es/resultados/primitiva",
+ "scraped_at": "2026-12-28T21:05:04+00:00"
 }

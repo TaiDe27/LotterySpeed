@@ -1,36 +1,69 @@
 {
-  "date": "2026-12-28",
-  "draw_time": "21:32",
-  "draw_no": 2026362,
-  "numero": 362,
-  "anyo": 2026,
-  "id_sorteo": null,
-  "rounds": [
-    {
-      "main": [
-        21,
-        31,
-        36,
-        37,
-        40,
-        48
-      ],
-      "extra": [
-        2,
-        2
-      ]
-    }
-  ],
-  "jackpot": null,
-  "game": "bonoloto",
-  "game_name": "Bonoloto",
-  "extra_label": "Complementario",
-  "extra_labels": [
-    "Complementario",
-    "Reintegro"
-  ],
-  "prize_breakdown": [],
-  "next_draw_date": "2026-12-29",
-  "source_url": "https://www.loteriasyapuestas.es/es/resultados/bonoloto",
-  "scraped_at": "2026-12-28T20:45:00+00:00"
+ "date": "2026-12-28",
+ "draw_time": "21:32",
+ "draw_no": 2026362,
+ "numero": 362,
+ "anyo": 2026,
+ "id_sorteo": null,
+ "rounds": [
+  {
+   "main": [
+    21,
+    31,
+    36,
+    37,
+    40,
+    48
+   ],
+   "extra": [
+    2,
+    2
+   ]
+  }
+ ],
+ "jackpot": "600.000 €",
+ "game": "bonoloto",
+ "game_name": "Bonoloto",
+ "extra_label": "Complementario",
+ "extra_labels": [
+  "Complementario",
+  "Reintegro"
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "1ª (6)",
+   "winners": 0,
+   "prize_per_winner": "0 €"
+  },
+  {
+   "tier": "2ª (5 + C)",
+   "winners": 1,
+   "prize_per_winner": "148.587,14 €"
+  },
+  {
+   "tier": "3ª (5)",
+   "winners": 59,
+   "prize_per_winner": "1.259,21 €"
+  },
+  {
+   "tier": "4ª (4)",
+   "winners": 3290,
+   "prize_per_winner": "33,87 €"
+  },
+  {
+   "tier": "5ª (3)",
+   "winners": 68060,
+   "prize_per_winner": "4,00 €"
+  },
+  {
+   "tier": "Reintegro",
+   "winners": 452506,
+   "prize_per_winner": "0,50 €"
+  }
+ ],
+ "next_draw_date": "2026-12-29",
+ "source_url": "https://www.loteriasyapuestas.es/es/resultados/bonoloto",
+ "scraped_at": "2026-12-28T21:05:04+00:00",
+ "next_jackpot": "1.000.000 €",
+ "next_draw_promo": "2026-12-29 · Bote 1.000.000 €"
 }
