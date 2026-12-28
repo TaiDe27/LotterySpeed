@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "draw_no": null,
  "game": "digital-23h",
  "game_name": "Loto Bonheur Digital 23h",
@@ -7,26 +7,26 @@
   {
    "label": "Gagnants",
    "main": [
-    31,
-    45,
-    84,
-    85,
-    88
+    28,
+    49,
+    56,
+    80,
+    82
    ],
    "extra": []
   },
   {
    "label": "Machine",
    "main": [
-    10,
-    15,
-    60,
-    66,
-    71
+    6,
+    18,
+    20,
+    79,
+    87
    ],
    "extra": []
   }
  ],
  "source_url": "https://lotobonheur.ci/resultats",
- "scraped_at": "2026-12-28T14:33:16+00:00"
+ "scraped_at": "2026-12-28T23:05:37+00:00"
 }
