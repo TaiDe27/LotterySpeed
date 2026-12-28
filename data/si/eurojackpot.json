@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-25",
+ "draw_no": null,
+ "game": "eurojackpot",
+ "game_name": "Eurojackpot",
+ "rounds": [
+  {
+   "main": [
+    8,
+    29,
+    34,
+    44,
+    49
+   ],
+   "extra": [
+    2,
+    6
+   ],
+   "extra_labels": [
+    "Dodatna številka",
+    "Dodatna številka"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "5+2",
+   "winners": 0,
+   "prize_per_winner": "0 €"
+  },
+  {
+   "tier": "5+1",
+   "winners": 1,
+   "prize_per_winner": "2.277.645,40 €"
+  },
+  {
+   "tier": "5+0",
+   "winners": 4,
+   "prize_per_winner": "321.121,50 €"
+  },
+  {
+   "tier": "4+2",
+   "winners": 36,
+   "prize_per_winner": "5.885,30 €"
+  },
+  {
+   "tier": "4+1",
+   "winners": 750,
+   "prize_per_winner": "353,10 €"
+  },
+  {
+   "tier": "3+2",
+   "winners": 1798,
+   "prize_per_winner": "162,00 €"
+  },
+  {
+   "tier": "4+0",
+   "winners": 1710,
+   "prize_per_winner": "123,90 €"
+  },
+  {
+   "tier": "2+2",
+   "winners": 26494,
+   "prize_per_winner": "25,40 €"
+  },
+  {
+   "tier": "3+1",
+   "winners": 34291,
+   "prize_per_winner": "22,00 €"
+  },
+  {
+   "tier": "3+0",
+   "winners": 77742,
+   "prize_per_winner": "18,30 €"
+  },
+  {
+   "tier": "1+2",
+   "winners": 150161,
+   "prize_per_winner": "11,90 €"
+  },
+  {
+   "tier": "2+1",
+   "winners": 517880,
+   "prize_per_winner": "10,30 €"
+  }
+ ],
+ "source_url": "https://www.loterija.si/eurojackpot/rezultati",
+ "devretti": true,
+ "scraped_at": "2026-12-28T12:03:46+00:00"
+}

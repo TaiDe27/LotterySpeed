@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     15,
+     31,
+     39,
+     44,
+     48
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Bónustala"
+    ]
+   }
+  ],
+  "jackpot": "2.825.969.020 kr.",
+  "devretti": true
+ }
+]

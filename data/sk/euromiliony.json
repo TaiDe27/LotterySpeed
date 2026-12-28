@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-25",
+ "draw_no": null,
+ "game": "euromiliony",
+ "game_name": "Euromilióny",
+ "prize_breakdown": [],
+ "source_url": "https://www.tipos.sk/loterie/euromiliony",
+ "next_draw_date": "2026-12-29",
+ "next_jackpot": "1 674 561 €",
+ "rounds": [
+  {
+   "main": [
+    1,
+    5,
+    11,
+    14,
+    18,
+    20,
+    30
+   ],
+   "extra": [
+    1
+   ],
+   "extra_labels": [
+    "Dodatkové číslo"
+   ]
+  }
+ ],
+ "extra_text": "JOKER: 2 2 2 8 4 3",
+ "scraped_at": "2026-12-28T12:04:28+00:00"
+}

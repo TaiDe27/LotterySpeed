@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-25",
+ "draw_no": null,
+ "game": "eurojackpot",
+ "game_name": "EuroJackpot",
+ "rounds": [
+  {
+   "main": [
+    8,
+    29,
+    34,
+    44,
+    49
+   ],
+   "extra": [
+    2,
+    6
+   ],
+   "extra_labels": [
+    "Bónustala",
+    "Bónustala"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "5+2",
+   "winners": 0,
+   "prize_per_winner": "9.377.494.200 kr."
+  },
+  {
+   "tier": "5+1",
+   "winners": 1,
+   "prize_per_winner": "308.142.640 kr."
+  },
+  {
+   "tier": "5+0",
+   "winners": 4,
+   "prize_per_winner": "43.444.520 kr."
+  },
+  {
+   "tier": "4+2",
+   "winners": 36,
+   "prize_per_winner": "796.220 kr."
+  },
+  {
+   "tier": "4+1",
+   "winners": 750,
+   "prize_per_winner": "47.770 kr."
+  },
+  {
+   "tier": "3+2",
+   "winners": 1798,
+   "prize_per_winner": "21.910 kr."
+  },
+  {
+   "tier": "4+0",
+   "winners": 1710,
+   "prize_per_winner": "16.760 kr."
+  },
+  {
+   "tier": "2+2",
+   "winners": 26494,
+   "prize_per_winner": "3.430 kr."
+  },
+  {
+   "tier": "3+1",
+   "winners": 34291,
+   "prize_per_winner": "2.970 kr."
+  },
+  {
+   "tier": "3+0",
+   "winners": 77742,
+   "prize_per_winner": "2.470 kr."
+  },
+  {
+   "tier": "1+2",
+   "winners": 150161,
+   "prize_per_winner": "1.600 kr."
+  },
+  {
+   "tier": "2+1",
+   "winners": 517880,
+   "prize_per_winner": "1.390 kr."
+  }
+ ],
+ "source_url": "https://games.lotto.is/urslit/eurojackpot",
+ "devretti": true,
+ "jackpot": "9.377.494.200 kr.",
+ "scraped_at": "2026-12-28T12:07:38+00:00"
+}

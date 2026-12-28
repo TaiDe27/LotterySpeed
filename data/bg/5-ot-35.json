@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 102,
+ "game": "5-ot-35",
+ "game_name": "Тото 2 – 5 от 35",
+ "prize_breakdown": [],
+ "source_url": "https://info.toto.bg/check/6x49",
+ "rounds": [
+  {
+   "label": "1 Теглене",
+   "main": [
+    6,
+    15,
+    19,
+    30,
+    34
+   ],
+   "extra": [],
+   "extra_labels": []
+  },
+  {
+   "label": "2 Теглене",
+   "main": [
+    8,
+    11,
+    19,
+    24,
+    27
+   ],
+   "extra": [],
+   "extra_labels": []
+  }
+ ],
+ "scraped_at": "2026-12-28T12:08:15+00:00"
+}

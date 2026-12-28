@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "lotto",
+ "game_name": "Lottó",
+ "rounds": [
+  {
+   "main": [
+    14,
+    21,
+    23,
+    37,
+    43
+   ],
+   "extra": [
+    27
+   ],
+   "extra_labels": [
+    "Bónustala"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "5/5",
+   "winners": 0,
+   "prize_per_winner": "76.371.330 kr."
+  },
+  {
+   "tier": "4/5 + bónus",
+   "winners": 3,
+   "prize_per_winner": "295.180 kr."
+  },
+  {
+   "tier": "4/5",
+   "winners": 85,
+   "prize_per_winner": "52.090 kr."
+  },
+  {
+   "tier": "3/5 + bónus",
+   "winners": 199,
+   "prize_per_winner": "8.900 kr."
+  },
+  {
+   "tier": "3/5",
+   "winners": 3348,
+   "prize_per_winner": "2.240 kr."
+  },
+  {
+   "tier": "2/5 + bónus",
+   "winners": 3945,
+   "prize_per_winner": "1.120 kr."
+  }
+ ],
+ "source_url": "https://games.lotto.is/urslit/lotto",
+ "devretti": true,
+ "jackpot": "76.371.330 kr.",
+ "scraped_at": "2026-12-28T12:07:38+00:00"
+}

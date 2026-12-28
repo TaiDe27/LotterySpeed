@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 102,
+ "game": "6-ot-49",
+ "game_name": "Тото 2 – 6 от 49",
+ "prize_breakdown": [],
+ "source_url": "https://info.toto.bg/check/6x49",
+ "jackpot": "1 832 207.03 €",
+ "rounds": [
+  {
+   "main": [
+    15,
+    21,
+    23,
+    38,
+    39,
+    43
+   ],
+   "extra": [],
+   "extra_labels": []
+  }
+ ],
+ "scraped_at": "2026-12-28T12:08:15+00:00"
+}

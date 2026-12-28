@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     29,
+     34,
+     44,
+     49
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Dodatna številka",
+     "Dodatna številka"
+    ]
+   }
+  ],
+  "devretti": true
+ }
+]

@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-23",
+ "draw_no": null,
+ "game": "vikinglotto",
+ "game_name": "Vikinglotto",
+ "rounds": [
+  {
+   "main": [
+    6,
+    15,
+    31,
+    39,
+    44,
+    48
+   ],
+   "extra": [
+    2
+   ],
+   "extra_labels": [
+    "Vikingtal"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "6+1",
+   "winners": 0,
+   "prize_per_winner": "0 kr."
+  },
+  {
+   "tier": "6+0",
+   "winners": 0,
+   "prize_per_winner": "946.648 kr."
+  },
+  {
+   "tier": "5+1",
+   "winners": 10,
+   "prize_per_winner": "33.857 kr."
+  },
+  {
+   "tier": "5+0",
+   "winners": 21,
+   "prize_per_winner": "6.325 kr."
+  },
+  {
+   "tier": "4+1",
+   "winners": 355,
+   "prize_per_winner": "347 kr."
+  },
+  {
+   "tier": "4+0",
+   "winners": 1555,
+   "prize_per_winner": "147 kr."
+  },
+  {
+   "tier": "3",
+   "winners": 33219,
+   "prize_per_winner": "70 kr."
+  }
+ ],
+ "source_url": "https://danskespil.dk/vikinglotto",
+ "extra_text": "Joker: 0 7 6 3 5 5 1",
+ "scraped_at": "2026-12-28T12:00:08+00:00"
+}

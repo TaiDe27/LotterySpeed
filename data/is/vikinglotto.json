@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-23",
+ "draw_no": null,
+ "game": "vikinglotto",
+ "game_name": "Vikinglotto",
+ "rounds": [
+  {
+   "main": [
+    6,
+    15,
+    31,
+    39,
+    44,
+    48
+   ],
+   "extra": [
+    2
+   ],
+   "extra_labels": [
+    "Bónustala"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "6+1",
+   "winners": 0,
+   "prize_per_winner": "2.825.969.020 kr."
+  },
+  {
+   "tier": "6",
+   "winners": 1,
+   "prize_per_winner": "20.154.670 kr."
+  },
+  {
+   "tier": "5+1",
+   "winners": 3,
+   "prize_per_winner": "743.030 kr."
+  },
+  {
+   "tier": "5",
+   "winners": 4,
+   "prize_per_winner": "139.310 kr."
+  },
+  {
+   "tier": "4",
+   "winners": 342,
+   "prize_per_winner": "2.790 kr."
+  },
+  {
+   "tier": "3",
+   "winners": 5366,
+   "prize_per_winner": "780 kr."
+  }
+ ],
+ "source_url": "https://games.lotto.is/urslit/vikinglotto",
+ "devretti": true,
+ "jackpot": "2.825.969.020 kr.",
+ "scraped_at": "2026-12-28T12:07:38+00:00"
+}

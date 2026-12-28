@@ -1,0 +1,448 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     22,
+     23,
+     28,
+     29,
+     31,
+     33,
+     35
+    ],
+    "extra": [
+     26
+    ],
+    "extra_labels": [
+     "Tillægstal"
+    ]
+   }
+  ],
+  "extra_text": "Joker: 0 9 2 0 3 4 7"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     17,
+     20,
+     24,
+     25,
+     27,
+     33
+    ],
+    "extra": [
+     31
+    ],
+    "extra_labels": [
+     "Tillægstal"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 rigt.",
+    "winners": 0,
+    "prize_per_winner": "0 kr."
+   },
+   {
+    "tier": "6 rigt.+ t",
+    "winners": 11,
+    "prize_per_winner": "109.313 kr."
+   },
+   {
+    "tier": "6 rigt.",
+    "winners": 221,
+    "prize_per_winner": "2.361 kr."
+   },
+   {
+    "tier": "5 rigt.",
+    "winners": 10312,
+    "prize_per_winner": "156 kr."
+   },
+   {
+    "tier": "4 rigt.",
+    "winners": 153974,
+    "prize_per_winner": "70 kr."
+   },
+   {
+    "tier": "Million vinder",
+    "winners": 2,
+    "prize_per_winner": "1.000.000 kr."
+   },
+   {
+    "tier": "Det Store Jule Lotto",
+    "winners": 25,
+    "prize_per_winner": "1.000.000 kr."
+   },
+   {
+    "tier": "Det Store Jule Lotto",
+    "winners": 25,
+    "prize_per_winner": "1.000.000 kr."
+   }
+  ],
+  "source_url": "https://danskespil.dk/lotto"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     7,
+     14,
+     18,
+     21,
+     22,
+     23
+    ],
+    "extra": [
+     34
+    ],
+    "extra_labels": [
+     "Tillægstal"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 rigt.",
+    "winners": 0,
+    "prize_per_winner": "0 kr."
+   },
+   {
+    "tier": "6 rigt.+ t",
+    "winners": 4,
+    "prize_per_winner": "130.441 kr."
+   },
+   {
+    "tier": "6 rigt.",
+    "winners": 124,
+    "prize_per_winner": "1.832 kr."
+   },
+   {
+    "tier": "5 rigt.",
+    "winners": 5291,
+    "prize_per_winner": "132 kr."
+   },
+   {
+    "tier": "4 rigt.",
+    "winners": 80492,
+    "prize_per_winner": "70 kr."
+   },
+   {
+    "tier": "Million vinder",
+    "winners": 2,
+    "prize_per_winner": "1.000.000 kr."
+   }
+  ],
+  "source_url": "https://danskespil.dk/lotto",
+  "extra_text": "Joker: 6 8 0 3 2 7 9"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     7,
+     16,
+     25,
+     28,
+     29,
+     30,
+     35
+    ],
+    "extra": [
+     36
+    ],
+    "extra_labels": [
+     "Tillægstal"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 rigt.",
+    "winners": 0,
+    "prize_per_winner": "0 kr."
+   },
+   {
+    "tier": "6 rigt.+ t",
+    "winners": 5,
+    "prize_per_winner": "110.089 kr."
+   },
+   {
+    "tier": "6 rigt.",
+    "winners": 87,
+    "prize_per_winner": "2.740 kr."
+   },
+   {
+    "tier": "5 rigt.",
+    "winners": 4085,
+    "prize_per_winner": "181 kr."
+   },
+   {
+    "tier": "4 rigt.",
+    "winners": 64924,
+    "prize_per_winner": "70 kr."
+   },
+   {
+    "tier": "Million vinder",
+    "winners": 2,
+    "prize_per_winner": "1.000.000 kr."
+   }
+  ],
+  "source_url": "https://danskespil.dk/lotto",
+  "extra_text": "Joker: 6 2 9 8 8 0 1"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     12,
+     18,
+     27,
+     32,
+     34
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Tillægstal"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 rigt.",
+    "winners": 1,
+    "prize_per_winner": "8.000.000 kr."
+   },
+   {
+    "tier": "6 rigt.+ t",
+    "winners": 3,
+    "prize_per_winner": "179.307 kr."
+   },
+   {
+    "tier": "6 rigt.",
+    "winners": 86,
+    "prize_per_winner": "2.710 kr."
+   },
+   {
+    "tier": "5 rigt.",
+    "winners": 4450,
+    "prize_per_winner": "162 kr."
+   },
+   {
+    "tier": "4 rigt.",
+    "winners": 69690,
+    "prize_per_winner": "70 kr."
+   },
+   {
+    "tier": "Million vinder",
+    "winners": 2,
+    "prize_per_winner": "1.000.000 kr."
+   }
+  ],
+  "source_url": "https://danskespil.dk/lotto",
+  "extra_text": "Joker: 8 2 7 8 9 3 0"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     4,
+     21,
+     26,
+     28,
+     31,
+     32,
+     35
+    ],
+    "extra": [
+     22
+    ],
+    "extra_labels": [
+     "Tillægstal"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 rigt.",
+    "winners": 1,
+    "prize_per_winner": "8.000.000 kr."
+   },
+   {
+    "tier": "6 rigt.+ t",
+    "winners": 1,
+    "prize_per_winner": "526.150 kr."
+   },
+   {
+    "tier": "6 rigt.",
+    "winners": 81,
+    "prize_per_winner": "2.813 kr."
+   },
+   {
+    "tier": "5 rigt.",
+    "winners": 4025,
+    "prize_per_winner": "175 kr."
+   },
+   {
+    "tier": "4 rigt.",
+    "winners": 64286,
+    "prize_per_winner": "70 kr."
+   },
+   {
+    "tier": "Million vinder",
+    "winners": 2,
+    "prize_per_winner": "1.000.000 kr."
+   }
+  ],
+  "source_url": "https://danskespil.dk/lotto",
+  "extra_text": "Joker: 2 0 9 4 8 9 9"
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     9,
+     10,
+     16,
+     23,
+     34
+    ],
+    "extra": [
+     32
+    ],
+    "extra_labels": [
+     "Tillægstal"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 rigt.",
+    "winners": 1,
+    "prize_per_winner": "8.000.000 kr."
+   },
+   {
+    "tier": "6 rigt.+ t",
+    "winners": 3,
+    "prize_per_winner": "163.974 kr."
+   },
+   {
+    "tier": "6 rigt.",
+    "winners": 107,
+    "prize_per_winner": "1.999 kr."
+   },
+   {
+    "tier": "5 rigt.",
+    "winners": 4935,
+    "prize_per_winner": "133 kr."
+   },
+   {
+    "tier": "4 rigt.",
+    "winners": 73861,
+    "prize_per_winner": "70 kr."
+   },
+   {
+    "tier": "Million vinder",
+    "winners": 2,
+    "prize_per_winner": "1.000.000 kr."
+   }
+  ],
+  "source_url": "https://danskespil.dk/lotto",
+  "extra_text": "Joker: 4 1 6 1 8 3 4"
+ },
+ {
+  "date": "2026-11-14",
+  "draw_no": null,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     11,
+     12,
+     17,
+     33,
+     35
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "Tillægstal"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 rigt.",
+    "winners": 2,
+    "prize_per_winner": "5.000.000 kr."
+   },
+   {
+    "tier": "6 rigt.+ t",
+    "winners": 5,
+    "prize_per_winner": "110.529 kr."
+   },
+   {
+    "tier": "6 rigt.",
+    "winners": 108,
+    "prize_per_winner": "2.222 kr."
+   },
+   {
+    "tier": "5 rigt.",
+    "winners": 4458,
+    "prize_per_winner": "166 kr."
+   },
+   {
+    "tier": "4 rigt.",
+    "winners": 70879,
+    "prize_per_winner": "70 kr."
+   },
+   {
+    "tier": "Million vinder",
+    "winners": 2,
+    "prize_per_winner": "1.000.000 kr."
+   }
+  ],
+  "source_url": "https://danskespil.dk/lotto",
+  "extra_text": "Joker: 4 6 9 4 0 6 9"
+ }
+]

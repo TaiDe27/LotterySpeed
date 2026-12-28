@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 102,
+ "game": "zodiak",
+ "game_name": "Тото 2 – Зодиак",
+ "prize_breakdown": [],
+ "source_url": "https://info.toto.bg/check/6x49",
+ "jackpot": "1 500 000.00 €",
+ "rounds": [
+  {
+   "main": [
+    7,
+    13,
+    35,
+    36,
+    43
+   ],
+   "extra": [
+    9
+   ],
+   "extra_labels": [
+    "Зодия"
+   ]
+  }
+ ],
+ "scraped_at": "2026-12-28T12:08:15+00:00"
+}

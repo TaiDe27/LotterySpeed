@@ -1,0 +1,439 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 1599,
+  "rounds": [
+   {
+    "main": [
+     6,
+     15,
+     31,
+     39,
+     44,
+     48
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Vikingtall"
+    ]
+   }
+  ],
+  "jackpot": "242 250 000 kr",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 1598,
+  "game": "vikinglotto",
+  "game_name": "Vikinglotto",
+  "rounds": [
+   {
+    "main": [
+     4,
+     13,
+     19,
+     29,
+     35,
+     44
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Vikingtall"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "6+0",
+    "winners": 2,
+    "prize_per_winner": "735 585 kr"
+   },
+   {
+    "tier": "5+1",
+    "winners": 26,
+    "prize_per_winner": "45 845 kr"
+   },
+   {
+    "tier": "5+0",
+    "winners": 131,
+    "prize_per_winner": "3 740 kr"
+   },
+   {
+    "tier": "4",
+    "winners": 6981,
+    "prize_per_winner": "160 kr"
+   },
+   {
+    "tier": "3",
+    "winners": 121336,
+    "prize_per_winner": "85 kr"
+   }
+  ],
+  "source_url": "https://www.norsk-tipping.no/lotteri/vikinglotto",
+  "jackpot": "224 315 550 kr",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 1597,
+  "game": "vikinglotto",
+  "game_name": "Vikinglotto",
+  "rounds": [
+   {
+    "main": [
+     1,
+     12,
+     24,
+     41,
+     43,
+     45
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Vikingtall"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "6+0",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5+1",
+    "winners": 22,
+    "prize_per_winner": "53 675 kr"
+   },
+   {
+    "tier": "5+0",
+    "winners": 71,
+    "prize_per_winner": "6 835 kr"
+   },
+   {
+    "tier": "4",
+    "winners": 5937,
+    "prize_per_winner": "190 kr"
+   },
+   {
+    "tier": "3",
+    "winners": 108586,
+    "prize_per_winner": "95 kr"
+   }
+  ],
+  "source_url": "https://www.norsk-tipping.no/lotteri/vikinglotto",
+  "jackpot": "1 391 390 kr",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 1596,
+  "game": "vikinglotto",
+  "game_name": "Vikinglotto",
+  "rounds": [
+   {
+    "main": [
+     6,
+     13,
+     26,
+     35,
+     43,
+     48
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Vikingtall"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "6+0",
+    "winners": 1,
+    "prize_per_winner": "1 446 680 kr"
+   },
+   {
+    "tier": "5+1",
+    "winners": 23,
+    "prize_per_winner": "53 200 kr"
+   },
+   {
+    "tier": "5+0",
+    "winners": 91,
+    "prize_per_winner": "5 525 kr"
+   },
+   {
+    "tier": "4",
+    "winners": 6636,
+    "prize_per_winner": "175 kr"
+   },
+   {
+    "tier": "3",
+    "winners": 116333,
+    "prize_per_winner": "90 kr"
+   }
+  ],
+  "source_url": "https://www.norsk-tipping.no/lotteri/vikinglotto",
+  "jackpot": "181 628 000 kr",
+  "devretti": true
+ },
+ {
+  "date": "2026-11-25",
+  "draw_no": 1595,
+  "game": "vikinglotto",
+  "game_name": "Vikinglotto",
+  "rounds": [
+   {
+    "main": [
+     7,
+     26,
+     29,
+     36,
+     39,
+     41
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Vikingtall"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "6+0",
+    "winners": 2,
+    "prize_per_winner": "676 690 kr"
+   },
+   {
+    "tier": "5+1",
+    "winners": 14,
+    "prize_per_winner": "81 250 kr"
+   },
+   {
+    "tier": "5+0",
+    "winners": 92,
+    "prize_per_winner": "5 080 kr"
+   },
+   {
+    "tier": "4",
+    "winners": 5909,
+    "prize_per_winner": "180 kr"
+   },
+   {
+    "tier": "3",
+    "winners": 109513,
+    "prize_per_winner": "90 kr"
+   }
+  ],
+  "source_url": "https://www.norsk-tipping.no/lotteri/vikinglotto",
+  "jackpot": "162 744 780 kr",
+  "devretti": true
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": 1594,
+  "game": "vikinglotto",
+  "game_name": "Vikinglotto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     9,
+     11,
+     15,
+     23,
+     24
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Vikingtall"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "6+0",
+    "winners": 1,
+    "prize_per_winner": "1 319 395 kr"
+   },
+   {
+    "tier": "5+1",
+    "winners": 42,
+    "prize_per_winner": "27 665 kr"
+   },
+   {
+    "tier": "5+0",
+    "winners": 141,
+    "prize_per_winner": "3 385 kr"
+   },
+   {
+    "tier": "4",
+    "winners": 7790,
+    "prize_per_winner": "140 kr"
+   },
+   {
+    "tier": "3",
+    "winners": 127720,
+    "prize_per_winner": "75 kr"
+   }
+  ],
+  "source_url": "https://www.norsk-tipping.no/lotteri/vikinglotto",
+  "jackpot": "143 160 750 kr",
+  "devretti": true
+ },
+ {
+  "date": "2026-11-11",
+  "draw_no": 1593,
+  "game": "vikinglotto",
+  "game_name": "Vikinglotto",
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     21,
+     30,
+     35,
+     42
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Vikingtall"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "6+0",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5+1",
+    "winners": 32,
+    "prize_per_winner": "33 850 kr"
+   },
+   {
+    "tier": "5+0",
+    "winners": 105,
+    "prize_per_winner": "4 240 kr"
+   },
+   {
+    "tier": "4",
+    "winners": 6123,
+    "prize_per_winner": "165 kr"
+   },
+   {
+    "tier": "3",
+    "winners": 108087,
+    "prize_per_winner": "85 kr"
+   }
+  ],
+  "source_url": "https://www.norsk-tipping.no/lotteri/vikinglotto",
+  "jackpot": "1 167 595 kr",
+  "devretti": true
+ },
+ {
+  "date": "2026-11-04",
+  "draw_no": 1592,
+  "game": "vikinglotto",
+  "game_name": "Vikinglotto",
+  "rounds": [
+   {
+    "main": [
+     11,
+     18,
+     23,
+     36,
+     42,
+     44
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Vikingtall"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "6+0",
+    "winners": 1,
+    "prize_per_winner": "1 258 965 kr"
+   },
+   {
+    "tier": "5+1",
+    "winners": 24,
+    "prize_per_winner": "47 455 kr"
+   },
+   {
+    "tier": "5+0",
+    "winners": 82,
+    "prize_per_winner": "5 710 kr"
+   },
+   {
+    "tier": "4",
+    "winners": 6074,
+    "prize_per_winner": "175 kr"
+   },
+   {
+    "tier": "3",
+    "winners": 109828,
+    "prize_per_winner": "90 kr"
+   }
+  ],
+  "source_url": "https://www.norsk-tipping.no/lotteri/vikinglotto",
+  "jackpot": "105 009 700 kr",
+  "devretti": true
+ }
+]

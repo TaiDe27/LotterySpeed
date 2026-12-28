@@ -1,0 +1,43 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1. ťah",
+    "main": [
+     4,
+     6,
+     12,
+     37,
+     40,
+     44
+    ],
+    "extra": [
+     30
+    ],
+    "extra_labels": [
+     "Dodatkové číslo"
+    ]
+   },
+   {
+    "label": "2. ťah",
+    "main": [
+     32,
+     37,
+     39,
+     42,
+     44,
+     48
+    ],
+    "extra": [
+     16
+    ],
+    "extra_labels": [
+     "Dodatkové číslo"
+    ]
+   }
+  ],
+  "extra_text": "JOKER: 4 8 9 0 1 3"
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     7,
+     10,
+     12,
+     37
+    ],
+    "extra": [
+     4,
+     4
+    ],
+    "extra_labels": [
+     "Glückszahl",
+     "Replay"
+    ]
+   }
+  ],
+  "devretti": true
+ }
+]
