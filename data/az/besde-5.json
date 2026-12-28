@@ -1,17 +1,17 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "game": "besde-5",
  "game_name": "Beşdə 5",
- "draw_no": 26527,
+ "draw_no": 26531,
  "rounds": [
   {
    "label": null,
    "main": [
     1,
-    9,
-    24,
-    29,
-    31
+    3,
+    12,
+    22,
+    24
    ],
    "extra": []
   }
@@ -23,5 +23,5 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.azerlotereya.com/lotereya-neticeleri",
- "scraped_at": "2026-12-28T12:06:37+00:00"
+ "scraped_at": "2026-12-28T16:00:06+00:00"
 }
