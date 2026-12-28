@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-27",
  "game": "chispazo",
  "game_name": "Chispazo",
  "prize_breakdown": [],
@@ -7,36 +7,36 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
- "draw_no": 12456,
+ "draw_no": 12460,
  "rounds": [
   {
    "label": "De las Tres",
    "time": "15:00",
-   "draw_no": 12455,
+   "draw_no": 12459,
    "main": [
-    3,
+    1,
     5,
     14,
-    21,
-    28
+    18,
+    25
    ],
    "extra": []
   },
   {
    "label": "Clásico",
    "time": "21:00",
-   "draw_no": 12456,
+   "draw_no": 12460,
    "main": [
-    9,
-    16,
+    3,
+    13,
+    17,
     19,
-    22,
-    27
+    28
    ],
    "extra": []
   }
  ],
  "extra_label": null,
  "jackpot": null,
- "scraped_at": "2026-12-26T11:22:55+00:00"
+ "scraped_at": "2026-12-28T03:55:38+00:00"
 }

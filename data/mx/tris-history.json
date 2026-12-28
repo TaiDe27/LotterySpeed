@@ -1,5 +1,159 @@
 [
  {
+  "date": "2026-12-27",
+  "draw_no": 37157,
+  "rounds": [
+   {
+    "label": "Medio día",
+    "time": "13:00",
+    "draw_no": 37153,
+    "main": [
+     4,
+     3,
+     3,
+     2,
+     7
+    ],
+    "extra": [],
+    "digits": "43327"
+   },
+   {
+    "label": "De las 3",
+    "time": "15:00",
+    "draw_no": 37154,
+    "main": [
+     3,
+     5,
+     1,
+     6,
+     1
+    ],
+    "extra": [],
+    "digits": "35161"
+   },
+   {
+    "label": "Extra",
+    "time": "17:00",
+    "draw_no": 37155,
+    "main": [
+     6,
+     4,
+     1,
+     6,
+     5
+    ],
+    "extra": [],
+    "digits": "64165"
+   },
+   {
+    "label": "De las 7",
+    "time": "19:00",
+    "draw_no": 37156,
+    "main": [
+     6,
+     1,
+     6,
+     9,
+     3
+    ],
+    "extra": [],
+    "digits": "61693"
+   },
+   {
+    "label": "Clásico",
+    "time": "21:00",
+    "draw_no": 37157,
+    "main": [
+     3,
+     3,
+     6,
+     4,
+     8
+    ],
+    "extra": [],
+    "digits": "33648"
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 37152,
+  "rounds": [
+   {
+    "label": "Medio día",
+    "time": "13:00",
+    "draw_no": 37148,
+    "main": [
+     8,
+     3,
+     8,
+     4,
+     9
+    ],
+    "extra": [],
+    "digits": "83849"
+   },
+   {
+    "label": "De las 3",
+    "time": "15:00",
+    "draw_no": 37149,
+    "main": [
+     6,
+     0,
+     4,
+     0,
+     4
+    ],
+    "extra": [],
+    "digits": "60404"
+   },
+   {
+    "label": "Extra",
+    "time": "17:00",
+    "draw_no": 37150,
+    "main": [
+     1,
+     0,
+     7,
+     9,
+     4
+    ],
+    "extra": [],
+    "digits": "10794"
+   },
+   {
+    "label": "De las 7",
+    "time": "19:00",
+    "draw_no": 37151,
+    "main": [
+     5,
+     4,
+     5,
+     0,
+     7
+    ],
+    "extra": [],
+    "digits": "54507"
+   },
+   {
+    "label": "Clásico",
+    "time": "21:00",
+    "draw_no": 37152,
+    "main": [
+     4,
+     3,
+     0,
+     9,
+     2
+    ],
+    "extra": [],
+    "digits": "43092"
+   }
+  ],
+  "jackpot": null
+ },
+ {
   "date": "2026-12-25",
   "draw_no": 37147,
   "rounds": [
