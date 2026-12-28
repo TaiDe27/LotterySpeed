@@ -1,0 +1,189 @@
+[
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     13,
+     26,
+     49
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "34 800 000 F CFA"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "game": "senloto-jackpot",
+  "game_name": "Senloto Jackpot",
+  "rounds": [
+   {
+    "main": [
+     10,
+     21,
+     44,
+     54
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lonase.sn/resultats-senloto-jackpot/",
+  "jackpot": "26 500 000 F CFA"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": null,
+  "game": "senloto-jackpot",
+  "game_name": "Senloto Jackpot",
+  "rounds": [
+   {
+    "main": [
+     6,
+     35,
+     37,
+     53
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lonase.sn/resultats-senloto-jackpot/",
+  "jackpot": "22 300 000 F CFA"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": null,
+  "game": "senloto-jackpot",
+  "game_name": "Senloto Jackpot",
+  "rounds": [
+   {
+    "main": [
+     13,
+     26,
+     28,
+     38
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lonase.sn/resultats-senloto-jackpot/",
+  "jackpot": "20 200 000 F CFA"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": null,
+  "game": "senloto-jackpot",
+  "game_name": "Senloto Jackpot",
+  "rounds": [
+   {
+    "main": [
+     4,
+     20,
+     21,
+     22
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lonase.sn/resultats-senloto-jackpot/",
+  "jackpot": "18 300 000 F CFA"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": null,
+  "game": "senloto-jackpot",
+  "game_name": "Senloto Jackpot",
+  "rounds": [
+   {
+    "main": [
+     9,
+     17,
+     36,
+     45
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lonase.sn/resultats-senloto-jackpot/",
+  "jackpot": "33 700 000 F CFA"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": null,
+  "game": "senloto-jackpot",
+  "game_name": "Senloto Jackpot",
+  "rounds": [
+   {
+    "main": [
+     15,
+     36,
+     43,
+     48
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lonase.sn/resultats-senloto-jackpot/",
+  "jackpot": "20 700 000 F CFA"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": null,
+  "game": "senloto-jackpot",
+  "game_name": "Senloto Jackpot",
+  "rounds": [
+   {
+    "main": [
+     2,
+     5,
+     40,
+     43
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lonase.sn/resultats-senloto-jackpot/",
+  "jackpot": "18 700 000 F CFA"
+ },
+ {
+  "date": "2026-11-30",
+  "draw_no": null,
+  "game": "senloto-jackpot",
+  "game_name": "Senloto Jackpot",
+  "rounds": [
+   {
+    "main": [
+     1,
+     10,
+     22,
+     48
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lonase.sn/resultats-senloto-jackpot/",
+  "jackpot": "16 800 000 F CFA"
+ },
+ {
+  "date": "2026-11-26",
+  "draw_no": null,
+  "game": "senloto-jackpot",
+  "game_name": "Senloto Jackpot",
+  "rounds": [
+   {
+    "main": [
+     5,
+     10,
+     13,
+     28
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lonase.sn/resultats-senloto-jackpot/",
+  "jackpot": "56 100 000 F CFA"
+ }
+]

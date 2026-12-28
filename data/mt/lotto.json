@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 467,
+ "game": "lotto",
+ "game_name": "Lotto",
+ "rounds": [
+  {
+   "main": [
+    31,
+    33,
+    39,
+    67,
+    80
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Quaterno",
+   "winners": 0,
+   "prize_per_winner": "€500,000.00"
+  },
+  {
+   "tier": "Terno",
+   "winners": 0,
+   "prize_per_winner": "€4,000.00"
+  },
+  {
+   "tier": "Ambo",
+   "winners": 705,
+   "prize_per_winner": "€250.00"
+  },
+  {
+   "tier": "Prima",
+   "winners": 694,
+   "prize_per_winner": "€70.00"
+  }
+ ],
+ "source_url": "https://instore.lottery.mt/",
+ "extra_text": "Golden Number: 67",
+ "next_draw_date": "2026-12-29",
+ "scraped_at": "2026-12-28T14:04:35+00:00"
+}

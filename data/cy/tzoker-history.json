@@ -1,0 +1,536 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 3163,
+  "rounds": [
+   {
+    "main": [
+     13,
+     28,
+     34,
+     35,
+     42
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "jackpot": "€6.268.744,06",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 3162,
+  "game": "tzoker",
+  "game_name": "ΤΖΟΚΕΡ",
+  "rounds": [
+   {
+    "main": [
+     11,
+     12,
+     20,
+     29,
+     43
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "€5.818.209,59"
+   },
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€100.000,00"
+   },
+   {
+    "tier": "4+1",
+    "winners": 17,
+    "prize_per_winner": "€2.500,00"
+   },
+   {
+    "tier": "4",
+    "winners": 256,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3+1",
+    "winners": 660,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3",
+    "winners": 9675,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2+1",
+    "winners": 8220,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "1+1",
+    "winners": 36300,
+    "prize_per_winner": "€1,50"
+   },
+   {
+    "tier": "2",
+    "winners": 135220,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/tzoker/",
+  "jackpot": "€5.818.209,59",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 3161,
+  "game": "tzoker",
+  "game_name": "ΤΖΟΚΕΡ",
+  "rounds": [
+   {
+    "main": [
+     7,
+     16,
+     29,
+     32,
+     45
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "€5.429.791,41"
+   },
+   {
+    "tier": "5",
+    "winners": 1,
+    "prize_per_winner": "€100.000,00"
+   },
+   {
+    "tier": "4+1",
+    "winners": 12,
+    "prize_per_winner": "€2.500,00"
+   },
+   {
+    "tier": "4",
+    "winners": 207,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3+1",
+    "winners": 429,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3",
+    "winners": 8410,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2+1",
+    "winners": 6078,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "1+1",
+    "winners": 30465,
+    "prize_per_winner": "€1,50"
+   },
+   {
+    "tier": "2",
+    "winners": 113713,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/tzoker/",
+  "jackpot": "€5.429.791,41",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 3160,
+  "game": "tzoker",
+  "game_name": "ΤΖΟΚΕΡ",
+  "rounds": [
+   {
+    "main": [
+     5,
+     29,
+     37,
+     38,
+     39
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "€5.093.190,16"
+   },
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€100.000,00"
+   },
+   {
+    "tier": "4+1",
+    "winners": 9,
+    "prize_per_winner": "€2.500,00"
+   },
+   {
+    "tier": "4",
+    "winners": 222,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3+1",
+    "winners": 511,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3",
+    "winners": 10116,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2+1",
+    "winners": 6909,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "1+1",
+    "winners": 35910,
+    "prize_per_winner": "€1,50"
+   },
+   {
+    "tier": "2",
+    "winners": 133314,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/tzoker/",
+  "jackpot": "€5.093.190,16",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 3159,
+  "game": "tzoker",
+  "game_name": "ΤΖΟΚΕΡ",
+  "rounds": [
+   {
+    "main": [
+     1,
+     11,
+     20,
+     38,
+     45
+    ],
+    "extra": [
+     20
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "€4.667.832,59"
+   },
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€100.000,00"
+   },
+   {
+    "tier": "4+1",
+    "winners": 15,
+    "prize_per_winner": "€2.500,00"
+   },
+   {
+    "tier": "4",
+    "winners": 157,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3+1",
+    "winners": 568,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3",
+    "winners": 6843,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2+1",
+    "winners": 6457,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "1+1",
+    "winners": 24751,
+    "prize_per_winner": "€1,50"
+   },
+   {
+    "tier": "2",
+    "winners": 93795,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/tzoker/",
+  "jackpot": "€4.667.832,59",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 3158,
+  "game": "tzoker",
+  "game_name": "ΤΖΟΚΕΡ",
+  "rounds": [
+   {
+    "main": [
+     10,
+     13,
+     27,
+     32,
+     36
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "€4.371.543,99"
+   },
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€100.000,00"
+   },
+   {
+    "tier": "4+1",
+    "winners": 1,
+    "prize_per_winner": "€2.500,00"
+   },
+   {
+    "tier": "4",
+    "winners": 137,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3+1",
+    "winners": 304,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3",
+    "winners": 6994,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2+1",
+    "winners": 3888,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "1+1",
+    "winners": 18781,
+    "prize_per_winner": "€1,50"
+   },
+   {
+    "tier": "2",
+    "winners": 96501,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/tzoker/",
+  "jackpot": "€4.371.543,99",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 3157,
+  "game": "tzoker",
+  "game_name": "ΤΖΟΚΕΡ",
+  "rounds": [
+   {
+    "main": [
+     8,
+     16,
+     17,
+     31,
+     32
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "€4.089.736,10"
+   },
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€100.000,00"
+   },
+   {
+    "tier": "4+1",
+    "winners": 25,
+    "prize_per_winner": "€2.500,00"
+   },
+   {
+    "tier": "4",
+    "winners": 231,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3+1",
+    "winners": 915,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3",
+    "winners": 12142,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2+1",
+    "winners": 10523,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "1+1",
+    "winners": 47307,
+    "prize_per_winner": "€1,50"
+   },
+   {
+    "tier": "2",
+    "winners": 139984,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/tzoker/",
+  "jackpot": "€4.089.736,10",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 3156,
+  "game": "tzoker",
+  "game_name": "ΤΖΟΚΕΡ",
+  "rounds": [
+   {
+    "main": [
+     5,
+     6,
+     26,
+     28,
+     40
+    ],
+    "extra": [
+     18
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "€3.704.779,87"
+   },
+   {
+    "tier": "5",
+    "winners": 1,
+    "prize_per_winner": "€100.000,00"
+   },
+   {
+    "tier": "4+1",
+    "winners": 5,
+    "prize_per_winner": "€2.500,00"
+   },
+   {
+    "tier": "4",
+    "winners": 123,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3+1",
+    "winners": 283,
+    "prize_per_winner": "€50,00"
+   },
+   {
+    "tier": "3",
+    "winners": 6258,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2+1",
+    "winners": 4089,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "1+1",
+    "winners": 19525,
+    "prize_per_winner": "€1,50"
+   },
+   {
+    "tier": "2",
+    "winners": 89112,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/tzoker/",
+  "jackpot": "€3.704.779,87",
+  "devretti": true
+ }
+]

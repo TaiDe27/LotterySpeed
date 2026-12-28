@@ -1,0 +1,159 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 343,
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     12,
+     16,
+     23,
+     30
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 342,
+  "game": "lotto",
+  "game_name": "Lotto Jordan",
+  "rounds": [
+   {
+    "main": [
+     12,
+     16,
+     19,
+     28,
+     29,
+     30
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lottojordan.com/en/results/343"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 341,
+  "game": "lotto",
+  "game_name": "Lotto Jordan",
+  "rounds": [
+   {
+    "main": [
+     3,
+     12,
+     19,
+     24,
+     27,
+     29
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lottojordan.com/en/results/342"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 340,
+  "game": "lotto",
+  "game_name": "Lotto Jordan",
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     15,
+     24,
+     30,
+     32
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lottojordan.com/en/results/341"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 339,
+  "game": "lotto",
+  "game_name": "Lotto Jordan",
+  "rounds": [
+   {
+    "main": [
+     7,
+     13,
+     14,
+     21,
+     25,
+     27
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lottojordan.com/en/results/340"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 338,
+  "game": "lotto",
+  "game_name": "Lotto Jordan",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     11,
+     16,
+     18,
+     21
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lottojordan.com/en/results/339"
+ },
+ {
+  "date": "2026-12-06",
+  "draw_no": 337,
+  "game": "lotto",
+  "game_name": "Lotto Jordan",
+  "rounds": [
+   {
+    "main": [
+     2,
+     14,
+     19,
+     21,
+     27,
+     28
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lottojordan.com/en/results/338"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 336,
+  "game": "lotto",
+  "game_name": "Lotto Jordan",
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     10,
+     12,
+     17,
+     29
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.lottojordan.com/en/results/337"
+ }
+]

@@ -1,0 +1,278 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 14476,
+  "rounds": [
+   {
+    "main": [
+     9,
+     10,
+     23,
+     24,
+     27
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 14475,
+  "game": "extra-5",
+  "game_name": "EXTRA 5",
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     17,
+     19,
+     26
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "4",
+    "winners": 1,
+    "prize_per_winner": "€125,00"
+   },
+   {
+    "tier": "3",
+    "winners": 131,
+    "prize_per_winner": "€5,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/extra-5/"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 14474,
+  "game": "extra-5",
+  "game_name": "EXTRA 5",
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     16,
+     28,
+     31
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "4",
+    "winners": 1,
+    "prize_per_winner": "€125,00"
+   },
+   {
+    "tier": "3",
+    "winners": 178,
+    "prize_per_winner": "€5,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/extra-5/"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 14473,
+  "game": "extra-5",
+  "game_name": "EXTRA 5",
+  "rounds": [
+   {
+    "main": [
+     8,
+     12,
+     17,
+     20,
+     25
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "4",
+    "winners": 5,
+    "prize_per_winner": "€125,00"
+   },
+   {
+    "tier": "3",
+    "winners": 153,
+    "prize_per_winner": "€5,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/extra-5/"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 14472,
+  "game": "extra-5",
+  "game_name": "EXTRA 5",
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     24,
+     31,
+     32
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "4",
+    "winners": 2,
+    "prize_per_winner": "€125,00"
+   },
+   {
+    "tier": "3",
+    "winners": 132,
+    "prize_per_winner": "€5,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/extra-5/"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 14471,
+  "game": "extra-5",
+  "game_name": "EXTRA 5",
+  "rounds": [
+   {
+    "main": [
+     20,
+     29,
+     30,
+     34,
+     35
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "4",
+    "winners": 10,
+    "prize_per_winner": "€125,00"
+   },
+   {
+    "tier": "3",
+    "winners": 153,
+    "prize_per_winner": "€5,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/extra-5/"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 14470,
+  "game": "extra-5",
+  "game_name": "EXTRA 5",
+  "rounds": [
+   {
+    "main": [
+     11,
+     14,
+     17,
+     26,
+     27
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "4",
+    "winners": 3,
+    "prize_per_winner": "€125,00"
+   },
+   {
+    "tier": "3",
+    "winners": 102,
+    "prize_per_winner": "€5,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/extra-5/"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 14469,
+  "game": "extra-5",
+  "game_name": "EXTRA 5",
+  "rounds": [
+   {
+    "main": [
+     17,
+     19,
+     26,
+     33,
+     35
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "4",
+    "winners": 2,
+    "prize_per_winner": "€125,00"
+   },
+   {
+    "tier": "3",
+    "winners": 141,
+    "prize_per_winner": "€5,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/extra-5/"
+ }
+]

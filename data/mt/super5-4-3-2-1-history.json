@@ -1,0 +1,254 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 413,
+  "rounds": [
+   {
+    "label": "Super5-4-3-2-1",
+    "main": [
+     40,
+     7,
+     11,
+     15,
+     47
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5-4-3-2-1 PLUS",
+    "main": [
+     15,
+     1,
+     14,
+     41,
+     47
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 412,
+  "game": "super5-4-3-2-1",
+  "game_name": "Super5-4-3-2-1",
+  "rounds": [
+   {
+    "label": "Super5-4-3-2-1",
+    "main": [
+     29,
+     22,
+     48,
+     34,
+     45
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5-4-3-2-1 PLUS",
+    "main": [
+     16,
+     38,
+     8,
+     22,
+     39
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 411,
+  "game": "super5-4-3-2-1",
+  "game_name": "Super5-4-3-2-1",
+  "rounds": [
+   {
+    "label": "Super5-4-3-2-1",
+    "main": [
+     4,
+     43,
+     5,
+     20,
+     3
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5-4-3-2-1 PLUS",
+    "main": [
+     39,
+     46,
+     47,
+     4,
+     15
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 410,
+  "game": "super5-4-3-2-1",
+  "game_name": "Super5-4-3-2-1",
+  "rounds": [
+   {
+    "label": "Super5-4-3-2-1",
+    "main": [
+     40,
+     19,
+     48,
+     10,
+     12
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5-4-3-2-1 PLUS",
+    "main": [
+     2,
+     41,
+     32,
+     46,
+     24
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 409,
+  "game": "super5-4-3-2-1",
+  "game_name": "Super5-4-3-2-1",
+  "rounds": [
+   {
+    "label": "Super5-4-3-2-1",
+    "main": [
+     29,
+     44,
+     7,
+     41,
+     22
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5-4-3-2-1 PLUS",
+    "main": [
+     37,
+     18,
+     22,
+     19,
+     45
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 408,
+  "game": "super5-4-3-2-1",
+  "game_name": "Super5-4-3-2-1",
+  "rounds": [
+   {
+    "label": "Super5-4-3-2-1",
+    "main": [
+     43,
+     4,
+     12,
+     40,
+     31
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5-4-3-2-1 PLUS",
+    "main": [
+     20,
+     4,
+     12,
+     44,
+     3
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/"
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 407,
+  "game": "super5-4-3-2-1",
+  "game_name": "Super5-4-3-2-1",
+  "rounds": [
+   {
+    "label": "Super5-4-3-2-1",
+    "main": [
+     24,
+     26,
+     15,
+     6,
+     17
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5-4-3-2-1 PLUS",
+    "main": [
+     4,
+     41,
+     25,
+     13,
+     12
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 406,
+  "game": "super5-4-3-2-1",
+  "game_name": "Super5-4-3-2-1",
+  "rounds": [
+   {
+    "label": "Super5-4-3-2-1",
+    "main": [
+     13,
+     22,
+     17,
+     19,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5-4-3-2-1 PLUS",
+    "main": [
+     29,
+     39,
+     1,
+     8,
+     17
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/"
+ }
+]

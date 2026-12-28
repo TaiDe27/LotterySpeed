@@ -1,0 +1,166 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 467,
+  "rounds": [
+   {
+    "main": [
+     31,
+     33,
+     39,
+     67,
+     80
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Golden Number: 67"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 466,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     24,
+     35,
+     73
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "extra_text": "Golden Number: 73"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 465,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     7,
+     15,
+     18,
+     48,
+     61
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "extra_text": "Golden Number: 61"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 464,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     43,
+     46,
+     80,
+     81,
+     89
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "extra_text": "Golden Number: 46"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 463,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     45,
+     71,
+     80,
+     89
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "extra_text": "Golden Number: 45"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 462,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     13,
+     16,
+     38,
+     62,
+     65
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "extra_text": "Golden Number: 13"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 461,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     8,
+     24,
+     34,
+     37,
+     82
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "extra_text": "Golden Number: 37"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": 460,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     19,
+     38,
+     39,
+     41,
+     62
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "extra_text": "Golden Number: 62"
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-21",
+ "draw_no": null,
+ "game": "senloto-jackpot",
+ "game_name": "Senloto Jackpot",
+ "rounds": [
+  {
+   "main": [
+    3,
+    13,
+    26,
+    49
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://www.lonase.sn/resultats-senloto-jackpot/",
+ "jackpot": "34 800 000 F CFA",
+ "scraped_at": "2026-12-28T13:40:58+00:00"
+}

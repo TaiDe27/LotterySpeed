@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-25",
+ "draw_no": 103,
+ "game": "loto-7-39",
+ "game_name": "Лото 7/39",
+ "rounds": [
+  {
+   "label": "Лото 7/39",
+   "main": [
+    1,
+    6,
+    8,
+    10,
+    15,
+    34,
+    38
+   ],
+   "extra": []
+  },
+  {
+   "label": "Лото +",
+   "main": [
+    2,
+    4,
+    7,
+    28,
+    34,
+    36,
+    39
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Џокер: 0 2 7 1 4 2",
+ "prize_breakdown": [],
+ "source_url": "https://lutrijars.com/category/loto-sluzbeni-izvjestaj/",
+ "scraped_at": "2026-12-28T14:08:38+00:00"
+}

@@ -1,0 +1,396 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": 2478,
+  "rounds": [
+   {
+    "main": [
+     8,
+     22,
+     29,
+     30,
+     34,
+     35
+    ],
+    "extra": [
+     37
+    ],
+    "extra_labels": [
+     "Additional"
+    ]
+   }
+  ],
+  "devretti": true
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 2477,
+  "game": "loto",
+  "game_name": "Loto",
+  "source_url": "https://www.lldj.com/en/LatestResults/Loto?draw=2477",
+  "rounds": [
+   {
+    "main": [
+     7,
+     23,
+     30,
+     33,
+     37,
+     41
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Additional"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Good Numbers",
+    "winners": 0,
+    "prize_per_winner": "0 LBP"
+   },
+   {
+    "tier": "5 Good Numbers + 1 Additional",
+    "winners": 1,
+    "prize_per_winner": "14,842,724,625 LBP"
+   },
+   {
+    "tier": "5 Good Numbers",
+    "winners": 28,
+    "prize_per_winner": "102,653,357 LBP"
+   },
+   {
+    "tier": "4 Good Numbers",
+    "winners": 1270,
+    "prize_per_winner": "2,263,224 LBP"
+   },
+   {
+    "tier": "3 Good Numbers",
+    "winners": 17798,
+    "prize_per_winner": "400,000 LBP"
+   }
+  ],
+  "devretti": true
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 2476,
+  "game": "loto",
+  "game_name": "Loto",
+  "source_url": "https://www.lldj.com/en/LatestResults/Loto?draw=2476",
+  "rounds": [
+   {
+    "main": [
+     9,
+     25,
+     36,
+     39,
+     41,
+     42
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Additional"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Good Numbers",
+    "winners": 1,
+    "prize_per_winner": "251,419,437,447 LBP"
+   },
+   {
+    "tier": "5 Good Numbers + 1 Additional",
+    "winners": 0,
+    "prize_per_winner": "0 LBP"
+   },
+   {
+    "tier": "5 Good Numbers",
+    "winners": 47,
+    "prize_per_winner": "83,992,596 LBP"
+   },
+   {
+    "tier": "4 Good Numbers",
+    "winners": 1572,
+    "prize_per_winner": "2,511,229 LBP"
+   },
+   {
+    "tier": "3 Good Numbers",
+    "winners": 21248,
+    "prize_per_winner": "400,000 LBP"
+   }
+  ],
+  "devretti": false
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 2475,
+  "game": "loto",
+  "game_name": "Loto",
+  "source_url": "https://www.lldj.com/en/LatestResults/Loto?draw=2475",
+  "rounds": [
+   {
+    "main": [
+     9,
+     24,
+     25,
+     31,
+     38,
+     40
+    ],
+    "extra": [
+     37
+    ],
+    "extra_labels": [
+     "Additional"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Good Numbers",
+    "winners": 0,
+    "prize_per_winner": "0 LBP"
+   },
+   {
+    "tier": "5 Good Numbers + 1 Additional",
+    "winners": 0,
+    "prize_per_winner": "0 LBP"
+   },
+   {
+    "tier": "5 Good Numbers",
+    "winners": 16,
+    "prize_per_winner": "241,682,906 LBP"
+   },
+   {
+    "tier": "4 Good Numbers",
+    "winners": 1484,
+    "prize_per_winner": "2,605,746 LBP"
+   },
+   {
+    "tier": "3 Good Numbers",
+    "winners": 21528,
+    "prize_per_winner": "400,000 LBP"
+   }
+  ],
+  "devretti": true
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 2474,
+  "game": "loto",
+  "game_name": "Loto",
+  "source_url": "https://www.lldj.com/en/LatestResults/Loto?draw=2474",
+  "rounds": [
+   {
+    "main": [
+     1,
+     6,
+     7,
+     13,
+     37,
+     41
+    ],
+    "extra": [
+     31
+    ],
+    "extra_labels": [
+     "Additional"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Good Numbers",
+    "winners": 0,
+    "prize_per_winner": "0 LBP"
+   },
+   {
+    "tier": "5 Good Numbers + 1 Additional",
+    "winners": 1,
+    "prize_per_winner": "7,485,516,500 LBP"
+   },
+   {
+    "tier": "5 Good Numbers",
+    "winners": 23,
+    "prize_per_winner": "154,171,174 LBP"
+   },
+   {
+    "tier": "4 Good Numbers",
+    "winners": 1324,
+    "prize_per_winner": "2,678,200 LBP"
+   },
+   {
+    "tier": "3 Good Numbers",
+    "winners": 21178,
+    "prize_per_winner": "400,000 LBP"
+   }
+  ],
+  "devretti": true
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 2473,
+  "game": "loto",
+  "game_name": "Loto",
+  "source_url": "https://www.lldj.com/en/LatestResults/Loto?draw=2473",
+  "rounds": [
+   {
+    "main": [
+     4,
+     11,
+     20,
+     21,
+     22,
+     30
+    ],
+    "extra": [
+     32
+    ],
+    "extra_labels": [
+     "Additional"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Good Numbers",
+    "winners": 0,
+    "prize_per_winner": "0 LBP"
+   },
+   {
+    "tier": "5 Good Numbers + 1 Additional",
+    "winners": 1,
+    "prize_per_winner": "6,540,688,000 LBP"
+   },
+   {
+    "tier": "5 Good Numbers",
+    "winners": 32,
+    "prize_per_winner": "105,777,000 LBP"
+   },
+   {
+    "tier": "4 Good Numbers",
+    "winners": 1508,
+    "prize_per_winner": "2,244,605 LBP"
+   },
+   {
+    "tier": "3 Good Numbers",
+    "winners": 21728,
+    "prize_per_winner": "400,000 LBP"
+   }
+  ],
+  "devretti": true
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": 2472,
+  "game": "loto",
+  "game_name": "Loto",
+  "source_url": "https://www.lldj.com/en/LatestResults/Loto?draw=2472",
+  "rounds": [
+   {
+    "main": [
+     7,
+     11,
+     21,
+     23,
+     27,
+     37
+    ],
+    "extra": [
+     35
+    ],
+    "extra_labels": [
+     "Additional"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Good Numbers",
+    "winners": 0,
+    "prize_per_winner": "0 LBP"
+   },
+   {
+    "tier": "5 Good Numbers + 1 Additional",
+    "winners": 2,
+    "prize_per_winner": "2,917,934,250 LBP"
+   },
+   {
+    "tier": "5 Good Numbers",
+    "winners": 58,
+    "prize_per_winner": "59,334,362 LBP"
+   },
+   {
+    "tier": "4 Good Numbers",
+    "winners": 1847,
+    "prize_per_winner": "1,863,234 LBP"
+   },
+   {
+    "tier": "3 Good Numbers",
+    "winners": 24126,
+    "prize_per_winner": "400,000 LBP"
+   }
+  ],
+  "devretti": true
+ },
+ {
+  "date": "2026-11-30",
+  "draw_no": 2471,
+  "game": "loto",
+  "game_name": "Loto",
+  "source_url": "https://www.lldj.com/en/LatestResults/Loto?draw=2471",
+  "rounds": [
+   {
+    "main": [
+     10,
+     14,
+     23,
+     28,
+     40,
+     42
+    ],
+    "extra": [
+     31
+    ],
+    "extra_labels": [
+     "Additional"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 Good Numbers",
+    "winners": 0,
+    "prize_per_winner": "0 LBP"
+   },
+   {
+    "tier": "5 Good Numbers + 1 Additional",
+    "winners": 1,
+    "prize_per_winner": "7,594,265,250 LBP"
+   },
+   {
+    "tier": "5 Good Numbers",
+    "winners": 29,
+    "prize_per_winner": "128,262,569 LBP"
+   },
+   {
+    "tier": "4 Good Numbers",
+    "winners": 1315,
+    "prize_per_winner": "2,828,604 LBP"
+   },
+   {
+    "tier": "3 Good Numbers",
+    "winners": 22860,
+    "prize_per_winner": "400,000 LBP"
+   }
+  ],
+  "devretti": true
+ }
+]

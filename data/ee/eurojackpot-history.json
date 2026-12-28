@@ -1,0 +1,233 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 1021,
+  "rounds": [
+   {
+    "main": [
+     8,
+     29,
+     34,
+     44,
+     49
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Euronumber",
+     "Euronumber"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 1020,
+  "game": "eurojackpot",
+  "game_name": "Eurojackpot",
+  "source_url": "https://www.eestiloto.ee/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     17,
+     19,
+     34,
+     43
+    ],
+    "extra": [
+     9,
+     12
+    ],
+    "extra_labels": [
+     "Euronumber",
+     "Euronumber"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 1019,
+  "game": "eurojackpot",
+  "game_name": "Eurojackpot",
+  "source_url": "https://www.eestiloto.ee/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     17,
+     26,
+     40,
+     46
+    ],
+    "extra": [
+     4,
+     6
+    ],
+    "extra_labels": [
+     "Euronumber",
+     "Euronumber"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 1018,
+  "game": "eurojackpot",
+  "game_name": "Eurojackpot",
+  "source_url": "https://www.eestiloto.ee/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     15,
+     17,
+     27,
+     33
+    ],
+    "extra": [
+     2,
+     9
+    ],
+    "extra_labels": [
+     "Euronumber",
+     "Euronumber"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 1017,
+  "game": "eurojackpot",
+  "game_name": "Eurojackpot",
+  "source_url": "https://www.eestiloto.ee/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     21,
+     22,
+     27,
+     43
+    ],
+    "extra": [
+     1,
+     2
+    ],
+    "extra_labels": [
+     "Euronumber",
+     "Euronumber"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 1016,
+  "game": "eurojackpot",
+  "game_name": "Eurojackpot",
+  "source_url": "https://www.eestiloto.ee/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     17,
+     24,
+     47
+    ],
+    "extra": [
+     7,
+     8
+    ],
+    "extra_labels": [
+     "Euronumber",
+     "Euronumber"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 1015,
+  "game": "eurojackpot",
+  "game_name": "Eurojackpot",
+  "source_url": "https://www.eestiloto.ee/",
+  "rounds": [
+   {
+    "main": [
+     16,
+     22,
+     23,
+     42,
+     49
+    ],
+    "extra": [
+     1,
+     5
+    ],
+    "extra_labels": [
+     "Euronumber",
+     "Euronumber"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": 1014,
+  "game": "eurojackpot",
+  "game_name": "Eurojackpot",
+  "source_url": "https://www.eestiloto.ee/",
+  "rounds": [
+   {
+    "main": [
+     18,
+     23,
+     25,
+     37,
+     39
+    ],
+    "extra": [
+     2,
+     10
+    ],
+    "extra_labels": [
+     "Euronumber",
+     "Euronumber"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "draw_no": 1013,
+  "game": "eurojackpot",
+  "game_name": "Eurojackpot",
+  "source_url": "https://www.eestiloto.ee/",
+  "rounds": [
+   {
+    "main": [
+     20,
+     21,
+     23,
+     25,
+     26
+    ],
+    "extra": [
+     3,
+     9
+    ],
+    "extra_labels": [
+     "Euronumber",
+     "Euronumber"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-23",
+ "draw_no": 1613,
+ "game": "bingo-loto",
+ "game_name": "Bingo Loto",
+ "source_url": "https://www.eestiloto.ee/",
+ "rounds": [
+  {
+   "label": "Keskmine ruut",
+   "main": [
+    37
+   ]
+  },
+  {
+   "label": "Nurgad",
+   "main": [
+    2,
+    3,
+    7,
+    10,
+    13,
+    14,
+    15,
+    17,
+    19,
+    21,
+    23,
+    24,
+    25,
+    31,
+    32,
+    33,
+    37,
+    45,
+    49,
+    50,
+    53,
+    55,
+    60,
+    61,
+    63,
+    64,
+    65,
+    67,
+    70,
+    71,
+    72,
+    74,
+    75
+   ]
+  },
+  {
+   "label": "Diagonaalid",
+   "main": [
+    8,
+    34,
+    38,
+    52,
+    59
+   ]
+  },
+  {
+   "label": "Täismäng",
+   "main": [
+    1,
+    6,
+    12,
+    22,
+    28,
+    36,
+    39,
+    40,
+    41,
+    51,
+    58,
+    62,
+    66,
+    73
+   ]
+  }
+ ],
+ "extra_text": "Jackpotipall: 42",
+ "prize_breakdown": [
+  {
+   "tier": "Jackpot",
+   "winners": 0,
+   "prize_per_winner": "0,00 €"
+  },
+  {
+   "tier": "Täismäng",
+   "winners": 1,
+   "prize_per_winner": "17 071,70 €"
+  },
+  {
+   "tier": "Diagonaalid",
+   "winners": 256,
+   "prize_per_winner": "44,40 €"
+  },
+  {
+   "tier": "Nurgad",
+   "winners": 15431,
+   "prize_per_winner": "4,00 €"
+  },
+  {
+   "tier": "Keskmine ruut",
+   "winners": 11845,
+   "prize_per_winner": "2,00 €"
+  },
+  {
+   "tier": "Üks puudu",
+   "winners": 29,
+   "prize_per_winner": "200,00 €"
+  }
+ ],
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "300 000,00 €",
+ "scraped_at": "2026-12-28T13:41:52+00:00"
+}

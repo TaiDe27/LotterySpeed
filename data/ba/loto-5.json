@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-24",
+ "draw_no": 102,
+ "game": "loto-5",
+ "game_name": "Лото 5",
+ "rounds": [
+  {
+   "main": [
+    8,
+    20,
+    24,
+    25,
+    29
+   ],
+   "extra": [
+    3
+   ],
+   "extra_labels": [
+    "Други бубањ"
+   ]
+  }
+ ],
+ "extra_text": "Џокер: 6 8 9 7 8 3",
+ "prize_breakdown": [],
+ "source_url": "https://lutrijars.com/category/loto-5-sluzbeni-izvjestaj/",
+ "scraped_at": "2026-12-28T14:08:38+00:00"
+}

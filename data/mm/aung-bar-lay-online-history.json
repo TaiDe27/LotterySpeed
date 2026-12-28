@@ -1,0 +1,119 @@
+[
+ {
+  "date": "2026-12-16",
+  "draw_no": 52,
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     8,
+     0,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Series ယ"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": 51,
+  "game": "aung-bar-lay-online",
+  "game_name": "Aung Bar Lay Online",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     9,
+     9,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Series မ",
+  "source_url": "https://ird.gov.mm/storage/lottery-prizings/6b0ed062a1f59-During%20the%2051th%20LOTTERY%20-%20Online.pdf"
+ },
+ {
+  "date": "2026-11-16",
+  "draw_no": 50,
+  "game": "aung-bar-lay-online",
+  "game_name": "Aung Bar Lay Online",
+  "rounds": [
+   {
+    "main": [
+     6,
+     2,
+     1,
+     6,
+     6
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Series ထ",
+  "source_url": "https://ird.gov.mm/storage/lottery-prizings/6afbf535d3255-During%20the%2050th%20LOTTERY%20-%20Online.pdf"
+ },
+ {
+  "date": "2026-11-01",
+  "draw_no": 49,
+  "game": "aung-bar-lay-online",
+  "game_name": "Aung Bar Lay Online",
+  "rounds": [
+   {
+    "main": [
+     6,
+     8,
+     8,
+     1,
+     9
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Series ဃ",
+  "source_url": "https://ird.gov.mm/storage/lottery-prizings/6ae83067df3fe-During%20the%2049th%20LOTTERY%20-%20Online.pdf"
+ },
+ {
+  "date": "2026-10-16",
+  "draw_no": 48,
+  "game": "aung-bar-lay-online",
+  "game_name": "Aung Bar Lay Online",
+  "rounds": [
+   {
+    "main": [
+     6,
+     0,
+     9,
+     5,
+     5
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Series အ",
+  "source_url": "https://ird.gov.mm/storage/lottery-prizings/6ad37522b4cdd-During%20the%2048th%20LOTTERY%20-%20Online.docx%20(1).pdf"
+ },
+ {
+  "date": "2026-10-01",
+  "draw_no": 47,
+  "game": "aung-bar-lay-online",
+  "game_name": "Aung Bar Lay Online",
+  "rounds": [
+   {
+    "main": [
+     5,
+     6,
+     2,
+     2,
+     6
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Series န",
+  "source_url": "https://ird.gov.mm/storage/lottery-prizings/6abe66f4824d3-During%20the%20%2047th%20LOTTERY%20-%20Online.pdf"
+ }
+]

@@ -1,0 +1,356 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 2791,
+  "rounds": [
+   {
+    "main": [
+     14,
+     18,
+     20,
+     32,
+     36,
+     42
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 2790,
+  "game": "lotto",
+  "game_name": "ΛΟΤΤΟ",
+  "rounds": [
+   {
+    "main": [
+     9,
+     18,
+     22,
+     30,
+     38,
+     46
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6",
+    "winners": 0,
+    "prize_per_winner": "€10.000,00 κάθε μήνα για 10 χρόνια"
+   },
+   {
+    "tier": "5",
+    "winners": 6,
+    "prize_per_winner": "€1.000,00 κάθε μήνα για 1 χρόνο"
+   },
+   {
+    "tier": "4",
+    "winners": 219,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "3",
+    "winners": 3800,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2",
+    "winners": 27426,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/lotto/"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 2789,
+  "game": "lotto",
+  "game_name": "ΛΟΤΤΟ",
+  "rounds": [
+   {
+    "main": [
+     4,
+     22,
+     26,
+     32,
+     36,
+     45
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6",
+    "winners": 0,
+    "prize_per_winner": "€10.000,00 κάθε μήνα για 10 χρόνια"
+   },
+   {
+    "tier": "5",
+    "winners": 3,
+    "prize_per_winner": "€1.000,00 κάθε μήνα για 1 χρόνο"
+   },
+   {
+    "tier": "4",
+    "winners": 126,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "3",
+    "winners": 2798,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2",
+    "winners": 24830,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/lotto/"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 2788,
+  "game": "lotto",
+  "game_name": "ΛΟΤΤΟ",
+  "rounds": [
+   {
+    "main": [
+     6,
+     8,
+     13,
+     32,
+     46,
+     48
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6",
+    "winners": 0,
+    "prize_per_winner": "€10.000,00 κάθε μήνα για 10 χρόνια"
+   },
+   {
+    "tier": "5",
+    "winners": 4,
+    "prize_per_winner": "€1.000,00 κάθε μήνα για 1 χρόνο"
+   },
+   {
+    "tier": "4",
+    "winners": 138,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "3",
+    "winners": 3166,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2",
+    "winners": 25137,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/lotto/"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 2787,
+  "game": "lotto",
+  "game_name": "ΛΟΤΤΟ",
+  "rounds": [
+   {
+    "main": [
+     1,
+     12,
+     19,
+     23,
+     28,
+     30
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6",
+    "winners": 0,
+    "prize_per_winner": "€10.000,00 κάθε μήνα για 10 χρόνια"
+   },
+   {
+    "tier": "5",
+    "winners": 9,
+    "prize_per_winner": "€1.000,00 κάθε μήνα για 1 χρόνο"
+   },
+   {
+    "tier": "4",
+    "winners": 246,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "3",
+    "winners": 4200,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2",
+    "winners": 29651,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/lotto/"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 2786,
+  "game": "lotto",
+  "game_name": "ΛΟΤΤΟ",
+  "rounds": [
+   {
+    "main": [
+     4,
+     14,
+     17,
+     23,
+     29,
+     46
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6",
+    "winners": 0,
+    "prize_per_winner": "€10.000,00 κάθε μήνα για 10 χρόνια"
+   },
+   {
+    "tier": "5",
+    "winners": 2,
+    "prize_per_winner": "€1.000,00 κάθε μήνα για 1 χρόνο"
+   },
+   {
+    "tier": "4",
+    "winners": 199,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "3",
+    "winners": 3710,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2",
+    "winners": 26934,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/lotto/"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 2785,
+  "game": "lotto",
+  "game_name": "ΛΟΤΤΟ",
+  "rounds": [
+   {
+    "main": [
+     9,
+     20,
+     31,
+     32,
+     40,
+     46
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6",
+    "winners": 0,
+    "prize_per_winner": "€10.000,00 κάθε μήνα για 10 χρόνια"
+   },
+   {
+    "tier": "5",
+    "winners": 3,
+    "prize_per_winner": "€1.000,00 κάθε μήνα για 1 χρόνο"
+   },
+   {
+    "tier": "4",
+    "winners": 125,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "3",
+    "winners": 2635,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2",
+    "winners": 22316,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/lotto/"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 2784,
+  "game": "lotto",
+  "game_name": "ΛΟΤΤΟ",
+  "rounds": [
+   {
+    "main": [
+     5,
+     9,
+     23,
+     24,
+     41,
+     47
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6",
+    "winners": 0,
+    "prize_per_winner": "€10.000,00 κάθε μήνα για 10 χρόνια"
+   },
+   {
+    "tier": "5",
+    "winners": 3,
+    "prize_per_winner": "€1.000,00 κάθε μήνα για 1 χρόνο"
+   },
+   {
+    "tier": "4",
+    "winners": 133,
+    "prize_per_winner": "€30,00"
+   },
+   {
+    "tier": "3",
+    "winners": 3509,
+    "prize_per_winner": "€2,00"
+   },
+   {
+    "tier": "2",
+    "winners": 26579,
+    "prize_per_winner": "€1,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/lotto/"
+ }
+]

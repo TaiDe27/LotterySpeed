@@ -1,0 +1,224 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 575,
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     14,
+     27,
+     30,
+     40
+    ],
+    "extra": [
+     38
+    ],
+    "extra_labels": [
+     "Lisänumero"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 574,
+  "game": "milli",
+  "game_name": "Milli",
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     7,
+     10,
+     12,
+     34
+    ],
+    "extra": [
+     20
+    ],
+    "extra_labels": [
+     "Lisänumero"
+    ]
+   }
+  ],
+  "source_url": "https://www.veikkaus.fi/fi/tulokset"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 573,
+  "game": "milli",
+  "game_name": "Milli",
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     18,
+     21,
+     35,
+     36
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Lisänumero"
+    ]
+   }
+  ],
+  "source_url": "https://www.veikkaus.fi/fi/tulokset"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 572,
+  "game": "milli",
+  "game_name": "Milli",
+  "rounds": [
+   {
+    "main": [
+     6,
+     16,
+     18,
+     29,
+     30,
+     37
+    ],
+    "extra": [
+     23
+    ],
+    "extra_labels": [
+     "Lisänumero"
+    ]
+   }
+  ],
+  "source_url": "https://www.veikkaus.fi/fi/tulokset"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 571,
+  "game": "milli",
+  "game_name": "Milli",
+  "rounds": [
+   {
+    "main": [
+     14,
+     15,
+     20,
+     21,
+     36,
+     37
+    ],
+    "extra": [
+     26
+    ],
+    "extra_labels": [
+     "Lisänumero"
+    ]
+   }
+  ],
+  "source_url": "https://www.veikkaus.fi/fi/tulokset"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 570,
+  "game": "milli",
+  "game_name": "Milli",
+  "rounds": [
+   {
+    "main": [
+     1,
+     17,
+     18,
+     27,
+     30,
+     35
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Lisänumero"
+    ]
+   }
+  ],
+  "source_url": "https://www.veikkaus.fi/fi/tulokset"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 569,
+  "game": "milli",
+  "game_name": "Milli",
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     23,
+     29,
+     34,
+     37
+    ],
+    "extra": [
+     22
+    ],
+    "extra_labels": [
+     "Lisänumero"
+    ]
+   }
+  ],
+  "source_url": "https://www.veikkaus.fi/fi/tulokset"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 568,
+  "game": "milli",
+  "game_name": "Milli",
+  "rounds": [
+   {
+    "main": [
+     8,
+     9,
+     14,
+     32,
+     34,
+     37
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Lisänumero"
+    ]
+   }
+  ],
+  "source_url": "https://www.veikkaus.fi/fi/tulokset"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 567,
+  "game": "milli",
+  "game_name": "Milli",
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     13,
+     26,
+     28,
+     34
+    ],
+    "extra": [
+     40
+    ],
+    "extra_labels": [
+     "Lisänumero"
+    ]
+   }
+  ],
+  "source_url": "https://www.veikkaus.fi/fi/tulokset"
+ }
+]

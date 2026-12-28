@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-25",
+ "draw_no": 1021,
+ "game": "eurojackpot",
+ "game_name": "Eurojackpot",
+ "source_url": "https://www.eestiloto.ee/",
+ "rounds": [
+  {
+   "main": [
+    8,
+    29,
+    34,
+    44,
+    49
+   ],
+   "extra": [
+    2,
+    6
+   ],
+   "extra_labels": [
+    "Euronumber",
+    "Euronumber"
+   ]
+  }
+ ],
+ "next_draw_date": "2026-12-29",
+ "next_jackpot": "79 000 000,00 €",
+ "scraped_at": "2026-12-28T13:41:52+00:00"
+}

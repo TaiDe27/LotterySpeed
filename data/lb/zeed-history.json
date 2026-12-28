@@ -1,0 +1,200 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": 2478,
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     0,
+     1,
+     1
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 2477,
+  "game": "zeed",
+  "game_name": "Zeed",
+  "source_url": "https://www.lldj.com/en/LatestResults/Zeed?draw=2477",
+  "rounds": [
+   {
+    "main": [
+     6,
+     2,
+     4,
+     4,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5-digit number 62440",
+    "winners": 3,
+    "prize_per_winner": "333,156,650 LBP"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 2476,
+  "game": "zeed",
+  "game_name": "Zeed",
+  "source_url": "https://www.lldj.com/en/LatestResults/Zeed?draw=2476",
+  "rounds": [
+   {
+    "main": [
+     1,
+     2,
+     3,
+     0,
+     2
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5-digit number 12302",
+    "winners": 4,
+    "prize_per_winner": "400,000,000 LBP"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 2475,
+  "game": "zeed",
+  "game_name": "Zeed",
+  "source_url": "https://www.lldj.com/en/LatestResults/Zeed?draw=2475",
+  "rounds": [
+   {
+    "main": [
+     2,
+     8,
+     5,
+     3,
+     3
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5-digit number 28533",
+    "winners": 1,
+    "prize_per_winner": "1,226,778,134 LBP"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 2474,
+  "game": "zeed",
+  "game_name": "Zeed",
+  "source_url": "https://www.lldj.com/en/LatestResults/Zeed?draw=2474",
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     2,
+     2,
+     5
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5-digit number 49225",
+    "winners": 3,
+    "prize_per_winner": "533,333,333 LBP"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 2473,
+  "game": "zeed",
+  "game_name": "Zeed",
+  "source_url": "https://www.lldj.com/en/LatestResults/Zeed?draw=2473",
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     3,
+     4,
+     2
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5-digit number 67342",
+    "winners": 2,
+    "prize_per_winner": "542,828,423 LBP"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": 2472,
+  "game": "zeed",
+  "game_name": "Zeed",
+  "source_url": "https://www.lldj.com/en/LatestResults/Zeed?draw=2472",
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     7,
+     6,
+     7
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5-digit number 49767",
+    "winners": 1,
+    "prize_per_winner": "1,122,699,809 LBP"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "draw_no": 2471,
+  "game": "zeed",
+  "game_name": "Zeed",
+  "source_url": "https://www.lldj.com/en/LatestResults/Zeed?draw=2471",
+  "rounds": [
+   {
+    "main": [
+     2,
+     5,
+     6,
+     3,
+     2
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5-digit number 25632",
+    "winners": 4,
+    "prize_per_winner": "400,000,000 LBP"
+   }
+  ]
+ }
+]

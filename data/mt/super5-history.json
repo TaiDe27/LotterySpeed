@@ -1,0 +1,262 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 413,
+  "rounds": [
+   {
+    "label": "Super5",
+    "main": [
+     7,
+     11,
+     15,
+     40,
+     47
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5 PLUS",
+    "main": [
+     1,
+     14,
+     15,
+     41,
+     47
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "€650,000"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 412,
+  "game": "super5",
+  "game_name": "Super5",
+  "rounds": [
+   {
+    "label": "Super5",
+    "main": [
+     22,
+     29,
+     34,
+     45,
+     48
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5 PLUS",
+    "main": [
+     8,
+     16,
+     22,
+     38,
+     39
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "jackpot": "€630,000"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 411,
+  "game": "super5",
+  "game_name": "Super5",
+  "rounds": [
+   {
+    "label": "Super5",
+    "main": [
+     3,
+     4,
+     5,
+     20,
+     43
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5 PLUS",
+    "main": [
+     4,
+     15,
+     39,
+     46,
+     47
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "jackpot": "€600,000"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 410,
+  "game": "super5",
+  "game_name": "Super5",
+  "rounds": [
+   {
+    "label": "Super5",
+    "main": [
+     10,
+     12,
+     19,
+     40,
+     48
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5 PLUS",
+    "main": [
+     2,
+     24,
+     32,
+     41,
+     46
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "jackpot": "€580,000"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 409,
+  "game": "super5",
+  "game_name": "Super5",
+  "rounds": [
+   {
+    "label": "Super5",
+    "main": [
+     7,
+     22,
+     29,
+     41,
+     44
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5 PLUS",
+    "main": [
+     18,
+     19,
+     22,
+     37,
+     45
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "jackpot": "€550,000"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 408,
+  "game": "super5",
+  "game_name": "Super5",
+  "rounds": [
+   {
+    "label": "Super5",
+    "main": [
+     4,
+     12,
+     31,
+     40,
+     43
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5 PLUS",
+    "main": [
+     3,
+     4,
+     12,
+     20,
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "jackpot": "€530,000"
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 407,
+  "game": "super5",
+  "game_name": "Super5",
+  "rounds": [
+   {
+    "label": "Super5",
+    "main": [
+     6,
+     15,
+     17,
+     24,
+     26
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5 PLUS",
+    "main": [
+     4,
+     12,
+     13,
+     25,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "jackpot": "€500,000"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 406,
+  "game": "super5",
+  "game_name": "Super5",
+  "rounds": [
+   {
+    "label": "Super5",
+    "main": [
+     7,
+     13,
+     17,
+     19,
+     22
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5 PLUS",
+    "main": [
+     1,
+     8,
+     17,
+     29,
+     39
+    ],
+    "extra": []
+   }
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
+  "jackpot": "€1,440,000"
+ }
+]

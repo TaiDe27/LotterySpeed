@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 413,
+ "game": "super5",
+ "game_name": "Super5",
+ "rounds": [
+  {
+   "label": "Super5",
+   "main": [
+    7,
+    11,
+    15,
+    40,
+    47
+   ],
+   "extra": []
+  },
+  {
+   "label": "Super5 PLUS",
+   "main": [
+    1,
+    14,
+    15,
+    41,
+    47
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "5 correct",
+   "winners": 0,
+   "prize_per_winner": "€0.00"
+  },
+  {
+   "tier": "4 correct",
+   "winners": 7,
+   "prize_per_winner": "€961.12"
+  },
+  {
+   "tier": "3 correct",
+   "winners": 160,
+   "prize_per_winner": "€59.84"
+  }
+ ],
+ "source_url": "https://instore.lottery.mt/",
+ "jackpot": "€650,000",
+ "next_jackpot": "€680,000",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-28T14:04:35+00:00"
+}

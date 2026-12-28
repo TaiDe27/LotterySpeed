@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 18704,
+ "game": "keno",
+ "game_name": "Keno",
+ "source_url": "https://www.veikkaus.fi/fi/tulokset",
+ "rounds": [
+  {
+   "main": [
+    1,
+    11,
+    12,
+    20,
+    28,
+    29,
+    30,
+    35,
+    37,
+    39,
+    44,
+    47,
+    50,
+    53,
+    57,
+    60,
+    65,
+    67,
+    69,
+    70
+   ],
+   "extra": [
+    44
+   ],
+   "extra_labels": [
+    "Kerroinnumero"
+   ]
+  }
+ ],
+ "scraped_at": "2026-12-28T13:42:38+00:00"
+}

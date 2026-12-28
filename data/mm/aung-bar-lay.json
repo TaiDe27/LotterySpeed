@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-01",
+ "draw_no": 93,
+ "game": "aung-bar-lay",
+ "game_name": "Aung Bar Lay",
+ "rounds": [
+  {
+   "main": [
+    7,
+    8,
+    1,
+    2,
+    8,
+    4
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Series စ",
+ "source_url": "https://ird.gov.mm/storage/lottery-prizings/6b1670e7d0316-During%20the%2093th%20LOTTERY..%20(2).pdf",
+ "next_draw_date": "2027-01-01",
+ "scraped_at": "2026-12-28T13:47:13+00:00"
+}
