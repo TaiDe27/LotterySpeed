@@ -1,16 +1,16 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "game": "jaya-sampatha",
  "game_name": "Jaya Sampatha",
- "draw_no": 596,
+ "draw_no": 597,
  "rounds": [
   {
    "label": null,
    "main": [
+    9,
     2,
-    6,
-    5,
-    0
+    3,
+    5
    ],
    "extra": []
   }
@@ -23,5 +23,5 @@
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
  "extra_text": "Letter C",
- "scraped_at": "2026-12-28T12:05:55+00:00"
+ "scraped_at": "2026-12-28T16:10:49+00:00"
 }
