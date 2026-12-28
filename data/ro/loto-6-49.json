@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-24",
+ "game": "loto-6-49",
+ "game_name": "Loto 6/49",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    1,
+    2,
+    10,
+    16,
+    28,
+    34
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": null,
+ "prize_breakdown": [
+  {
+   "tier": "I (6/6)",
+   "winners": 0,
+   "prize_per_winner": "1.596.486,96 lei"
+  },
+  {
+   "tier": "II (5/6)",
+   "winners": 12,
+   "prize_per_winner": "44.346,86 lei"
+  },
+  {
+   "tier": "III (4/6)",
+   "winners": 923,
+   "prize_per_winner": "576,55 lei"
+  },
+  {
+   "tier": "IV (3/6)",
+   "winners": 17391,
+   "prize_per_winner": "50,00 lei"
+  }
+ ],
+ "jackpot": "7.887.773,28 lei",
+ "devretti": true,
+ "next_draw_date": null,
+ "next_jackpot": "7.887.773,28 lei",
+ "next_draw_promo": null,
+ "source_url": "https://www.loto.ro/loto-new/newLotoSiteNexioFinalVersion/web/app2.php/jocuri/649_si_noroc/rezultate_extragere.html",
+ "scraped_at": "2026-12-28T08:26:29+00:00"
+}

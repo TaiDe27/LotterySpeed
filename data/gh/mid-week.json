@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-23",
+ "game": "mid-week",
+ "game_name": "Mid-Week",
+ "draw_no": 1200,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    11,
+    42,
+    49,
+    50,
+    51
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://nla.com.gh/winning-numbers.html",
+ "scraped_at": "2026-12-28T08:23:38+00:00"
+}

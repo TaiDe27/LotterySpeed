@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-27",
+ "game": "hatoslotto",
+ "game_name": "Hatoslottó",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    2,
+    4,
+    5,
+    8,
+    27,
+    33
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "6 találat",
+   "winners": 0,
+   "prize_per_winner": "0 Ft"
+  },
+  {
+   "tier": "5 találat",
+   "winners": 15,
+   "prize_per_winner": "749 210 Ft"
+  },
+  {
+   "tier": "4 találat",
+   "winners": 1038,
+   "prize_per_winner": "10 825 Ft"
+  },
+  {
+   "tier": "3 találat",
+   "winners": 16169,
+   "prize_per_winner": "3 215 Ft"
+  }
+ ],
+ "jackpot": null,
+ "devretti": true,
+ "next_draw_date": null,
+ "next_jackpot": "610 millió Ft",
+ "next_draw_promo": null,
+ "source_url": "https://bet.szerencsejatek.hu/jatekok/hatoslotto/sorsolasok",
+ "scraped_at": "2026-12-28T08:26:12+00:00"
+}

@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-25",
+ "game": "eurojackpot",
+ "game_name": "Eurojackpot",
+ "draw_no": 2026525,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    8,
+    29,
+    34,
+    44,
+    49
+   ],
+   "extra": [
+    2,
+    6
+   ],
+   "extra_labels": [
+    "Euročíslo",
+    "Euročíslo"
+   ]
+  }
+ ],
+ "extra_text": "Extra 6: 1 5 8 9 4 4",
+ "prize_breakdown": [
+  {
+   "tier": "1. pořadí (5+2) (1. tah)",
+   "winners": 0,
+   "prize_per_winner": "0 Kč"
+  },
+  {
+   "tier": "1. pořadí (5+2) (2. tah)",
+   "winners": 0,
+   "prize_per_winner": "55 733 982 Kč"
+  },
+  {
+   "tier": "1. pořadí (5+2) (3. tah)",
+   "winners": 0,
+   "prize_per_winner": "7 857 843 Kč"
+  },
+  {
+   "tier": "1. pořadí (5+2) (4. tah)",
+   "winners": 0,
+   "prize_per_winner": "144 013 Kč"
+  },
+  {
+   "tier": "1. pořadí (5+2) (5. tah)",
+   "winners": 10,
+   "prize_per_winner": "8 640 Kč"
+  },
+  {
+   "tier": "1. pořadí (5+2) (6. tah)",
+   "winners": 27,
+   "prize_per_winner": "3 964 Kč"
+  },
+  {
+   "tier": "1. pořadí (5+2) (7. tah)",
+   "winners": 40,
+   "prize_per_winner": "3 031 Kč"
+  },
+  {
+   "tier": "1. pořadí (5+2) (8. tah)",
+   "winners": 467,
+   "prize_per_winner": "621 Kč"
+  },
+  {
+   "tier": "1. pořadí (5+2) (9. tah)",
+   "winners": 573,
+   "prize_per_winner": "538 Kč"
+  },
+  {
+   "tier": "1. pořadí (5+2) (10. tah)",
+   "winners": 1401,
+   "prize_per_winner": "447 Kč"
+  },
+  {
+   "tier": "1. pořadí (5+2) (11. tah)",
+   "winners": 2448,
+   "prize_per_winner": "291 Kč"
+  },
+  {
+   "tier": "1. pořadí (5+2) (12. tah)",
+   "winners": 9083,
+   "prize_per_winner": "252 Kč"
+  }
+ ],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": "2026-12-29",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.allwyn.cz/loterie/sportka/kontrola-a-vysledky",
+ "scraped_at": "2026-12-28T08:24:26+00:00"
+}

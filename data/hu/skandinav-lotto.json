@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-23",
+ "game": "skandinav-lotto",
+ "game_name": "Skandináv lottó",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "Gépi húzás",
+   "main": [
+    1,
+    8,
+    17,
+    29,
+    31,
+    32,
+    33
+   ],
+   "extra": []
+  },
+  {
+   "label": "Kézi húzás",
+   "main": [
+    2,
+    11,
+    14,
+    17,
+    19,
+    21,
+    23
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "7 találat",
+   "winners": 0,
+   "prize_per_winner": "0 Ft"
+  },
+  {
+   "tier": "6 találat",
+   "winners": 43,
+   "prize_per_winner": "520 455 Ft"
+  },
+  {
+   "tier": "5 találat",
+   "winners": 2417,
+   "prize_per_winner": "9 260 Ft"
+  },
+  {
+   "tier": "4 találat",
+   "winners": 35401,
+   "prize_per_winner": "2 825 Ft"
+  }
+ ],
+ "jackpot": null,
+ "devretti": true,
+ "next_draw_date": null,
+ "next_jackpot": "490 millió Ft",
+ "next_draw_promo": null,
+ "source_url": "https://bet.szerencsejatek.hu/jatekok/skandinavlotto/sorsolasok",
+ "scraped_at": "2026-12-28T08:26:12+00:00"
+}

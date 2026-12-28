@@ -1,0 +1,142 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     2,
+     10,
+     16,
+     28,
+     34
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "7.887.773,28 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     18,
+     19,
+     29,
+     33,
+     36,
+     46
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "6.191.286,32 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     22,
+     34,
+     37,
+     39,
+     42
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "5.099.128,88 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     9,
+     16,
+     30,
+     35,
+     37,
+     40
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "4.319.135,12 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     17,
+     22,
+     30,
+     32,
+     41,
+     42
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "3.238.655,84 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-06",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     14,
+     22,
+     28,
+     30,
+     31,
+     45
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "2.557.884,56 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     7,
+     15,
+     31,
+     45,
+     47
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.346.463,04 lei",
+  "devretti": true
+ }
+]

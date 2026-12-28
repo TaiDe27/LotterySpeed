@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-24",
+ "game": "joker",
+ "game_name": "Joker",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    1,
+    4,
+    13,
+    31,
+    44
+   ],
+   "extra": [
+    13
+   ],
+   "extra_labels": [
+    "Joker"
+   ]
+  }
+ ],
+ "extra_text": null,
+ "prize_breakdown": [
+  {
+   "tier": "I (5/5+J)",
+   "winners": 0,
+   "prize_per_winner": "333.414,40 lei"
+  },
+  {
+   "tier": "II (5/5)",
+   "winners": 0,
+   "prize_per_winner": "72.089,60 lei"
+  },
+  {
+   "tier": "III (4/5+J)",
+   "winners": 6,
+   "prize_per_winner": "20.951,82 lei"
+  },
+  {
+   "tier": "IV (4/5)",
+   "winners": 41,
+   "prize_per_winner": "879,14 lei"
+  },
+  {
+   "tier": "V (3/5+J)",
+   "winners": 222,
+   "prize_per_winner": "202,95 lei"
+  },
+  {
+   "tier": "VI (3/5)",
+   "winners": 1571,
+   "prize_per_winner": "74,56 lei"
+  },
+  {
+   "tier": "VII (2/5+J)",
+   "winners": 2127,
+   "prize_per_winner": "25,41 lei"
+  },
+  {
+   "tier": "VIII (1/5+J)",
+   "winners": 8697,
+   "prize_per_winner": "19,68 lei"
+  }
+ ],
+ "jackpot": "1.886.637,96 lei",
+ "devretti": true,
+ "next_draw_date": null,
+ "next_jackpot": "1.886.637,96 lei",
+ "next_draw_promo": null,
+ "source_url": "https://www.loto.ro/loto-new/newLotoSiteNexioFinalVersion/web/app2.php/jocuri/joker_si_noroc_plus/rezultate_extrageri.html",
+ "scraped_at": "2026-12-28T08:26:29+00:00"
+}

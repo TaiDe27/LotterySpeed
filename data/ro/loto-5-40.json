@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-24",
+ "game": "loto-5-40",
+ "game_name": "Loto 5/40",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    5,
+    7,
+    15,
+    26,
+    30,
+    38
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": null,
+ "prize_breakdown": [
+  {
+   "tier": "I (5/6*)",
+   "winners": 0,
+   "prize_per_winner": "166.119,60 lei"
+  },
+  {
+   "tier": "II (5/6)",
+   "winners": 0,
+   "prize_per_winner": "83.059,80 lei"
+  },
+  {
+   "tier": "III (4/6)",
+   "winners": 100,
+   "prize_per_winner": "830,59 lei"
+  }
+ ],
+ "jackpot": "191.119,60 lei",
+ "devretti": true,
+ "next_draw_date": null,
+ "next_jackpot": "191.119,60 lei",
+ "next_draw_promo": null,
+ "source_url": "https://www.loto.ro/loto-new/newLotoSiteNexioFinalVersion/web/app2.php/jocuri/540_si_super_noroc/rezultate_extrageri.html",
+ "scraped_at": "2026-12-28T08:26:29+00:00"
+}

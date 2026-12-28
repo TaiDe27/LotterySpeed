@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-27",
+ "game": "otoslotto",
+ "game_name": "Ötöslottó",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    11,
+    36,
+    68,
+    73,
+    75
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "5 találat",
+   "winners": 0,
+   "prize_per_winner": "0 Ft"
+  },
+  {
+   "tier": "4 találat",
+   "winners": 23,
+   "prize_per_winner": "2 473 035 Ft"
+  },
+  {
+   "tier": "3 találat",
+   "winners": 1935,
+   "prize_per_winner": "32 195 Ft"
+  },
+  {
+   "tier": "2 találat",
+   "winners": 54524,
+   "prize_per_winner": "3 975 Ft"
+  }
+ ],
+ "jackpot": null,
+ "devretti": true,
+ "next_draw_date": null,
+ "next_jackpot": "1,87 milliárd Ft",
+ "next_draw_promo": null,
+ "source_url": "https://bet.szerencsejatek.hu/jatekok/otoslotto/sorsolasok",
+ "scraped_at": "2026-12-28T08:26:12+00:00"
+}

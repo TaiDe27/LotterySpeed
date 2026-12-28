@@ -1,0 +1,170 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     4,
+     13,
+     31,
+     44
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "jackpot": "1.886.637,96 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     17,
+     18,
+     22,
+     45
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "jackpot": "1.503.223,56 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     16,
+     21,
+     29,
+     38
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "jackpot": "1.255.224,85 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     5,
+     19,
+     28,
+     30
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "jackpot": "1.060.940,67 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     5,
+     16,
+     26,
+     36
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "jackpot": "815.117,56 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-06",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     7,
+     13,
+     21,
+     42
+    ],
+    "extra": [
+     17
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "jackpot": "647.156,06 lei",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     9,
+     12,
+     18,
+     22,
+     38
+    ],
+    "extra": [
+     17
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "jackpot": "345.074,18 lei",
+  "devretti": true
+ }
+]

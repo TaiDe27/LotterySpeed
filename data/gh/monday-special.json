@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-21",
+ "game": "monday-special",
+ "game_name": "Monday Special",
+ "draw_no": 1061,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    7,
+    17,
+    45,
+    50,
+    59
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://nla.com.gh/winning-numbers.html",
+ "scraped_at": "2026-12-28T08:23:38+00:00"
+}

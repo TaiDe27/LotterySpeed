@@ -1,0 +1,242 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 3163,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     13,
+     28,
+     34,
+     35,
+     42
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "jackpot": "5.818.209,59 €",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 3162,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     11,
+     12,
+     20,
+     29,
+     43
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "jackpot": "5.429.791,41 €",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 3161,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     16,
+     29,
+     32,
+     45
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "jackpot": "5.093.190,16 €",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 3160,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     29,
+     37,
+     38,
+     39
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "jackpot": "4.667.832,59 €",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 3159,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     11,
+     20,
+     38,
+     45
+    ],
+    "extra": [
+     20
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "jackpot": "4.371.543,99 €",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 3158,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     10,
+     13,
+     27,
+     32,
+     36
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "jackpot": "4.089.736,10 €",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 3157,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     8,
+     16,
+     17,
+     31,
+     32
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "jackpot": "3.704.779,87 €",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 3156,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     6,
+     26,
+     28,
+     40
+    ],
+    "extra": [
+     18
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "jackpot": "3.440.135,01 €",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 3155,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     21,
+     28,
+     29,
+     40
+    ],
+    "extra": [
+     12
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "jackpot": "3.179.405,00 €",
+  "devretti": true
+ },
+ {
+  "date": "2026-12-06",
+  "draw_no": 3154,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     9,
+     19,
+     27,
+     44
+    ],
+    "extra": [
+     15
+    ],
+    "extra_labels": [
+     "Τζόκερ"
+    ]
+   }
+  ],
+  "jackpot": "2.836.242,29 €",
+  "devretti": true
+ }
+]
