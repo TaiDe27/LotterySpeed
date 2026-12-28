@@ -1,25 +1,28 @@
 {
- "date": "2026-12-26",
- "draw_no": 613,
+ "date": "2026-12-27",
+ "draw_no": 614,
  "game": "lotto",
  "game_name": "LOTTO",
+ "provisional": true,
+ "provisional_at": "2026-12-28T17:59:56+00:00",
  "rounds": [
   {
-   "main": [
-    7,
-    13,
-    14,
-    17,
-    36,
-    40
-   ],
    "extra": [
     29
    ],
    "extra_labels": [
     "Mpira wa Bonasi"
+   ],
+   "main": [
+    9,
+    18,
+    25,
+    32,
+    39,
+    43
    ]
   }
  ],
- "source_url": "https://www.instagram.com/p/Dha9YYxnJZN/"
+ "source": "live",
+ "source_url": "https://www.instagram.com/p/DhdhS4GJJEM/"
 }
