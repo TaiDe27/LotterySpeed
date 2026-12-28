@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-24",
+ "game": "super-lotto-638",
+ "game_name": "威力彩 Super Lotto 638",
+ "draw_no": 115000103,
+ "rounds": [
+  {
+   "label": "第1區",
+   "main": [
+    5,
+    8,
+    13,
+    15,
+    19,
+    24
+   ],
+   "extra": [
+    1
+   ],
+   "extra_labels": [
+    "第2區"
+   ]
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://lotto.ctbcbank.com/result_all.htm",
+ "scraped_at": "2026-12-28T12:06:30+00:00"
+}

@@ -1,0 +1,234 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 1256,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     9,
+     10,
+     15,
+     21,
+     23,
+     40
+    ],
+    "extra": [
+     28
+    ],
+    "extra_labels": [
+     "보너스"
+    ]
+   }
+  ],
+  "jackpot": "30,173,208,000원",
+  "devretti": false
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 1255,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     14,
+     16,
+     23,
+     31,
+     45
+    ],
+    "extra": [
+     27
+    ],
+    "extra_labels": [
+     "보너스"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 1254,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     24,
+     33,
+     36,
+     39,
+     41,
+     43
+    ],
+    "extra": [
+     23
+    ],
+    "extra_labels": [
+     "보너스"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 1253,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     12,
+     16,
+     20,
+     32,
+     41
+    ],
+    "extra": [
+     18
+    ],
+    "extra_labels": [
+     "보너스"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 1252,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     9,
+     19,
+     23,
+     28,
+     33,
+     44
+    ],
+    "extra": [
+     43
+    ],
+    "extra_labels": [
+     "보너스"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": 1251,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     14,
+     18,
+     19,
+     29,
+     40,
+     45
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "보너스"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-14",
+  "draw_no": 1250,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     5,
+     18,
+     23,
+     27,
+     28
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "보너스"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-07",
+  "draw_no": 1249,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     11,
+     16,
+     25,
+     34,
+     35
+    ],
+    "extra": [
+     14
+    ],
+    "extra_labels": [
+     "보너스"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-31",
+  "draw_no": 1248,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     16,
+     18,
+     27,
+     36,
+     38,
+     42
+    ],
+    "extra": [
+     22
+    ],
+    "extra_labels": [
+     "보너스"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-24",
+  "draw_no": 1247,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     8,
+     14,
+     21,
+     22,
+     42,
+     45
+    ],
+    "extra": [
+     24
+    ],
+    "extra_labels": [
+     "보너스"
+    ]
+   }
+  ]
+ }
+]

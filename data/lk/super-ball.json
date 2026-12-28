@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-27",
+ "game": "super-ball",
+ "game_name": "Super Ball",
+ "draw_no": 3388,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    7,
+    30,
+    35,
+    70
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://dlb.lk/result/en",
+ "extra_text": "Letter G",
+ "scraped_at": "2026-12-28T12:05:55+00:00"
+}

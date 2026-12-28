@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-26",
+ "game": "daily-539",
+ "game_name": "今彩539 Daily 539",
+ "draw_no": 115000312,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    7,
+    25,
+    27,
+    30,
+    34
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://lotto.ctbcbank.com/result_all.htm",
+ "scraped_at": "2026-12-28T12:06:30+00:00"
+}

@@ -1,0 +1,40 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     2,
+     7,
+     8,
+     3
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     3,
+     1,
+     9,
+     5
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     5,
+     2,
+     3,
+     1
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 6178/26 · Starter: 2349 5071 4414 1791 5430 9624 1142 4235 3576 3594 · Consolation: 8139 5877 1696 4272 7763 6242 1139 4075 3226 2353",
+  "jackpot": "RM 10,016,180.60"
+ }
+]

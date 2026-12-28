@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-28",
+ "game": "toto",
+ "game_name": "TOTO",
+ "draw_no": 4247,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    3,
+    17,
+    20,
+    24,
+    26,
+    29
+   ],
+   "extra": [
+    32
+   ],
+   "extra_labels": [
+    "Additional"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Group 1",
+   "winners": 1,
+   "prize_per_winner": "$5,943,021"
+  },
+  {
+   "tier": "Group 2",
+   "winners": 5,
+   "prize_per_winner": "$120,902"
+  },
+  {
+   "tier": "Group 3",
+   "winners": 276,
+   "prize_per_winner": "$1,506"
+  },
+  {
+   "tier": "Group 4",
+   "winners": 644,
+   "prize_per_winner": "$352"
+  },
+  {
+   "tier": "Group 5",
+   "winners": 14785,
+   "prize_per_winner": "$50"
+  },
+  {
+   "tier": "Group 6",
+   "winners": 16504,
+   "prize_per_winner": "$25"
+  },
+  {
+   "tier": "Group 7",
+   "winners": 252795,
+   "prize_per_winner": "$10"
+  }
+ ],
+ "jackpot": "$5,943,021",
+ "devretti": false,
+ "next_draw_date": "2027-01-01",
+ "next_jackpot": "$5,000,000 est.",
+ "next_draw_promo": null,
+ "source_url": "https://www.singaporepools.com.sg/en/lottery",
+ "scraped_at": "2026-12-28T12:05:25+00:00"
+}

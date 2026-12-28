@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-25",
+ "game": "lotto-649",
+ "game_name": "大樂透 Lotto 6/49",
+ "draw_no": 115000117,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    7,
+    9,
+    13,
+    20,
+    32,
+    43
+   ],
+   "extra": [
+    37
+   ],
+   "extra_labels": [
+    "特別號"
+   ]
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://lotto.ctbcbank.com/result_all.htm",
+ "scraped_at": "2026-12-28T12:06:30+00:00"
+}

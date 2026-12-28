@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-27",
+ "game": "4d",
+ "game_name": "4D",
+ "draw_no": 5580,
+ "rounds": [
+  {
+   "label": "1st Prize",
+   "main": [
+    0,
+    3,
+    6,
+    1
+   ],
+   "extra": []
+  },
+  {
+   "label": "2nd Prize",
+   "main": [
+    4,
+    3,
+    6,
+    1
+   ],
+   "extra": []
+  },
+  {
+   "label": "3rd Prize",
+   "main": [
+    8,
+    7,
+    8,
+    3
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Starter: 0557 1507 2057 3798 4914 5791 5882 6956 9484 9912 · Consolation: 2034 2501 3771 3888 4968 5127 5245 5997 8126 9699",
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.singaporepools.com.sg/en/lottery",
+ "scraped_at": "2026-12-28T12:05:25+00:00"
+}

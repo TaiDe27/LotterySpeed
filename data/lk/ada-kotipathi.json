@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-27",
+ "game": "ada-kotipathi",
+ "game_name": "Ada Kotipathi",
+ "draw_no": 3214,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    6,
+    7,
+    52,
+    57
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://dlb.lk/result/en",
+ "extra_text": "Letter C",
+ "scraped_at": "2026-12-28T12:05:55+00:00"
+}

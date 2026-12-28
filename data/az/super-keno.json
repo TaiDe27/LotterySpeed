@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-27",
+ "game": "super-keno",
+ "game_name": "Super Keno",
+ "draw_no": 26527,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    3,
+    7,
+    8,
+    9,
+    14,
+    16,
+    20,
+    28,
+    29,
+    33,
+    34,
+    35,
+    37,
+    42,
+    45,
+    52,
+    54,
+    56,
+    60,
+    69
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.azerlotereya.com/lotereya-neticeleri",
+ "scraped_at": "2026-12-28T12:06:37+00:00"
+}

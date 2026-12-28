@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-27",
+ "game": "kapruka",
+ "game_name": "Kapruka",
+ "draw_no": 2564,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    23,
+    30,
+    36,
+    75,
+    2
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://dlb.lk/result/en",
+ "extra_text": "Letter R",
+ "scraped_at": "2026-12-28T12:05:55+00:00"
+}
