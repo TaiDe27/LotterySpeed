@@ -1,34 +1,34 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "game": "on-numara",
  "game_name": "On Numara",
- "draw_no": 103,
+ "draw_no": 104,
  "rounds": [
   {
    "label": null,
    "main": [
-    1,
-    4,
-    18,
-    20,
+    3,
+    6,
+    11,
+    16,
     23,
+    30,
+    31,
     32,
-    33,
-    36,
-    40,
+    34,
+    37,
     41,
-    43,
-    44,
-    46,
+    42,
     48,
+    49,
     50,
     51,
-    52,
-    54,
-    61,
     64,
-    72,
-    76
+    65,
+    70,
+    71,
+    74,
+    75
    ],
    "extra": []
   }
@@ -36,40 +36,40 @@
  "prize_breakdown": [
   {
    "tier": "10 bilen",
-   "winners": 1,
-   "prize_per_winner": "2.716.852,00 TL"
+   "winners": 0,
+   "prize_per_winner": "1.140.625,9 TL"
   },
   {
    "tier": "9 bilen",
-   "winners": 24,
-   "prize_per_winner": "35.212,30 TL"
+   "winners": 14,
+   "prize_per_winner": "43.406,7 TL"
   },
   {
    "tier": "8 bilen",
-   "winners": 506,
-   "prize_per_winner": "2.087,65 TL"
+   "winners": 339,
+   "prize_per_winner": "2.240,75 TL"
   },
   {
    "tier": "7 bilen",
-   "winners": 5086,
-   "prize_per_winner": "394,60 TL"
+   "winners": 3463,
+   "prize_per_winner": "416,75 TL"
   },
   {
    "tier": "6 bilen",
-   "winners": 31341,
-   "prize_per_winner": "67,40 TL"
+   "winners": 21521,
+   "prize_per_winner": "70,55 TL"
   },
   {
    "tier": "Hiç bilen",
-   "winners": 61162,
-   "prize_per_winner": "48,35 TL"
+   "winners": 44207,
+   "prize_per_winner": "48,1 TL"
   }
  ],
- "jackpot": "2.716.852,00 TL",
- "devretti": false,
+ "jackpot": "1.140.625,9 TL",
+ "devretti": true,
  "next_draw_date": null,
- "next_jackpot": null,
+ "next_jackpot": "1.140.625,9 TL",
  "next_draw_promo": null,
  "source_url": "https://www.millipiyangoonline.com/on-numara/cekilis-sonuclari",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+ "scraped_at": "2026-12-28T21:53+03:00-official-millipiyangoonline-browser"
 }
