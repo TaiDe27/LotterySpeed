@@ -1,7 +1,87 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 27840,
+  "rounds": [
+   {
+    "label": "Afternoon 4:00 p.m.",
+    "main": [
+     10
+    ]
+   },
+   {
+    "label": "Play Whe Jackpot numbers",
+    "main": [
+     8,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "extra_text": "Mega Mixx: MU"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 27839,
+  "game": "play-whe",
+  "game_name": "Play Whe",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "label": "Midday 1:00 p.m.",
+    "main": [
+     16
+    ]
+   },
+   {
+    "label": "Play Whe Jackpot numbers",
+    "main": [
+     10,
+     13,
+     14,
+     21,
+     22
+    ]
+   }
+  ],
+  "extra_text": "Mega Mixx: MB",
+  "next_jackpot": "TT$44,460.12"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 27838,
+  "game": "play-whe",
+  "game_name": "Play Whe",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "label": "Morning 10:30 a.m.",
+    "main": [
+     16
+    ]
+   },
+   {
+    "label": "Play Whe Jackpot numbers",
+    "main": [
+     6,
+     13,
+     20,
+     21,
+     36
+    ]
+   }
+  ],
+  "extra_text": "Mega Mixx: MX",
+  "next_jackpot": "TT$65,014.65"
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 27837,
+  "game": "play-whe",
+  "game_name": "Play Whe",
+  "source_url": "https://www.nlcbgames.com/",
   "rounds": [
    {
     "label": "Evening 7:00 p.m.",
@@ -20,7 +100,8 @@
     ]
    }
   ],
-  "extra_text": "Mega Mixx: MB"
+  "extra_text": "Mega Mixx: MB",
+  "next_jackpot": "TT$66,260.28"
  },
  {
   "date": "2026-12-28",
@@ -233,31 +314,5 @@
    }
   ],
   "next_jackpot": "TT$56,485.62"
- },
- {
-  "date": "2026-12-26",
-  "draw_no": 27828,
-  "game": "play-whe",
-  "game_name": "Play Whe",
-  "source_url": "https://www.nlcbgames.com/",
-  "rounds": [
-   {
-    "label": "Afternoon 4:00 p.m.",
-    "main": [
-     1
-    ]
-   },
-   {
-    "label": "Play Whe Jackpot numbers",
-    "main": [
-     12,
-     19,
-     26,
-     33,
-     34
-    ]
-   }
-  ],
-  "next_jackpot": "TT$44,297.86"
  }
 ]

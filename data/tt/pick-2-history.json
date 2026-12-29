@@ -1,7 +1,39 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 26611,
+  "rounds": [
+   {
+    "label": "Midday 1:00 p.m.",
+    "main": [
+     18,
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 26610,
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "label": "Morning 10:30 a.m.",
+    "main": [
+     3,
+     13
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 26609,
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://www.nlcbgames.com/",
   "rounds": [
    {
     "label": "Evening 7:00 p.m.",
