@@ -1,27 +1,27 @@
 {
- "date": "2026-12-25",
- "draw_time": "21:29",
- "draw_no": 2026103,
- "numero": 103,
+ "date": "2026-12-29",
+ "draw_time": "21:30",
+ "draw_no": 2026104,
+ "numero": 104,
  "anyo": 2026,
  "id_sorteo": null,
  "rounds": [
   {
    "main": [
-    7,
-    16,
-    27,
-    39,
-    41
+    13,
+    26,
+    35,
+    36,
+    37
    ],
    "extra": [
-    1,
-    3
+    6,
+    10
    ]
   }
  ],
- "jackpot": "54.000.000 €",
- "millon": "JLZ75573",
+ "jackpot": "17.000.000 €",
+ "millon": "JMM16468",
  "game": "euromillones",
  "game_name": "Euromillones",
  "extra_label": "Estrellas",
@@ -29,89 +29,8 @@
   "Estrellas",
   "Estrellas"
  ],
- "prize_breakdown": [
-  {
-   "tier": "1ª 5 + 2",
-   "winners": 0,
-   "prize_per_winner": "53.926.034 €",
-   "eu_winners": 1
-  },
-  {
-   "tier": "2ª 5 + 1",
-   "winners": 2,
-   "prize_per_winner": "189.424,69 €",
-   "eu_winners": 4
-  },
-  {
-   "tier": "3ª 5 + 0",
-   "winners": 1,
-   "prize_per_winner": "12.649,05 €",
-   "eu_winners": 14
-  },
-  {
-   "tier": "4ª 4 + 2",
-   "winners": 4,
-   "prize_per_winner": "1.313,29 €",
-   "eu_winners": 42
-  },
-  {
-   "tier": "5ª 4 + 1",
-   "winners": 110,
-   "prize_per_winner": "98,84 €",
-   "eu_winners": 1028
-  },
-  {
-   "tier": "6ª 3 + 2",
-   "winners": 243,
-   "prize_per_winner": "61,52 €",
-   "eu_winners": 1746
-  },
-  {
-   "tier": "7ª 4 + 0",
-   "winners": 272,
-   "prize_per_winner": "32,83 €",
-   "eu_winners": 2299
-  },
-  {
-   "tier": "8ª 2 + 2",
-   "winners": 3452,
-   "prize_per_winner": "15,05 €",
-   "eu_winners": 25080
-  },
-  {
-   "tier": "9ª 3 + 1",
-   "winners": 5361,
-   "prize_per_winner": "10,63 €",
-   "eu_winners": 39605
-  },
-  {
-   "tier": "10ª 3 + 0",
-   "winners": 11782,
-   "prize_per_winner": "8,71 €",
-   "eu_winners": 89945
-  },
-  {
-   "tier": "11ª 1 + 2",
-   "winners": 19401,
-   "prize_per_winner": "7,09 €",
-   "eu_winners": 133925
-  },
-  {
-   "tier": "12ª 2 + 1",
-   "winners": 78642,
-   "prize_per_winner": "5,38 €",
-   "eu_winners": 555933
-  },
-  {
-   "tier": "13ª 2 + 0",
-   "winners": 174994,
-   "prize_per_winner": "3,89 €",
-   "eu_winners": 1236937
-  }
- ],
- "next_draw_date": "2026-12-29",
- "next_jackpot": "17.000.000 €",
- "next_draw_promo": "2026-12-29 · Bote 17.000.000 €",
- "source_url": "https://www.loteriasyapuestas.es/es/euromillones/resultados",
- "scraped_at": "2026-12-26T11:04:00+00:00"
+ "prize_breakdown": [],
+ "next_draw_date": "2027-01-01",
+ "source_url": "https://www.loteriasyapuestas.es/es/resultados/euromillones",
+ "scraped_at": "2026-12-29T20:44:46+00:00"
 }
