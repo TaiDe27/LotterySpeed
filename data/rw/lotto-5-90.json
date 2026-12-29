@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "lotto-5-90",
+ "game_name": "InteGo! Lotto 5/90",
+ "source_url": "https://www.intego.rw/",
+ "rounds": [
+  {
+   "main": [
+    12,
+    33,
+    41,
+    59,
+    64
+   ]
+  }
+ ],
+ "extra_text": "Draw name: Takaramo",
+ "next_draw_date": "2026-12-29",
+ "scraped_at": "2026-12-29T05:57:27+00:00"
+}

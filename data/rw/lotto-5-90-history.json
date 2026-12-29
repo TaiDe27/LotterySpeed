@@ -1,0 +1,189 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     12,
+     33,
+     41,
+     59,
+     64
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Takaramo"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
+  "rounds": [
+   {
+    "main": [
+     28,
+     54,
+     61,
+     68,
+     86
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Ogera"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
+  "rounds": [
+   {
+    "main": [
+     12,
+     26,
+     47,
+     71,
+     89
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Sabana"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     75,
+     77,
+     86,
+     88
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Itemo"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     15,
+     37,
+     51,
+     74
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Ongera"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
+  "rounds": [
+   {
+    "main": [
+     8,
+     19,
+     61,
+     79,
+     89
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Intsinzi"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
+  "rounds": [
+   {
+    "main": [
+     7,
+     11,
+     39,
+     52,
+     90
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Hirwa"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
+  "rounds": [
+   {
+    "main": [
+     8,
+     28,
+     31,
+     62,
+     89
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Takaramo"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
+  "rounds": [
+   {
+    "main": [
+     5,
+     17,
+     42,
+     70,
+     77
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Ogera"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
+  "rounds": [
+   {
+    "main": [
+     15,
+     16,
+     28,
+     37,
+     68
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Sabana"
+ }
+]
