@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-17",
+ "draw_no": 24,
+ "game": "government-lottery",
+ "game_name": "Government Lottery",
+ "source_url": "https://lottery.egov.gi/DrawReport",
+ "rounds": [
+  {
+   "label": "First prize ticket",
+   "main": [
+    2,
+    2,
+    6,
+    6,
+    4
+   ]
+  }
+ ],
+ "extra_text": "First prize: 22664 · Second prize: 42535 · Third prize: 23292 · Fourth prize: 58899 · Fifth prize: 03336",
+ "prize_breakdown": [
+  {
+   "tier": "First prize — ticket 22664",
+   "winners": 1,
+   "prize_per_winner": "£1,000,000"
+  },
+  {
+   "tier": "Second prize — ticket 42535",
+   "winners": 1,
+   "prize_per_winner": "£100,000"
+  },
+  {
+   "tier": "Third prize — ticket 23292",
+   "winners": 1,
+   "prize_per_winner": "£25,000"
+  },
+  {
+   "tier": "Fourth prize — ticket 58899",
+   "winners": 1,
+   "prize_per_winner": "£10,000"
+  },
+  {
+   "tier": "Fifth prize — ticket 03336",
+   "winners": 1,
+   "prize_per_winner": "£5,000"
+  },
+  {
+   "tier": "Minor prizes — tickets 02482, 23296, 55741, 85139, 06149, 28917, 60468, 87995, 11941, 31778, 65666, 93998, 14076, 37779, 80903, 96538, 21592, 43518, 81485, 99965",
+   "winners": 20,
+   "prize_per_winner": "£1,000"
+  }
+ ],
+ "scraped_at": "2026-12-29T05:52:18+00:00"
+}

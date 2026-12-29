@@ -1,0 +1,355 @@
+[
+ {
+  "date": "2026-12-17",
+  "draw_no": 24,
+  "rounds": [
+   {
+    "label": "First prize ticket",
+    "main": [
+     2,
+     2,
+     6,
+     6,
+     4
+    ]
+   }
+  ],
+  "extra_text": "First prize: 22664 · Second prize: 42535 · Third prize: 23292 · Fourth prize: 58899 · Fifth prize: 03336"
+ },
+ {
+  "date": "2026-11-17",
+  "draw_no": 23,
+  "game": "government-lottery",
+  "game_name": "Government Lottery",
+  "source_url": "https://lottery.egov.gi/DrawReport",
+  "rounds": [
+   {
+    "label": "First prize ticket",
+    "main": [
+     0,
+     1,
+     1,
+     2,
+     1
+    ]
+   }
+  ],
+  "extra_text": "First prize: 01121 · Second prize: 12540 · Third prize: 06066",
+  "prize_breakdown": [
+   {
+    "tier": "First prize — ticket 01121",
+    "winners": 1,
+    "prize_per_winner": "£100,000"
+   },
+   {
+    "tier": "Second prize — ticket 12540",
+    "winners": 1,
+    "prize_per_winner": "£10,000"
+   },
+   {
+    "tier": "Third prize — ticket 06066",
+    "winners": 1,
+    "prize_per_winner": "£5,000"
+   },
+   {
+    "tier": "Minor prizes — tickets 00213, 05812, 13707, 15183, 00886, 07947, 13887, 15494, 01133, 09454, 13906, 16849, 02981, 10969, 14070, 19686, 04262, 13658, 14230, 19815",
+    "winners": 20,
+    "prize_per_winner": "£500"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-03",
+  "draw_no": 22,
+  "game": "government-lottery",
+  "game_name": "Government Lottery",
+  "source_url": "https://lottery.egov.gi/DrawReport",
+  "rounds": [
+   {
+    "label": "First prize ticket",
+    "main": [
+     0,
+     6,
+     4,
+     6,
+     7
+    ]
+   }
+  ],
+  "extra_text": "First prize: 06467 · Second prize: 00058 · Third prize: 15519",
+  "prize_breakdown": [
+   {
+    "tier": "First prize — ticket 06467",
+    "winners": 1,
+    "prize_per_winner": "£100,000"
+   },
+   {
+    "tier": "Second prize — ticket 00058",
+    "winners": 1,
+    "prize_per_winner": "£10,000"
+   },
+   {
+    "tier": "Third prize — ticket 15519",
+    "winners": 1,
+    "prize_per_winner": "£5,000"
+   },
+   {
+    "tier": "Minor prizes — tickets 02621, 07343, 14991, 17894, 03630, 07389, 15468, 17922, 03661, 07657, 15977, 18023, 05601, 08864, 16457, 18116, 07322, 08929, 17057, 19159",
+    "winners": 20,
+    "prize_per_winner": "£500"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-20",
+  "draw_no": 21,
+  "game": "government-lottery",
+  "game_name": "Government Lottery",
+  "source_url": "https://lottery.egov.gi/DrawReport",
+  "rounds": [
+   {
+    "label": "First prize ticket",
+    "main": [
+     0,
+     0,
+     6,
+     6,
+     1
+    ]
+   }
+  ],
+  "extra_text": "First prize: 00661 · Second prize: 07416 · Third prize: 16939",
+  "prize_breakdown": [
+   {
+    "tier": "First prize — ticket 00661",
+    "winners": 1,
+    "prize_per_winner": "£100,000"
+   },
+   {
+    "tier": "Second prize — ticket 07416",
+    "winners": 1,
+    "prize_per_winner": "£10,000"
+   },
+   {
+    "tier": "Third prize — ticket 16939",
+    "winners": 1,
+    "prize_per_winner": "£5,000"
+   },
+   {
+    "tier": "Minor prizes — tickets 00300, 05036, 08499, 14894, 00447, 06176, 08981, 16485, 02965, 07536, 09332, 17086, 03059, 08004, 09918, 17542, 04048, 08341, 10190, 18808",
+    "winners": 20,
+    "prize_per_winner": "£500"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-06",
+  "draw_no": 20,
+  "game": "government-lottery",
+  "game_name": "Government Lottery",
+  "source_url": "https://lottery.egov.gi/DrawReport",
+  "rounds": [
+   {
+    "label": "First prize ticket",
+    "main": [
+     1,
+     2,
+     1,
+     6,
+     1
+    ]
+   }
+  ],
+  "extra_text": "First prize: 12161 · Second prize: 01251 · Third prize: 01688",
+  "prize_breakdown": [
+   {
+    "tier": "First prize — ticket 12161",
+    "winners": 1,
+    "prize_per_winner": "£100,000"
+   },
+   {
+    "tier": "Second prize — ticket 01251",
+    "winners": 1,
+    "prize_per_winner": "£10,000"
+   },
+   {
+    "tier": "Third prize — ticket 01688",
+    "winners": 1,
+    "prize_per_winner": "£5,000"
+   },
+   {
+    "tier": "Minor prizes — tickets 00819, 06924, 10984, 14628, 01407, 07230, 11587, 15496, 01680, 09961, 12453, 16757, 03137, 10333, 13520, 17551, 03581, 10750, 14212, 19823",
+    "winners": 20,
+    "prize_per_winner": "£500"
+   }
+  ]
+ },
+ {
+  "date": "2026-09-22",
+  "draw_no": 19,
+  "game": "government-lottery",
+  "game_name": "Government Lottery",
+  "source_url": "https://lottery.egov.gi/DrawReport",
+  "rounds": [
+   {
+    "label": "First prize ticket",
+    "main": [
+     0,
+     7,
+     8,
+     1,
+     4
+    ]
+   }
+  ],
+  "extra_text": "First prize: 07814 · Second prize: 09183 · Third prize: 15747",
+  "prize_breakdown": [
+   {
+    "tier": "First prize — ticket 07814",
+    "winners": 1,
+    "prize_per_winner": "£100,000"
+   },
+   {
+    "tier": "Second prize — ticket 09183",
+    "winners": 1,
+    "prize_per_winner": "£10,000"
+   },
+   {
+    "tier": "Third prize — ticket 15747",
+    "winners": 1,
+    "prize_per_winner": "£5,000"
+   },
+   {
+    "tier": "Minor prizes — tickets 01970, 04898, 10060, 15809, 03185, 05804, 11148, 16095, 03466, 06060, 11166, 17880, 03972, 06895, 13014, 18433, 04012, 09155, 14749, 19373",
+    "winners": 20,
+    "prize_per_winner": "£500"
+   }
+  ]
+ },
+ {
+  "date": "2026-09-08",
+  "draw_no": 18,
+  "game": "government-lottery",
+  "game_name": "Government Lottery",
+  "source_url": "https://lottery.egov.gi/DrawReport",
+  "rounds": [
+   {
+    "label": "First prize ticket",
+    "main": [
+     0,
+     1,
+     6,
+     0,
+     2
+    ]
+   }
+  ],
+  "extra_text": "First prize: 01602 · Second prize: 13536 · Third prize: 13244",
+  "prize_breakdown": [
+   {
+    "tier": "First prize — ticket 01602",
+    "winners": 1,
+    "prize_per_winner": "£100,000"
+   },
+   {
+    "tier": "Second prize — ticket 13536",
+    "winners": 1,
+    "prize_per_winner": "£10,000"
+   },
+   {
+    "tier": "Third prize — ticket 13244",
+    "winners": 1,
+    "prize_per_winner": "£5,000"
+   },
+   {
+    "tier": "Minor prizes — tickets 00723, 09033, 12514, 16349, 01080, 10955, 12557, 17193, 03113, 11660, 13965, 17580, 03502, 12086, 14800, 18483, 03779, 12485, 15809, 19015",
+    "winners": 20,
+    "prize_per_winner": "£500"
+   }
+  ]
+ },
+ {
+  "date": "2026-08-25",
+  "draw_no": 17,
+  "game": "government-lottery",
+  "game_name": "Government Lottery",
+  "source_url": "https://lottery.egov.gi/DrawReport",
+  "rounds": [
+   {
+    "label": "First prize ticket",
+    "main": [
+     1,
+     7,
+     0,
+     0,
+     3
+    ]
+   }
+  ],
+  "extra_text": "First prize: 17003 · Second prize: 05679 · Third prize: 07560",
+  "prize_breakdown": [
+   {
+    "tier": "First prize — ticket 17003",
+    "winners": 1,
+    "prize_per_winner": "£100,000"
+   },
+   {
+    "tier": "Second prize — ticket 05679",
+    "winners": 1,
+    "prize_per_winner": "£10,000"
+   },
+   {
+    "tier": "Third prize — ticket 07560",
+    "winners": 1,
+    "prize_per_winner": "£5,000"
+   },
+   {
+    "tier": "Minor prizes — tickets 00042, 06806, 12435, 16612, 02425, 07251, 13957, 17106, 04636, 07988, 14180, 17812, 05149, 11085, 14231, 18001, 06703, 11639, 15036, 18391",
+    "winners": 20,
+    "prize_per_winner": "£500"
+   }
+  ]
+ },
+ {
+  "date": "2026-08-11",
+  "draw_no": 16,
+  "game": "government-lottery",
+  "game_name": "Government Lottery",
+  "source_url": "https://lottery.egov.gi/DrawReport",
+  "rounds": [
+   {
+    "label": "First prize ticket",
+    "main": [
+     1,
+     2,
+     1,
+     1,
+     3
+    ]
+   }
+  ],
+  "extra_text": "First prize: 12113 · Second prize: 01117 · Third prize: 12382",
+  "prize_breakdown": [
+   {
+    "tier": "First prize — ticket 12113",
+    "winners": 1,
+    "prize_per_winner": "£100,000"
+   },
+   {
+    "tier": "Second prize — ticket 01117",
+    "winners": 1,
+    "prize_per_winner": "£10,000"
+   },
+   {
+    "tier": "Third prize — ticket 12382",
+    "winners": 1,
+    "prize_per_winner": "£5,000"
+   },
+   {
+    "tier": "Minor prizes — tickets 01427, 06265, 09458, 14106, 02493, 06574, 10607, 14357, 03352, 07367, 12516, 14380, 04082, 08101, 12999, 17772, 04164, 08255, 13269, 19776",
+    "winners": 20,
+    "prize_per_winner": "£500"
+   }
+  ]
+ }
+]
