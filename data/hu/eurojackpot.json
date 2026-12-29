@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
  "draw_no": null,
@@ -7,15 +7,15 @@
   {
    "label": null,
    "main": [
-    8,
-    29,
-    34,
-    44,
-    49
+    6,
+    7,
+    21,
+    35,
+    47
    ],
    "extra": [
-    2,
-    6
+    4,
+    12
    ],
    "extra_labels": [
     "Euro-szám",
@@ -32,64 +32,64 @@
   {
    "tier": "II. 5+1 találat",
    "winners": 0,
-   "prize_per_winner": "2 277 645,40 €"
+   "prize_per_winner": "1 116 813,50 €"
   },
   {
    "tier": "III. 5+0 találat",
    "winners": 0,
-   "prize_per_winner": "122 026 170 Ft"
+   "prize_per_winner": "68 381 610 Ft"
   },
   {
    "tier": "IV. 4+2 találat",
-   "winners": 0,
-   "prize_per_winner": "2 236 415 Ft"
+   "winners": 1,
+   "prize_per_winner": "2 467 380 Ft"
   },
   {
    "tier": "V. 4+1 találat",
-   "winners": 10,
-   "prize_per_winner": "134 180 Ft"
+   "winners": 15,
+   "prize_per_winner": "111 110 Ft"
   },
   {
    "tier": "VI. 3+2 találat",
-   "winners": 27,
-   "prize_per_winner": "61 560 Ft"
+   "winners": 25,
+   "prize_per_winner": "68 400 Ft"
   },
   {
    "tier": "VII. 4+0 találat",
-   "winners": 26,
-   "prize_per_winner": "47 080 Ft"
+   "winners": 45,
+   "prize_per_winner": "37 925 Ft"
   },
   {
    "tier": "VIII. 2+2 találat",
-   "winners": 392,
-   "prize_per_winner": "9 650 Ft"
+   "winners": 364,
+   "prize_per_winner": "11 210 Ft"
   },
   {
    "tier": "IX. 3+1 találat",
-   "winners": 548,
-   "prize_per_winner": "8 360 Ft"
+   "winners": 679,
+   "prize_per_winner": "7 750 Ft"
   },
   {
    "tier": "X. 3+0 találat",
-   "winners": 1303,
-   "prize_per_winner": "6 955 Ft"
+   "winners": 1673,
+   "prize_per_winner": "5 890 Ft"
   },
   {
    "tier": "XI. 1+2 találat",
-   "winners": 2240,
-   "prize_per_winner": "4 520 Ft"
+   "winners": 1713,
+   "prize_per_winner": "5 700 Ft"
   },
   {
    "tier": "XII. 2+1 találat",
-   "winners": 8272,
-   "prize_per_winner": "3 915 Ft"
+   "winners": 9448,
+   "prize_per_winner": "3 840 Ft"
   }
  ],
  "jackpot": null,
  "devretti": true,
  "next_draw_date": null,
- "next_jackpot": "28,9 milliárd Ft (79 millió €)",
+ "next_jackpot": "34 milliárd Ft (93 millió €)",
  "next_draw_promo": null,
  "source_url": "https://bet.szerencsejatek.hu/jatekok/eurojackpot/sorsolasok",
- "scraped_at": "2026-12-28T08:26:12+00:00"
+ "scraped_at": "2026-12-29T20:12:00+00:00"
 }
