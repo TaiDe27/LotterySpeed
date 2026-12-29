@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     10,
+     32,
+     46
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Bolilla Extra"
+    ]
+   }
+  ],
+  "provisional": true
+ },
+ {
   "date": "2026-12-23",
   "draw_no": null,
   "rounds": [

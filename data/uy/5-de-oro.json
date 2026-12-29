@@ -1,27 +1,28 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-28",
  "draw_no": null,
  "game": "5-de-oro",
  "game_name": "5 de Oro",
  "rounds": [
   {
    "main": [
-    7,
-    13,
-    21,
-    29,
-    43
+    4,
+    9,
+    10,
+    32,
+    46
    ],
    "extra": [
-    17
+    2
    ],
    "extra_labels": [
     "Bolilla Extra"
    ]
   }
  ],
- "source_url": "https://www.loteria.gub.uy/extractosweb/20261223o.pdf",
- "extra_text": "Pozo de Oro: 64.766.351,65 · Pozo de Plata: 887.479,50",
- "next_draw_date": "2026-12-28",
- "scraped_at": "2026-12-29T00:59:58+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=bblMp8CfUbg",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-29T01:16:12+00:00"
 }
