@@ -1,0 +1,355 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     10,
+     12,
+     14,
+     16,
+     19,
+     20
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "game": "loto-vert",
+  "game_name": "Loto Vert",
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     6,
+     17,
+     19,
+     24,
+     26
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 of 7",
+    "winners": 1,
+    "prize_per_winner": "Rs 3,000,000.00"
+   },
+   {
+    "tier": "6 of 7",
+    "winners": 33,
+    "prize_per_winner": "Rs 5,276.00"
+   },
+   {
+    "tier": "5 of 7",
+    "winners": 780,
+    "prize_per_winner": "Rs 614.00"
+   },
+   {
+    "tier": "4 of 7",
+    "winners": 8261,
+    "prize_per_winner": "Rs 100.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/lotovert/"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": null,
+  "game": "loto-vert",
+  "game_name": "Loto Vert",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     9,
+     11,
+     18,
+     20,
+     25
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 of 7",
+    "winners": 1,
+    "prize_per_winner": "Rs 3,000,000.00"
+   },
+   {
+    "tier": "6 of 7",
+    "winners": 34,
+    "prize_per_winner": "Rs 5,578.00"
+   },
+   {
+    "tier": "5 of 7",
+    "winners": 881,
+    "prize_per_winner": "Rs 592.00"
+   },
+   {
+    "tier": "4 of 7",
+    "winners": 8983,
+    "prize_per_winner": "Rs 100.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/lotovert/"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": null,
+  "game": "loto-vert",
+  "game_name": "Loto Vert",
+  "rounds": [
+   {
+    "main": [
+     3,
+     13,
+     20,
+     22,
+     23,
+     25,
+     28
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 of 7",
+    "winners": 1,
+    "prize_per_winner": "Rs 3,000,000.00"
+   },
+   {
+    "tier": "6 of 7",
+    "winners": 11,
+    "prize_per_winner": "Rs 15,737.00"
+   },
+   {
+    "tier": "5 of 7",
+    "winners": 737,
+    "prize_per_winner": "Rs 646.00"
+   },
+   {
+    "tier": "4 of 7",
+    "winners": 8325,
+    "prize_per_winner": "Rs 100.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/lotovert/"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": null,
+  "game": "loto-vert",
+  "game_name": "Loto Vert",
+  "rounds": [
+   {
+    "main": [
+     1,
+     2,
+     4,
+     5,
+     8,
+     14,
+     27
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 of 7",
+    "winners": 0,
+    "prize_per_winner": "Rs 0.00"
+   },
+   {
+    "tier": "6 of 7",
+    "winners": 20,
+    "prize_per_winner": "Rs 150,000.00"
+   },
+   {
+    "tier": "5 of 7",
+    "winners": 683,
+    "prize_per_winner": "Rs 760.00"
+   },
+   {
+    "tier": "4 of 7",
+    "winners": 8106,
+    "prize_per_winner": "Rs 100.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/lotovert/"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": null,
+  "game": "loto-vert",
+  "game_name": "Loto Vert",
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     5,
+     7,
+     13,
+     20,
+     21
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 of 7",
+    "winners": 0,
+    "prize_per_winner": "Rs 0.00"
+   },
+   {
+    "tier": "6 of 7",
+    "winners": 31,
+    "prize_per_winner": "Rs 96,775.00"
+   },
+   {
+    "tier": "5 of 7",
+    "winners": 717,
+    "prize_per_winner": "Rs 652.00"
+   },
+   {
+    "tier": "4 of 7",
+    "winners": 8008,
+    "prize_per_winner": "Rs 100.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/lotovert/"
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": null,
+  "game": "loto-vert",
+  "game_name": "Loto Vert",
+  "rounds": [
+   {
+    "main": [
+     10,
+     12,
+     13,
+     17,
+     18,
+     21,
+     26
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 of 7",
+    "winners": 0,
+    "prize_per_winner": "Rs 0.00"
+   },
+   {
+    "tier": "6 of 7",
+    "winners": 18,
+    "prize_per_winner": "Rs 166,667.00"
+   },
+   {
+    "tier": "5 of 7",
+    "winners": 870,
+    "prize_per_winner": "Rs 618.00"
+   },
+   {
+    "tier": "4 of 7",
+    "winners": 8813,
+    "prize_per_winner": "Rs 100.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/lotovert/"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": null,
+  "game": "loto-vert",
+  "game_name": "Loto Vert",
+  "rounds": [
+   {
+    "main": [
+     4,
+     6,
+     9,
+     13,
+     17,
+     25,
+     27
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 of 7",
+    "winners": 0,
+    "prize_per_winner": "Rs 0.00"
+   },
+   {
+    "tier": "6 of 7",
+    "winners": 30,
+    "prize_per_winner": "Rs 100,000.00"
+   },
+   {
+    "tier": "5 of 7",
+    "winners": 813,
+    "prize_per_winner": "Rs 587.00"
+   },
+   {
+    "tier": "4 of 7",
+    "winners": 8419,
+    "prize_per_winner": "Rs 100.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/lotovert/"
+ },
+ {
+  "date": "2026-11-27",
+  "draw_no": null,
+  "game": "loto-vert",
+  "game_name": "Loto Vert",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     10,
+     18,
+     21,
+     22,
+     25
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 of 7",
+    "winners": 0,
+    "prize_per_winner": "Rs 0.00"
+   },
+   {
+    "tier": "6 of 7",
+    "winners": 22,
+    "prize_per_winner": "Rs 90,910.00"
+   },
+   {
+    "tier": "5 of 7",
+    "winners": 820,
+    "prize_per_winner": "Rs 577.00"
+   },
+   {
+    "tier": "4 of 7",
+    "winners": 8476,
+    "prize_per_winner": "Rs 100.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/lotovert/"
+ }
+]

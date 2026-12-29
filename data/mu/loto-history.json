@@ -1,0 +1,346 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     15,
+     18,
+     27,
+     29,
+     30,
+     32
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     9,
+     19,
+     21,
+     22,
+     35
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 of 6",
+    "winners": 1,
+    "prize_per_winner": "Rs 6,986,044.00"
+   },
+   {
+    "tier": "5 of 6",
+    "winners": 38,
+    "prize_per_winner": "Rs 13,112.00"
+   },
+   {
+    "tier": "4 of 6",
+    "winners": 1668,
+    "prize_per_winner": "Rs 616.00"
+   },
+   {
+    "tier": "3 of 6",
+    "winners": 22642,
+    "prize_per_winner": "Rs 150.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/loto/"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     19,
+     20,
+     26,
+     33,
+     39
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 of 6",
+    "winners": 1,
+    "prize_per_winner": "Rs 9,423,152.00"
+   },
+   {
+    "tier": "5 of 6",
+    "winners": 49,
+    "prize_per_winner": "Rs 13,835.00"
+   },
+   {
+    "tier": "4 of 6",
+    "winners": 1780,
+    "prize_per_winner": "Rs 786.00"
+   },
+   {
+    "tier": "3 of 6",
+    "winners": 23186,
+    "prize_per_winner": "Rs 150.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/loto/"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     7,
+     19,
+     34,
+     40
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 of 6",
+    "winners": 2,
+    "prize_per_winner": "Rs 34,105,279.00"
+   },
+   {
+    "tier": "5 of 6",
+    "winners": 52,
+    "prize_per_winner": "Rs 16,456.00"
+   },
+   {
+    "tier": "4 of 6",
+    "winners": 2180,
+    "prize_per_winner": "Rs 809.00"
+   },
+   {
+    "tier": "3 of 6",
+    "winners": 33892,
+    "prize_per_winner": "Rs 150.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/loto/"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "main": [
+     7,
+     8,
+     13,
+     14,
+     15,
+     38
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 of 6",
+    "winners": 0,
+    "prize_per_winner": "Rs 0.00"
+   },
+   {
+    "tier": "5 of 6",
+    "winners": 89,
+    "prize_per_winner": "Rs 10,287.00"
+   },
+   {
+    "tier": "4 of 6",
+    "winners": 2421,
+    "prize_per_winner": "Rs 780.00"
+   },
+   {
+    "tier": "3 of 6",
+    "winners": 35086,
+    "prize_per_winner": "Rs 150.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/loto/"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": null,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "main": [
+     6,
+     19,
+     22,
+     25,
+     33,
+     39
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 of 6",
+    "winners": 0,
+    "prize_per_winner": "Rs 0.00"
+   },
+   {
+    "tier": "5 of 6",
+    "winners": 42,
+    "prize_per_winner": "Rs 17,824.00"
+   },
+   {
+    "tier": "4 of 6",
+    "winners": 1674,
+    "prize_per_winner": "Rs 922.00"
+   },
+   {
+    "tier": "3 of 6",
+    "winners": 25007,
+    "prize_per_winner": "Rs 150.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/loto/"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": null,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     9,
+     29,
+     33,
+     35
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 of 6",
+    "winners": 0,
+    "prize_per_winner": "Rs 0.00"
+   },
+   {
+    "tier": "5 of 6",
+    "winners": 43,
+    "prize_per_winner": "Rs 19,357.00"
+   },
+   {
+    "tier": "4 of 6",
+    "winners": 2095,
+    "prize_per_winner": "Rs 819.00"
+   },
+   {
+    "tier": "3 of 6",
+    "winners": 31345,
+    "prize_per_winner": "Rs 150.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/loto/"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": null,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "main": [
+     6,
+     8,
+     15,
+     27,
+     28,
+     30
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 of 6",
+    "winners": 0,
+    "prize_per_winner": "Rs 0.00"
+   },
+   {
+    "tier": "5 of 6",
+    "winners": 59,
+    "prize_per_winner": "Rs 10,573.00"
+   },
+   {
+    "tier": "4 of 6",
+    "winners": 2024,
+    "prize_per_winner": "Rs 636.00"
+   },
+   {
+    "tier": "3 of 6",
+    "winners": 27407,
+    "prize_per_winner": "Rs 150.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/loto/"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": null,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     8,
+     25,
+     31,
+     33
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 of 6",
+    "winners": 0,
+    "prize_per_winner": "Rs 0.00"
+   },
+   {
+    "tier": "5 of 6",
+    "winners": 50,
+    "prize_per_winner": "Rs 30,264.00"
+   },
+   {
+    "tier": "4 of 6",
+    "winners": 2036,
+    "prize_per_winner": "Rs 766.00"
+   },
+   {
+    "tier": "3 of 6",
+    "winners": 29543,
+    "prize_per_winner": "Rs 150.00"
+   }
+  ],
+  "source_url": "https://www.lottotech.mu/loto/"
+ }
+]
