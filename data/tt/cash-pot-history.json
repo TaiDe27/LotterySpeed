@@ -1,0 +1,189 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 8009,
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     12,
+     14,
+     20
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 8008,
+  "game": "cash-pot",
+  "game_name": "Cash Pot",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     3,
+     4,
+     7,
+     11
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 1X"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 8007,
+  "game": "cash-pot",
+  "game_name": "Cash Pot",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     3,
+     9,
+     11,
+     20
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 2X"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 8006,
+  "game": "cash-pot",
+  "game_name": "Cash Pot",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     15,
+     18,
+     19
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 8005,
+  "game": "cash-pot",
+  "game_name": "Cash Pot",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     9,
+     11,
+     12,
+     16
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 1X"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 8004,
+  "game": "cash-pot",
+  "game_name": "Cash Pot",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     10,
+     12,
+     19
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 8003,
+  "game": "cash-pot",
+  "game_name": "Cash Pot",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     7,
+     10,
+     16,
+     17,
+     19
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 8002,
+  "game": "cash-pot",
+  "game_name": "Cash Pot",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     4,
+     11,
+     12,
+     14,
+     17
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 8001,
+  "game": "cash-pot",
+  "game_name": "Cash Pot",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     10,
+     13,
+     18,
+     19
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 8000,
+  "game": "cash-pot",
+  "game_name": "Cash Pot",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     6,
+     13,
+     18
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 1X"
+ }
+]

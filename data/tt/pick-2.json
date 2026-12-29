@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 26609,
+ "game": "pick-2",
+ "game_name": "Pick 2",
+ "source_url": "https://www.nlcbgames.com/",
+ "rounds": [
+  {
+   "label": "Evening 7:00 p.m.",
+   "main": [
+    36,
+    30
+   ]
+  }
+ ],
+ "extra_text": "Mega Ball drawn (M)",
+ "scraped_at": "2026-12-29T05:53:41+00:00"
+}

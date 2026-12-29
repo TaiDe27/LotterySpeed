@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 27837,
+ "game": "play-whe",
+ "game_name": "Play Whe",
+ "source_url": "https://www.nlcbgames.com/",
+ "rounds": [
+  {
+   "label": "Evening 7:00 p.m.",
+   "main": [
+    23
+   ]
+  },
+  {
+   "label": "Play Whe Jackpot numbers",
+   "main": [
+    12,
+    18,
+    22,
+    25,
+    27
+   ]
+  }
+ ],
+ "extra_text": "Mega Mixx: MB",
+ "next_jackpot": "TT$66,260.28",
+ "scraped_at": "2026-12-29T05:53:41+00:00"
+}
