@@ -1,7 +1,37 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     6,
+     43,
+     73,
+     77,
+     87
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     34,
+     41,
+     69,
+     75,
+     78
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "draw_no": null,
+  "game": "sika",
+  "game_name": "Loto Bonheur Sika",
   "rounds": [
    {
     "label": "Gagnants",
@@ -25,7 +55,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
  },
  {
   "date": "2026-12-15",
