@@ -1,0 +1,25 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     10,
+     20,
+     22,
+     25,
+     33
+    ],
+    "extra": [
+     35
+    ],
+    "extra_labels": [
+     "MAX ball"
+    ]
+   }
+  ],
+  "extra_text": "Draw MAX05 · Week 51"
+ }
+]

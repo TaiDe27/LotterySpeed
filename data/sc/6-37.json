@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "6-37",
+ "game_name": "Maz Millions 6/37",
+ "rounds": [
+  {
+   "main": [
+    5,
+    10,
+    11,
+    13,
+    28,
+    34
+   ]
+  }
+ ],
+ "extra_text": "Draw MM56 · Week 4",
+ "source_url": "https://mazmillions.com/play-637/",
+ "scraped_at": "2026-12-29T05:52:28+00:00"
+}

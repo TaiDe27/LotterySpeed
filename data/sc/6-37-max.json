@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "6-37-max",
+ "game_name": "6/37 MAX",
+ "rounds": [
+  {
+   "main": [
+    7,
+    10,
+    20,
+    22,
+    25,
+    33
+   ],
+   "extra": [
+    35
+   ],
+   "extra_labels": [
+    "MAX ball"
+   ]
+  }
+ ],
+ "extra_text": "Draw MAX05 · Week 51",
+ "source_url": "https://mazmillions.com/play-637/",
+ "scraped_at": "2026-12-29T05:52:28+00:00"
+}
