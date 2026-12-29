@@ -1,17 +1,17 @@
 {
- "date": "2026-12-27",
- "draw_no": 3096,
+ "date": "2026-12-29",
+ "draw_no": 3097,
  "game": "proto",
  "game_name": "ΠΡΟΤΟ",
  "rounds": [
   {
    "main": [
-    3,
-    8,
+    6,
+    7,
     4,
-    3,
-    3,
-    2,
+    8,
+    1,
+    7,
     6
    ],
    "extra": [],
@@ -22,36 +22,36 @@
   {
    "tier": "1",
    "winners": 0,
-   "prize_per_winner": "€740.198,86"
+   "prize_per_winner": "€748.326,40"
   },
   {
    "tier": "2",
-   "winners": 0,
+   "winners": 1,
    "prize_per_winner": "€25.000,00"
   },
   {
    "tier": "3",
-   "winners": 3,
+   "winners": 7,
    "prize_per_winner": "€2.500,00"
   },
   {
    "tier": "4",
-   "winners": 30,
+   "winners": 24,
    "prize_per_winner": "€250,00"
   },
   {
    "tier": "5",
-   "winners": 320,
+   "winners": 288,
    "prize_per_winner": "€25,00"
   },
   {
    "tier": "6",
-   "winners": 3127,
+   "winners": 3041,
    "prize_per_winner": "€2,00"
   }
  ],
  "source_url": "https://allwyn.cy/el/games/proto/",
- "jackpot": "€740.198,86",
+ "jackpot": "€748.326,40",
  "devretti": true,
- "scraped_at": "2026-12-28T14:06:32+00:00"
+ "scraped_at": "2026-12-29T20:21:09+00:00"
 }
