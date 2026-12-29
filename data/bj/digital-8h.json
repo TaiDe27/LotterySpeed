@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 490,
+ "game": "digital-8h",
+ "game_name": "Loto 5/90 Digital 8H",
+ "rounds": [
+  {
+   "label": "Gagnants",
+   "main": [
+    5,
+    25,
+    47,
+    71,
+    81
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://lnbloto.bj/results",
+ "scraped_at": "2026-12-29T05:48:53+00:00"
+}

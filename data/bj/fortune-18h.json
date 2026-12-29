@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 333,
+ "game": "fortune-18h",
+ "game_name": "Loto 5/90 Fortune 18H",
+ "rounds": [
+  {
+   "label": "Gagnants",
+   "main": [
+    4,
+    28,
+    47,
+    51,
+    65
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://lnbloto.bj/results",
+ "scraped_at": "2026-12-29T05:48:53+00:00"
+}

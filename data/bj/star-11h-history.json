@@ -1,0 +1,159 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 280,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     9,
+     14,
+     29,
+     41,
+     83
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 277,
+  "game": "star-11h",
+  "game_name": "Loto 5/90 Star 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     38,
+     45,
+     49,
+     61,
+     65
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 274,
+  "game": "star-11h",
+  "game_name": "Loto 5/90 Star 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     46,
+     53,
+     70,
+     80,
+     89
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 271,
+  "game": "star-11h",
+  "game_name": "Loto 5/90 Star 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     11,
+     18,
+     53,
+     62,
+     79
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 268,
+  "game": "star-11h",
+  "game_name": "Loto 5/90 Star 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     32,
+     59,
+     61,
+     65,
+     70
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 265,
+  "game": "star-11h",
+  "game_name": "Loto 5/90 Star 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     8,
+     10,
+     24,
+     53,
+     65
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 262,
+  "game": "star-11h",
+  "game_name": "Loto 5/90 Star 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     11,
+     56,
+     60,
+     76,
+     79
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 259,
+  "game": "star-11h",
+  "game_name": "Loto 5/90 Star 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     17,
+     23,
+     36,
+     64,
+     78
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ }
+]

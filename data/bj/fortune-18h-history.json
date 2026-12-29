@@ -1,0 +1,239 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 333,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     4,
+     28,
+     47,
+     51,
+     65
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 330,
+  "game": "fortune-18h",
+  "game_name": "Loto 5/90 Fortune 18H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     18,
+     26,
+     39,
+     66,
+     78
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 327,
+  "game": "fortune-18h",
+  "game_name": "Loto 5/90 Fortune 18H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     12,
+     22,
+     28,
+     61,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 324,
+  "game": "fortune-18h",
+  "game_name": "Loto 5/90 Fortune 18H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     1,
+     74,
+     79,
+     84,
+     89
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 321,
+  "game": "fortune-18h",
+  "game_name": "Loto 5/90 Fortune 18H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     8,
+     21,
+     51,
+     60,
+     73
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 318,
+  "game": "fortune-18h",
+  "game_name": "Loto 5/90 Fortune 18H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     5,
+     16,
+     41,
+     57,
+     83
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 315,
+  "game": "fortune-18h",
+  "game_name": "Loto 5/90 Fortune 18H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     9,
+     21,
+     22,
+     47,
+     64
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 312,
+  "game": "fortune-18h",
+  "game_name": "Loto 5/90 Fortune 18H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     4,
+     16,
+     44,
+     78,
+     86
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 309,
+  "game": "fortune-18h",
+  "game_name": "Loto 5/90 Fortune 18H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     15,
+     20,
+     40,
+     57,
+     61
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 306,
+  "game": "fortune-18h",
+  "game_name": "Loto 5/90 Fortune 18H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     43,
+     55,
+     74,
+     85,
+     88
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 303,
+  "game": "fortune-18h",
+  "game_name": "Loto 5/90 Fortune 18H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     24,
+     28,
+     32,
+     57,
+     78
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 300,
+  "game": "fortune-18h",
+  "game_name": "Loto 5/90 Fortune 18H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     37,
+     42,
+     57,
+     75,
+     84
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ }
+]
