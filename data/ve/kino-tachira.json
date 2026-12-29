@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 165,
+ "game": "kino-tachira",
+ "game_name": "Kino Táchira",
+ "rounds": [
+  {
+   "main": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14,
+    15,
+    16,
+    21,
+    22
+   ]
+  }
+ ],
+ "source_url": "http://admin.tukinotachira.com/public/drawings/drawing-49-officialResultsImage-1798501249707-137931112.jpeg",
+ "next_draw_date": "2027-01-18",
+ "next_jackpot": "Bs. 131.943.000",
+ "prize_breakdown": [
+  {
+   "tier": "15 aciertos",
+   "winners": 0,
+   "prize_per_winner": "Bs. 0"
+  },
+  {
+   "tier": "14 aciertos",
+   "winners": 3,
+   "prize_per_winner": "Bs. 2.821.100"
+  },
+  {
+   "tier": "13 aciertos",
+   "winners": 156,
+   "prize_per_winner": "Bs. 38.800"
+  },
+  {
+   "tier": "12 aciertos",
+   "winners": 1331,
+   "prize_per_winner": "Bs. 9.100"
+  }
+ ]
+}
