@@ -1,19 +1,19 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "draw_no": null,
  "game": "daily-grand",
  "game_name": "Daily Grand",
  "rounds": [
   {
    "main": [
-    6,
-    22,
-    28,
-    31,
-    44
+    5,
+    27,
+    34,
+    41,
+    48
    ],
    "extra": [
-    7
+    1
    ],
    "extra_labels": [
     "Grand Number"
@@ -29,45 +29,45 @@
   },
   {
    "tier": "5/5",
-   "winners": 0,
+   "winners": 1,
    "prize_per_winner": "$25,000 a year for life*"
   },
   {
    "tier": "4/5+GN",
-   "winners": 12,
+   "winners": 10,
    "prize_per_winner": "$1,000"
   },
   {
    "tier": "4/5",
-   "winners": 73,
+   "winners": 63,
    "prize_per_winner": "$500"
   },
   {
    "tier": "3/5+GN",
-   "winners": 478,
+   "winners": 374,
    "prize_per_winner": "$100"
   },
   {
    "tier": "3/5",
-   "winners": 2911,
+   "winners": 2486,
    "prize_per_winner": "$20"
   },
   {
    "tier": "2/5+GN",
-   "winners": 7221,
+   "winners": 5339,
    "prize_per_winner": "$10"
   },
   {
    "tier": "1/5+GN",
-   "winners": 37646,
+   "winners": 29360,
    "prize_per_winner": "$4"
   },
   {
    "tier": "0/5+GN",
-   "winners": 60257,
+   "winners": 48028,
    "prize_per_winner": "Free Play"
   }
  ],
  "source_url": "https://loteries.lotoquebec.com/en/lotteries/grande-vie-resultats",
- "scraped_at": "2026-12-28T08:24:23+00:00"
+ "scraped_at": "2026-12-29T10:10:58+00:00"
 }
