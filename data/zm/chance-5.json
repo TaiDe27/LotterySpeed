@@ -1,22 +1,22 @@
 {
  "date": "2026-12-29",
- "draw_no": 202612292215,
+ "draw_no": 202612292230,
  "game": "chance-5",
  "game_name": "5/90 Chance 5",
  "rounds": [
   {
    "main": [
-    17,
-    28,
-    55,
-    78,
-    80
+    7,
+    23,
+    42,
+    52,
+    79
    ],
    "extra": []
   }
  ],
- "extra_text": "Draw time: 22:15 CAT",
+ "extra_text": "Draw time: 22:30 CAT",
  "source_url": "https://lotto.com.zm/results/chance-5-zambia",
  "next_jackpot": "K500,000",
- "scraped_at": "2026-12-29T20:20:47+00:00"
+ "scraped_at": "2026-12-29T20:35:51+00:00"
 }
