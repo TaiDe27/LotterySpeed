@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_no": 7482,
+  "rounds": [
+   {
+    "label": "Primera suerte",
+    "main": [
+     9,
+     0,
+     0,
+     3,
+     8
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "$200.000,00"
+ },
+ {
   "date": "2026-12-23",
   "draw_no": 7481,
   "rounds": [
