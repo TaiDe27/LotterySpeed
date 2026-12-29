@@ -1,25 +1,27 @@
 {
- "date": "2026-12-25",
- "draw_no": 1784,
+ "date": "2026-12-29",
+ "draw_no": 1785,
  "game": "powerball",
  "game_name": "PowerBall",
  "rounds": [
   {
    "main": [
-    27,
-    30,
-    33,
-    36,
-    48
+    1,
+    11,
+    12,
+    26,
+    43
    ],
    "extra": [
-    7
+    8
    ],
    "extra_labels": [
     "PowerBall"
    ]
   }
  ],
- "source_url": "https://www.lottery.co.za/powerball/results",
- "scraped_at": "2026-12-29T10:40:07+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=ScANIa-UUKw",
+ "scraped_at": "2026-12-29T19:46:54+00:00"
 }

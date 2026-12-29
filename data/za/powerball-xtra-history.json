@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 1785,
+  "rounds": [
+   {
+    "main": [
+     27,
+     30,
+     34,
+     41,
+     44
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ],
+  "provisional": true
+ },
+ {
   "date": "2026-12-25",
   "draw_no": 1784,
   "rounds": [
