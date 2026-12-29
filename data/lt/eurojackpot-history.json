@@ -1,0 +1,122 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 974,
+  "rounds": [
+   {
+    "main": [
+     8,
+     29,
+     34,
+     44,
+     49
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Euronumeris",
+     "Euronumeris"
+    ]
+   }
+  ],
+  "extra_text": "Džokeris: 46519"
+ },
+ {
+  "date": "2026-11-20",
+  "draw_no": 964,
+  "rounds": [
+   {
+    "main": [
+     15,
+     28,
+     29,
+     34,
+     35
+    ],
+    "extra": [
+     5,
+     9
+    ],
+    "extra_labels": [
+     "Euronumeris",
+     "Euronumeris"
+    ]
+   }
+  ],
+  "extra_text": "Džokeris: 81923"
+ },
+ {
+  "date": "2026-11-10",
+  "draw_no": 961,
+  "rounds": [
+   {
+    "main": [
+     7,
+     15,
+     17,
+     40,
+     44
+    ],
+    "extra": [
+     5,
+     11
+    ],
+    "extra_labels": [
+     "Euronumeris",
+     "Euronumeris"
+    ]
+   }
+  ],
+  "extra_text": "Džokeris: 54266"
+ },
+ {
+  "date": "2026-11-06",
+  "draw_no": 960,
+  "rounds": [
+   {
+    "main": [
+     7,
+     30,
+     32,
+     35,
+     44
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Euronumeris",
+     "Euronumeris"
+    ]
+   }
+  ],
+  "extra_text": "Džokeris: 44436"
+ },
+ {
+  "date": "2026-10-30",
+  "draw_no": 958,
+  "rounds": [
+   {
+    "main": [
+     21,
+     26,
+     37,
+     39,
+     42
+    ],
+    "extra": [
+     5,
+     7
+    ],
+    "extra_labels": [
+     "Euronumeris",
+     "Euronumeris"
+    ]
+   }
+  ],
+  "extra_text": "Džokeris: 14619"
+ }
+]

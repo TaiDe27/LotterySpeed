@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-25",
+ "draw_no": 974,
+ "game": "eurojackpot",
+ "game_name": "Eurojackpot",
+ "rounds": [
+  {
+   "main": [
+    8,
+    29,
+    34,
+    44,
+    49
+   ],
+   "extra": [
+    2,
+    6
+   ],
+   "extra_labels": [
+    "Euronumeris",
+    "Euronumeris"
+   ]
+  }
+ ],
+ "source_url": "https://loto.lt/lt/statistic/eurojackpot",
+ "extra_text": "Džokeris: 46519",
+ "prize_breakdown": [
+  {
+   "tier": "5 + 2",
+   "winners": 0,
+   "prize_per_winner": "69 314 023,94 €"
+  },
+  {
+   "tier": "5 + 1",
+   "winners": 0,
+   "prize_per_winner": "2 277 645,40 €"
+  },
+  {
+   "tier": "5",
+   "winners": 0,
+   "prize_per_winner": "321 121,50 €"
+  },
+  {
+   "tier": "4 + 2",
+   "winners": 0,
+   "prize_per_winner": "5 885,30 €"
+  },
+  {
+   "tier": "4 + 1",
+   "winners": 9,
+   "prize_per_winner": "353,10 €"
+  },
+  {
+   "tier": "3 + 2",
+   "winners": 6,
+   "prize_per_winner": "162,00 €"
+  },
+  {
+   "tier": "4",
+   "winners": 8,
+   "prize_per_winner": "123,90 €"
+  },
+  {
+   "tier": "2 + 2",
+   "winners": 138,
+   "prize_per_winner": "25,40 €"
+  },
+  {
+   "tier": "3 + 1",
+   "winners": 182,
+   "prize_per_winner": "22,00 €"
+  },
+  {
+   "tier": "3",
+   "winners": 402,
+   "prize_per_winner": "18,30 €"
+  },
+  {
+   "tier": "1 + 2",
+   "winners": 634,
+   "prize_per_winner": "11,90 €"
+  },
+  {
+   "tier": "2 + 1",
+   "winners": 2416,
+   "prize_per_winner": "10,30 €"
+  }
+ ]
+}

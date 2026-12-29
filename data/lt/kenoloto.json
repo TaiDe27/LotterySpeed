@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 15587,
+ "game": "kenoloto",
+ "game_name": "Kenoloto",
+ "rounds": [
+  {
+   "main": [
+    6,
+    7,
+    9,
+    10,
+    13,
+    14,
+    19,
+    26,
+    27,
+    28,
+    33,
+    37,
+    38,
+    40,
+    48,
+    53,
+    54,
+    56,
+    58,
+    59
+   ]
+  }
+ ],
+ "source_url": "https://loto.lt/lt/statistic/kenoloto"
+}

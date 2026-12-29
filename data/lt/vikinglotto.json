@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-23",
+ "draw_no": 1763,
+ "game": "vikinglotto",
+ "game_name": "Vikinglotto",
+ "rounds": [
+  {
+   "main": [
+    6,
+    15,
+    31,
+    39,
+    44,
+    48
+   ],
+   "extra": [
+    2
+   ],
+   "extra_labels": [
+    "Vikingo skaičius"
+   ]
+  }
+ ],
+ "source_url": "https://loto.lt/lt/statistic/vikinglotto",
+ "prize_breakdown": [
+  {
+   "tier": "6+1",
+   "winners": 0,
+   "prize_per_winner": "20 888 232,50 €"
+  },
+  {
+   "tier": "6",
+   "winners": 1,
+   "prize_per_winner": "148 973,50 €"
+  },
+  {
+   "tier": "5+1",
+   "winners": 4,
+   "prize_per_winner": "5 145,00 €"
+  },
+  {
+   "tier": "5",
+   "winners": 9,
+   "prize_per_winner": "743,00 €"
+  },
+  {
+   "tier": "4+1",
+   "winners": 143,
+   "prize_per_winner": "64,50 €"
+  },
+  {
+   "tier": "4",
+   "winners": 532,
+   "prize_per_winner": "9,50 €"
+  },
+  {
+   "tier": "3+1",
+   "winners": 2339,
+   "prize_per_winner": "5,00 €"
+  },
+  {
+   "tier": "3",
+   "winners": 9045,
+   "prize_per_winner": "4,00 €"
+  },
+  {
+   "tier": "2+1",
+   "winners": 17121,
+   "prize_per_winner": "3,00 €"
+  }
+ ]
+}

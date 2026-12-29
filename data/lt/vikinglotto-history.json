@@ -1,0 +1,68 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 1763,
+  "rounds": [
+   {
+    "main": [
+     6,
+     15,
+     31,
+     39,
+     44,
+     48
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Vikingo skaičius"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-11",
+  "draw_no": 1757,
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     21,
+     30,
+     35,
+     42
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Vikingo skaičius"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-21",
+  "draw_no": 1754,
+  "rounds": [
+   {
+    "main": [
+     18,
+     22,
+     29,
+     30,
+     34,
+     40
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Vikingo skaičius"
+    ]
+   }
+  ]
+ }
+]
