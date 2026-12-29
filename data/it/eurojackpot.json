@@ -1,21 +1,21 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
- "draw_no": 104,
+ "draw_no": 105,
  "rounds": [
   {
    "label": null,
    "main": [
-    8,
-    29,
-    34,
-    44,
-    49
+    6,
+    7,
+    21,
+    35,
+    47
    ],
    "extra": [
-    2,
-    6
+    4,
+    12
    ],
    "extra_labels": [
     "EuroNumeri",
@@ -23,33 +23,12 @@
    ]
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "5 + 2 EuroNumeri",
-   "winners": 0,
-   "prize_per_winner": "0,00 €"
-  },
-  {
-   "tier": "5 + 1 EuroNumero",
-   "winners": 1,
-   "prize_per_winner": "2.277.645,40 €"
-  },
-  {
-   "tier": "5",
-   "winners": 4,
-   "prize_per_winner": "321.121,50 €"
-  },
-  {
-   "tier": "4 + 2 EuroNumeri",
-   "winners": 36,
-   "prize_per_winner": "5.885,30 €"
-  }
- ],
- "next_draw_date": "2026-12-29",
- "next_jackpot": "79.000.000,00 €",
+ "prize_breakdown": [],
+ "next_draw_date": "2027-01-01",
+ "next_jackpot": null,
  "next_draw_promo": null,
- "acumulado": true,
- "jackpot": "79.000.000,00 €",
+ "acumulado": false,
+ "jackpot": null,
  "source_url": "https://www.sisal.it/eurojackpot/estrazioni",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+ "scraped_at": "2026-12-29T20:00:00+00:00"
 }
