@@ -1,5 +1,134 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 207,
+  "rounds": [
+   {
+    "label": "Bari",
+    "main": [
+     71,
+     65,
+     20,
+     77,
+     51
+    ],
+    "extra": []
+   },
+   {
+    "label": "Cagliari",
+    "main": [
+     47,
+     77,
+     7,
+     33,
+     55
+    ],
+    "extra": []
+   },
+   {
+    "label": "Firenze",
+    "main": [
+     14,
+     78,
+     50,
+     84,
+     16
+    ],
+    "extra": []
+   },
+   {
+    "label": "Genova",
+    "main": [
+     6,
+     79,
+     43,
+     44,
+     8
+    ],
+    "extra": []
+   },
+   {
+    "label": "Milano",
+    "main": [
+     80,
+     78,
+     71,
+     2,
+     58
+    ],
+    "extra": []
+   },
+   {
+    "label": "Napoli",
+    "main": [
+     53,
+     5,
+     83,
+     10,
+     64
+    ],
+    "extra": []
+   },
+   {
+    "label": "Palermo",
+    "main": [
+     56,
+     15,
+     62,
+     29,
+     65
+    ],
+    "extra": []
+   },
+   {
+    "label": "Roma",
+    "main": [
+     71,
+     19,
+     56,
+     16,
+     33
+    ],
+    "extra": []
+   },
+   {
+    "label": "Torino",
+    "main": [
+     14,
+     20,
+     7,
+     62,
+     86
+    ],
+    "extra": []
+   },
+   {
+    "label": "Venezia",
+    "main": [
+     20,
+     63,
+     16,
+     4,
+     36
+    ],
+    "extra": []
+   },
+   {
+    "label": "Nazionale",
+    "main": [
+     24,
+     46,
+     56,
+     50,
+     68
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Simbolotto (Venezia): 16 Naso, 45 Rondine, 19 Risata, 5 Mano, 29 Diamante"
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 206,
   "rounds": [
