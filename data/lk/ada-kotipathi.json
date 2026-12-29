@@ -1,15 +1,15 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "game": "ada-kotipathi",
  "game_name": "Ada Kotipathi",
- "draw_no": 3215,
+ "draw_no": 3216,
  "rounds": [
   {
    "label": null,
    "main": [
-    32,
-    35,
-    58,
+    36,
+    40,
+    60,
     61
    ],
    "extra": []
@@ -22,6 +22,6 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
- "extra_text": "Letter R",
- "scraped_at": "2026-12-28T16:10:49+00:00"
+ "extra_text": "Letter I",
+ "scraped_at": "2026-12-29T16:05:39+00:00"
 }

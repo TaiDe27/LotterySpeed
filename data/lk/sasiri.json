@@ -1,15 +1,15 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "game": "sasiri",
  "game_name": "Sasiri",
- "draw_no": 1219,
+ "draw_no": 1220,
  "rounds": [
   {
    "label": null,
    "main": [
-    6,
-    9,
-    24
+    7,
+    27,
+    38
    ],
    "extra": []
   }
@@ -21,5 +21,5 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
- "scraped_at": "2026-12-28T16:10:49+00:00"
+ "scraped_at": "2026-12-29T16:05:39+00:00"
 }
