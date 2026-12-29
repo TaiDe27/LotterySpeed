@@ -29,8 +29,39 @@
   "Complementario",
   "Reintegro"
  ],
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "tier": "1ª (6 Aciertos)",
+   "winners": 0,
+   "prize_per_winner": "0 €"
+  },
+  {
+   "tier": "2ª (5 Aciertos + C)",
+   "winners": 0,
+   "prize_per_winner": "0 €"
+  },
+  {
+   "tier": "3ª (5 Aciertos)",
+   "winners": 73,
+   "prize_per_winner": "3.444,91 €"
+  },
+  {
+   "tier": "4ª (4 Aciertos)",
+   "winners": 4471,
+   "prize_per_winner": "28,12 €"
+  },
+  {
+   "tier": "5ª (3 Aciertos)",
+   "winners": 86420,
+   "prize_per_winner": "4 €"
+  },
+  {
+   "tier": "Reintegro",
+   "winners": 525856,
+   "prize_per_winner": "0,50 €"
+  }
+ ],
  "next_draw_date": "2026-12-30",
  "source_url": "https://www.loteriasyapuestas.es/es/resultados/bonoloto",
- "scraped_at": "2026-12-29T20:44:46+00:00"
+ "scraped_at": "2026-12-29T21:00:37+00:00"
 }
