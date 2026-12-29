@@ -15,23 +15,23 @@
   "jackpot": "₹1,00,00,000",
   "first_prize": {
    "ticket": "SM 307296",
-   "place": "",
+   "place": "Guruvayoor",
    "amount_inr": 10000000,
    "amount": "₹1,00,00,000"
   },
   "second_prize": {
    "ticket": "SK 659938",
-   "place": "",
+   "place": "Kanhangad",
    "amount_inr": 3000000,
    "amount": "₹30,00,000"
   },
   "third_prize": {
    "ticket": "SC 795453",
-   "place": "",
+   "place": "Thrissur",
    "amount_inr": 500000,
    "amount": "₹5,00,000"
   },
-  "document_url": null
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/913e23ad-957f-9239-e555-d1002035f68a"
  },
  {
   "date": "2026-12-22",
