@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-28",
  "draw_no": null,
  "game": "lotto",
  "game_name": "Lotto",
@@ -7,14 +7,14 @@
   {
    "main": [
     14,
-    19,
-    22,
-    23,
-    37,
-    38
+    20,
+    28,
+    32,
+    36,
+    39
    ],
    "extra": [
-    12
+    16
    ],
    "extra_labels": [
     "Bonus"
@@ -25,45 +25,45 @@
   {
    "tier": "Match 6",
    "winners": 0,
-   "prize_per_winner": "€2,281,051"
+   "prize_per_winner": "€2,435,444"
   },
   {
    "tier": "Match 5+1",
    "winners": 0,
-   "prize_per_winner": "€152,787"
+   "prize_per_winner": "€169,803"
   },
   {
    "tier": "Match 5",
-   "winners": 16,
-   "prize_per_winner": "€1,176"
+   "winners": 4,
+   "prize_per_winner": "€2,584"
   },
   {
    "tier": "Match 4+1",
-   "winners": 41,
-   "prize_per_winner": "€115"
+   "winners": 16,
+   "prize_per_winner": "€163"
   },
   {
    "tier": "Match 4",
-   "winners": 603,
-   "prize_per_winner": "€48"
+   "winners": 324,
+   "prize_per_winner": "€49"
   },
   {
    "tier": "Match 3+1",
-   "winners": 915,
-   "prize_per_winner": "€21"
+   "winners": 458,
+   "prize_per_winner": "€23"
   },
   {
    "tier": "Match 2+1",
-   "winners": 8789,
+   "winners": 4380,
    "prize_per_winner": "€4"
   },
   {
    "tier": "Match 3",
-   "winners": 10257,
+   "winners": 5349,
    "prize_per_winner": "€4"
   }
  ],
  "source_url": "https://www.lottery.ie/results",
- "jackpot": "€2,281,051",
- "scraped_at": "2026-12-28T08:32:58+00:00"
+ "jackpot": "€2,435,444",
+ "scraped_at": "2026-12-29T20:05:17+00:00"
 }

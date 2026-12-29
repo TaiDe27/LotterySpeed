@@ -1,5 +1,46 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     15,
+     18,
+     31,
+     33
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Bonus"
+    ],
+    "label": "14:00 draw"
+   },
+   {
+    "main": [
+     2,
+     3,
+     10,
+     17,
+     21,
+     25
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Bonus"
+    ],
+    "label": "21:00 draw"
+   }
+  ],
+  "jackpot": "€1,000,000"
+ },
+ {
   "date": "2026-12-28",
   "draw_no": null,
   "rounds": [
