@@ -1,5 +1,43 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_time": "12:45",
+  "winning": [
+   33,
+   11,
+   5,
+   66,
+   26
+  ],
+  "machine": [
+   62,
+   30,
+   17,
+   43,
+   12
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     33,
+     11,
+     5,
+     66,
+     26
+    ],
+    "extra": [
+     62,
+     30,
+     17,
+     43,
+     12
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
+ },
+ {
   "date": "2026-12-26",
   "draw_time": "20:15",
   "winning": [

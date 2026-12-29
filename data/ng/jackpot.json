@@ -1,43 +1,43 @@
 {
- "date": "2026-12-25",
- "draw_time": "20:15",
+ "date": "2026-12-29",
+ "draw_time": "15:45",
  "game": "jackpot",
  "game_name": "Jackpot",
  "draw_no": null,
  "winning": [
-  82,
   49,
-  18,
-  13,
-  43
+  87,
+  24,
+  85,
+  69
  ],
  "machine": [
-  36,
-  7,
-  86,
-  44,
-  25
+  13,
+  57,
+  65,
+  33,
+  2
  ],
  "rounds": [
   {
    "label": null,
    "main": [
-    82,
     49,
-    18,
-    13,
-    43
+    87,
+    24,
+    85,
+    69
    ],
    "extra": [
-    36,
-    7,
-    86,
-    44,
-    25
+    13,
+    57,
+    65,
+    33,
+    2
    ]
   }
  ],
  "source_url": "https://babaijebu.live/jackpot-lotto",
  "source_name": "babaijebu.live",
- "scraped_at": "2026-12-28-babaijebu-live"
+ "scraped_at": "2026-12-29-babaijebu-live"
 }

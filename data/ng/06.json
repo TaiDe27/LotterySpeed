@@ -1,43 +1,43 @@
 {
- "date": "2026-12-26",
- "draw_time": "20:15",
+ "date": "2026-12-29",
+ "draw_time": "12:45",
  "game": "06",
  "game_name": "06",
  "draw_no": null,
  "winning": [
-  64,
-  2,
+  33,
+  11,
   5,
-  14,
-  36
+  66,
+  26
  ],
  "machine": [
-  35,
-  72,
-  54,
-  38,
-  25
+  62,
+  30,
+  17,
+  43,
+  12
  ],
  "rounds": [
   {
    "label": null,
    "main": [
-    64,
-    2,
+    33,
+    11,
     5,
-    14,
-    36
+    66,
+    26
    ],
    "extra": [
-    35,
-    72,
-    54,
-    38,
-    25
+    62,
+    30,
+    17,
+    43,
+    12
    ]
   }
  ],
  "source_url": "https://babaijebu.live/06-lotto",
  "source_name": "babaijebu.live",
- "scraped_at": "2026-12-28-babaijebu-live"
+ "scraped_at": "2026-12-29-babaijebu-live"
 }
