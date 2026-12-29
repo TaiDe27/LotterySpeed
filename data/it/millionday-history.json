@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 725,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     8,
+     10,
+     21,
+     44,
+     48
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     19,
+     25,
+     41,
+     52,
+     54
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.000.000,00 €",
+  "extra_text": "Estrazione delle 13:00"
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 724,
   "rounds": [

@@ -66,7 +66,5 @@
  "acumulado": false,
  "jackpot": null,
  "source_url": "https://www.lotto-italia.it/lotto/il-lotto-in-diretta",
- "scraped_at": "2026-12-29T19:21:51+00:00",
- "provisional": true,
- "source": "live"
+ "scraped_at": "2026-12-29T19:21:51+00:00"
 }
