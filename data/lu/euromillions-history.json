@@ -1,0 +1,877 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 1976,
+  "rounds": [
+   {
+    "main": [
+     7,
+     16,
+     27,
+     39,
+     41
+    ],
+    "extra": [
+     1,
+     3
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   },
+   {
+    "label": "Extralux",
+    "main": [
+     5,
+     6,
+     7,
+     9,
+     16
+    ]
+   }
+  ],
+  "extra_text": "Joker: 615802",
+  "jackpot": "54 000 000,00 €"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 1975,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/euromillions.html",
+  "rounds": [
+   {
+    "main": [
+     3,
+     14,
+     18,
+     19,
+     36
+    ],
+    "extra": [
+     4,
+     6
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   },
+   {
+    "label": "Extralux",
+    "main": [
+     19,
+     33,
+     34,
+     38,
+     40
+    ]
+   }
+  ],
+  "extra_text": "Joker: 033071",
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+0",
+    "winners": 4,
+    "prize_per_winner": "163 534,00 €"
+   },
+   {
+    "tier": "4+2",
+    "winners": 36,
+    "prize_per_winner": "1 072,10 €"
+   },
+   {
+    "tier": "4+1",
+    "winners": 550,
+    "prize_per_winner": "129,20 €"
+   },
+   {
+    "tier": "3+2",
+    "winners": 1505,
+    "prize_per_winner": "49,90 €"
+   },
+   {
+    "tier": "4+0",
+    "winners": 1163,
+    "prize_per_winner": "45,40 €"
+   },
+   {
+    "tier": "2+2",
+    "winners": 21032,
+    "prize_per_winner": "12,50 €"
+   },
+   {
+    "tier": "3+1",
+    "winners": 27205,
+    "prize_per_winner": "10,80 €"
+   },
+   {
+    "tier": "3+0",
+    "winners": 59761,
+    "prize_per_winner": "9,10 €"
+   },
+   {
+    "tier": "1+2",
+    "winners": 111690,
+    "prize_per_winner": "5,90 €"
+   },
+   {
+    "tier": "2+1",
+    "winners": 398739,
+    "prize_per_winner": "5,20 €"
+   },
+   {
+    "tier": "2+0",
+    "winners": 881510,
+    "prize_per_winner": "3,80 €"
+   }
+  ],
+  "jackpot": "38 000 000,00 €"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 1974,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/euromillions.html",
+  "rounds": [
+   {
+    "main": [
+     34,
+     36,
+     42,
+     44,
+     48
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   },
+   {
+    "label": "Extralux",
+    "main": [
+     1,
+     10,
+     26,
+     37,
+     46
+    ]
+   }
+  ],
+  "extra_text": "Joker: 190900",
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1",
+    "winners": 2,
+    "prize_per_winner": "319 812,10 €"
+   },
+   {
+    "tier": "5+0",
+    "winners": 8,
+    "prize_per_winner": "18 686,30 €"
+   },
+   {
+    "tier": "4+2",
+    "winners": 33,
+    "prize_per_winner": "1 410,90 €"
+   },
+   {
+    "tier": "4+1",
+    "winners": 563,
+    "prize_per_winner": "152,30 €"
+   },
+   {
+    "tier": "3+2",
+    "winners": 1453,
+    "prize_per_winner": "62,40 €"
+   },
+   {
+    "tier": "4+0",
+    "winners": 1423,
+    "prize_per_winner": "44,70 €"
+   },
+   {
+    "tier": "2+2",
+    "winners": 22534,
+    "prize_per_winner": "14,10 €"
+   },
+   {
+    "tier": "3+1",
+    "winners": 26422,
+    "prize_per_winner": "13,40 €"
+   },
+   {
+    "tier": "3+0",
+    "winners": 56816,
+    "prize_per_winner": "11,60 €"
+   },
+   {
+    "tier": "1+2",
+    "winners": 120858,
+    "prize_per_winner": "6,60 €"
+   },
+   {
+    "tier": "2+1",
+    "winners": 414507,
+    "prize_per_winner": "6,00 €"
+   },
+   {
+    "tier": "2+0",
+    "winners": 859968,
+    "prize_per_winner": "4,70 €"
+   }
+  ],
+  "jackpot": "28 000 000,00 €"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 1973,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/euromillions.html",
+  "rounds": [
+   {
+    "main": [
+     11,
+     19,
+     25,
+     43,
+     50
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   },
+   {
+    "label": "Extralux",
+    "main": [
+     3,
+     15,
+     21,
+     22,
+     40
+    ]
+   }
+  ],
+  "extra_text": "Joker: 773462",
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+0",
+    "winners": 5,
+    "prize_per_winner": "117 031,80 €"
+   },
+   {
+    "tier": "4+2",
+    "winners": 23,
+    "prize_per_winner": "1 501,20 €"
+   },
+   {
+    "tier": "4+1",
+    "winners": 505,
+    "prize_per_winner": "125,90 €"
+   },
+   {
+    "tier": "3+2",
+    "winners": 1226,
+    "prize_per_winner": "54,80 €"
+   },
+   {
+    "tier": "4+0",
+    "winners": 997,
+    "prize_per_winner": "47,30 €"
+   },
+   {
+    "tier": "2+2",
+    "winners": 19050,
+    "prize_per_winner": "12,40 €"
+   },
+   {
+    "tier": "3+1",
+    "winners": 22803,
+    "prize_per_winner": "11,50 €"
+   },
+   {
+    "tier": "3+0",
+    "winners": 49987,
+    "prize_per_winner": "9,80 €"
+   },
+   {
+    "tier": "1+2",
+    "winners": 102330,
+    "prize_per_winner": "5,80 €"
+   },
+   {
+    "tier": "2+1",
+    "winners": 344538,
+    "prize_per_winner": "5,40 €"
+   },
+   {
+    "tier": "2+0",
+    "winners": 745164,
+    "prize_per_winner": "4,00 €"
+   }
+  ],
+  "jackpot": "17 000 000,00 €"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 1972,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/euromillions.html",
+  "rounds": [
+   {
+    "main": [
+     22,
+     25,
+     32,
+     37,
+     39
+    ],
+    "extra": [
+     3,
+     4
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   },
+   {
+    "label": "Extralux",
+    "main": [
+     5,
+     8,
+     9,
+     18,
+     25
+    ]
+   }
+  ],
+  "extra_text": "Joker: 905952",
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 1,
+    "prize_per_winner": "157 606 502,00 €"
+   },
+   {
+    "tier": "5+1",
+    "winners": 4,
+    "prize_per_winner": "246 297,00 €"
+   },
+   {
+    "tier": "5+0",
+    "winners": 5,
+    "prize_per_winner": "46 050,90 €"
+   },
+   {
+    "tier": "4+2",
+    "winners": 48,
+    "prize_per_winner": "1 494,10 €"
+   },
+   {
+    "tier": "4+1",
+    "winners": 984,
+    "prize_per_winner": "134,20 €"
+   },
+   {
+    "tier": "3+2",
+    "winners": 2069,
+    "prize_per_winner": "67,50 €"
+   },
+   {
+    "tier": "4+0",
+    "winners": 2017,
+    "prize_per_winner": "48,60 €"
+   },
+   {
+    "tier": "2+2",
+    "winners": 30607,
+    "prize_per_winner": "16,00 €"
+   },
+   {
+    "tier": "3+1",
+    "winners": 44515,
+    "prize_per_winner": "12,20 €"
+   },
+   {
+    "tier": "3+0",
+    "winners": 93527,
+    "prize_per_winner": "10,80 €"
+   },
+   {
+    "tier": "1+2",
+    "winners": 168254,
+    "prize_per_winner": "7,30 €"
+   },
+   {
+    "tier": "2+1",
+    "winners": 682867,
+    "prize_per_winner": "5,60 €"
+   },
+   {
+    "tier": "2+0",
+    "winners": 1420182,
+    "prize_per_winner": "4,40 €"
+   }
+  ],
+  "jackpot": "157 000 000,00 €"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 1971,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/euromillions.html",
+  "rounds": [
+   {
+    "main": [
+     11,
+     22,
+     24,
+     26,
+     36
+    ],
+    "extra": [
+     5,
+     8
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   },
+   {
+    "label": "Extralux",
+    "main": [
+     3,
+     6,
+     7,
+     42,
+     48
+    ]
+   }
+  ],
+  "extra_text": "Joker: 411092",
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1",
+    "winners": 6,
+    "prize_per_winner": "121 726,40 €"
+   },
+   {
+    "tier": "5+0",
+    "winners": 9,
+    "prize_per_winner": "18 966,30 €"
+   },
+   {
+    "tier": "4+2",
+    "winners": 55,
+    "prize_per_winner": "966,60 €"
+   },
+   {
+    "tier": "4+1",
+    "winners": 934,
+    "prize_per_winner": "104,80 €"
+   },
+   {
+    "tier": "3+2",
+    "winners": 2508,
+    "prize_per_winner": "41,20 €"
+   },
+   {
+    "tier": "4+0",
+    "winners": 1973,
+    "prize_per_winner": "36,80 €"
+   },
+   {
+    "tier": "2+2",
+    "winners": 36291,
+    "prize_per_winner": "10,00 €"
+   },
+   {
+    "tier": "3+1",
+    "winners": 39775,
+    "prize_per_winner": "10,20 €"
+   },
+   {
+    "tier": "3+0",
+    "winners": 83307,
+    "prize_per_winner": "9,00 €"
+   },
+   {
+    "tier": "1+2",
+    "winners": 181376,
+    "prize_per_winner": "5,00 €"
+   },
+   {
+    "tier": "2+1",
+    "winners": 558442,
+    "prize_per_winner": "5,10 €"
+   },
+   {
+    "tier": "2+0",
+    "winners": 1184847,
+    "prize_per_winner": "3,90 €"
+   }
+  ],
+  "jackpot": "140 000 000,00 €"
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 1970,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/euromillions.html",
+  "rounds": [
+   {
+    "main": [
+     2,
+     10,
+     16,
+     36,
+     50
+    ],
+    "extra": [
+     9,
+     10
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   },
+   {
+    "label": "Extralux",
+    "main": [
+     9,
+     12,
+     14,
+     24,
+     28
+    ]
+   }
+  ],
+  "extra_text": "Joker: 828302",
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1",
+    "winners": 4,
+    "prize_per_winner": "275 327,20 €"
+   },
+   {
+    "tier": "5+0",
+    "winners": 10,
+    "prize_per_winner": "25 739,40 €"
+   },
+   {
+    "tier": "4+2",
+    "winners": 37,
+    "prize_per_winner": "2 166,80 €"
+   },
+   {
+    "tier": "4+1",
+    "winners": 1102,
+    "prize_per_winner": "134,00 €"
+   },
+   {
+    "tier": "3+2",
+    "winners": 1949,
+    "prize_per_winner": "80,10 €"
+   },
+   {
+    "tier": "4+0",
+    "winners": 2359,
+    "prize_per_winner": "46,50 €"
+   },
+   {
+    "tier": "2+2",
+    "winners": 30065,
+    "prize_per_winner": "18,20 €"
+   },
+   {
+    "tier": "3+1",
+    "winners": 48690,
+    "prize_per_winner": "12,50 €"
+   },
+   {
+    "tier": "3+0",
+    "winners": 109811,
+    "prize_per_winner": "10,30 €"
+   },
+   {
+    "tier": "1+2",
+    "winners": 160155,
+    "prize_per_winner": "8,60 €"
+   },
+   {
+    "tier": "2+1",
+    "winners": 727998,
+    "prize_per_winner": "5,90 €"
+   },
+   {
+    "tier": "2+0",
+    "winners": 1661836,
+    "prize_per_winner": "4,20 €"
+   }
+  ],
+  "jackpot": "130 000 000,00 €"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": 1969,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/euromillions.html",
+  "rounds": [
+   {
+    "main": [
+     10,
+     14,
+     15,
+     17,
+     23
+    ],
+    "extra": [
+     8,
+     12
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   },
+   {
+    "label": "Extralux",
+    "main": [
+     1,
+     4,
+     18,
+     23,
+     27
+    ]
+   }
+  ],
+  "extra_text": "Joker: 919479",
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1",
+    "winners": 3,
+    "prize_per_winner": "178 976,80 €"
+   },
+   {
+    "tier": "5+0",
+    "winners": 7,
+    "prize_per_winner": "17 927,00 €"
+   },
+   {
+    "tier": "4+2",
+    "winners": 35,
+    "prize_per_winner": "1 116,70 €"
+   },
+   {
+    "tier": "4+1",
+    "winners": 718,
+    "prize_per_winner": "100,20 €"
+   },
+   {
+    "tier": "3+2",
+    "winners": 1170,
+    "prize_per_winner": "65,00 €"
+   },
+   {
+    "tier": "4+0",
+    "winners": 2010,
+    "prize_per_winner": "26,60 €"
+   },
+   {
+    "tier": "2+2",
+    "winners": 16139,
+    "prize_per_winner": "16,50 €"
+   },
+   {
+    "tier": "3+1",
+    "winners": 31466,
+    "prize_per_winner": "9,40 €"
+   },
+   {
+    "tier": "3+0",
+    "winners": 82796,
+    "prize_per_winner": "6,70 €"
+   },
+   {
+    "tier": "1+2",
+    "winners": 80286,
+    "prize_per_winner": "8,30 €"
+   },
+   {
+    "tier": "2+1",
+    "winners": 411493,
+    "prize_per_winner": "5,10 €"
+   },
+   {
+    "tier": "2+0",
+    "winners": 1077194,
+    "prize_per_winner": "3,10 €"
+   }
+  ],
+  "jackpot": "68 000 000,00 €"
+ },
+ {
+  "date": "2026-11-27",
+  "draw_no": 1968,
+  "game": "euromillions",
+  "game_name": "EuroMillions",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/euromillions.html",
+  "rounds": [
+   {
+    "main": [
+     12,
+     17,
+     26,
+     34,
+     38
+    ],
+    "extra": [
+     5,
+     9
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   },
+   {
+    "label": "Extralux",
+    "main": [
+     1,
+     8,
+     18,
+     31,
+     41
+    ]
+   }
+  ],
+  "extra_text": "Joker: 630264",
+  "prize_breakdown": [
+   {
+    "tier": "5+2",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1",
+    "winners": 6,
+    "prize_per_winner": "110 077,50 €"
+   },
+   {
+    "tier": "5+0",
+    "winners": 9,
+    "prize_per_winner": "17 151,20 €"
+   },
+   {
+    "tier": "4+2",
+    "winners": 80,
+    "prize_per_winner": "600,90 €"
+   },
+   {
+    "tier": "4+1",
+    "winners": 975,
+    "prize_per_winner": "90,80 €"
+   },
+   {
+    "tier": "3+2",
+    "winners": 2490,
+    "prize_per_winner": "37,60 €"
+   },
+   {
+    "tier": "4+0",
+    "winners": 1913,
+    "prize_per_winner": "34,30 €"
+   },
+   {
+    "tier": "2+2",
+    "winners": 31275,
+    "prize_per_winner": "10,50 €"
+   },
+   {
+    "tier": "3+1",
+    "winners": 37953,
+    "prize_per_winner": "9,60 €"
+   },
+   {
+    "tier": "3+0",
+    "winners": 76349,
+    "prize_per_winner": "8,90 €"
+   },
+   {
+    "tier": "1+2",
+    "winners": 155471,
+    "prize_per_winner": "5,30 €"
+   },
+   {
+    "tier": "2+1",
+    "winners": 513066,
+    "prize_per_winner": "5,00 €"
+   },
+   {
+    "tier": "2+0",
+    "winners": 1052671,
+    "prize_per_winner": "3,90 €"
+   }
+  ],
+  "jackpot": "59 000 000,00 €"
+ }
+]

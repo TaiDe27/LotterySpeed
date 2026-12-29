@@ -1,0 +1,480 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 329,
+  "rounds": [
+   {
+    "main": [
+     14,
+     19,
+     21,
+     31,
+     32,
+     35
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Dream"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 328,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/eurodreams.html",
+  "rounds": [
+   {
+    "main": [
+     1,
+     12,
+     13,
+     23,
+     32,
+     40
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Dream"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "6+0",
+    "winners": 1,
+    "prize_per_winner": "120 000,00 €"
+   },
+   {
+    "tier": "5+1/5+0",
+    "winners": 132,
+    "prize_per_winner": "463,20 €"
+   },
+   {
+    "tier": "4+1/4+0",
+    "winners": 5451,
+    "prize_per_winner": "31,40 €"
+   },
+   {
+    "tier": "3+1/3+0",
+    "winners": 73515,
+    "prize_per_winner": "4,80 €"
+   },
+   {
+    "tier": "2+1/2+0",
+    "winners": 430386,
+    "prize_per_winner": "2,50 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 327,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/eurodreams.html",
+  "rounds": [
+   {
+    "main": [
+     1,
+     6,
+     11,
+     20,
+     32,
+     38
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Dream"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "6+0",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1/5+0",
+    "winners": 118,
+    "prize_per_winner": "507,60 €"
+   },
+   {
+    "tier": "4+1/4+0",
+    "winners": 3996,
+    "prize_per_winner": "42,00 €"
+   },
+   {
+    "tier": "3+1/3+0",
+    "winners": 59469,
+    "prize_per_winner": "5,90 €"
+   },
+   {
+    "tier": "2+1/2+0",
+    "winners": 360486,
+    "prize_per_winner": "2,50 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 326,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/eurodreams.html",
+  "rounds": [
+   {
+    "main": [
+     8,
+     13,
+     21,
+     29,
+     33,
+     34
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Dream"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "6+0",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1/5+0",
+    "winners": 120,
+    "prize_per_winner": "488,60 €"
+   },
+   {
+    "tier": "4+1/4+0",
+    "winners": 4972,
+    "prize_per_winner": "33,00 €"
+   },
+   {
+    "tier": "3+1/3+0",
+    "winners": 70040,
+    "prize_per_winner": "4,90 €"
+   },
+   {
+    "tier": "2+1/2+0",
+    "winners": 409644,
+    "prize_per_winner": "2,50 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 325,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/eurodreams.html",
+  "rounds": [
+   {
+    "main": [
+     6,
+     12,
+     16,
+     20,
+     30,
+     37
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Dream"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 1,
+    "prize_per_winner": "7 200 000,00 €"
+   },
+   {
+    "tier": "6+0",
+    "winners": 1,
+    "prize_per_winner": "120 000,00 €"
+   },
+   {
+    "tier": "5+1/5+0",
+    "winners": 89,
+    "prize_per_winner": "658,70 €"
+   },
+   {
+    "tier": "4+1/4+0",
+    "winners": 4498,
+    "prize_per_winner": "36,50 €"
+   },
+   {
+    "tier": "3+1/3+0",
+    "winners": 64497,
+    "prize_per_winner": "5,30 €"
+   },
+   {
+    "tier": "2+1/2+0",
+    "winners": 377029,
+    "prize_per_winner": "2,50 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 324,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/eurodreams.html",
+  "rounds": [
+   {
+    "main": [
+     10,
+     15,
+     21,
+     22,
+     36,
+     39
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Dream"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "6+0",
+    "winners": 1,
+    "prize_per_winner": "120 000,00 €"
+   },
+   {
+    "tier": "5+1/5+0",
+    "winners": 105,
+    "prize_per_winner": "611,20 €"
+   },
+   {
+    "tier": "4+1/4+0",
+    "winners": 4343,
+    "prize_per_winner": "41,40 €"
+   },
+   {
+    "tier": "3+1/3+0",
+    "winners": 66353,
+    "prize_per_winner": "5,60 €"
+   },
+   {
+    "tier": "2+1/2+0",
+    "winners": 408046,
+    "prize_per_winner": "2,50 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 323,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/eurodreams.html",
+  "rounds": [
+   {
+    "main": [
+     6,
+     32,
+     34,
+     36,
+     37,
+     38
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Dream"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "6+0",
+    "winners": 1,
+    "prize_per_winner": "120 000,00 €"
+   },
+   {
+    "tier": "5+1/5+0",
+    "winners": 100,
+    "prize_per_winner": "727,00 €"
+   },
+   {
+    "tier": "4+1/4+0",
+    "winners": 3646,
+    "prize_per_winner": "55,80 €"
+   },
+   {
+    "tier": "3+1/3+0",
+    "winners": 53724,
+    "prize_per_winner": "7,90 €"
+   },
+   {
+    "tier": "2+1/2+0",
+    "winners": 341257,
+    "prize_per_winner": "2,50 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": 322,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/eurodreams.html",
+  "rounds": [
+   {
+    "main": [
+     13,
+     21,
+     26,
+     35,
+     37,
+     38
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Dream"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 1,
+    "prize_per_winner": "18 000 000,00 €"
+   },
+   {
+    "tier": "6+0",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1/5+0",
+    "winners": 108,
+    "prize_per_winner": "717,90 €"
+   },
+   {
+    "tier": "4+1/4+0",
+    "winners": 5495,
+    "prize_per_winner": "39,50 €"
+   },
+   {
+    "tier": "3+1/3+0",
+    "winners": 78464,
+    "prize_per_winner": "5,80 €"
+   },
+   {
+    "tier": "2+1/2+0",
+    "winners": 466578,
+    "prize_per_winner": "2,50 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "draw_no": 321,
+  "game": "eurodreams",
+  "game_name": "EuroDreams",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/eurodreams.html",
+  "rounds": [
+   {
+    "main": [
+     2,
+     23,
+     27,
+     30,
+     36,
+     37
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Dream"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6+1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "6+0",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1/5+0",
+    "winners": 89,
+    "prize_per_winner": "811,20 €"
+   },
+   {
+    "tier": "4+1/4+0",
+    "winners": 4539,
+    "prize_per_winner": "44,50 €"
+   },
+   {
+    "tier": "3+1/3+0",
+    "winners": 70208,
+    "prize_per_winner": "6,00 €"
+   },
+   {
+    "tier": "2+1/2+0",
+    "winners": 433746,
+    "prize_per_winner": "2,50 €"
+   }
+  ]
+ }
+]

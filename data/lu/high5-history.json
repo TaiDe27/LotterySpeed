@@ -1,0 +1,337 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 3263,
+  "rounds": [
+   {
+    "main": [
+     14,
+     21,
+     24,
+     26,
+     30
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 3262,
+  "game": "high5",
+  "game_name": "High 5",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/high5.html",
+  "rounds": [
+   {
+    "main": [
+     11,
+     15,
+     17,
+     20,
+     30
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5/5",
+    "winners": 0,
+    "prize_per_winner": "50 000,00 €"
+   },
+   {
+    "tier": "4/5",
+    "winners": 1,
+    "prize_per_winner": "250,00 €"
+   },
+   {
+    "tier": "3/5",
+    "winners": 84,
+    "prize_per_winner": "5,00 €"
+   },
+   {
+    "tier": "2/5",
+    "winners": 646,
+    "prize_per_winner": "1,00 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 3261,
+  "game": "high5",
+  "game_name": "High 5",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/high5.html",
+  "rounds": [
+   {
+    "main": [
+     7,
+     10,
+     22,
+     25,
+     30
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5/5",
+    "winners": 0,
+    "prize_per_winner": "50 000,00 €"
+   },
+   {
+    "tier": "4/5",
+    "winners": 5,
+    "prize_per_winner": "250,00 €"
+   },
+   {
+    "tier": "3/5",
+    "winners": 74,
+    "prize_per_winner": "5,00 €"
+   },
+   {
+    "tier": "2/5",
+    "winners": 555,
+    "prize_per_winner": "1,00 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 3260,
+  "game": "high5",
+  "game_name": "High 5",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/high5.html",
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     15,
+     22,
+     28
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5/5",
+    "winners": 0,
+    "prize_per_winner": "50 000,00 €"
+   },
+   {
+    "tier": "4/5",
+    "winners": 1,
+    "prize_per_winner": "250,00 €"
+   },
+   {
+    "tier": "3/5",
+    "winners": 43,
+    "prize_per_winner": "5,00 €"
+   },
+   {
+    "tier": "2/5",
+    "winners": 481,
+    "prize_per_winner": "1,00 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 3259,
+  "game": "high5",
+  "game_name": "High 5",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/high5.html",
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     11,
+     21,
+     31
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5/5",
+    "winners": 0,
+    "prize_per_winner": "50 000,00 €"
+   },
+   {
+    "tier": "4/5",
+    "winners": 9,
+    "prize_per_winner": "250,00 €"
+   },
+   {
+    "tier": "3/5",
+    "winners": 96,
+    "prize_per_winner": "5,00 €"
+   },
+   {
+    "tier": "2/5",
+    "winners": 753,
+    "prize_per_winner": "1,00 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 3258,
+  "game": "high5",
+  "game_name": "High 5",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/high5.html",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     6,
+     25,
+     32
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5/5",
+    "winners": 0,
+    "prize_per_winner": "50 000,00 €"
+   },
+   {
+    "tier": "4/5",
+    "winners": 2,
+    "prize_per_winner": "250,00 €"
+   },
+   {
+    "tier": "3/5",
+    "winners": 100,
+    "prize_per_winner": "5,00 €"
+   },
+   {
+    "tier": "2/5",
+    "winners": 834,
+    "prize_per_winner": "1,00 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 3257,
+  "game": "high5",
+  "game_name": "High 5",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/high5.html",
+  "rounds": [
+   {
+    "main": [
+     5,
+     6,
+     11,
+     28,
+     29
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5/5",
+    "winners": 0,
+    "prize_per_winner": "50 000,00 €"
+   },
+   {
+    "tier": "4/5",
+    "winners": 2,
+    "prize_per_winner": "250,00 €"
+   },
+   {
+    "tier": "3/5",
+    "winners": 82,
+    "prize_per_winner": "5,00 €"
+   },
+   {
+    "tier": "2/5",
+    "winners": 779,
+    "prize_per_winner": "1,00 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 3256,
+  "game": "high5",
+  "game_name": "High 5",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/high5.html",
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     10,
+     15,
+     24
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5/5",
+    "winners": 0,
+    "prize_per_winner": "50 000,00 €"
+   },
+   {
+    "tier": "4/5",
+    "winners": 3,
+    "prize_per_winner": "250,00 €"
+   },
+   {
+    "tier": "3/5",
+    "winners": 93,
+    "prize_per_winner": "5,00 €"
+   },
+   {
+    "tier": "2/5",
+    "winners": 680,
+    "prize_per_winner": "1,00 €"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 3255,
+  "game": "high5",
+  "game_name": "High 5",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/high5.html",
+  "rounds": [
+   {
+    "main": [
+     3,
+     14,
+     16,
+     18,
+     24
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5/5",
+    "winners": 0,
+    "prize_per_winner": "50 000,00 €"
+   },
+   {
+    "tier": "4/5",
+    "winners": 3,
+    "prize_per_winner": "250,00 €"
+   },
+   {
+    "tier": "3/5",
+    "winners": 88,
+    "prize_per_winner": "5,00 €"
+   },
+   {
+    "tier": "2/5",
+    "winners": 613,
+    "prize_per_winner": "1,00 €"
+   }
+  ]
+ }
+]

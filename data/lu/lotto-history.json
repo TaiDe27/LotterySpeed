@@ -1,0 +1,618 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 3919,
+  "rounds": [
+   {
+    "main": [
+     13,
+     14,
+     17,
+     40,
+     45,
+     48
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Superzahl"
+    ]
+   }
+  ],
+  "extra_text": "Spiel 77: 5862400 · Super 6: 509028",
+  "jackpot": "8 000 000,00 €"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 3918,
+  "game": "lotto",
+  "game_name": "Lotto 6aus49",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/lotto.html",
+  "rounds": [
+   {
+    "main": [
+     8,
+     16,
+     33,
+     36,
+     37,
+     45
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Superzahl"
+    ]
+   }
+  ],
+  "extra_text": "Spiel 77: 7047640 · Super 6: 257228",
+  "prize_breakdown": [
+   {
+    "tier": "Klasse 1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "Klasse 2",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "Klasse 3",
+    "winners": 23,
+    "prize_per_winner": "20 333,10 €"
+   },
+   {
+    "tier": "Klasse 4",
+    "winners": 255,
+    "prize_per_winner": "5 466,60 €"
+   },
+   {
+    "tier": "Klasse 5",
+    "winners": 1625,
+    "prize_per_winner": "237,90 €"
+   },
+   {
+    "tier": "Klasse 6",
+    "winners": 14098,
+    "prize_per_winner": "65,00 €"
+   },
+   {
+    "tier": "Klasse 7",
+    "winners": 33794,
+    "prize_per_winner": "23,10 €"
+   },
+   {
+    "tier": "Klasse 8",
+    "winners": 282424,
+    "prize_per_winner": "13,00 €"
+   },
+   {
+    "tier": "Klasse 9",
+    "winners": 267644,
+    "prize_per_winner": "6,00 €"
+   }
+  ],
+  "jackpot": "5 000 000,00 €"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 3917,
+  "game": "lotto",
+  "game_name": "Lotto 6aus49",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/lotto.html",
+  "rounds": [
+   {
+    "main": [
+     14,
+     19,
+     26,
+     32,
+     44,
+     49
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Superzahl"
+    ]
+   }
+  ],
+  "extra_text": "Spiel 77: 1965254 · Super 6: 809032",
+  "prize_breakdown": [
+   {
+    "tier": "Klasse 1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "Klasse 2",
+    "winners": 4,
+    "prize_per_winner": "559 112,30 €"
+   },
+   {
+    "tier": "Klasse 3",
+    "winners": 50,
+    "prize_per_winner": "15 506,00 €"
+   },
+   {
+    "tier": "Klasse 4",
+    "winners": 504,
+    "prize_per_winner": "4 585,30 €"
+   },
+   {
+    "tier": "Klasse 5",
+    "winners": 3234,
+    "prize_per_winner": "198,20 €"
+   },
+   {
+    "tier": "Klasse 6",
+    "winners": 29966,
+    "prize_per_winner": "50,70 €"
+   },
+   {
+    "tier": "Klasse 7",
+    "winners": 62379,
+    "prize_per_winner": "20,70 €"
+   },
+   {
+    "tier": "Klasse 8",
+    "winners": 561756,
+    "prize_per_winner": "10,90 €"
+   },
+   {
+    "tier": "Klasse 9",
+    "winners": 442829,
+    "prize_per_winner": "6,00 €"
+   }
+  ],
+  "jackpot": "3 000 000,00 €"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 3916,
+  "game": "lotto",
+  "game_name": "Lotto 6aus49",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/lotto.html",
+  "rounds": [
+   {
+    "main": [
+     4,
+     6,
+     13,
+     22,
+     37,
+     42
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Superzahl"
+    ]
+   }
+  ],
+  "extra_text": "Spiel 77: 3983132 · Super 6: 778233",
+  "prize_breakdown": [
+   {
+    "tier": "Klasse 1",
+    "winners": 1,
+    "prize_per_winner": "11 947 090,00 €"
+   },
+   {
+    "tier": "Klasse 2",
+    "winners": 1,
+    "prize_per_winner": "1 269 880,10 €"
+   },
+   {
+    "tier": "Klasse 3",
+    "winners": 39,
+    "prize_per_winner": "11 287,80 €"
+   },
+   {
+    "tier": "Klasse 4",
+    "winners": 287,
+    "prize_per_winner": "4 572,10 €"
+   },
+   {
+    "tier": "Klasse 5",
+    "winners": 2069,
+    "prize_per_winner": "175,90 €"
+   },
+   {
+    "tier": "Klasse 6",
+    "winners": 15666,
+    "prize_per_winner": "55,10 €"
+   },
+   {
+    "tier": "Klasse 7",
+    "winners": 38190,
+    "prize_per_winner": "19,20 €"
+   },
+   {
+    "tier": "Klasse 8",
+    "winners": 299579,
+    "prize_per_winner": "11,60 €"
+   },
+   {
+    "tier": "Klasse 9",
+    "winners": 294224,
+    "prize_per_winner": "6,00 €"
+   }
+  ],
+  "jackpot": "12 000 000,00 €"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 3915,
+  "game": "lotto",
+  "game_name": "Lotto 6aus49",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/lotto.html",
+  "rounds": [
+   {
+    "main": [
+     4,
+     13,
+     16,
+     24,
+     25,
+     41
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Superzahl"
+    ]
+   }
+  ],
+  "extra_text": "Spiel 77: 3005843 · Super 6: 341556",
+  "prize_breakdown": [
+   {
+    "tier": "Klasse 1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "Klasse 2",
+    "winners": 3,
+    "prize_per_winner": "749 249,80 €"
+   },
+   {
+    "tier": "Klasse 3",
+    "winners": 94,
+    "prize_per_winner": "8 289,50 €"
+   },
+   {
+    "tier": "Klasse 4",
+    "winners": 936,
+    "prize_per_winner": "2 481,40 €"
+   },
+   {
+    "tier": "Klasse 5",
+    "winners": 4797,
+    "prize_per_winner": "134,30 €"
+   },
+   {
+    "tier": "Klasse 6",
+    "winners": 40194,
+    "prize_per_winner": "38,00 €"
+   },
+   {
+    "tier": "Klasse 7",
+    "winners": 75597,
+    "prize_per_winner": "17,20 €"
+   },
+   {
+    "tier": "Klasse 8",
+    "winners": 646155,
+    "prize_per_winner": "9,50 €"
+   },
+   {
+    "tier": "Klasse 9",
+    "winners": 518113,
+    "prize_per_winner": "6,00 €"
+   }
+  ],
+  "jackpot": "10 000 000,00 €"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 3914,
+  "game": "lotto",
+  "game_name": "Lotto 6aus49",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/lotto.html",
+  "rounds": [
+   {
+    "main": [
+     1,
+     25,
+     26,
+     32,
+     41,
+     49
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Superzahl"
+    ]
+   }
+  ],
+  "extra_text": "Spiel 77: 5458542 · Super 6: 575972",
+  "prize_breakdown": [
+   {
+    "tier": "Klasse 1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "Klasse 2",
+    "winners": 6,
+    "prize_per_winner": "210 940,30 €"
+   },
+   {
+    "tier": "Klasse 3",
+    "winners": 26,
+    "prize_per_winner": "16 875,20 €"
+   },
+   {
+    "tier": "Klasse 4",
+    "winners": 363,
+    "prize_per_winner": "3 602,80 €"
+   },
+   {
+    "tier": "Klasse 5",
+    "winners": 1814,
+    "prize_per_winner": "200,00 €"
+   },
+   {
+    "tier": "Klasse 6",
+    "winners": 20519,
+    "prize_per_winner": "41,90 €"
+   },
+   {
+    "tier": "Klasse 7",
+    "winners": 32662,
+    "prize_per_winner": "22,40 €"
+   },
+   {
+    "tier": "Klasse 8",
+    "winners": 344208,
+    "prize_per_winner": "10,00 €"
+   },
+   {
+    "tier": "Klasse 9",
+    "winners": 227929,
+    "prize_per_winner": "6,00 €"
+   }
+  ],
+  "jackpot": "7 000 000,00 €"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 3913,
+  "game": "lotto",
+  "game_name": "Lotto 6aus49",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/lotto.html",
+  "rounds": [
+   {
+    "main": [
+     25,
+     27,
+     28,
+     37,
+     40,
+     42
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Superzahl"
+    ]
+   }
+  ],
+  "extra_text": "Spiel 77: 9249603 · Super 6: 272695",
+  "prize_breakdown": [
+   {
+    "tier": "Klasse 1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "Klasse 2",
+    "winners": 4,
+    "prize_per_winner": "612 979,00 €"
+   },
+   {
+    "tier": "Klasse 3",
+    "winners": 79,
+    "prize_per_winner": "10 759,40 €"
+   },
+   {
+    "tier": "Klasse 4",
+    "winners": 632,
+    "prize_per_winner": "4 008,90 €"
+   },
+   {
+    "tier": "Klasse 5",
+    "winners": 3586,
+    "prize_per_winner": "196,00 €"
+   },
+   {
+    "tier": "Klasse 6",
+    "winners": 31384,
+    "prize_per_winner": "53,10 €"
+   },
+   {
+    "tier": "Klasse 7",
+    "winners": 64082,
+    "prize_per_winner": "22,10 €"
+   },
+   {
+    "tier": "Klasse 8",
+    "winners": 564024,
+    "prize_per_winner": "11,90 €"
+   },
+   {
+    "tier": "Klasse 9",
+    "winners": 504704,
+    "prize_per_winner": "6,00 €"
+   }
+  ],
+  "jackpot": "5 000 000,00 €"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 3912,
+  "game": "lotto",
+  "game_name": "Lotto 6aus49",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/lotto.html",
+  "rounds": [
+   {
+    "main": [
+     6,
+     8,
+     11,
+     20,
+     26,
+     36
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Superzahl"
+    ]
+   }
+  ],
+  "extra_text": "Spiel 77: 4369248 · Super 6: 893828",
+  "prize_breakdown": [
+   {
+    "tier": "Klasse 1",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "Klasse 2",
+    "winners": 2,
+    "prize_per_winner": "631 745,00 €"
+   },
+   {
+    "tier": "Klasse 3",
+    "winners": 69,
+    "prize_per_winner": "6 347,90 €"
+   },
+   {
+    "tier": "Klasse 4",
+    "winners": 456,
+    "prize_per_winner": "2 863,10 €"
+   },
+   {
+    "tier": "Klasse 5",
+    "winners": 2708,
+    "prize_per_winner": "133,70 €"
+   },
+   {
+    "tier": "Klasse 6",
+    "winners": 22658,
+    "prize_per_winner": "37,90 €"
+   },
+   {
+    "tier": "Klasse 7",
+    "winners": 44873,
+    "prize_per_winner": "16,30 €"
+   },
+   {
+    "tier": "Klasse 8",
+    "winners": 384960,
+    "prize_per_winner": "8,90 €"
+   },
+   {
+    "tier": "Klasse 9",
+    "winners": 295417,
+    "prize_per_winner": "6,00 €"
+   }
+  ],
+  "jackpot": "1 000 000,00 €"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 3911,
+  "game": "lotto",
+  "game_name": "Lotto 6aus49",
+  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/lotto.html",
+  "rounds": [
+   {
+    "main": [
+     10,
+     13,
+     15,
+     27,
+     35,
+     45
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Superzahl"
+    ]
+   }
+  ],
+  "extra_text": "Spiel 77: 4624496 · Super 6: 781624",
+  "prize_breakdown": [
+   {
+    "tier": "Klasse 1",
+    "winners": 1,
+    "prize_per_winner": "17 507 091,90 €"
+   },
+   {
+    "tier": "Klasse 2",
+    "winners": 1,
+    "prize_per_winner": "2 346 688,40 €"
+   },
+   {
+    "tier": "Klasse 3",
+    "winners": 77,
+    "prize_per_winner": "10 565,10 €"
+   },
+   {
+    "tier": "Klasse 4",
+    "winners": 467,
+    "prize_per_winner": "5 192,50 €"
+   },
+   {
+    "tier": "Klasse 5",
+    "winners": 3550,
+    "prize_per_winner": "189,40 €"
+   },
+   {
+    "tier": "Klasse 6",
+    "winners": 28966,
+    "prize_per_winner": "55,00 €"
+   },
+   {
+    "tier": "Klasse 7",
+    "winners": 60197,
+    "prize_per_winner": "22,60 €"
+   },
+   {
+    "tier": "Klasse 8",
+    "winners": 531486,
+    "prize_per_winner": "12,00 €"
+   },
+   {
+    "tier": "Klasse 9",
+    "winners": 459113,
+    "prize_per_winner": "6,00 €"
+   }
+  ],
+  "jackpot": "17 000 000,00 €"
+ }
+]
