@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 3412,
+ "game": "revancha-x2",
+ "game_name": "Revancha x2",
+ "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+ "rounds": [
+  {
+   "main": [
+    13,
+    14,
+    23,
+    24,
+    28
+   ],
+   "extra": [
+    3
+   ],
+   "extra_labels": [
+    "Bolo"
+   ]
+  }
+ ],
+ "next_jackpot": "$115,000",
+ "scraped_at": "2026-12-29T05:53:11+00:00"
+}

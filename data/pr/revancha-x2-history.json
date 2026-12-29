@@ -1,0 +1,215 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 3412,
+  "rounds": [
+   {
+    "main": [
+     13,
+     14,
+     23,
+     24,
+     28
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 3411,
+  "game": "revancha-x2",
+  "game_name": "Revancha x2",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     12,
+     14,
+     17,
+     22,
+     25
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 3410,
+  "game": "revancha-x2",
+  "game_name": "Revancha x2",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     16,
+     18,
+     32,
+     34
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 3409,
+  "game": "revancha-x2",
+  "game_name": "Revancha x2",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     14,
+     29,
+     30,
+     33
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 3408,
+  "game": "revancha-x2",
+  "game_name": "Revancha x2",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     13,
+     23,
+     24,
+     28,
+     33
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 3407,
+  "game": "revancha-x2",
+  "game_name": "Revancha x2",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     14,
+     25,
+     29
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 3406,
+  "game": "revancha-x2",
+  "game_name": "Revancha x2",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     6,
+     23,
+     29,
+     31
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 3405,
+  "game": "revancha-x2",
+  "game_name": "Revancha x2",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     5,
+     8,
+     34
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 3404,
+  "game": "revancha-x2",
+  "game_name": "Revancha x2",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     14,
+     15,
+     21
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ]
+ }
+]

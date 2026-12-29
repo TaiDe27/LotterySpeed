@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "powerball",
+ "game_name": "Powerball",
+ "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+ "rounds": [
+  {
+   "main": [
+    12,
+    39,
+    40,
+    43,
+    53
+   ],
+   "extra": [
+    18
+   ],
+   "extra_labels": [
+    "Powerball"
+   ]
+  }
+ ],
+ "extra_text": "Power Play: 2X",
+ "next_jackpot": "$146,000,000",
+ "scraped_at": "2026-12-29T05:53:11+00:00"
+}

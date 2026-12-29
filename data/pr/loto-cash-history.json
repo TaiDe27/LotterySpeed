@@ -1,0 +1,224 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 3412,
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     13,
+     28,
+     33
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ],
+  "extra_text": "Multiplicador: 5X"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 3411,
+  "game": "loto-cash",
+  "game_name": "Loto Cash",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     9,
+     13,
+     23,
+     25,
+     33
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ],
+  "extra_text": "Multiplicador: 2X"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 3410,
+  "game": "loto-cash",
+  "game_name": "Loto Cash",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     22,
+     27,
+     29,
+     30
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ],
+  "extra_text": "Multiplicador: 5X"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 3409,
+  "game": "loto-cash",
+  "game_name": "Loto Cash",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     9,
+     13,
+     16,
+     21,
+     31
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ],
+  "extra_text": "Multiplicador: 3X"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 3408,
+  "game": "loto-cash",
+  "game_name": "Loto Cash",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     11,
+     12,
+     27,
+     35
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ],
+  "extra_text": "Multiplicador: 3X"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 3407,
+  "game": "loto-cash",
+  "game_name": "Loto Cash",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     10,
+     11,
+     15,
+     24,
+     30
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ],
+  "extra_text": "Multiplicador: 4X"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 3406,
+  "game": "loto-cash",
+  "game_name": "Loto Cash",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     18,
+     19,
+     31,
+     32
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ],
+  "extra_text": "Multiplicador: 5X"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 3405,
+  "game": "loto-cash",
+  "game_name": "Loto Cash",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     3,
+     10,
+     21,
+     34
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ],
+  "extra_text": "Multiplicador: 3X"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 3404,
+  "game": "loto-cash",
+  "game_name": "Loto Cash",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     11,
+     17,
+     29,
+     30
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Bolo"
+    ]
+   }
+  ],
+  "extra_text": "Multiplicador: 5X"
+ }
+]
