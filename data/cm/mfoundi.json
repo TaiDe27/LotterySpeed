@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "draw_no": null,
  "game": "mfoundi",
  "game_name": "Premier Loto Mfoundi",
@@ -7,22 +7,23 @@
   {
    "label": "5 premiers",
    "main": [
-    20,
-    9,
+    76,
+    43,
+    87,
     19,
-    62,
-    3
+    47
    ],
    "extra": [
-    42,
-    52,
-    45,
-    60,
-    79
+    15,
+    36,
+    56,
+    32,
+    29
    ]
   }
  ],
- "source_url": "https://www.lattaquant.com/loto-premier-bet-5-90-resultats-du-lundi-28-decembre-2026/",
- "extra_text": "Xtras : 34 – 44 · 5 derniers après les 5 premiers",
- "scraped_at": "2026-12-29T11:09:24+00:00"
+ "source_url": "https://best-win.org/winning",
+ "extra_text": "5 derniers après les 5 premiers",
+ "provisional": true,
+ "scraped_at": "2026-12-29T20:40:40+00:00"
 }

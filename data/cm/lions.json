@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "draw_no": null,
  "game": "lions",
  "game_name": "Premier Loto Lions",
@@ -7,22 +7,23 @@
   {
    "label": "5 premiers",
    "main": [
-    73,
-    66,
-    4,
-    58,
-    84
+    22,
+    90,
+    69,
+    52,
+    86
    ],
    "extra": [
-    17,
-    29,
-    67,
-    60,
-    41
+    4,
+    24,
+    70,
+    59,
+    76
    ]
   }
  ],
- "source_url": "https://www.lattaquant.com/loto-premier-bet-5-90-resultats-du-lundi-28-decembre-2026/",
- "extra_text": "Xtras : 63 – 42 · 5 derniers après les 5 premiers",
- "scraped_at": "2026-12-29T11:09:25+00:00"
+ "source_url": "https://best-win.org/winning",
+ "extra_text": "5 derniers après les 5 premiers",
+ "provisional": true,
+ "scraped_at": "2026-12-29T20:40:40+00:00"
 }
