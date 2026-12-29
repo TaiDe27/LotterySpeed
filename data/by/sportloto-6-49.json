@@ -1,20 +1,22 @@
 {
- "date": "2026-12-28",
- "draw_no": 2279,
+ "date": "2026-12-29",
+ "draw_no": 2280,
  "game": "sportloto-6-49",
  "game_name": "Спортлото 6/49",
  "rounds": [
   {
    "main": [
-    5,
-    21,
-    24,
-    25,
-    34,
-    37
+    4,
+    13,
+    15,
+    22,
+    23,
+    48
    ]
   }
  ],
- "source_url": "https://statlotto.com/lottery/by/sportloto-6x49/latest-result",
- "scraped_at": "2026-12-29T11:04:10+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=u2z0_HzX08c",
+ "scraped_at": "2026-12-29T18:20:15+00:00"
 }
