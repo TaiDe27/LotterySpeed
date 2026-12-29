@@ -1,7 +1,163 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 18708,
+  "rounds": [
+   {
+    "main": [
+     10,
+     12,
+     15,
+     16,
+     19,
+     22,
+     29,
+     31,
+     32,
+     40,
+     41,
+     45,
+     46,
+     49,
+     53,
+     54,
+     58,
+     63,
+     64,
+     66
+    ],
+    "extra": [
+     29
+    ],
+    "extra_labels": [
+     "Kerroinnumero"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 18707,
+  "game": "keno",
+  "game_name": "Keno",
+  "source_url": "https://www.veikkaus.fi/fi/tulokset",
+  "rounds": [
+   {
+    "main": [
+     3,
+     6,
+     7,
+     9,
+     10,
+     11,
+     16,
+     22,
+     25,
+     26,
+     28,
+     33,
+     36,
+     42,
+     45,
+     49,
+     50,
+     59,
+     62,
+     67
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Kerroinnumero"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 18706,
+  "game": "keno",
+  "game_name": "Keno",
+  "source_url": "https://www.veikkaus.fi/fi/tulokset",
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     10,
+     14,
+     15,
+     33,
+     35,
+     38,
+     41,
+     45,
+     46,
+     48,
+     54,
+     56,
+     58,
+     59,
+     62,
+     64,
+     66,
+     70
+    ],
+    "extra": [
+     54
+    ],
+    "extra_labels": [
+     "Kerroinnumero"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 18705,
+  "game": "keno",
+  "game_name": "Keno",
+  "source_url": "https://www.veikkaus.fi/fi/tulokset",
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     7,
+     13,
+     16,
+     18,
+     19,
+     23,
+     33,
+     36,
+     41,
+     42,
+     45,
+     48,
+     51,
+     54,
+     55,
+     61,
+     66,
+     67
+    ],
+    "extra": [
+     61
+    ],
+    "extra_labels": [
+     "Kerroinnumero"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 18704,
+  "game": "keno",
+  "game_name": "Keno",
+  "source_url": "https://www.veikkaus.fi/fi/tulokset",
   "rounds": [
    {
     "main": [
@@ -301,45 +457,6 @@
     ],
     "extra": [
      4
-    ],
-    "extra_labels": [
-     "Kerroinnumero"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-25",
-  "draw_no": 18696,
-  "game": "keno",
-  "game_name": "Keno",
-  "source_url": "https://www.veikkaus.fi/fi/tulokset",
-  "rounds": [
-   {
-    "main": [
-     1,
-     4,
-     10,
-     11,
-     12,
-     14,
-     16,
-     18,
-     23,
-     32,
-     38,
-     39,
-     47,
-     50,
-     51,
-     55,
-     56,
-     57,
-     59,
-     63
-    ],
-    "extra": [
-     59
     ],
     "extra_labels": [
      "Kerroinnumero"

@@ -1,7 +1,31 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_no": 576,
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     9,
+     20,
+     30,
+     39
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "Lisänumero"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "draw_no": 575,
+  "game": "milli",
+  "game_name": "Milli",
   "rounds": [
    {
     "main": [
@@ -19,7 +43,8 @@
      "Lisänumero"
     ]
    }
-  ]
+  ],
+  "source_url": "https://www.veikkaus.fi/fi/tulokset"
  },
  {
   "date": "2026-12-26",
