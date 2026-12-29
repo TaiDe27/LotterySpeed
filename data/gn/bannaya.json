@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "bannaya",
+ "game_name": "Loto Fortune Bannaya",
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    58,
+    70,
+    31,
+    81,
+    90
+   ],
+   "extra": [
+    19,
+    67
+   ],
+   "extra_labels": [
+    "Bonus",
+    "Bonus"
+   ]
+  }
+ ],
+ "extra_text": "Double Chance : 49 – 51 – 66 – 55 – 87 + bonus 62 – 53",
+ "source_url": "https://lotolonagui.com/resultats-loto/",
+ "scraped_at": "2026-12-29T11:09:09+00:00"
+}

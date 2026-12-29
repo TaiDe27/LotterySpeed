@@ -1,0 +1,146 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Prize A",
+    "main": [
+     6,
+     7,
+     0,
+     9,
+     4
+    ]
+   },
+   {
+    "label": "Prize B",
+    "main": [
+     0,
+     2,
+     2,
+     5,
+     9
+    ]
+   },
+   {
+    "label": "Prize C",
+    "main": [
+     2,
+     6,
+     1,
+     6,
+     4
+    ]
+   },
+   {
+    "label": "Prize D",
+    "main": [
+     8,
+     2,
+     3,
+     0,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "game": "draw-0845",
+  "game_name": "Khmer Lottery 08:45 Draw",
+  "rounds": [
+   {
+    "label": "Prize A",
+    "main": [
+     7,
+     7,
+     2,
+     3,
+     8
+    ]
+   },
+   {
+    "label": "Prize B",
+    "main": [
+     5,
+     6,
+     3,
+     4,
+     2
+    ]
+   },
+   {
+    "label": "Prize C",
+    "main": [
+     4,
+     3,
+     8,
+     8,
+     5
+    ]
+   },
+   {
+    "label": "Prize D",
+    "main": [
+     5,
+     3,
+     4,
+     8,
+     1
+    ]
+   }
+  ],
+  "source_url": "https://khmerlottery.net/"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "game": "draw-0845",
+  "game_name": "Khmer Lottery 08:45 Draw",
+  "rounds": [
+   {
+    "label": "Prize A",
+    "main": [
+     5,
+     6,
+     3,
+     7,
+     3
+    ]
+   },
+   {
+    "label": "Prize B",
+    "main": [
+     5,
+     1,
+     1,
+     8,
+     4
+    ]
+   },
+   {
+    "label": "Prize C",
+    "main": [
+     3,
+     8,
+     8,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Prize D",
+    "main": [
+     4,
+     4,
+     2,
+     8,
+     1
+    ]
+   }
+  ],
+  "source_url": "https://khmerlottery.net/"
+ }
+]

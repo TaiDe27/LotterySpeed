@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 52,
+ "game": "totoloto",
+ "game_name": "Totoloto",
+ "rounds": [
+  {
+   "main": [
+    8,
+    15,
+    20,
+    28,
+    30,
+    39
+   ]
+  }
+ ],
+ "extra_text": "Concurso 52/2026 · Joker: 8 5 1 2 6 7",
+ "prize_breakdown": [
+  {
+   "tier": "1º Prémio",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "2º Prémio",
+   "winners": 23,
+   "prize_per_winner": "CVE 27.307$"
+  },
+  {
+   "tier": "3º Prémio",
+   "winners": 687,
+   "prize_per_winner": "CVE 3.047$"
+  },
+  {
+   "tier": "4º Prémio",
+   "winners": 11492,
+   "prize_per_winner": "CVE 218$"
+  }
+ ],
+ "next_draw_date": "2027-01-02",
+ "source_url": "https://www.jogoscruzvermelha.cv/games/totoloto/results",
+ "next_jackpot": "CVE 46.500.000$",
+ "scraped_at": "2026-12-29T11:07:35+00:00"
+}

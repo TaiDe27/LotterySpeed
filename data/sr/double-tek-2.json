@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "20:00",
+   "main": [
+    0,
+    0,
+    2,
+    3
+   ]
+  }
+ ],
+ "next_draw_date": "2026-12-29",
+ "game": "double-tek-2",
+ "game_name": "Double Tek 2",
+ "source_url": "https://surinaamselotto.com/resultaten",
+ "scraped_at": "2026-12-29T11:05:18+00:00"
+}

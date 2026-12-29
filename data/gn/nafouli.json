@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "nafouli",
+ "game_name": "Loto Fortune Nafouli",
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    63,
+    32,
+    3,
+    24,
+    16
+   ],
+   "extra": [
+    10,
+    17
+   ],
+   "extra_labels": [
+    "Bonus",
+    "Bonus"
+   ]
+  }
+ ],
+ "extra_text": "Double Chance : 53 – 8 – 69 – 71 – 20 + bonus 58 – 23",
+ "source_url": "https://lotolonagui.com/resultats-loto/",
+ "scraped_at": "2026-12-29T11:09:09+00:00"
+}

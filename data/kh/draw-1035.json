@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "draw-1035",
+ "game_name": "Khmer Lottery 10:35 Draw",
+ "rounds": [
+  {
+   "label": "Prize A",
+   "main": [
+    1,
+    7,
+    9,
+    9,
+    5
+   ]
+  },
+  {
+   "label": "Prize B",
+   "main": [
+    2,
+    2,
+    8,
+    9,
+    8
+   ]
+  },
+  {
+   "label": "Prize C",
+   "main": [
+    5,
+    2,
+    3,
+    2,
+    7
+   ]
+  },
+  {
+   "label": "Prize D",
+   "main": [
+    3,
+    6,
+    2,
+    4,
+    4
+   ]
+  }
+ ],
+ "source_url": "https://khmerlottery.net/",
+ "scraped_at": "2026-12-29T11:05:28+00:00"
+}

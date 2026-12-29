@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "20:00",
+   "main": [
+    12,
+    23,
+    43
+   ]
+  }
+ ],
+ "next_draw_date": "2026-12-29",
+ "game": "match-3",
+ "game_name": "Match 3",
+ "source_url": "https://surinaamselotto.com/resultaten",
+ "scraped_at": "2026-12-29T11:05:18+00:00"
+}

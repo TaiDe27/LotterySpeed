@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-23",
+ "draw_no": null,
+ "rounds": [
+  {
+   "main": [
+    1,
+    2,
+    3,
+    8,
+    17,
+    18
+   ],
+   "extra": [
+    24
+   ],
+   "extra_labels": [
+    "Extra Bal"
+   ]
+  }
+ ],
+ "extra_text": "Vrije Letter: A",
+ "game": "lotto",
+ "game_name": "Lotto",
+ "source_url": "https://surinaamselotto.com/resultaten",
+ "next_jackpot": "SRD 900.000,-",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-29T11:05:18+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "sewe",
+ "game_name": "Loto Fortune Sewe",
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    16,
+    76,
+    31,
+    70,
+    47
+   ],
+   "extra": [
+    17,
+    1
+   ],
+   "extra_labels": [
+    "Bonus",
+    "Bonus"
+   ]
+  }
+ ],
+ "extra_text": "Double Chance : 42 – 15 – 18 – 81 – 22 + bonus 7 – 63",
+ "source_url": "https://lotolonagui.com/resultats-loto/",
+ "scraped_at": "2026-12-29T11:09:09+00:00"
+}

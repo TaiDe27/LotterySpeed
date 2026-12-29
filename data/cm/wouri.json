@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "wouri",
+ "game_name": "Premier Loto Wouri",
+ "rounds": [
+  {
+   "label": "5 premiers",
+   "main": [
+    52,
+    77,
+    84,
+    33,
+    18
+   ],
+   "extra": [
+    79,
+    26,
+    73,
+    35,
+    54
+   ]
+  }
+ ],
+ "source_url": "https://www.lattaquant.com/loto-premier-bet-5-90-resultats-du-lundi-28-decembre-2026/",
+ "extra_text": "Xtras : 27 – 38 · 5 derniers après les 5 premiers",
+ "scraped_at": "2026-12-29T11:09:24+00:00"
+}

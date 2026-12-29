@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "khery",
+ "game_name": "Loto Fortune Khery",
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    28,
+    80,
+    4,
+    24,
+    50
+   ],
+   "extra": [
+    18,
+    38
+   ],
+   "extra_labels": [
+    "Bonus",
+    "Bonus"
+   ]
+  }
+ ],
+ "extra_text": "Double Chance : 41 – 45 – 51 – 42 – 79 + bonus 11 – 49",
+ "source_url": "https://lotolonagui.com/resultats-loto/",
+ "scraped_at": "2026-12-29T11:09:09+00:00"
+}

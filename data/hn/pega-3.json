@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "pega-3",
+ "game_name": "Pegá 3",
+ "rounds": [
+  {
+   "label": "11:00",
+   "main": [
+    85,
+    92,
+    79
+   ]
+  },
+  {
+   "label": "15:00",
+   "main": [
+    80,
+    56,
+    58
+   ]
+  },
+  {
+   "label": "21:00",
+   "main": [
+    97,
+    68,
+    59
+   ]
+  }
+ ],
+ "source_url": "https://loteriadehonduras.com/resultados-loto-honduras-2026-12-28/"
+}

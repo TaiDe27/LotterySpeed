@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "premia-2",
+ "game_name": "Premia 2",
+ "rounds": [
+  {
+   "label": "11:00",
+   "main": [
+    85,
+    0
+   ]
+  },
+  {
+   "label": "15:00",
+   "main": [
+    11,
+    98
+   ]
+  },
+  {
+   "label": "21:00",
+   "main": [
+    80,
+    88
+   ]
+  }
+ ],
+ "source_url": "https://loteriadehonduras.com/resultados-loto-honduras-2026-12-28/"
+}

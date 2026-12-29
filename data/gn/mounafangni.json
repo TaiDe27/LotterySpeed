@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "mounafangni",
+ "game_name": "Loto Fortune Mounafangni",
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    67,
+    15,
+    77,
+    35,
+    56
+   ],
+   "extra": [
+    81,
+    4
+   ],
+   "extra_labels": [
+    "Bonus",
+    "Bonus"
+   ]
+  }
+ ],
+ "extra_text": "Double Chance : 24 – 9 – 8 – 10 – 5 + bonus 65 – 42",
+ "source_url": "https://lotolonagui.com/resultats-loto/",
+ "scraped_at": "2026-12-29T11:09:09+00:00"
+}

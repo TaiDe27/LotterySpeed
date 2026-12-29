@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-01",
+ "draw_no": 11,
+ "game": "lotaria-nacional",
+ "game_name": "Lotaria Nacional",
+ "rounds": [
+  {
+   "label": "1º prémio",
+   "main": [
+    4,
+    8,
+    3,
+    2
+   ]
+  }
+ ],
+ "extra_text": "Extração 11/2026 · 1º prémio: 4832 · 2º prémio: 0555 · 3º prémio: 4106",
+ "prize_breakdown": [
+  {
+   "tier": "1º Prémio",
+   "winners": 1,
+   "prize_per_winner": "CVE 1.200.000$"
+  },
+  {
+   "tier": "2º Prémio",
+   "winners": 0,
+   "prize_per_winner": "CVE 400.000$"
+  },
+  {
+   "tier": "3º Prémio",
+   "winners": 0,
+   "prize_per_winner": "CVE 100.000$"
+  },
+  {
+   "tier": "Prémios aos números das aproximações do 1.º Prémio",
+   "winners": 0,
+   "prize_per_winner": "CVE 10.500$"
+  },
+  {
+   "tier": "Prémios aos números que sejam iguais a qualquer das 10 sequências",
+   "winners": 1,
+   "prize_per_winner": "CVE 8.000$"
+  },
+  {
+   "tier": "Prémios aos números cujos 2 algarismos finais sejam iguais a qualquer das 2 sequências",
+   "winners": 68,
+   "prize_per_winner": "CVE 2.000$"
+  },
+  {
+   "tier": "Prémios aos números cujo algarismo final (terminação) seja igual ao do número do 1.º Prémio",
+   "winners": 248,
+   "prize_per_winner": "CVE 1.000$"
+  }
+ ],
+ "next_draw_date": "2027-01-05",
+ "source_url": "https://www.jogoscruzvermelha.cv/games/lotaria/results",
+ "next_jackpot": "CVE 1.200.000$",
+ "scraped_at": "2026-12-29T11:07:35+00:00"
+}

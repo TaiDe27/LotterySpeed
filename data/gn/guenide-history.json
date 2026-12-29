@@ -1,0 +1,252 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     33,
+     54,
+     7,
+     56,
+     79
+    ],
+    "extra": [
+     55,
+     68
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Double Chance : 1 – 65 – 62 – 16 – 28 + bonus 63 – 35"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     38,
+     31,
+     46,
+     40,
+     59
+    ],
+    "extra": [
+     25,
+     63
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Double Chance : 54 – 84 – 90 – 32 – 2 + bonus 51 – 60"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     80,
+     27,
+     42,
+     56,
+     13
+    ],
+    "extra": [
+     54,
+     57
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Double Chance : 62 – 8 – 28 – 12 – 69 + bonus 34 – 6"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     28,
+     54,
+     49,
+     44,
+     3
+    ],
+    "extra": [
+     79,
+     23
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Double Chance : 77 – 26 – 7 – 37 – 39 + bonus 59 – 50"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     41,
+     56,
+     69,
+     11,
+     72
+    ],
+    "extra": [
+     43,
+     22
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Double Chance : 26 – 73 – 51 – 58 – 46 + bonus 14 – 89"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     83,
+     63,
+     2,
+     49,
+     8
+    ],
+    "extra": [
+     74,
+     88
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Double Chance : 68 – 89 – 27 – 86 – 48 + bonus 3 – 80"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     75,
+     65,
+     54,
+     72,
+     45
+    ],
+    "extra": [
+     3,
+     13
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Double Chance : 62 – 32 – 48 – 51 – 29 + bonus 73 – 16"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     22,
+     32,
+     64,
+     6,
+     51
+    ],
+    "extra": [
+     52,
+     3
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Double Chance : 48 – 86 – 77 – 36 – 21 + bonus 27 – 25"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     71,
+     72,
+     49,
+     52,
+     58
+    ],
+    "extra": [
+     74,
+     51
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Double Chance : 88 – 20 – 54 – 26 – 4 + bonus 82 – 16"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     36,
+     47,
+     74,
+     80,
+     18
+    ],
+    "extra": [
+     3,
+     61
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Double Chance : 10 – 76 – 56 – 67 – 45 + bonus 32 – 88"
+ }
+]

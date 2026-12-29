@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-17",
+ "draw_no": null,
+ "game": "christmas-draw",
+ "game_name": "Channel Islands Christmas Draw",
+ "rounds": [
+  {
+   "label": "First Prize £477,331",
+   "main": [
+    2,
+    6,
+    0,
+    3,
+    7,
+    7
+   ]
+  },
+  {
+   "label": "Second Prize £50,000",
+   "main": [
+    1,
+    7,
+    0,
+    3,
+    7,
+    8
+   ]
+  }
+ ],
+ "extra_text": "£10,000: 167902 289878 551339 684104 967971 · £2,000: 443096 465568 490464 501517 513722 632316 639613 673846 713213 743034 791442 880553 909788 918392 946643 · £1,000: 115900 142230 243757 349672 430863 505217 514066 527196 630786 636762 651420 665996 707544 757354 830670 856687 863301 904664 909712 952492 · £500: 115328 191097 193038 240241 380082 383045 391621 484265 502098 506234 616947 639354 657791 681640 712885 714468 761562 766483 783948 822651 823786 840621 847528 897354 981609 · Claim in Guernsey: Guernsey Post, Envoy House, La Vrangue, St Peter Port (Mon-Fri 08:30-17:00, Sat 08:30-12:00) · Annual draw — the 2027 date will be announced on cilottery.org",
+ "source_url": "https://cilottery.org/christmas-draw-results/"
+}

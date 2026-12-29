@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "saboui",
+ "game_name": "Loto Fortune Saboui",
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    34,
+    35,
+    59,
+    72,
+    50
+   ],
+   "extra": [
+    38,
+    39
+   ],
+   "extra_labels": [
+    "Bonus",
+    "Bonus"
+   ]
+  }
+ ],
+ "extra_text": "Double Chance : 47 – 90 – 18 – 89 – 14 + bonus 31 – 79",
+ "source_url": "https://lotolonagui.com/resultats-loto/",
+ "scraped_at": "2026-12-29T11:09:09+00:00"
+}

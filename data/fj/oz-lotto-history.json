@@ -1,0 +1,642 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": 1715,
+  "rounds": [
+   {
+    "main": [
+     6,
+     23,
+     24,
+     31,
+     42,
+     43,
+     45
+    ],
+    "extra": [
+     33,
+     38,
+     27
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Fiji through Pacific Lottery Network outlets"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 1714,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     13,
+     14,
+     21,
+     22,
+     23,
+     30,
+     47
+    ],
+    "extra": [
+     1,
+     46,
+     36
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 9,
+    "prize_per_winner": "A$33,060.80"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 81,
+    "prize_per_winner": "A$4,341.30"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 697,
+    "prize_per_winner": "A$388.10"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 4393,
+    "prize_per_winner": "A$49.25"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 101976,
+    "prize_per_winner": "A$26.25"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 250827,
+    "prize_per_winner": "A$17.15"
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Fiji through Pacific Lottery Network outlets",
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 1713,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     1,
+     7,
+     11,
+     16,
+     18,
+     26,
+     40
+    ],
+    "extra": [
+     25,
+     2,
+     8
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 5,
+    "prize_per_winner": "A$51,315.05"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 84,
+    "prize_per_winner": "A$3,609.85"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 797,
+    "prize_per_winner": "A$292.65"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 4210,
+    "prize_per_winner": "A$44.30"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 99963,
+    "prize_per_winner": "A$23.10"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 260863,
+    "prize_per_winner": "A$14.20"
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Fiji through Pacific Lottery Network outlets",
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 1712,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     2,
+     3,
+     7,
+     16,
+     21,
+     41,
+     42
+    ],
+    "extra": [
+     23,
+     38,
+     6
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 5,
+    "prize_per_winner": "A$41,668.35"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 60,
+    "prize_per_winner": "A$4,103.70"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 475,
+    "prize_per_winner": "A$398.75"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 2844,
+    "prize_per_winner": "A$53.30"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 75190,
+    "prize_per_winner": "A$24.95"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 195223,
+    "prize_per_winner": "A$15.45"
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Fiji through Pacific Lottery Network outlets",
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": 1711,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     7,
+     16,
+     26,
+     27,
+     30,
+     32,
+     39
+    ],
+    "extra": [
+     22,
+     15,
+     24
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 4,
+    "prize_per_winner": "A$35,834.20"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 35,
+    "prize_per_winner": "A$4,839.95"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 337,
+    "prize_per_winner": "A$386.65"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 1944,
+    "prize_per_winner": "A$53.60"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 48611,
+    "prize_per_winner": "A$26.55"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 132761,
+    "prize_per_winner": "A$15.60"
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Fiji through Pacific Lottery Network outlets",
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-24",
+  "draw_no": 1710,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     19,
+     24,
+     29,
+     35,
+     36
+    ],
+    "extra": [
+     1,
+     33,
+     4
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 1,
+    "prize_per_winner": "A$15,000,000.00"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 5,
+    "prize_per_winner": "A$46,669.95"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 75,
+    "prize_per_winner": "A$3,677.05"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 644,
+    "prize_per_winner": "A$329.40"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 3676,
+    "prize_per_winner": "A$46.15"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 89858,
+    "prize_per_winner": "A$23.35"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 227459,
+    "prize_per_winner": "A$14.85"
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Fiji through Pacific Lottery Network outlets",
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-17",
+  "draw_no": 1709,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     27,
+     32,
+     36,
+     45,
+     47
+    ],
+    "extra": [
+     24,
+     15,
+     35
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 7,
+    "prize_per_winner": "A$26,737.60"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 42,
+    "prize_per_winner": "A$5,266.50"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 368,
+    "prize_per_winner": "A$462.35"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 2329,
+    "prize_per_winner": "A$58.45"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 60334,
+    "prize_per_winner": "A$27.90"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 157832,
+    "prize_per_winner": "A$17.15"
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Fiji through Pacific Lottery Network outlets",
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-10",
+  "draw_no": 1708,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     4,
+     22,
+     25,
+     34,
+     38,
+     46,
+     47
+    ],
+    "extra": [
+     20,
+     17,
+     27
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 5,
+    "prize_per_winner": "A$31,568.30"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 33,
+    "prize_per_winner": "A$5,652.75"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 295,
+    "prize_per_winner": "A$486.40"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 1817,
+    "prize_per_winner": "A$63.20"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 43592,
+    "prize_per_winner": "A$32.60"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 119770,
+    "prize_per_winner": "A$19.05"
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Fiji through Pacific Lottery Network outlets",
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-11-03",
+  "draw_no": 1707,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     7,
+     18,
+     19,
+     22,
+     27,
+     30,
+     38
+    ],
+    "extra": [
+     3,
+     23,
+     45
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 1,
+    "prize_per_winner": "A$60,000,000.00"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 13,
+    "prize_per_winner": "A$53,404.20"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 203,
+    "prize_per_winner": "A$4,041.80"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 1835,
+    "prize_per_winner": "A$343.95"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 10583,
+    "prize_per_winner": "A$47.70"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 260655,
+    "prize_per_winner": "A$23.95"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 667273,
+    "prize_per_winner": "A$15.05"
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Fiji through Pacific Lottery Network outlets",
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ },
+ {
+  "date": "2026-10-27",
+  "draw_no": 1706,
+  "game": "oz-lotto",
+  "game_name": "Oz Lotto",
+  "rounds": [
+   {
+    "main": [
+     8,
+     13,
+     21,
+     34,
+     36,
+     40,
+     42
+    ],
+    "extra": [
+     10,
+     27,
+     15
+    ],
+    "extra_labels": [
+     "Supplementary",
+     "Supplementary",
+     "Supplementary"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 6 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 11,
+    "prize_per_winner": "A$57,815.90"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers",
+    "winners": 150,
+    "prize_per_winner": "A$5,010.70"
+   },
+   {
+    "tier": "Division 4 — 5 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 1471,
+    "prize_per_winner": "A$393.05"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers",
+    "winners": 8466,
+    "prize_per_winner": "A$54.65"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers",
+    "winners": 213323,
+    "prize_per_winner": "A$26.85"
+   },
+   {
+    "tier": "Division 7 — 3 Winning Numbers + 1 or 2 or 3 Supplementary Numbers",
+    "winners": 557482,
+    "prize_per_winner": "A$16.50"
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Fiji through Pacific Lottery Network outlets",
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 52,
+ "game": "joker",
+ "game_name": "Joker",
+ "rounds": [
+  {
+   "main": [
+    8,
+    5,
+    1,
+    2,
+    6,
+    7
+   ]
+  }
+ ],
+ "extra_text": "Concurso 52/2026 · Joker: 8 5 1 2 6 7",
+ "next_draw_date": "2027-01-02",
+ "source_url": "https://www.jogoscruzvermelha.cv/games/totoloto/results",
+ "next_jackpot": "CVE 11.500.000$",
+ "scraped_at": "2026-12-29T11:07:35+00:00"
+}

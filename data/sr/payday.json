@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-24",
+ "draw_no": null,
+ "rounds": [
+  {
+   "main": [
+    2,
+    20,
+    24,
+    27
+   ]
+  }
+ ],
+ "next_draw_date": "2026-12-29",
+ "game": "payday",
+ "game_name": "Payday",
+ "source_url": "https://surinaamselotto.com/resultaten",
+ "scraped_at": "2026-12-29T11:05:18+00:00"
+}
