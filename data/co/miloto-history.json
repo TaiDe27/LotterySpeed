@@ -13,25 +13,9 @@
     ],
     "extra": []
    }
-  ]
- },
- {
-  "date": "2026-12-28",
-  "draw_no": null,
+  ],
   "game": "miloto",
   "game_name": "MiLoto",
-  "rounds": [
-   {
-    "main": [
-     15,
-     18,
-     24,
-     35,
-     38
-    ],
-    "extra": []
-   }
-  ],
   "source_url": "https://www.baloto.com/miloto/resultados/"
  },
  {
@@ -48,25 +32,9 @@
     ],
     "extra": []
    }
-  ]
- },
- {
-  "date": "2026-12-25",
-  "draw_no": null,
+  ],
   "game": "miloto",
   "game_name": "MiLoto",
-  "rounds": [
-   {
-    "main": [
-     15,
-     24,
-     29,
-     30,
-     33
-    ],
-    "extra": []
-   }
-  ],
   "source_url": "https://www.baloto.com/miloto/resultados/"
  },
  {

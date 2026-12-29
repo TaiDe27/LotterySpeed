@@ -18,30 +18,9 @@
      "Superbalota"
     ]
    }
-  ]
- },
- {
-  "date": "2026-12-28",
-  "draw_no": null,
+  ],
   "game": "baloto",
   "game_name": "Baloto",
-  "rounds": [
-   {
-    "main": [
-     10,
-     12,
-     17,
-     27,
-     35
-    ],
-    "extra": [
-     4
-    ],
-    "extra_labels": [
-     "Superbalota"
-    ]
-   }
-  ],
   "source_url": "https://www.baloto.com/resultados"
  },
  {
@@ -63,30 +42,9 @@
      "Superbalota"
     ]
    }
-  ]
- },
- {
-  "date": "2026-12-26",
-  "draw_no": null,
+  ],
   "game": "baloto",
   "game_name": "Baloto",
-  "rounds": [
-   {
-    "main": [
-     3,
-     8,
-     36,
-     37,
-     38
-    ],
-    "extra": [
-     6
-    ],
-    "extra_labels": [
-     "Superbalota"
-    ]
-   }
-  ],
   "source_url": "https://www.baloto.com/resultados"
  },
  {
