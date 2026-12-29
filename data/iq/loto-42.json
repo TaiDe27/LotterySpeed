@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 48,
+ "game": "loto-42",
+ "game_name": "Loto 42",
+ "source_url": "https://loto.iq/en/results",
+ "rounds": [
+  {
+   "main": [
+    5,
+    19,
+    24,
+    30,
+    35,
+    42
+   ],
+   "extra": [
+    16
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "jackpot": "114,095,990 IQD",
+ "scraped_at": "2026-12-29T05:49:00+00:00"
+}
