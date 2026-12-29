@@ -1,7 +1,24 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     7,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Multi X: Afternoon FP"
+ },
+ {
   "date": "2026-12-28",
   "draw_no": null,
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
   "rounds": [
    {
     "label": "Afternoon",

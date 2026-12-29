@@ -1,7 +1,25 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     6,
+     7,
+     0
+    ]
+   }
+  ],
+  "extra_text": "Multi X: Afternoon 5X"
+ },
+ {
   "date": "2026-12-28",
   "draw_no": null,
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
   "rounds": [
    {
     "label": "Afternoon",
