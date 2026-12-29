@@ -1,5 +1,134 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_no": 206,
+  "rounds": [
+   {
+    "label": "Bari",
+    "main": [
+     88,
+     42,
+     55,
+     9,
+     49
+    ],
+    "extra": []
+   },
+   {
+    "label": "Cagliari",
+    "main": [
+     53,
+     60,
+     34,
+     66,
+     32
+    ],
+    "extra": []
+   },
+   {
+    "label": "Firenze",
+    "main": [
+     75,
+     52,
+     12,
+     42,
+     36
+    ],
+    "extra": []
+   },
+   {
+    "label": "Genova",
+    "main": [
+     15,
+     84,
+     73,
+     71,
+     34
+    ],
+    "extra": []
+   },
+   {
+    "label": "Milano",
+    "main": [
+     62,
+     20,
+     67,
+     23,
+     73
+    ],
+    "extra": []
+   },
+   {
+    "label": "Napoli",
+    "main": [
+     47,
+     36,
+     10,
+     40,
+     67
+    ],
+    "extra": []
+   },
+   {
+    "label": "Palermo",
+    "main": [
+     27,
+     17,
+     5,
+     81,
+     9
+    ],
+    "extra": []
+   },
+   {
+    "label": "Roma",
+    "main": [
+     73,
+     64,
+     23,
+     54,
+     56
+    ],
+    "extra": []
+   },
+   {
+    "label": "Torino",
+    "main": [
+     32,
+     57,
+     23,
+     78,
+     90
+    ],
+    "extra": []
+   },
+   {
+    "label": "Venezia",
+    "main": [
+     64,
+     85,
+     41,
+     23,
+     31
+    ],
+    "extra": []
+   },
+   {
+    "label": "Nazionale",
+    "main": [
+     20,
+     33,
+     69,
+     37,
+     13
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Simbolotto (Venezia): 11 Topi, 30 Cacio, 9 Culla, 21 Lupo, 39 Forbici"
+ },
+ {
   "date": "2026-12-24",
   "draw_no": 205,
   "rounds": [

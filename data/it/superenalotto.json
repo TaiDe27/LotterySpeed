@@ -1,22 +1,22 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "game": "superenalotto",
  "game_name": "SuperEnalotto",
- "draw_no": 206,
+ "draw_no": 207,
  "rounds": [
   {
    "label": null,
    "main": [
-    42,
-    46,
-    52,
-    55,
+    10,
+    18,
     60,
-    74
+    65,
+    85,
+    89
    ],
    "extra": [
-    21,
-    57
+    86,
+    21
    ],
    "extra_labels": [
     "Jolly",
@@ -37,40 +37,40 @@
   },
   {
    "tier": "5",
-   "winners": 2,
-   "prize_per_winner": "99.149,59 €"
+   "winners": 6,
+   "prize_per_winner": "27.795,31 €"
   },
   {
    "tier": "4",
-   "winners": 481,
-   "prize_per_winner": "418,12 €"
+   "winners": 540,
+   "prize_per_winner": "314,05 €"
   },
   {
    "tier": "3",
-   "winners": 17308,
-   "prize_per_winner": "35,07 €"
+   "winners": 18873,
+   "prize_per_winner": "27,07 €"
   },
   {
    "tier": "4 Stella",
-   "winners": 3,
-   "prize_per_winner": "41.812,00 €"
+   "winners": 2,
+   "prize_per_winner": "31.405,00 €"
   },
   {
    "tier": "3 Stella",
-   "winners": 117,
-   "prize_per_winner": "3.507,00 €"
+   "winners": 93,
+   "prize_per_winner": "2.707,00 €"
   },
   {
    "tier": "2 Stella",
-   "winners": 1527,
+   "winners": 1672,
    "prize_per_winner": "100,00 €"
   }
  ],
- "next_draw_date": "2026-12-28",
- "next_jackpot": "73.200.000,00 €",
+ "next_draw_date": "2026-12-29",
+ "next_jackpot": "74.100.000,00 €",
  "next_draw_promo": null,
  "acumulado": true,
- "jackpot": "73.200.000,00 €",
+ "jackpot": "74.100.000,00 €",
  "source_url": "https://www.superenalotto.it/",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+ "scraped_at": "2026-12-28T20:06:47+00:00"
 }

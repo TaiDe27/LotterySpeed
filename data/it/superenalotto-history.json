@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_no": 207,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     10,
+     18,
+     60,
+     65,
+     85,
+     89
+    ],
+    "extra": [
+     86,
+     21
+    ],
+    "extra_labels": [
+     "Jolly",
+     "SuperStar"
+    ]
+   }
+  ],
+  "jackpot": "74.100.000,00 €"
+ },
+ {
   "date": "2026-12-24",
   "draw_no": 206,
   "rounds": [
