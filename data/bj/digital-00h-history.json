@@ -1,7 +1,26 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 495,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     1,
+     9,
+     40,
+     69,
+     77
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 492,
+  "game": "digital-00h",
+  "game_name": "Loto 5/90 Digital 00H",
   "rounds": [
    {
     "label": "Gagnants",
@@ -14,7 +33,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://lnbloto.bj/results"
  },
  {
   "date": "2026-12-28",
@@ -210,26 +230,6 @@
      60,
      76,
      90
-    ],
-    "extra": []
-   }
-  ],
-  "source_url": "https://lnbloto.bj/results"
- },
- {
-  "date": "2026-12-18",
-  "draw_no": 459,
-  "game": "digital-00h",
-  "game_name": "Loto 5/90 Digital 00H",
-  "rounds": [
-   {
-    "label": "Gagnants",
-    "main": [
-     15,
-     40,
-     47,
-     74,
-     85
     ],
     "extra": []
    }
