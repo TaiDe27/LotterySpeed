@@ -1,19 +1,19 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-29",
  "draw_no": null,
  "game": "paabu",
  "game_name": "Faso Loto Paabu",
  "rounds": [
   {
    "main": [
-    17,
-    70,
-    84,
-    86,
-    87
+    26,
+    39,
+    62,
+    72,
+    78
    ]
   }
  ],
  "source_url": "https://www.fasoloto.bf/resultats",
- "scraped_at": "2026-12-29T05:52:24+00:00"
+ "scraped_at": "2026-12-29T15:35:27+00:00"
 }
