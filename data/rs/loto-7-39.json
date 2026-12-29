@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-25",
+ "draw_no": 103,
+ "game": "loto-7-39",
+ "game_name": "Loto 7/39",
+ "rounds": [
+  {
+   "main": [
+    1,
+    6,
+    8,
+    10,
+    15,
+    34,
+    38
+   ],
+   "label": "Loto"
+  },
+  {
+   "main": [
+    2,
+    4,
+    7,
+    28,
+    34,
+    36,
+    39
+   ],
+   "label": "Loto Plus"
+  }
+ ],
+ "extra_text": "Džoker: 027142",
+ "source_url": "https://www.lutrija.rs/",
+ "prize_breakdown": [
+  {
+   "tier": "7 pogodaka",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "6 pogodaka",
+   "winners": 6,
+   "prize_per_winner": "732.493,75 RSD"
+  },
+  {
+   "tier": "5 pogodaka",
+   "winners": 144,
+   "prize_per_winner": "30.520,57 RSD"
+  },
+  {
+   "tier": "4 pogotka",
+   "winners": 3209,
+   "prize_per_winner": "1.500 RSD"
+  },
+  {
+   "tier": "3 pogotka",
+   "winners": 25433,
+   "prize_per_winner": "150 RSD"
+  }
+ ]
+}

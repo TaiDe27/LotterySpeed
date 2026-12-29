@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 103,
+ "game": "loto-5",
+ "game_name": "Loto 5",
+ "rounds": [
+  {
+   "main": [
+    15,
+    20,
+    28,
+    33,
+    35
+   ],
+   "label": "Loto 5",
+   "extra": [
+    10
+   ],
+   "extra_labels": [
+    "+1"
+   ]
+  }
+ ],
+ "extra_text": "Džoker: 927680",
+ "source_url": "https://www.lutrija.rs/",
+ "prize_breakdown": [
+  {
+   "tier": "5 + 1",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "5 + 0",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "4 + 1",
+   "winners": 1,
+   "prize_per_winner": "224.480,25 RSD"
+  },
+  {
+   "tier": "4 + 0",
+   "winners": 2,
+   "prize_per_winner": "59.073,75 RSD"
+  },
+  {
+   "tier": "3 + 0 / 3 + 1",
+   "winners": 192,
+   "prize_per_winner": "500 RSD"
+  },
+  {
+   "tier": "2 + 1 / 1 + 1",
+   "winners": 735,
+   "prize_per_winner": "100 RSD"
+  }
+ ]
+}

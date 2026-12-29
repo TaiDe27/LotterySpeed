@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 103,
+ "game": "loto-7",
+ "game_name": "Loto 7",
+ "rounds": [
+  {
+   "main": [
+    2,
+    7,
+    8,
+    9,
+    18,
+    22,
+    35
+   ],
+   "extra": [
+    5
+   ],
+   "extra_labels": [
+    "Dopunski broj"
+   ]
+  }
+ ],
+ "source_url": "https://www.lotteryextreme.com/croatia/loto7-results",
+ "extra_text": "Joker: 843773",
+ "scraped_at": "2026-12-29T10:39:51+00:00"
+}

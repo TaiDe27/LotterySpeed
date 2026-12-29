@@ -1,0 +1,149 @@
+[
+ {
+  "date": "2026-12-25",
+  "draw_no": 1784,
+  "rounds": [
+   {
+    "main": [
+     27,
+     30,
+     33,
+     36,
+     48
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 1783,
+  "rounds": [
+   {
+    "main": [
+     9,
+     17,
+     21,
+     30,
+     48
+    ],
+    "extra": [
+     14
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 1782,
+  "rounds": [
+   {
+    "main": [
+     6,
+     10,
+     12,
+     26,
+     49
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 1781,
+  "rounds": [
+   {
+    "main": [
+     3,
+     17,
+     37,
+     41,
+     42
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 1780,
+  "rounds": [
+   {
+    "main": [
+     25,
+     26,
+     38,
+     46,
+     49
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 1779,
+  "rounds": [
+   {
+    "main": [
+     8,
+     15,
+     21,
+     22,
+     38
+    ],
+    "extra": [
+     12
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 1778,
+  "rounds": [
+   {
+    "main": [
+     4,
+     15,
+     21,
+     39,
+     46
+    ],
+    "extra": [
+     16
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ }
+]

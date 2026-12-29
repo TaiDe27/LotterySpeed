@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 3998,
+ "game": "lotto",
+ "game_name": "Lotto",
+ "rounds": [
+  {
+   "main": [
+    15,
+    18,
+    21,
+    26,
+    27,
+    37
+   ],
+   "extra": [
+    6
+   ],
+   "extra_labels": [
+    "המספר החזק"
+   ]
+  }
+ ],
+ "source_url": "https://pais.co.il/info/live.aspx",
+ "next_jackpot": "₪5,000,000 · Double Lotto ₪10,000,000"
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": 54165,
+  "rounds": [
+   {
+    "main": [],
+    "label": "11:00"
+   }
+  ],
+  "extra_text": "7♠ · 8♥ · J♦ · 10♣"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 54164,
+  "rounds": [
+   {
+    "main": [],
+    "label": "09:00"
+   }
+  ],
+  "extra_text": "9♠ · K♥ · A♦ · K♣"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 54163,
+  "rounds": [
+   {
+    "main": [],
+    "label": "21:00"
+   }
+  ],
+  "extra_text": "10♠ · 8♥ · 8♦ · 10♣"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 54162,
+  "rounds": [
+   {
+    "main": [],
+    "label": "19:00"
+   }
+  ],
+  "extra_text": "K♠ · 8♥ · 10♦ · 8♣"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 54161,
+  "rounds": [
+   {
+    "main": [],
+    "label": "17:00"
+   }
+  ],
+  "extra_text": "A♠ · 7♥ · K♦ · K♣"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 54160,
+  "rounds": [
+   {
+    "main": [],
+    "label": "15:00"
+   }
+  ],
+  "extra_text": "9♠ · A♥ · 9♦ · 10♣"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 54159,
+  "rounds": [
+   {
+    "main": [],
+    "label": "13:00"
+   }
+  ],
+  "extra_text": "K♠ · 9♥ · 10♦ · J♣"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 54158,
+  "rounds": [
+   {
+    "main": [],
+    "label": "11:00"
+   }
+  ],
+  "extra_text": "K♠ · 8♥ · J♦ · J♣"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 54157,
+  "rounds": [
+   {
+    "main": [],
+    "label": "09:00"
+   }
+  ],
+  "extra_text": "A♠ · K♥ · K♦ · 9♣"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 54156,
+  "rounds": [
+   {
+    "main": [],
+    "label": "21:00"
+   }
+  ],
+  "extra_text": "8♠ · J♥ · J♦ · 7♣"
+ }
+]

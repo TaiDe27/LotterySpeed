@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 2844,
+ "game": "daily-lotto",
+ "game_name": "Daily Lotto",
+ "rounds": [
+  {
+   "main": [
+    10,
+    15,
+    17,
+    26,
+    34
+   ]
+  }
+ ],
+ "source_url": "https://www.lottery.co.za/daily-lotto/results",
+ "scraped_at": "2026-12-29T10:40:07+00:00"
+}

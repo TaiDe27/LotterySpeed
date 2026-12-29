@@ -1,0 +1,186 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 103,
+  "rounds": [
+   {
+    "main": [
+     15,
+     20,
+     28,
+     33,
+     35
+    ],
+    "label": "Loto 5",
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "+1"
+    ]
+   }
+  ],
+  "extra_text": "Džoker: 927680"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 102,
+  "rounds": [
+   {
+    "main": [
+     8,
+     20,
+     24,
+     25,
+     29
+    ],
+    "label": "Loto 5",
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "+1"
+    ]
+   }
+  ],
+  "extra_text": "Džoker: 689783"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 101,
+  "rounds": [
+   {
+    "main": [
+     6,
+     15,
+     21,
+     25,
+     35
+    ],
+    "label": "Loto 5",
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "+1"
+    ]
+   }
+  ],
+  "extra_text": "Džoker: 493408"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 100,
+  "rounds": [
+   {
+    "main": [
+     7,
+     10,
+     11,
+     24,
+     33
+    ],
+    "label": "Loto 5",
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "+1"
+    ]
+   }
+  ],
+  "extra_text": "Džoker: 660324"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 99,
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     8,
+     17,
+     29
+    ],
+    "label": "Loto 5",
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "+1"
+    ]
+   }
+  ],
+  "extra_text": "Džoker: 933063"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 98,
+  "rounds": [
+   {
+    "main": [
+     11,
+     27,
+     30,
+     32,
+     33
+    ],
+    "label": "Loto 5",
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "+1"
+    ]
+   }
+  ],
+  "extra_text": "Džoker: 774725"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 97,
+  "rounds": [
+   {
+    "main": [
+     5,
+     6,
+     20,
+     23,
+     25
+    ],
+    "label": "Loto 5",
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "+1"
+    ]
+   }
+  ],
+  "extra_text": "Džoker: 090621"
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": 96,
+  "rounds": [
+   {
+    "main": [
+     1,
+     14,
+     20,
+     22,
+     26
+    ],
+    "label": "Loto 5",
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "+1"
+    ]
+   }
+  ],
+  "extra_text": "Džoker: 953645"
+ }
+]
