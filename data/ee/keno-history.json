@@ -1,7 +1,73 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 23202,
+  "rounds": [
+   {
+    "main": [
+     4,
+     7,
+     8,
+     11,
+     15,
+     16,
+     20,
+     24,
+     27,
+     28,
+     29,
+     30,
+     32,
+     36,
+     39,
+     40,
+     43,
+     56,
+     58,
+     59
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 23201,
+  "game": "keno",
+  "game_name": "Keno",
+  "source_url": "https://www.eestiloto.ee/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     5,
+     8,
+     9,
+     13,
+     15,
+     16,
+     18,
+     25,
+     28,
+     33,
+     34,
+     37,
+     38,
+     41,
+     42,
+     53,
+     58,
+     64
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 23200,
+  "game": "keno",
+  "game_name": "Keno",
+  "source_url": "https://www.eestiloto.ee/",
   "rounds": [
    {
     "main": [
