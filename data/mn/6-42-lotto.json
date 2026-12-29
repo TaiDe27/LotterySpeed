@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 215,
+ "game": "6-42-lotto",
+ "game_name": "6/42 Лотто",
+ "source_url": "https://www.642lotto.mn/",
+ "rounds": [
+  {
+   "main": [
+    12,
+    13,
+    16,
+    26,
+    28,
+    39
+   ]
+  }
+ ],
+ "jackpot": "384 000 000 ₮",
+ "prize_breakdown": [
+  {
+   "tier": "6 тоо таарсан (Жекпот)",
+   "winners": 0,
+   "prize_per_winner": "384 000 000 ₮"
+  },
+  {
+   "tier": "5 тоо таарсан",
+   "winners": 1,
+   "prize_per_winner": "5 000 000 ₮"
+  },
+  {
+   "tier": "4 тоо таарсан",
+   "winners": 6,
+   "prize_per_winner": "100 000 ₮"
+  },
+  {
+   "tier": "3 тоо таарсан",
+   "winners": 144,
+   "prize_per_winner": "10 000 ₮"
+  }
+ ],
+ "next_draw_date": "2027-01-03",
+ "next_jackpot": "385 000 000 ₮",
+ "scraped_at": "2026-12-29T05:47:41+00:00"
+}
