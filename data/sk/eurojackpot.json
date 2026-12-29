@@ -1,24 +1,24 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "draw_no": null,
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
  "prize_breakdown": [],
  "source_url": "https://www.tipos.sk/loterie/eurojackpot",
- "next_draw_date": "2026-12-29",
- "next_jackpot": "79 000 000 €",
+ "next_draw_date": "2027-01-01",
+ "next_jackpot": "93 000 000 €",
  "rounds": [
   {
    "main": [
-    8,
-    29,
-    34,
-    44,
-    49
+    6,
+    7,
+    21,
+    35,
+    47
    ],
    "extra": [
-    2,
-    6
+    4,
+    12
    ],
    "extra_labels": [
     "Euročísla",
@@ -26,6 +26,6 @@
    ]
   }
  ],
- "extra_text": "JOKER: 9 2 9 5 5 6",
- "scraped_at": "2026-12-28T12:04:28+00:00"
+ "extra_text": "JOKER: 6 9 6 7 7 4",
+ "scraped_at": "2026-12-29T19:35:32+00:00"
 }
