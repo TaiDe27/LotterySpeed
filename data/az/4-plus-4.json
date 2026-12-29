@@ -1,27 +1,27 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "game": "4-plus-4",
  "game_name": "4+4",
- "draw_no": 26525,
+ "draw_no": 26532,
  "rounds": [
   {
    "label": "A",
    "extra": [],
    "main": [
-    5,
-    10,
-    17,
-    19
+    2,
+    9,
+    11,
+    17
    ]
   },
   {
    "label": "B",
    "extra": [],
    "main": [
-    6,
-    9,
+    4,
+    8,
     12,
-    19
+    17
    ]
   }
  ],
@@ -32,5 +32,5 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.azerlotereya.com/lotereya-neticeleri",
- "scraped_at": "2026-12-29T16:05:38+00:00"
+ "scraped_at": "2026-12-29T16:07:11+00:00"
 }
