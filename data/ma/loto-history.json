@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_no": 155,
+  "rounds": [
+   {
+    "main": [
+     1,
+     6,
+     19,
+     29,
+     33,
+     34
+    ],
+    "extra": [
+     25
+    ],
+    "extra_labels": [
+     "Numéro complémentaire"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 154,
   "rounds": [

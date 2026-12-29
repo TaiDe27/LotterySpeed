@@ -1,25 +1,26 @@
 {
- "date": "2026-12-26",
- "draw_no": 154,
+ "date": "2026-12-28",
+ "draw_no": 155,
  "game": "loto",
  "game_name": "Loto",
  "rounds": [
   {
    "main": [
-    2,
-    16,
-    20,
-    35,
-    45,
-    48
+    1,
+    6,
+    19,
+    29,
+    33,
+    34
    ],
    "extra": [
-    42
+    25
    ],
    "extra_labels": [
     "Numéro complémentaire"
    ]
   }
  ],
- "source_url": "https://www.instagram.com/reel/DhbYW9Bk65h/"
+ "provisional": false,
+ "source_url": "https://www.instagram.com/lotomarocofficiel/reel/DhgjtZogEpQ/"
 }
