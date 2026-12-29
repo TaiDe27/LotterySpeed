@@ -1,7 +1,26 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 8010,
+  "rounds": [
+   {
+    "main": [
+     1,
+     6,
+     8,
+     11,
+     16
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 1X"
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 8009,
+  "game": "cash-pot",
+  "game_name": "Cash Pot",
+  "source_url": "https://www.nlcbgames.com/",
   "rounds": [
    {
     "main": [
