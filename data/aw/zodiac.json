@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "draw_no": 5200,
+ "draw_no": 6843,
  "rounds": [
   {
    "label": "Midday",
@@ -10,11 +10,20 @@
     4,
     9
    ]
+  },
+  {
+   "label": "Evening",
+   "main": [
+    0,
+    7,
+    4,
+    2
+   ]
   }
  ],
- "extra_text": "Midday sign: Aries",
+ "extra_text": "Midday sign: Aries · Evening sign: Piscis",
  "game": "zodiac",
  "game_name": "Zodiac",
  "source_url": "https://www.lottoaruba.com/?results=6",
- "scraped_at": "2026-12-29T23:37:18+00:00"
+ "scraped_at": "2026-12-29T23:57:18+00:00"
 }
