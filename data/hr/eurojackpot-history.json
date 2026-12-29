@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 1020,
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     21,
+     35,
+     47
+    ],
+    "extra": [
+     4,
+     12
+    ],
+    "extra_labels": [
+     "Eurobroj",
+     "Eurobroj"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "draw_no": 1019,
   "rounds": [
@@ -273,32 +296,6 @@
     "extra": [
      5,
      9
-    ],
-    "extra_labels": [
-     "Eurobroj",
-     "Eurobroj"
-    ]
-   }
-  ],
-  "source_url": "https://www.lotteryextreme.com/eurojackpot/results"
- },
- {
-  "date": "2026-11-17",
-  "draw_no": 1008,
-  "game": "eurojackpot",
-  "game_name": "Eurojackpot",
-  "rounds": [
-   {
-    "main": [
-     1,
-     5,
-     7,
-     15,
-     19
-    ],
-    "extra": [
-     1,
-     11
     ],
     "extra_labels": [
      "Eurobroj",
