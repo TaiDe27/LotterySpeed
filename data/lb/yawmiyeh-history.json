@@ -1,7 +1,46 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_no": 1701,
+  "rounds": [
+   {
+    "label": "Yawmiyeh 3",
+    "main": [
+     9,
+     1,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Yawmiyeh 4",
+    "main": [
+     8,
+     5,
+     7,
+     8
+    ],
+    "extra": []
+   },
+   {
+    "label": "Yawmiyeh 5",
+    "main": [
+     3,
+     5,
+     7,
+     6,
+     2
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "draw_no": 1700,
+  "game": "yawmiyeh",
+  "game_name": "Yawmiyeh",
+  "source_url": "https://www.lldj.com/en/LatestResults/Yawmiyeh?draw=1700",
   "rounds": [
    {
     "label": "Yawmiyeh 3",

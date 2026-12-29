@@ -1,7 +1,26 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_no": 2479,
+  "rounds": [
+   {
+    "main": [
+     9,
+     7,
+     8,
+     9,
+     4
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "draw_no": 2478,
+  "game": "zeed",
+  "game_name": "Zeed",
+  "source_url": "https://www.lldj.com/en/LatestResults/Zeed?draw=2478",
   "rounds": [
    {
     "main": [
@@ -12,6 +31,13 @@
      1
     ],
     "extra": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5-digit number 27011",
+    "winners": 3,
+    "prize_per_winner": "364,424,152 LBP"
    }
   ]
  },

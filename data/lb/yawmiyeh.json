@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "draw_no": 1700,
+ "date": "2026-12-28",
+ "draw_no": 1701,
  "game": "yawmiyeh",
  "game_name": "Yawmiyeh",
  "source_url": "https://www.lldj.com/en/LatestResults/Yawmiyeh",
@@ -8,33 +8,33 @@
   {
    "label": "Yawmiyeh 3",
    "main": [
-    3,
-    3,
-    7
+    9,
+    1,
+    6
    ],
    "extra": []
   },
   {
    "label": "Yawmiyeh 4",
    "main": [
-    2,
-    9,
-    0,
-    3
+    8,
+    5,
+    7,
+    8
    ],
    "extra": []
   },
   {
    "label": "Yawmiyeh 5",
    "main": [
-    8,
-    9,
-    4,
-    8,
-    9
+    3,
+    5,
+    7,
+    6,
+    2
    ],
    "extra": []
   }
  ],
- "scraped_at": "2026-12-28T13:39:05+00:00"
+ "scraped_at": "2026-12-29T19:08:53+00:00"
 }
