@@ -1,6 +1,24 @@
 [
  {
   "date": "2026-12-29",
+  "time": "21:00",
+  "draw_no": 2325,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     15,
+     20
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "winners": null,
+  "provisional": true
+ },
+ {
+  "date": "2026-12-29",
   "time": "17:00",
   "draw_no": 2324,
   "rounds": [
@@ -491,22 +509,5 @@
   ],
   "jackpot": "₱4,000.00",
   "winners": 1001
- },
- {
-  "date": "2026-12-19",
-  "time": "17:00",
-  "draw_no": 2294,
-  "rounds": [
-   {
-    "label": null,
-    "main": [
-     3,
-     23
-    ],
-    "extra": []
-   }
-  ],
-  "jackpot": "₱4,000.00",
-  "winners": 325
  }
 ]
