@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 2026532,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     7,
+     21,
+     35,
+     47
+    ],
+    "extra": [
+     4,
+     12
+    ],
+    "extra_labels": [
+     "Euročíslo",
+     "Euročíslo"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "draw_no": 2026525,
   "rounds": [
@@ -223,30 +247,5 @@
    }
   ],
   "extra_text": "Extra 6: 3 2 1 4 9 8"
- },
- {
-  "date": "2026-11-24",
-  "draw_no": 2026482,
-  "rounds": [
-   {
-    "label": null,
-    "main": [
-     22,
-     32,
-     35,
-     36,
-     40
-    ],
-    "extra": [
-     3,
-     9
-    ],
-    "extra_labels": [
-     "Euročíslo",
-     "Euročíslo"
-    ]
-   }
-  ],
-  "extra_text": "Extra 6: 1 8 5 4 6 1"
  }
 ]
