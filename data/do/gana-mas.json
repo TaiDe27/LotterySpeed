@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "draw_no": null,
  "game": "gana-mas",
  "game_name": "Gana Más (Tarde)",
@@ -7,13 +7,13 @@
   {
    "label": "1er · 2do · 3er",
    "main": [
-    11,
-    76,
-    39
+    54,
+    31,
+    17
    ],
    "extra": []
   }
  ],
  "source_url": "https://loterianacional.gob.do/",
- "scraped_at": "2026-12-28T13:44:01+00:00"
+ "scraped_at": "2026-12-29T01:21:36+00:00"
 }
