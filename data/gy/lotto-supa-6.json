@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-23",
+ "draw_no": null,
+ "game": "lotto-supa-6",
+ "game_name": "Lotto Supa 6",
+ "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+ "rounds": [
+  {
+   "main": [
+    9,
+    15,
+    18,
+    20,
+    24,
+    28
+   ],
+   "extra": [
+    19
+   ],
+   "extra_labels": [
+    "Bonus Ball"
+   ]
+  }
+ ],
+ "extra_text": "Free Ticket Letter: K",
+ "next_jackpot": "GY$4 million",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-29T05:57:29+00:00"
+}

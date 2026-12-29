@@ -1,0 +1,227 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     2,
+     4,
+     3
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     5,
+     0,
+     4
+    ]
+   }
+  ],
+  "extra_text": "Multi X: Afternoon 2X · Evening FP"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     4,
+     9,
+     9
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     9,
+     7,
+     1
+    ]
+   }
+  ],
+  "extra_text": "Multi X: Afternoon 2X · Evening 2X"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     9,
+     7,
+     6
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     5,
+     6,
+     4
+    ]
+   }
+  ],
+  "extra_text": "Multi X: Afternoon 2X · Evening FP"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     6,
+     7,
+     6
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     0,
+     2,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     4,
+     6,
+     6
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     7,
+     6,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     7,
+     0,
+     8
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     4,
+     2,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": null,
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     7,
+     1,
+     9
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     6,
+     7,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     7,
+     9,
+     7
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     1,
+     4,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     8,
+     0,
+     8
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     9,
+     6,
+     9
+    ]
+   }
+  ]
+ }
+]

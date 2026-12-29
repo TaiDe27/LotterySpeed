@@ -1,0 +1,233 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     15,
+     18,
+     20,
+     24,
+     28
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "Bonus Ball"
+    ]
+   }
+  ],
+  "extra_text": "Free Ticket Letter: K"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "lotto-supa-6",
+  "game_name": "Lotto Supa 6",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     6,
+     15,
+     18,
+     26
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Bonus Ball"
+    ]
+   }
+  ],
+  "extra_text": "Free Ticket Letter: D"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "lotto-supa-6",
+  "game_name": "Lotto Supa 6",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "main": [
+     11,
+     12,
+     13,
+     14,
+     16,
+     27
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Bonus Ball"
+    ]
+   }
+  ],
+  "extra_text": "Free Ticket Letter: F"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "game": "lotto-supa-6",
+  "game_name": "Lotto Supa 6",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "main": [
+     8,
+     10,
+     16,
+     17,
+     18,
+     27
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "Bonus Ball"
+    ]
+   }
+  ],
+  "extra_text": "Free Ticket Letter: L"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": null,
+  "game": "lotto-supa-6",
+  "game_name": "Lotto Supa 6",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     6,
+     13,
+     21,
+     28
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Bonus Ball"
+    ]
+   }
+  ],
+  "extra_text": "Free Ticket Letter: G"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": null,
+  "game": "lotto-supa-6",
+  "game_name": "Lotto Supa 6",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     12,
+     14,
+     19,
+     26
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Bonus Ball"
+    ]
+   }
+  ],
+  "extra_text": "Free Ticket Letter: C"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": null,
+  "game": "lotto-supa-6",
+  "game_name": "Lotto Supa 6",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     8,
+     9,
+     20,
+     25
+    ],
+    "extra": [
+     17
+    ],
+    "extra_labels": [
+     "Bonus Ball"
+    ]
+   }
+  ],
+  "extra_text": "Free Ticket Letter: B"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": null,
+  "game": "lotto-supa-6",
+  "game_name": "Lotto Supa 6",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     12,
+     20,
+     24,
+     26
+    ],
+    "extra": [
+     28
+    ],
+    "extra_labels": [
+     "Bonus Ball"
+    ]
+   }
+  ],
+  "extra_text": "Free Ticket Letter: M"
+ },
+ {
+  "date": "2026-11-25",
+  "draw_no": null,
+  "game": "lotto-supa-6",
+  "game_name": "Lotto Supa 6",
+  "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+  "rounds": [
+   {
+    "main": [
+     8,
+     14,
+     21,
+     24,
+     25,
+     27
+    ],
+    "extra": [
+     28
+    ],
+    "extra_labels": [
+     "Bonus Ball"
+    ]
+   }
+  ],
+  "extra_text": "Free Ticket Letter: E"
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "pick-2",
+ "game_name": "Pick 2",
+ "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+ "rounds": [
+  {
+   "label": "Afternoon",
+   "main": [
+    5,
+    1
+   ]
+  },
+  {
+   "label": "Evening",
+   "main": [
+    7,
+    2
+   ]
+  }
+ ],
+ "extra_text": "Multi X: Afternoon FP · Evening 5X",
+ "scraped_at": "2026-12-29T05:57:29+00:00"
+}

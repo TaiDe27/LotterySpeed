@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "daily-millions",
+ "game_name": "Daily Millions",
+ "source_url": "https://www.guyana-lottery.com/lottery/results-archive",
+ "rounds": [
+  {
+   "main": [
+    1,
+    3,
+    7,
+    12,
+    25
+   ]
+  }
+ ],
+ "scraped_at": "2026-12-29T05:57:29+00:00"
+}
