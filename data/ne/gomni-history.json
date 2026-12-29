@@ -1,0 +1,119 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": 4744,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     10,
+     31,
+     39,
+     60,
+     61
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 4743,
+  "game": "gomni",
+  "game_name": "Loto Balsa Gomni",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     11,
+     13,
+     15,
+     51,
+     68
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 4742,
+  "game": "gomni",
+  "game_name": "Loto Balsa Gomni",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     4,
+     6,
+     8,
+     19,
+     22
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": 4741,
+  "game": "gomni",
+  "game_name": "Loto Balsa Gomni",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     26,
+     30,
+     49,
+     75,
+     76
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-11-26",
+  "draw_no": 4740,
+  "game": "gomni",
+  "game_name": "Loto Balsa Gomni",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     41,
+     50,
+     55,
+     62,
+     71
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-11-19",
+  "draw_no": 4739,
+  "game": "gomni",
+  "game_name": "Loto Balsa Gomni",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     11,
+     55,
+     68,
+     71,
+     85
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ }
+]

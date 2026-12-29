@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-23",
+ "draw_no": 3852,
+ "game": "arziki",
+ "game_name": "Loto Balsa Arziki",
+ "rounds": [
+  {
+   "label": "Gagnants",
+   "main": [
+    8,
+    39,
+    83,
+    85,
+    89
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://info.lonani.ne/resultats?tab=loto",
+ "scraped_at": "2026-12-29T05:48:58+00:00"
+}

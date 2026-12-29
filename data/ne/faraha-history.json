@@ -1,0 +1,119 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 6241,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     11,
+     12,
+     26,
+     44,
+     88
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 6240,
+  "game": "faraha",
+  "game_name": "Loto Balsa Faraha",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     22,
+     31,
+     44,
+     54,
+     71
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 6239,
+  "game": "faraha",
+  "game_name": "Loto Balsa Faraha",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     20,
+     27,
+     39,
+     84,
+     89
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 6238,
+  "game": "faraha",
+  "game_name": "Loto Balsa Faraha",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     44,
+     62,
+     74,
+     88,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 6237,
+  "game": "faraha",
+  "game_name": "Loto Balsa Faraha",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     14,
+     40,
+     43,
+     71,
+     80
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": 6236,
+  "game": "faraha",
+  "game_name": "Loto Balsa Faraha",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     2,
+     26,
+     35,
+     40,
+     80
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ }
+]

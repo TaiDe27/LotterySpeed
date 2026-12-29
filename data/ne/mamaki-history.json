@@ -1,0 +1,119 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 1546,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     4,
+     5,
+     9,
+     27,
+     56
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 1545,
+  "game": "mamaki",
+  "game_name": "Loto Balsa Mamaki",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     3,
+     13,
+     24,
+     37,
+     74
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 1544,
+  "game": "mamaki",
+  "game_name": "Loto Balsa Mamaki",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     17,
+     36,
+     51,
+     53,
+     56
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 1543,
+  "game": "mamaki",
+  "game_name": "Loto Balsa Mamaki",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     16,
+     42,
+     43,
+     67,
+     72
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-11-30",
+  "draw_no": 1542,
+  "game": "mamaki",
+  "game_name": "Loto Balsa Mamaki",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     10,
+     18,
+     23,
+     67,
+     81
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-11-23",
+  "draw_no": 1541,
+  "game": "mamaki",
+  "game_name": "Loto Balsa Mamaki",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     28,
+     34,
+     58,
+     77,
+     83
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ }
+]

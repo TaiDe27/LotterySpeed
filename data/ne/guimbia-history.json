@@ -1,0 +1,119 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": 7231,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     22,
+     35,
+     56,
+     72,
+     90
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 7230,
+  "game": "guimbia",
+  "game_name": "Loto Balsa Guimbia",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     18,
+     23,
+     35,
+     40,
+     60
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 7229,
+  "game": "guimbia",
+  "game_name": "Loto Balsa Guimbia",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     4,
+     8,
+     52,
+     54,
+     69
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-12-06",
+  "draw_no": 7228,
+  "game": "guimbia",
+  "game_name": "Loto Balsa Guimbia",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     7,
+     11,
+     28,
+     30,
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-11-29",
+  "draw_no": 7227,
+  "game": "guimbia",
+  "game_name": "Loto Balsa Guimbia",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     4,
+     13,
+     18,
+     70,
+     79
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ },
+ {
+  "date": "2026-11-22",
+  "draw_no": 7226,
+  "game": "guimbia",
+  "game_name": "Loto Balsa Guimbia",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     6,
+     23,
+     45,
+     81,
+     86
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-22",
+ "draw_no": 2836,
+ "game": "soudji",
+ "game_name": "Loto Balsa Soudji",
+ "rounds": [
+  {
+   "label": "Gagnants",
+   "main": [
+    16,
+    30,
+    39,
+    57,
+    83
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://info.lonani.ne/resultats?tab=loto",
+ "scraped_at": "2026-12-29T05:48:58+00:00"
+}

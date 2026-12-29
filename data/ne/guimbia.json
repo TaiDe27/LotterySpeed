@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 7231,
+ "game": "guimbia",
+ "game_name": "Loto Balsa Guimbia",
+ "rounds": [
+  {
+   "label": "Gagnants",
+   "main": [
+    22,
+    35,
+    56,
+    72,
+    90
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://info.lonani.ne/resultats?tab=loto",
+ "scraped_at": "2026-12-29T05:48:58+00:00"
+}
