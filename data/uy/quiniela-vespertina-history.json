@@ -40,6 +40,8 @@
  {
   "date": "2026-12-24",
   "draw_no": null,
+  "game": "quiniela-vespertina",
+  "game_name": "Quiniela Vespertina",
   "rounds": [
    {
     "label": "Premios 1–10",
@@ -73,7 +75,9 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://www.loteria.gub.uy/extractosweb/20261224v.pdf",
+  "next_draw_date": "2026-12-28"
  },
  {
   "date": "2026-12-23",

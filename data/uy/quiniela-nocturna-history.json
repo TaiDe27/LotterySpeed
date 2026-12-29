@@ -35,12 +35,13 @@
     ],
     "extra": []
    }
-  ],
-  "provisional": true
+  ]
  },
  {
   "date": "2026-12-26",
   "draw_no": null,
+  "game": "quiniela-nocturna",
+  "game_name": "Quiniela Nocturna",
   "rounds": [
    {
     "label": "Premios 1–10",
@@ -74,7 +75,9 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://www.loteria.gub.uy/extractosweb/20261226n.pdf",
+  "next_draw_date": "2026-12-28"
  },
  {
   "date": "2026-12-23",

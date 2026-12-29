@@ -28,12 +28,13 @@
     ],
     "extra": []
    }
-  ],
-  "provisional": true
+  ]
  },
  {
   "date": "2026-12-26",
   "draw_no": null,
+  "game": "tombola-nocturna",
+  "game_name": "Tómbola Nocturna",
   "rounds": [
    {
     "main": [
@@ -60,7 +61,9 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://www.loteria.gub.uy/extractosweb/20261226n.pdf",
+  "next_draw_date": "2026-12-28"
  },
  {
   "date": "2026-12-23",
