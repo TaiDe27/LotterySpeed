@@ -1,7 +1,32 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     21,
+     35,
+     47
+    ],
+    "extra": [
+     4,
+     12
+    ],
+    "extra_labels": [
+     "Stjernetal",
+     "Stjernetal"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "draw_no": null,
+  "game": "eurojackpot",
+  "game_name": "Eurojackpot",
   "rounds": [
    {
     "main": [
@@ -20,7 +45,75 @@
      "Stjernetal"
     ]
    }
-  ]
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5+2 rigt.",
+    "winners": 0,
+    "prize_per_winner": "0 kr."
+   },
+   {
+    "tier": "5+1 rigt.",
+    "winners": 0,
+    "prize_per_winner": "14.472.781 kr."
+   },
+   {
+    "tier": "5+0 rigt.",
+    "winners": 0,
+    "prize_per_winner": "2.047.179 kr."
+   },
+   {
+    "tier": "4+2 rigt.",
+    "winners": 3,
+    "prize_per_winner": "37.548 kr."
+   },
+   {
+    "tier": "4+1 rigt.",
+    "winners": 59,
+    "prize_per_winner": "2.281 kr."
+   },
+   {
+    "tier": "3+2 rigt.",
+    "winners": 129,
+    "prize_per_winner": "1.062 kr."
+   },
+   {
+    "tier": "4+0 rigt.",
+    "winners": 148,
+    "prize_per_winner": "819 kr."
+   },
+   {
+    "tier": "2+2 rigt.",
+    "winners": 1830,
+    "prize_per_winner": "190 kr."
+   },
+   {
+    "tier": "3+1 rigt.",
+    "winners": 2507,
+    "prize_per_winner": "165 kr."
+   },
+   {
+    "tier": "3+0 rigt.",
+    "winners": 5605,
+    "prize_per_winner": "137 kr."
+   },
+   {
+    "tier": "1+2 rigt.",
+    "winners": 9948,
+    "prize_per_winner": "89 kr."
+   },
+   {
+    "tier": "2+1 rigt.",
+    "winners": 36728,
+    "prize_per_winner": "77 kr."
+   },
+   {
+    "tier": "EJP annuleret",
+    "winners": 0,
+    "prize_per_winner": "0 kr."
+   }
+  ],
+  "source_url": "https://danskespil.dk/eurojackpot"
  },
  {
   "date": "2026-12-22",

@@ -1,20 +1,20 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "draw_no": null,
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
  "rounds": [
   {
    "main": [
-    8,
-    29,
-    34,
-    44,
-    49
+    6,
+    7,
+    21,
+    35,
+    47
    ],
    "extra": [
-    2,
-    6
+    4,
+    12
    ],
    "extra_labels": [
     "Stjernetal",
@@ -31,57 +31,57 @@
   {
    "tier": "5+1 rigt.",
    "winners": 0,
-   "prize_per_winner": "14.472.781 kr."
+   "prize_per_winner": "7.096.743 kr."
   },
   {
    "tier": "5+0 rigt.",
-   "winners": 0,
-   "prize_per_winner": "2.047.179 kr."
+   "winners": 1,
+   "prize_per_winner": "1.147.221 kr."
   },
   {
    "tier": "4+2 rigt.",
    "winners": 3,
-   "prize_per_winner": "37.548 kr."
+   "prize_per_winner": "41.423 kr."
   },
   {
    "tier": "4+1 rigt.",
-   "winners": 59,
-   "prize_per_winner": "2.281 kr."
+   "winners": 74,
+   "prize_per_winner": "1.894 kr."
   },
   {
    "tier": "3+2 rigt.",
-   "winners": 129,
-   "prize_per_winner": "1.062 kr."
+   "winners": 140,
+   "prize_per_winner": "1.177 kr."
   },
   {
    "tier": "4+0 rigt.",
-   "winners": 148,
-   "prize_per_winner": "819 kr."
+   "winners": 160,
+   "prize_per_winner": "666 kr."
   },
   {
    "tier": "2+2 rigt.",
-   "winners": 1830,
-   "prize_per_winner": "190 kr."
+   "winners": 2105,
+   "prize_per_winner": "218 kr."
   },
   {
    "tier": "3+1 rigt.",
-   "winners": 2507,
-   "prize_per_winner": "165 kr."
+   "winners": 2988,
+   "prize_per_winner": "153 kr."
   },
   {
    "tier": "3+0 rigt.",
-   "winners": 5605,
-   "prize_per_winner": "137 kr."
+   "winners": 6811,
+   "prize_per_winner": "116 kr."
   },
   {
    "tier": "1+2 rigt.",
-   "winners": 9948,
-   "prize_per_winner": "89 kr."
+   "winners": 11128,
+   "prize_per_winner": "112 kr."
   },
   {
    "tier": "2+1 rigt.",
-   "winners": 36728,
-   "prize_per_winner": "77 kr."
+   "winners": 42951,
+   "prize_per_winner": "75 kr."
   },
   {
    "tier": "EJP annuleret",
@@ -90,5 +90,5 @@
   }
  ],
  "source_url": "https://danskespil.dk/eurojackpot",
- "scraped_at": "2026-12-28T12:00:08+00:00"
+ "scraped_at": "2026-12-29T19:35:30+00:00"
 }
