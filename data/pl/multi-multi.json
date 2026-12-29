@@ -3,7 +3,6 @@
  "draw_no": 17237,
  "game": "multi-multi",
  "game_name": "Multi Multi",
- "provisional": true,
  "rounds": [
   {
    "extra": [
@@ -16,6 +15,7 @@
    "main": [
     1,
     9,
+    12,
     13,
     14,
     16,
@@ -28,15 +28,13 @@
     53,
     55,
     61,
+    65,
     66,
     68,
-    69,
     71,
-    72,
     77
    ]
   }
  ],
- "source": "live",
- "source_url": "https://www.youtube.com/watch?v=9yoj_uEA6Mc"
+ "source_url": "https://www.lotto.pl/multi-multi/wyniki-i-wygrane"
 }

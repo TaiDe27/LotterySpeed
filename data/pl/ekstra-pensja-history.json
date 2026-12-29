@@ -1,38 +1,76 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 3888,
+  "rounds": [
+   {
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
+    "main": [
+     9,
+     12,
+     13,
+     19,
+     28
+    ]
+   },
+   {
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
+    "main": [
+     8,
+     9,
+     12,
+     17,
+     18
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 3887,
   "rounds": [
    {
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
     "main": [
      1,
      9,
      26,
      28,
      33
-    ],
-    "label": "Ekstra Pensja",
-    "extra": [
-     4
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    },
    {
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
     "main": [
      2,
      4,
      13,
      18,
      27
-    ],
-    "label": "Ekstra Premia",
-    "extra": [
-     1
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    }
   ]
@@ -42,35 +80,35 @@
   "draw_no": 3886,
   "rounds": [
    {
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
     "main": [
      1,
      11,
      18,
      26,
      29
-    ],
-    "label": "Ekstra Pensja",
-    "extra": [
-     2
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    },
    {
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
     "main": [
      2,
      7,
      17,
      19,
      33
-    ],
-    "label": "Ekstra Premia",
-    "extra": [
-     3
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    }
   ]
@@ -80,35 +118,35 @@
   "draw_no": 3885,
   "rounds": [
    {
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
     "main": [
      2,
      10,
      17,
      19,
      29
-    ],
-    "label": "Ekstra Pensja",
-    "extra": [
-     4
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    },
    {
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
     "main": [
      5,
      12,
      19,
      30,
      35
-    ],
-    "label": "Ekstra Premia",
-    "extra": [
-     2
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    }
   ]
@@ -118,35 +156,35 @@
   "draw_no": 3884,
   "rounds": [
    {
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
     "main": [
      4,
      13,
      17,
      21,
      32
-    ],
-    "label": "Ekstra Pensja",
-    "extra": [
-     1
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    },
    {
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
     "main": [
      7,
      19,
      26,
      27,
      33
-    ],
-    "label": "Ekstra Premia",
-    "extra": [
-     3
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    }
   ]
@@ -156,35 +194,35 @@
   "draw_no": 3883,
   "rounds": [
    {
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
     "main": [
      13,
      17,
      31,
      34,
      35
-    ],
-    "label": "Ekstra Pensja",
-    "extra": [
-     4
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    },
    {
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
     "main": [
      9,
      17,
      24,
      29,
      32
-    ],
-    "label": "Ekstra Premia",
-    "extra": [
-     2
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    }
   ]
@@ -194,35 +232,35 @@
   "draw_no": 3882,
   "rounds": [
    {
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
     "main": [
      12,
      18,
      19,
      34,
      35
-    ],
-    "label": "Ekstra Pensja",
-    "extra": [
-     2
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    },
    {
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
     "main": [
      8,
      10,
      18,
      30,
      32
-    ],
-    "label": "Ekstra Premia",
-    "extra": [
-     4
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    }
   ]
@@ -232,35 +270,35 @@
   "draw_no": 3881,
   "rounds": [
    {
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
     "main": [
      1,
      8,
      11,
      27,
      29
-    ],
-    "label": "Ekstra Pensja",
-    "extra": [
-     4
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    },
    {
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
     "main": [
      3,
      5,
      7,
      29,
      33
-    ],
-    "label": "Ekstra Premia",
-    "extra": [
-     1
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    }
   ]
@@ -270,35 +308,35 @@
   "draw_no": 3880,
   "rounds": [
    {
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
     "main": [
      1,
      8,
      12,
      26,
      32
-    ],
-    "label": "Ekstra Pensja",
-    "extra": [
-     1
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    },
    {
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
     "main": [
      12,
      13,
      14,
      24,
      35
-    ],
-    "label": "Ekstra Premia",
-    "extra": [
-     4
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    }
   ]
@@ -308,35 +346,35 @@
   "draw_no": 3879,
   "rounds": [
    {
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
     "main": [
      6,
      18,
      23,
      25,
      30
-    ],
-    "label": "Ekstra Pensja",
-    "extra": [
-     1
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    },
    {
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
     "main": [
      5,
      6,
      17,
      19,
      22
-    ],
-    "label": "Ekstra Premia",
-    "extra": [
-     4
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    }
   ]
@@ -346,35 +384,35 @@
   "draw_no": 3878,
   "rounds": [
    {
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
     "main": [
      2,
      18,
      20,
      29,
      30
-    ],
-    "label": "Ekstra Pensja",
-    "extra": [
-     2
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    },
    {
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
     "main": [
      10,
      12,
      28,
      30,
      35
-    ],
-    "label": "Ekstra Premia",
-    "extra": [
-     3
-    ],
-    "extra_labels": [
-     "Liczba dodatkowa"
     ]
    }
   ]
