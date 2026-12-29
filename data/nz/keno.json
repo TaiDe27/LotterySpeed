@@ -1,36 +1,36 @@
 {
- "date": "2026-12-28",
- "draw_no": 28167,
+ "date": "2026-12-29",
+ "draw_no": 28171,
  "game": "keno",
  "game_name": "Keno",
  "rounds": [
   {
    "main": [
-    3,
+    10,
+    11,
     12,
-    21,
+    13,
+    16,
+    20,
     23,
-    27,
-    29,
-    30,
+    28,
+    31,
     32,
-    34,
-    37,
-    41,
-    45,
-    51,
-    60,
+    35,
+    38,
+    39,
+    46,
+    54,
+    56,
     62,
-    64,
-    70,
-    71,
-    77,
-    80
+    65,
+    66,
+    75
    ],
    "extra": []
   }
  ],
- "extra_text": "Draw time 18:01 NZ time · Multiplier 3x",
+ "extra_text": "Draw time 18:01 NZ time · Multiplier 1.5x",
  "source_url": "https://mylotto.co.nz/results/keno",
- "scraped_at": "2026-12-28T08:24:37+00:00"
+ "scraped_at": "2026-12-29T18:56:33+00:00"
 }
