@@ -1,15 +1,15 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "game": "3-star",
  "game_name": "3星彩 3-Star",
- "draw_no": 115000313,
+ "draw_no": 115000314,
  "rounds": [
   {
    "label": null,
    "main": [
-    3,
-    5,
-    5
+    1,
+    0,
+    8
    ],
    "extra": []
   }
@@ -20,6 +20,8 @@
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
- "source_url": "https://lotto.ctbcbank.com/result_all.htm",
- "scraped_at": "2026-12-28T14:05:41+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=PKSjIRNc7bg",
+ "scraped_at": "2026-12-29T12:55:52+00:00"
 }
