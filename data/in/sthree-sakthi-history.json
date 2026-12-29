@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 552,
+  "draw_code": "SS-552",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "SM 307296"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "SM 307296",
+   "place": "",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "SK 659938",
+   "place": "",
+   "amount_inr": 3000000,
+   "amount": "₹30,00,000"
+  },
+  "third_prize": {
+   "ticket": "SC 795453",
+   "place": "",
+   "amount_inr": 500000,
+   "amount": "₹5,00,000"
+  },
+  "document_url": null
+ },
+ {
   "date": "2026-12-22",
   "draw_no": 551,
   "draw_code": "SS-551",
