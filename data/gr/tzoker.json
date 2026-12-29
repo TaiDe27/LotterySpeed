@@ -1,78 +1,34 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-29",
  "game": "tzoker",
  "game_name": "ΤΖΟΚΕΡ",
- "draw_no": 3163,
+ "draw_no": 3164,
  "rounds": [
   {
    "label": null,
    "main": [
-    13,
-    28,
-    34,
-    35,
-    42
+    9,
+    20,
+    29,
+    41,
+    43
    ],
    "extra": [
-    13
+    6
    ],
    "extra_labels": [
     "Τζόκερ"
    ]
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "5+1",
-   "winners": 0,
-   "prize_per_winner": "0,00 €"
-  },
-  {
-   "tier": "5",
-   "winners": 1,
-   "prize_per_winner": "100.000,00 €"
-  },
-  {
-   "tier": "4+1",
-   "winners": 33,
-   "prize_per_winner": "2.500,00 €"
-  },
-  {
-   "tier": "4",
-   "winners": 353,
-   "prize_per_winner": "50,00 €"
-  },
-  {
-   "tier": "3+1",
-   "winners": 953,
-   "prize_per_winner": "50,00 €"
-  },
-  {
-   "tier": "3",
-   "winners": 11596,
-   "prize_per_winner": "2,00 €"
-  },
-  {
-   "tier": "2+1",
-   "winners": 11904,
-   "prize_per_winner": "2,00 €"
-  },
-  {
-   "tier": "1+1",
-   "winners": 53287,
-   "prize_per_winner": "1,50 €"
-  },
-  {
-   "tier": "2",
-   "winners": 144966,
-   "prize_per_winner": "1,00 €"
-  }
- ],
- "jackpot": "5.818.209,59 €",
- "devretti": true,
- "next_draw_date": "2026-12-29",
- "next_jackpot": "6.268.744,06 €",
+ "prize_breakdown": [],
+ "jackpot": "6.700.680,61 €",
+ "devretti": null,
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": null,
  "next_draw_promo": null,
- "source_url": "https://www.opap.gr/",
- "scraped_at": "2026-12-28T20:41:04+00:00"
+ "source_url": "https://www.youtube.com/watch?v=126rXdF6Ol4",
+ "provisional": true,
+ "source": "live",
+ "scraped_at": "2026-12-29T22:14+02:00-live-allwyngr-youtube"
 }
