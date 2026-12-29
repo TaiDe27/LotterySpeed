@@ -1,23 +1,24 @@
 {
- "date": "2026-12-24",
- "draw_no": 247,
+ "date": "2026-12-28",
+ "draw_no": 248,
  "game": "colorloto",
  "game_name": "ColorLOTO",
  "rounds": [
   {
    "main": [
     4,
-    7,
-    1,
-    6,
-    1,
+    2,
+    2,
+    2,
+    4,
     6
    ],
    "extra": []
   }
  ],
- "extra_text": "Colores: 4 amarillo, 7 amarillo, 1 rojo, 6 verde, 1 blanco, 6 blanco",
- "source_url": "https://www.baloto.com/colorloto/resultados",
- "next_jackpot": "$2.430 millones",
- "scraped_at": "2026-12-28T08:25:02+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.facebook.com/BalotoRevancha",
+ "scraped_at": "2026-12-29T04:46:21+00:00",
+ "extra_text": "Colores: 4 negro, 2 amarillo, 2 rojo, 2 blanco, 4 rojo, 6 negro"
 }

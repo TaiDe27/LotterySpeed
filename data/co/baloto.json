@@ -1,26 +1,27 @@
 {
- "date": "2026-12-26",
- "draw_no": 2753,
+ "date": "2026-12-28",
+ "draw_no": 2754,
  "game": "baloto",
  "game_name": "Baloto",
  "rounds": [
   {
    "main": [
-    3,
-    8,
-    36,
-    37,
-    38
+    10,
+    12,
+    17,
+    27,
+    35
    ],
    "extra": [
-    6
+    4
    ],
    "extra_labels": [
     "Superbalota"
    ]
   }
  ],
- "source_url": "https://www.baloto.com/resultados",
- "next_jackpot": "$28.000 Millones",
- "scraped_at": "2026-12-28T08:25:02+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/@BalotoCo",
+ "scraped_at": "2026-12-29T04:46:21+00:00"
 }
