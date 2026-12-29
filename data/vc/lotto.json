@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-22",
+ "draw_no": 3555,
+ "game": "lotto",
+ "game_name": "Lotto",
+ "provisional": true,
+ "rounds": [
+  {
+   "main": [
+    9,
+    16,
+    17,
+    21,
+    29
+   ]
+  }
+ ],
+ "extra_text": "Bonus ball: 32 · Free-ticket letter: H",
+ "next_jackpot": "EC$440,000",
+ "next_draw_date": "2026-12-29",
+ "source_url": "https://www.youtube.com/watch?v=hr8vuVLrDYg"
+}

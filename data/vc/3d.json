@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 15715,
+ "game": "3d",
+ "game_name": "3D",
+ "provisional": true,
+ "rounds": [
+  {
+   "label": "Morning — Big D",
+   "main": [
+    5,
+    5,
+    3
+   ]
+  },
+  {
+   "label": "Morning — Mid D",
+   "main": [
+    3,
+    3,
+    6
+   ]
+  },
+  {
+   "label": "Morning — Little D",
+   "main": [
+    4,
+    8,
+    4
+   ]
+  }
+ ],
+ "source_url": "https://www.youtube.com/watch?v=l5f8Xwpas9E"
+}
