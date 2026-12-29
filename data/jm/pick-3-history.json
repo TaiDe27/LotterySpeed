@@ -1,0 +1,195 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 32042,
+  "rounds": [
+   {
+    "label": "Early Bird 8:30 AM",
+    "main": [
+     0,
+     4,
+     4
+    ]
+   },
+   {
+    "label": "Morning 10:30 AM",
+    "main": [
+     5,
+     0,
+     6
+    ]
+   },
+   {
+    "label": "Midday 1:00 PM",
+    "main": [
+     5,
+     0,
+     5
+    ]
+   },
+   {
+    "label": "Drivetime 5:00 PM",
+    "main": [
+     0,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Evening 8:25 PM",
+    "main": [
+     0,
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 32037,
+  "game": "pick-3",
+  "game_name": "Pick 3",
+  "rounds": [
+   {
+    "label": "Early Bird 8:30 AM",
+    "main": [
+     4,
+     7,
+     1
+    ]
+   },
+   {
+    "label": "Morning 10:30 AM",
+    "main": [
+     5,
+     2,
+     6
+    ]
+   },
+   {
+    "label": "Midday 1:00 PM",
+    "main": [
+     9,
+     9,
+     9
+    ]
+   },
+   {
+    "label": "Drivetime 5:00 PM",
+    "main": [
+     2,
+     7,
+     5
+    ]
+   },
+   {
+    "label": "Evening 8:25 PM",
+    "main": [
+     2,
+     8,
+     8
+    ]
+   }
+  ],
+  "source_url": "https://supremeventures.com/latest-results/"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 32032,
+  "game": "pick-3",
+  "game_name": "Pick 3",
+  "rounds": [
+   {
+    "label": "Early Bird 8:30 AM",
+    "main": [
+     1,
+     1,
+     3
+    ]
+   },
+   {
+    "label": "Morning 10:30 AM",
+    "main": [
+     3,
+     3,
+     5
+    ]
+   },
+   {
+    "label": "Midday 1:00 PM",
+    "main": [
+     6,
+     5,
+     3
+    ]
+   },
+   {
+    "label": "Drivetime 5:00 PM",
+    "main": [
+     9,
+     7,
+     8
+    ]
+   },
+   {
+    "label": "Evening 8:25 PM",
+    "main": [
+     2,
+     5,
+     9
+    ]
+   }
+  ],
+  "source_url": "https://supremeventures.com/latest-results/"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 32027,
+  "game": "pick-3",
+  "game_name": "Pick 3",
+  "rounds": [
+   {
+    "label": "Early Bird 8:30 AM",
+    "main": [
+     7,
+     1,
+     8
+    ]
+   },
+   {
+    "label": "Morning 10:30 AM",
+    "main": [
+     1,
+     9,
+     0
+    ]
+   },
+   {
+    "label": "Midday 1:00 PM",
+    "main": [
+     2,
+     4,
+     3
+    ]
+   },
+   {
+    "label": "Drivetime 5:00 PM",
+    "main": [
+     4,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Evening 8:25 PM",
+    "main": [
+     5,
+     3,
+     6
+    ]
+   }
+  ],
+  "source_url": "https://supremeventures.com/latest-results/"
+ }
+]

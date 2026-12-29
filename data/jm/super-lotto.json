@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-22",
+ "draw_no": 1779,
+ "game": "super-lotto",
+ "game_name": "Super Lotto",
+ "rounds": [
+  {
+   "main": [
+    2,
+    7,
+    19,
+    31,
+    33
+   ],
+   "extra": [
+    10
+   ],
+   "extra_labels": [
+    "Super Ball"
+   ]
+  }
+ ],
+ "source_url": "https://supremeventures.com/latest-results/",
+ "prize_breakdown": [
+  {
+   "tier": "Match 5 + Super Ball",
+   "winners": 0,
+   "prize_per_winner": "J$0"
+  },
+  {
+   "tier": "Match 4 + Super Ball",
+   "winners": 1,
+   "prize_per_winner": "J$120,000"
+  },
+  {
+   "tier": "Match 4",
+   "winners": 10,
+   "prize_per_winner": "J$15,000"
+  },
+  {
+   "tier": "Match 3 + Super Ball",
+   "winners": 56,
+   "prize_per_winner": "J$4,000"
+  },
+  {
+   "tier": "Match 3",
+   "winners": 437,
+   "prize_per_winner": "J$600"
+  },
+  {
+   "tier": "Match 2 + Super Ball",
+   "winners": 465,
+   "prize_per_winner": "J$600"
+  },
+  {
+   "tier": "Match 1 + Super Ball",
+   "winners": 1551,
+   "prize_per_winner": "J$300"
+  }
+ ],
+ "next_jackpot": "J$300,000,000",
+ "scraped_at": "2026-12-29T05:56:13+00:00"
+}

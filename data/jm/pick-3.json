@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 32042,
+ "game": "pick-3",
+ "game_name": "Pick 3",
+ "rounds": [
+  {
+   "label": "Early Bird 8:30 AM",
+   "main": [
+    0,
+    4,
+    4
+   ]
+  },
+  {
+   "label": "Morning 10:30 AM",
+   "main": [
+    5,
+    0,
+    6
+   ]
+  },
+  {
+   "label": "Midday 1:00 PM",
+   "main": [
+    5,
+    0,
+    5
+   ]
+  },
+  {
+   "label": "Drivetime 5:00 PM",
+   "main": [
+    0,
+    3,
+    3
+   ]
+  },
+  {
+   "label": "Evening 8:25 PM",
+   "main": [
+    0,
+    0,
+    2
+   ]
+  }
+ ],
+ "source_url": "https://supremeventures.com/latest-results/",
+ "scraped_at": "2026-12-29T05:56:13+00:00"
+}

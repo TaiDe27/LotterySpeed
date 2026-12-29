@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 8538,
+ "game": "lucky-5",
+ "game_name": "Lucky 5",
+ "rounds": [
+  {
+   "main": [
+    4,
+    7,
+    9,
+    19,
+    23
+   ]
+  }
+ ],
+ "source_url": "https://supremeventures.com/latest-results/",
+ "prize_breakdown": [
+  {
+   "tier": "Match 5",
+   "winners": 0,
+   "prize_per_winner": "J$0"
+  },
+  {
+   "tier": "Match 4",
+   "winners": 23,
+   "prize_per_winner": "J$500"
+  },
+  {
+   "tier": "Match 3",
+   "winners": 606,
+   "prize_per_winner": "J$50"
+  }
+ ],
+ "jackpot": "J$1,000,000",
+ "scraped_at": "2026-12-29T05:56:13+00:00"
+}

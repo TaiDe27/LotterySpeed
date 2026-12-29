@@ -1,0 +1,198 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 2367,
+  "rounds": [
+   {
+    "main": [
+     8,
+     13,
+     14,
+     23,
+     30,
+     36
+    ],
+    "extra": [
+     20
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 2366,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     7,
+     18,
+     28,
+     36
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "source_url": "https://supremeventures.com/latest-results/",
+  "prize_breakdown": [
+   {
+    "tier": "Match 6",
+    "winners": 0,
+    "prize_per_winner": "J$0"
+   },
+   {
+    "tier": "Match 5 + Bonus",
+    "winners": 1,
+    "prize_per_winner": "J$251,616"
+   },
+   {
+    "tier": "Match 5",
+    "winners": 7,
+    "prize_per_winner": "J$14,927"
+   },
+   {
+    "tier": "Match 4 + Bonus",
+    "winners": 30,
+    "prize_per_winner": "J$445"
+   },
+   {
+    "tier": "Match 4",
+    "winners": 382,
+    "prize_per_winner": "J$256"
+   },
+   {
+    "tier": "Match 3",
+    "winners": 5789,
+    "prize_per_winner": "J$100"
+   }
+  ],
+  "next_jackpot": "J$154,000,000"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 2365,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     9,
+     17,
+     25,
+     27,
+     28
+    ],
+    "extra": [
+     24
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "source_url": "https://supremeventures.com/latest-results/",
+  "prize_breakdown": [
+   {
+    "tier": "Match 6",
+    "winners": 0,
+    "prize_per_winner": "J$0"
+   },
+   {
+    "tier": "Match 5 + Bonus",
+    "winners": 0,
+    "prize_per_winner": "J$0"
+   },
+   {
+    "tier": "Match 5",
+    "winners": 18,
+    "prize_per_winner": "J$6,594"
+   },
+   {
+    "tier": "Match 4 + Bonus",
+    "winners": 24,
+    "prize_per_winner": "J$633"
+   },
+   {
+    "tier": "Match 4",
+    "winners": 572,
+    "prize_per_winner": "J$194"
+   },
+   {
+    "tier": "Match 3",
+    "winners": 7466,
+    "prize_per_winner": "J$100"
+   }
+  ],
+  "next_jackpot": "J$151,000,000"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 2364,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     11,
+     14,
+     17,
+     29
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "source_url": "https://supremeventures.com/latest-results/",
+  "prize_breakdown": [
+   {
+    "tier": "Match 6",
+    "winners": 0,
+    "prize_per_winner": "J$0"
+   },
+   {
+    "tier": "Match 5 + Bonus",
+    "winners": 1,
+    "prize_per_winner": "J$230,405"
+   },
+   {
+    "tier": "Match 5",
+    "winners": 6,
+    "prize_per_winner": "J$15,947"
+   },
+   {
+    "tier": "Match 4 + Bonus",
+    "winners": 24,
+    "prize_per_winner": "J$510"
+   },
+   {
+    "tier": "Match 4",
+    "winners": 456,
+    "prize_per_winner": "J$196"
+   },
+   {
+    "tier": "Match 3",
+    "winners": 5794,
+    "prize_per_winner": "J$100"
+   }
+  ],
+  "next_jackpot": "J$148,000,000"
+ }
+]
