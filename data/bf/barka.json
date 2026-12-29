@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-27",
+ "draw_no": null,
+ "game": "barka",
+ "game_name": "Faso Loto Barka",
+ "rounds": [
+  {
+   "main": [
+    13,
+    27,
+    59,
+    82,
+    84
+   ]
+  }
+ ],
+ "source_url": "https://www.fasoloto.bf/resultats",
+ "scraped_at": "2026-12-29T05:52:24+00:00"
+}

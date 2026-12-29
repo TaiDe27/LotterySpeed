@@ -1,0 +1,71 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     22,
+     32,
+     34,
+     62,
+     89
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "game": "kounandia",
+  "game_name": "Faso Loto Kounandia",
+  "rounds": [
+   {
+    "main": [
+     4,
+     23,
+     45,
+     71,
+     74
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": null,
+  "game": "kounandia",
+  "game_name": "Faso Loto Kounandia",
+  "rounds": [
+   {
+    "main": [
+     8,
+     59,
+     63,
+     74,
+     85
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": null,
+  "game": "kounandia",
+  "game_name": "Faso Loto Kounandia",
+  "rounds": [
+   {
+    "main": [
+     7,
+     10,
+     20,
+     24,
+     69
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ }
+]

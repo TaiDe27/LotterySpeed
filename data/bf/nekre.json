@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "nekre",
+ "game_name": "Faso Loto Nékré",
+ "rounds": [
+  {
+   "main": [
+    6,
+    46,
+    52,
+    64,
+    78
+   ]
+  }
+ ],
+ "source_url": "https://www.fasoloto.bf/resultats",
+ "scraped_at": "2026-12-29T05:52:24+00:00"
+}

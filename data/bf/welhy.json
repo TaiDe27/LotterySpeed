@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-25",
+ "draw_no": null,
+ "game": "welhy",
+ "game_name": "Faso Loto Welhy",
+ "rounds": [
+  {
+   "main": [
+    12,
+    36,
+    65,
+    66,
+    90
+   ]
+  }
+ ],
+ "source_url": "https://www.fasoloto.bf/resultats",
+ "scraped_at": "2026-12-29T05:52:24+00:00"
+}

@@ -1,0 +1,71 @@
+[
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     17,
+     70,
+     84,
+     86,
+     87
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": null,
+  "game": "paabu",
+  "game_name": "Faso Loto Paabu",
+  "rounds": [
+   {
+    "main": [
+     45,
+     67,
+     75,
+     81,
+     88
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": null,
+  "game": "paabu",
+  "game_name": "Faso Loto Paabu",
+  "rounds": [
+   {
+    "main": [
+     11,
+     41,
+     54,
+     79,
+     80
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": null,
+  "game": "paabu",
+  "game_name": "Faso Loto Paabu",
+  "rounds": [
+   {
+    "main": [
+     6,
+     55,
+     66,
+     68,
+     72
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ }
+]

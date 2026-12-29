@@ -1,0 +1,71 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     18,
+     43,
+     47,
+     65,
+     72
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "game": "min-nogo",
+  "game_name": "Faso Loto Min-Nögö",
+  "rounds": [
+   {
+    "main": [
+     7,
+     18,
+     37,
+     57,
+     60
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": null,
+  "game": "min-nogo",
+  "game_name": "Faso Loto Min-Nögö",
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     14,
+     27,
+     45
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": null,
+  "game": "min-nogo",
+  "game_name": "Faso Loto Min-Nögö",
+  "rounds": [
+   {
+    "main": [
+     11,
+     33,
+     38,
+     46,
+     84
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ }
+]

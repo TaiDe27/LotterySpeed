@@ -1,0 +1,71 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     25,
+     40,
+     72,
+     79
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "game": "yo-gno",
+  "game_name": "Faso Loto Yo-Gnö",
+  "rounds": [
+   {
+    "main": [
+     20,
+     28,
+     29,
+     33,
+     42
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "game": "yo-gno",
+  "game_name": "Faso Loto Yo-Gnö",
+  "rounds": [
+   {
+    "main": [
+     20,
+     32,
+     76,
+     80,
+     88
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": null,
+  "game": "yo-gno",
+  "game_name": "Faso Loto Yo-Gnö",
+  "rounds": [
+   {
+    "main": [
+     5,
+     33,
+     48,
+     56,
+     69
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     46,
+     52,
+     64,
+     78
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "game": "nekre",
+  "game_name": "Faso Loto Nékré",
+  "rounds": [
+   {
+    "main": [
+     43,
+     49,
+     55,
+     65,
+     83
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": null,
+  "game": "nekre",
+  "game_name": "Faso Loto Nékré",
+  "rounds": [
+   {
+    "main": [
+     18,
+     57,
+     60,
+     77,
+     83
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": null,
+  "game": "nekre",
+  "game_name": "Faso Loto Nékré",
+  "rounds": [
+   {
+    "main": [
+     2,
+     30,
+     71,
+     76,
+     89
+    ]
+   }
+  ],
+  "source_url": "https://www.fasoloto.bf/resultats"
+ }
+]
