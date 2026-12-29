@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "game": "monday-special",
  "game_name": "Monday Special",
  "draw_no": 1062,
@@ -23,7 +23,5 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://nla.com.gh/winning-numbers.html",
- "scraped_at": "2026-12-29T20:24:42+00:00-live-nla-facebook",
- "provisional": true,
- "source": "live"
+ "scraped_at": "2026-12-29T20:35:24+00:00"
 }
