@@ -1,0 +1,207 @@
+[
+ {
+  "date": "2026-12-22",
+  "draw_no": 1779,
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     19,
+     31,
+     33
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua + Jamaica & Barbados",
+  "jackpot": "USD $1,924,000"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 1778,
+  "rounds": [
+   {
+    "main": [
+     12,
+     19,
+     27,
+     30,
+     35
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.thecaribbeanlottery.com/check-history/super-lotto",
+  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua + Jamaica & Barbados",
+  "jackpot": "USD $1,916,000"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 1776,
+  "rounds": [
+   {
+    "main": [
+     6,
+     18,
+     28,
+     30,
+     35
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.thecaribbeanlottery.com/check-history/super-lotto",
+  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua + Jamaica & Barbados",
+  "jackpot": "USD $1,900,000"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 1775,
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     14,
+     31,
+     33
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.thecaribbeanlottery.com/check-history/super-lotto",
+  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua + Jamaica & Barbados",
+  "jackpot": "USD $1,892,000"
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 1774,
+  "rounds": [
+   {
+    "main": [
+     12,
+     18,
+     24,
+     26,
+     35
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.thecaribbeanlottery.com/check-history/super-lotto",
+  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua + Jamaica & Barbados",
+  "jackpot": "USD $1,884,000"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": 1773,
+  "rounds": [
+   {
+    "main": [
+     3,
+     9,
+     17,
+     22,
+     30
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.thecaribbeanlottery.com/check-history/super-lotto",
+  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua + Jamaica & Barbados",
+  "jackpot": "USD $1,876,000"
+ },
+ {
+  "date": "2026-11-27",
+  "draw_no": 1772,
+  "rounds": [
+   {
+    "main": [
+     11,
+     19,
+     23,
+     27,
+     32
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.thecaribbeanlottery.com/check-history/super-lotto",
+  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua + Jamaica & Barbados",
+  "jackpot": "USD $1,868,000"
+ },
+ {
+  "date": "2026-11-24",
+  "draw_no": 1771,
+  "rounds": [
+   {
+    "main": [
+     4,
+     17,
+     20,
+     26,
+     34
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.thecaribbeanlottery.com/check-history/super-lotto",
+  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua + Jamaica & Barbados",
+  "jackpot": "USD $1,860,000"
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 4036,
+ "rounds": [
+  {
+   "main": [
+    5,
+    19,
+    20,
+    24,
+    32
+   ]
+  }
+ ],
+ "extra_text": "Free-ticket letter: O",
+ "game": "lotto",
+ "game_name": "Grenada Lotto",
+ "source_url": "https://about.nla.gd/lotto/",
+ "next_jackpot": "EC$54,000",
+ "scraped_at": "2026-12-29T07:24:52+00:00"
+}

@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-23",
+ "draw_no": null,
+ "rounds": [
+  {
+   "main": [
+    16,
+    20,
+    22,
+    30
+   ],
+   "extra": [
+    1
+   ],
+   "extra_labels": [
+    "PowerPick"
+   ]
+  }
+ ],
+ "extra_text": "Free-ticket letter: K",
+ "jackpot": "EC$2,700",
+ "game": "power-play",
+ "game_name": "Power Play",
+ "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=7",
+ "scraped_at": "2026-12-29T07:22:13+00:00"
+}

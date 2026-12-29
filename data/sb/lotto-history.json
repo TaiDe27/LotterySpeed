@@ -1,0 +1,469 @@
+[
+ {
+  "date": "2026-12-19",
+  "draw_no": 56,
+  "rounds": [
+   {
+    "main": [
+     14,
+     24,
+     16,
+     7,
+     12,
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 55,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     6,
+     5,
+     2,
+     27,
+     14,
+     7
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 numbers — Jackpot",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5 numbers",
+    "winners": 1,
+    "prize_per_winner": "SBD 2,000"
+   },
+   {
+    "tier": "4 numbers",
+    "winners": 5,
+    "prize_per_winner": "SBD 500"
+   },
+   {
+    "tier": "3 numbers — Lucky Dip",
+    "winners": 20,
+    "prize_per_winner": "Free ticket"
+   }
+  ],
+  "source_url": "https://luckyent.win/archived-results/"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 54,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     22,
+     29,
+     25,
+     12,
+     1,
+     5
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 numbers — Jackpot",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5 numbers",
+    "winners": 0,
+    "prize_per_winner": "SBD 2,000"
+   },
+   {
+    "tier": "4 numbers",
+    "winners": 0,
+    "prize_per_winner": "SBD 500"
+   },
+   {
+    "tier": "3 numbers — Lucky Dip",
+    "winners": 14,
+    "prize_per_winner": "Free ticket"
+   }
+  ],
+  "source_url": "https://luckyent.win/archived-results/"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 53,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     4,
+     12,
+     18,
+     24,
+     7,
+     28
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 numbers — Jackpot",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5 numbers",
+    "winners": 0,
+    "prize_per_winner": "SBD 2,000"
+   },
+   {
+    "tier": "4 numbers",
+    "winners": 2,
+    "prize_per_winner": "SBD 500"
+   },
+   {
+    "tier": "3 numbers — Lucky Dip",
+    "winners": 24,
+    "prize_per_winner": "Free ticket"
+   }
+  ],
+  "source_url": "https://luckyent.win/archived-results/"
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": 52,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     19,
+     9,
+     2,
+     11,
+     3,
+     25
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 numbers — Jackpot",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5 numbers",
+    "winners": 0,
+    "prize_per_winner": "SBD 2,000"
+   },
+   {
+    "tier": "4 numbers",
+    "winners": 2,
+    "prize_per_winner": "SBD 500"
+   },
+   {
+    "tier": "3 numbers — Lucky Dip",
+    "winners": 30,
+    "prize_per_winner": "Free ticket"
+   }
+  ],
+  "source_url": "https://luckyent.win/archived-results/"
+ },
+ {
+  "date": "2026-11-14",
+  "draw_no": 51,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     29,
+     3,
+     16,
+     7,
+     15,
+     27
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 numbers — Jackpot",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5 numbers",
+    "winners": 1,
+    "prize_per_winner": "SBD 2,000"
+   },
+   {
+    "tier": "4 numbers",
+    "winners": 5,
+    "prize_per_winner": "SBD 500"
+   },
+   {
+    "tier": "3 numbers — Lucky Dip",
+    "winners": 38,
+    "prize_per_winner": "Free ticket"
+   }
+  ],
+  "source_url": "https://luckyent.win/archived-results/"
+ },
+ {
+  "date": "2026-11-07",
+  "draw_no": 50,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     1,
+     25,
+     5,
+     19,
+     20,
+     18
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 numbers — Jackpot",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5 numbers",
+    "winners": 0,
+    "prize_per_winner": "SBD 2,000"
+   },
+   {
+    "tier": "4 numbers",
+    "winners": 3,
+    "prize_per_winner": "SBD 500"
+   },
+   {
+    "tier": "3 numbers — Lucky Dip",
+    "winners": 40,
+    "prize_per_winner": "Free ticket"
+   }
+  ],
+  "source_url": "https://luckyent.win/archived-results/"
+ },
+ {
+  "date": "2026-10-31",
+  "draw_no": 49,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     4,
+     22,
+     5,
+     15,
+     1,
+     20
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 numbers — Jackpot",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5 numbers",
+    "winners": 0,
+    "prize_per_winner": "SBD 2,000"
+   },
+   {
+    "tier": "4 numbers",
+    "winners": 2,
+    "prize_per_winner": "SBD 500"
+   },
+   {
+    "tier": "3 numbers — Lucky Dip",
+    "winners": 30,
+    "prize_per_winner": "Free ticket"
+   }
+  ],
+  "source_url": "https://luckyent.win/archived-results/"
+ },
+ {
+  "date": "2026-10-24",
+  "draw_no": 48,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     26,
+     13,
+     5,
+     18,
+     29,
+     9
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 numbers — Jackpot",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5 numbers",
+    "winners": 0,
+    "prize_per_winner": "SBD 2,000"
+   },
+   {
+    "tier": "4 numbers",
+    "winners": 2,
+    "prize_per_winner": "SBD 500"
+   },
+   {
+    "tier": "3 numbers — Lucky Dip",
+    "winners": 30,
+    "prize_per_winner": "Free ticket"
+   }
+  ],
+  "source_url": "https://luckyent.win/archived-results/"
+ },
+ {
+  "date": "2026-10-17",
+  "draw_no": 47,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     8,
+     22,
+     27,
+     24
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 numbers — Jackpot",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5 numbers",
+    "winners": 0,
+    "prize_per_winner": "SBD 2,000"
+   },
+   {
+    "tier": "4 numbers",
+    "winners": 6,
+    "prize_per_winner": "SBD 500"
+   },
+   {
+    "tier": "3 numbers — Lucky Dip",
+    "winners": 48,
+    "prize_per_winner": "Free ticket"
+   }
+  ],
+  "source_url": "https://luckyent.win/archived-results/"
+ },
+ {
+  "date": "2026-10-10",
+  "draw_no": 46,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     25,
+     14,
+     10,
+     1,
+     18,
+     4
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 numbers — Jackpot",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5 numbers",
+    "winners": 0,
+    "prize_per_winner": "SBD 2,000"
+   },
+   {
+    "tier": "4 numbers",
+    "winners": 4,
+    "prize_per_winner": "SBD 500"
+   },
+   {
+    "tier": "3 numbers — Lucky Dip",
+    "winners": 45,
+    "prize_per_winner": "Free ticket"
+   }
+  ],
+  "source_url": "https://luckyent.win/archived-results/"
+ },
+ {
+  "date": "2026-10-03",
+  "draw_no": 45,
+  "game": "lotto",
+  "game_name": "Lotto",
+  "rounds": [
+   {
+    "main": [
+     7,
+     23,
+     19,
+     12,
+     25,
+     30
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 numbers — Jackpot",
+    "winners": 0,
+    "prize_per_winner": "Jackpot"
+   },
+   {
+    "tier": "5 numbers",
+    "winners": 0,
+    "prize_per_winner": "SBD 2,000"
+   },
+   {
+    "tier": "4 numbers",
+    "winners": 7,
+    "prize_per_winner": "SBD 500"
+   },
+   {
+    "tier": "3 numbers — Lucky Dip",
+    "winners": 24,
+    "prize_per_winner": "Free ticket"
+   }
+  ],
+  "source_url": "https://luckyent.win/archived-results/"
+ }
+]

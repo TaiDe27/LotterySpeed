@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "Morning",
+   "main": [
+    9,
+    2
+   ]
+  },
+  {
+   "label": "Mid-day",
+   "main": [
+    0,
+    0
+   ]
+  },
+  {
+   "label": "Evening",
+   "main": [
+    3,
+    6
+   ]
+  }
+ ],
+ "extra_text": "Morning Multi-X: 3X · Mid-day Multi-X: 3X · Evening Multi-X: FP",
+ "game": "pick-2",
+ "game_name": "Pick 2",
+ "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=13",
+ "scraped_at": "2026-12-29T07:22:13+00:00"
+}

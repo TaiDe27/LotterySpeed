@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": 172497,
+  "rounds": [
+   {
+    "main": [
+     3,
+     7,
+     17,
+     22,
+     27
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 09:45 (московское время)"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 172496,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     8,
+     14,
+     25,
+     28,
+     34
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 09:30 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 172495,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     20,
+     21,
+     22,
+     26
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 09:00 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 172494,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     6,
+     15,
+     24,
+     29,
+     35
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 08:30 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 172493,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     14,
+     16,
+     18,
+     25
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 08:00 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ }
+]

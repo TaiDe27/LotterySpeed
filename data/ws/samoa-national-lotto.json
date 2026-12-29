@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 899,
+ "game": "samoa-national-lotto",
+ "game_name": "Samoa National Lotto",
+ "rounds": [
+  {
+   "main": [
+    32,
+    18,
+    4,
+    27,
+    8,
+    33
+   ],
+   "extra": [
+    2
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://gca.gov.ws/sports-lotto/samoa-national-lotto/",
+ "jackpot": "WST 104,223.00",
+ "scraped_at": "2026-12-29T07:20:09+00:00"
+}

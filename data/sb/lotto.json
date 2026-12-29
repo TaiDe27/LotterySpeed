@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-19",
+ "draw_no": 56,
+ "game": "lotto",
+ "game_name": "Lotto",
+ "rounds": [
+  {
+   "main": [
+    14,
+    24,
+    16,
+    7,
+    12,
+    11
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "6 numbers — Jackpot",
+   "winners": 0,
+   "prize_per_winner": "Jackpot"
+  },
+  {
+   "tier": "5 numbers",
+   "winners": 0,
+   "prize_per_winner": "SBD 2,000"
+  },
+  {
+   "tier": "4 numbers",
+   "winners": 3,
+   "prize_per_winner": "SBD 500"
+  },
+  {
+   "tier": "3 numbers — Lucky Dip",
+   "winners": 25,
+   "prize_per_winner": "Free ticket"
+  }
+ ],
+ "source_url": "https://luckyent.win/archived-results/",
+ "scraped_at": "2026-12-29T07:20:34+00:00"
+}

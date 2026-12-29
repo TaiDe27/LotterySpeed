@@ -1,0 +1,371 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     7,
+     5
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     0,
+     0
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     9,
+     0
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: 2X · Evening Multi-X: FP"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     8,
+     9
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     0,
+     6
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     1,
+     1
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: 2X · Mid-day Multi-X: FP · Evening Multi-X: FP",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     9,
+     5
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     4,
+     3
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     2,
+     3
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: 2X · Mid-day Multi-X: FP · Evening Multi-X: 2X",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     8,
+     6
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     9,
+     5
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     8,
+     1
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: 2X · Mid-day Multi-X: 2X · Evening Multi-X: 2X",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     9,
+     4
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     1,
+     5
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     7,
+     4
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: 3X · Mid-day Multi-X: 2X · Evening Multi-X: 2X",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     4,
+     3
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     0,
+     3
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     4,
+     3
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: 3X · Evening Multi-X: 2X",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     4,
+     8
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     4,
+     3
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     0,
+     5
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: 5X · Mid-day Multi-X: FP · Evening Multi-X: 2X",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     7,
+     0
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     5,
+     0
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     4,
+     3
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: FP · Evening Multi-X: 2X",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     4,
+     5
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     7,
+     5
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     6,
+     8
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: 2X · Evening Multi-X: FP",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     4,
+     7
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     8,
+     1
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     3,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: 2X · Evening Multi-X: 2X",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     5,
+     9
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     6,
+     1
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     7,
+     5
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: 2X · Evening Multi-X: 2X",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     2,
+     9
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     3,
+     2
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     4,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: FP · Evening Multi-X: FP",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13"
+ }
+]

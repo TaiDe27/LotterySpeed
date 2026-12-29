@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-22",
+ "draw_no": 1779,
+ "rounds": [
+  {
+   "main": [
+    2,
+    7,
+    19,
+    31,
+    33
+   ],
+   "extra": [
+    10
+   ],
+   "extra_labels": [
+    "Super Ball"
+   ]
+  }
+ ],
+ "game": "super-lotto",
+ "game_name": "Super Lotto",
+ "source_url": "https://www.thecaribbeanlottery.com/check-history/super-lotto",
+ "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua + Jamaica & Barbados",
+ "jackpot": "USD $1,924,000",
+ "scraped_at": "2026-12-29T07:27:34+00:00"
+}

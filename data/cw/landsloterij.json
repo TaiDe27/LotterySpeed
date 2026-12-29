@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-03",
+ "draw_no": 2615,
+ "rounds": [
+  {
+   "label": "1st Prize Ticket",
+   "main": [
+    2,
+    3,
+    7,
+    5,
+    8
+   ]
+  }
+ ],
+ "extra_text": "1st prize ticket: 23758 · 2nd prize ticket: 2048 · 3rd prize ticket: 7731",
+ "game": "landsloterij",
+ "game_name": "Landsloterij",
+ "source_url": "https://www.landsloterij.org/main/default.aspx",
+ "next_draw_date": "2027-01-01",
+ "scraped_at": "2026-12-29T07:21:12+00:00"
+}

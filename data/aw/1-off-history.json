@@ -1,0 +1,305 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 2788,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     5,
+     4,
+     4,
+     8
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     9,
+     8,
+     6,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 3254,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     5,
+     3,
+     2,
+     3
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-OFF",
+  "source_url": "https://www.lottoaruba.com/?results=11"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 2787,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     5,
+     6,
+     9,
+     3
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     2,
+     7,
+     8,
+     4
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-OFF",
+  "source_url": "https://www.lottoaruba.com/?results=11"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 2786,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     7,
+     9,
+     2,
+     6
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     9,
+     5,
+     3,
+     5
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-OFF",
+  "source_url": "https://www.lottoaruba.com/?results=11"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 2785,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     9,
+     8,
+     8,
+     0
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     2,
+     6,
+     7,
+     9
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-OFF",
+  "source_url": "https://www.lottoaruba.com/?results=11"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 2784,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     5,
+     9,
+     5,
+     2
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     5,
+     0,
+     0,
+     3
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-OFF",
+  "source_url": "https://www.lottoaruba.com/?results=11"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 3249,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     1,
+     2,
+     6,
+     2
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-OFF",
+  "source_url": "https://www.lottoaruba.com/?results=11"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 2783,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     0,
+     6,
+     5,
+     8
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     3,
+     7,
+     6,
+     5
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-OFF",
+  "source_url": "https://www.lottoaruba.com/?results=11"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 2782,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     6,
+     7,
+     4,
+     4
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     7,
+     6,
+     0,
+     0
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-OFF",
+  "source_url": "https://www.lottoaruba.com/?results=11"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 2781,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     0,
+     8,
+     2,
+     4
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     6,
+     5,
+     9,
+     2
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-OFF",
+  "source_url": "https://www.lottoaruba.com/?results=11"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 2780,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     0,
+     0,
+     2,
+     8
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     7,
+     9,
+     6,
+     0
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-OFF",
+  "source_url": "https://www.lottoaruba.com/?results=11"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 2779,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     7,
+     8,
+     0,
+     7
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     3,
+     3,
+     0,
+     6
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-OFF",
+  "source_url": "https://www.lottoaruba.com/?results=11"
+ }
+]

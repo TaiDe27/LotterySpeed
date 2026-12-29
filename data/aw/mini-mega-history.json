@@ -1,0 +1,275 @@
+[
+ {
+  "date": "2026-12-24",
+  "draw_no": 1934,
+  "rounds": [
+   {
+    "main": [
+     7,
+     11,
+     13,
+     14
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 1933,
+  "rounds": [
+   {
+    "main": [
+     15,
+     19,
+     20,
+     23
+    ],
+    "extra": [
+     14
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "game": "mini-mega",
+  "game_name": "Mini Mega",
+  "source_url": "https://www.lottoaruba.com/?results=1"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 1932,
+  "rounds": [
+   {
+    "main": [
+     8,
+     20,
+     27,
+     29
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "game": "mini-mega",
+  "game_name": "Mini Mega",
+  "source_url": "https://www.lottoaruba.com/?results=1"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 1931,
+  "rounds": [
+   {
+    "main": [
+     4,
+     7,
+     27,
+     29
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "game": "mini-mega",
+  "game_name": "Mini Mega",
+  "source_url": "https://www.lottoaruba.com/?results=1"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 1930,
+  "rounds": [
+   {
+    "main": [
+     3,
+     9,
+     25,
+     28
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "game": "mini-mega",
+  "game_name": "Mini Mega",
+  "source_url": "https://www.lottoaruba.com/?results=1"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 1929,
+  "rounds": [
+   {
+    "main": [
+     5,
+     6,
+     11,
+     30
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "game": "mini-mega",
+  "game_name": "Mini Mega",
+  "source_url": "https://www.lottoaruba.com/?results=1"
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 1928,
+  "rounds": [
+   {
+    "main": [
+     7,
+     11,
+     19,
+     24
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "game": "mini-mega",
+  "game_name": "Mini Mega",
+  "source_url": "https://www.lottoaruba.com/?results=1"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": 1927,
+  "rounds": [
+   {
+    "main": [
+     3,
+     11,
+     17,
+     25
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "game": "mini-mega",
+  "game_name": "Mini Mega",
+  "source_url": "https://www.lottoaruba.com/?results=1"
+ },
+ {
+  "date": "2026-11-27",
+  "draw_no": 1926,
+  "rounds": [
+   {
+    "main": [
+     12,
+     14,
+     16,
+     26
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "game": "mini-mega",
+  "game_name": "Mini Mega",
+  "source_url": "https://www.lottoaruba.com/?results=1"
+ },
+ {
+  "date": "2026-11-24",
+  "draw_no": 1925,
+  "rounds": [
+   {
+    "main": [
+     3,
+     21,
+     28,
+     29
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "game": "mini-mega",
+  "game_name": "Mini Mega",
+  "source_url": "https://www.lottoaruba.com/?results=1"
+ },
+ {
+  "date": "2026-11-20",
+  "draw_no": 1924,
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     17,
+     21
+    ],
+    "extra": [
+     15
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "game": "mini-mega",
+  "game_name": "Mini Mega",
+  "source_url": "https://www.lottoaruba.com/?results=1"
+ },
+ {
+  "date": "2026-11-17",
+  "draw_no": 1923,
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     19,
+     29
+    ],
+    "extra": [
+     14
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "game": "mini-mega",
+  "game_name": "Mini Mega",
+  "source_url": "https://www.lottoaruba.com/?results=1"
+ }
+]

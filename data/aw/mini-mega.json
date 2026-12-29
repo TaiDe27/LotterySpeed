@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-24",
+ "draw_no": 1934,
+ "rounds": [
+  {
+   "main": [
+    7,
+    11,
+    13,
+    14
+   ],
+   "extra": [
+    2
+   ],
+   "extra_labels": [
+    "Mega Ball"
+   ]
+  }
+ ],
+ "game": "mini-mega",
+ "game_name": "Mini Mega",
+ "source_url": "https://www.lottoaruba.com/?results=1",
+ "next_jackpot": "Afl. 310.000,-",
+ "scraped_at": "2026-12-29T07:30:06+00:00"
+}

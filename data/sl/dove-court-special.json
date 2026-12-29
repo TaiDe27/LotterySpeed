@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 271,
+ "game": "dove-court-special",
+ "game_name": "Dove Court Special",
+ "rounds": [
+  {
+   "main": [
+    3,
+    5,
+    32,
+    7,
+    75
+   ],
+   "extra": [
+    85,
+    74
+   ],
+   "extra_labels": [
+    "Extra",
+    "Extra"
+   ]
+  }
+ ],
+ "extra_text": "Machine numbers: 34, 83, 71, 69, 12",
+ "source_url": "https://www.instagram.com/p/DhdkfoXKOHX/"
+}

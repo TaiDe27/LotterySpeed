@@ -1,0 +1,295 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 1772,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     6,
+     9,
+     0
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     0,
+     1,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: X2 · Evening Multi-X: X2"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 2072,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     4,
+     5,
+     3
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: FP",
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.lottoaruba.com/?results=12"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 1771,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     5,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     0,
+     1,
+     1
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: X2 · Evening Multi-X: X2",
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.lottoaruba.com/?results=12"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 1770,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     3,
+     7,
+     0
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     3,
+     6,
+     0
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: X2 · Evening Multi-X: X5",
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.lottoaruba.com/?results=12"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 1769,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     2,
+     3,
+     0
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     4,
+     6,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: X2 · Evening Multi-X: X2",
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.lottoaruba.com/?results=12"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 1768,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     1,
+     0,
+     8
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     5,
+     4,
+     4
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: FP · Evening Multi-X: X3",
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.lottoaruba.com/?results=12"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 2067,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     8,
+     7,
+     3
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: FP",
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.lottoaruba.com/?results=12"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 1767,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     4,
+     5,
+     3
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     9,
+     9,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: FP · Evening Multi-X: FP",
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.lottoaruba.com/?results=12"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 1766,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     8,
+     2,
+     6
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     2,
+     3,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: FP · Evening Multi-X: FP",
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.lottoaruba.com/?results=12"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 1765,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     4,
+     8,
+     7
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     8,
+     7,
+     5
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: FP · Evening Multi-X: X2",
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.lottoaruba.com/?results=12"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 1764,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     0,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     0,
+     2,
+     2
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: FP · Evening Multi-X: FP",
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.lottoaruba.com/?results=12"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 1763,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     4,
+     4,
+     6
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     6,
+     0,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: X3 · Evening Multi-X: X2",
+  "game": "lucky-3",
+  "game_name": "Lucky 3",
+  "source_url": "https://www.lottoaruba.com/?results=12"
+ }
+]

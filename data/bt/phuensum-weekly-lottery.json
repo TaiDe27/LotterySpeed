@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-25",
+ "draw_no": 63,
+ "game": "phuensum-weekly-lottery",
+ "game_name": "Phuensum Weekly Lottery",
+ "rounds": [
+  {
+   "label": "1st Prize",
+   "main": [
+    1,
+    5,
+    2,
+    7,
+    5,
+    8
+   ]
+  },
+  {
+   "label": "2nd Prize",
+   "main": [
+    1,
+    1,
+    6,
+    6,
+    2,
+    7
+   ]
+  },
+  {
+   "label": "3rd Prize",
+   "main": [
+    1,
+    7,
+    1,
+    8,
+    8,
+    4
+   ]
+  }
+ ],
+ "extra_text": "Winning ticket numbers above. 4th Prize last 4 digits: 0015, 0078, 0417, 2829, 3789, 5328, 5964, 5996, 6963, 7241. 5th Prize last 3 digits: 041, 043, 053, 217, 219, 323, 327, 463, 491, 511, 602, 609, 651, 655, 748, 843, 845, 911, 919, 987. 6th Prize last 3 digits: 011, 013, 014, 055, 070, 086, 142, 161, 183, 189, 218, 250, 277, 311, 319, 337, 362, 363, 382, 389, 403, 454, 460, 481, 485, 496, 498, 520, 538, 552, 556, 708, 728, 745, 751, 752, 773, 781, 782, 799, 817, 822, 830, 838, 870, 947, 965, 983, 989, 997.",
+ "prize_breakdown": [
+  {
+   "tier": "1st Prize (all 6 digits)",
+   "winners": 1,
+   "prize_per_winner": "Nu. 1,000,000"
+  },
+  {
+   "tier": "2nd Prize (all 6 digits)",
+   "winners": 1,
+   "prize_per_winner": "Nu. 500,000"
+  },
+  {
+   "tier": "3rd Prize (all 6 digits)",
+   "winners": 1,
+   "prize_per_winner": "Nu. 100,000"
+  },
+  {
+   "tier": "4th Prize (last 4 digits)",
+   "winners": 100,
+   "prize_per_winner": "Nu. 10,000"
+  },
+  {
+   "tier": "5th Prize (last 3 digits)",
+   "winners": 2000,
+   "prize_per_winner": "Nu. 500"
+  },
+  {
+   "tier": "6th Prize (last 3 digits)",
+   "winners": 5000,
+   "prize_per_winner": "Nu. 300"
+  }
+ ],
+ "source_url": "https://corporate.bll.bt/downloads/lottery/1798196336Draw63.pdf"
+}

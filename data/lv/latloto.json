@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 222,
+ "game": "latloto",
+ "game_name": "Latloto",
+ "rounds": [
+  {
+   "main": [
+    2,
+    20,
+    21,
+    29,
+    36
+   ],
+   "extra": [
+    4
+   ],
+   "extra_labels": [
+    "Papildskaitlis"
+   ]
+  }
+ ],
+ "source_url": "https://www.latloto.lv/lv/rezultati/latloto38"
+}

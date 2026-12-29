@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-25",
+ "draw_no": 733,
+ "game": "eurojackpot",
+ "game_name": "Eurojackpot",
+ "rounds": [
+  {
+   "main": [
+    8,
+    29,
+    34,
+    44,
+    49
+   ],
+   "extra": [
+    2,
+    6
+   ],
+   "extra_labels": [
+    "Euroliczba",
+    "Euroliczba"
+   ]
+  }
+ ],
+ "source_url": "https://www.lotto.pl/eurojackpot/wyniki-i-wygrane"
+}

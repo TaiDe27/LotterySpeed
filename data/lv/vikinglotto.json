@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-23",
+ "draw_no": 305,
+ "game": "vikinglotto",
+ "game_name": "Vikinglotto",
+ "rounds": [
+  {
+   "main": [
+    6,
+    15,
+    31,
+    39,
+    44,
+    48
+   ],
+   "extra": [
+    2
+   ],
+   "extra_labels": [
+    "Vikingskaitlis"
+   ]
+  }
+ ],
+ "source_url": "https://www.latloto.lv/lv/rezultati/viking-lotto"
+}

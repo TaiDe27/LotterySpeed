@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 19909,
+ "game": "sportloto-6-45",
+ "game_name": "Спортлото «6 из 45»",
+ "source_url": "https://www.stoloto.ru/6x45/archive",
+ "rounds": [
+  {
+   "main": [
+    10,
+    18,
+    19,
+    28,
+    34,
+    36
+   ]
+  }
+ ],
+ "extra_text": "Время тиража: 23:59 (московское время)",
+ "next_jackpot": "22 386 750 ₽",
+ "scraped_at": "2026-12-29T07:21:20+00:00"
+}

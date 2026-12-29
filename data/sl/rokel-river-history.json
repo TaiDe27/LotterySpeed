@@ -1,0 +1,50 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 271,
+  "rounds": [
+   {
+    "main": [
+     46,
+     38,
+     71,
+     44,
+     84
+    ],
+    "extra": [
+     62,
+     86
+    ],
+    "extra_labels": [
+     "Extra",
+     "Extra"
+    ]
+   }
+  ],
+  "extra_text": "Machine numbers: 17, 70, 1, 30, 54"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 270,
+  "rounds": [
+   {
+    "main": [
+     77,
+     50,
+     56,
+     24,
+     26
+    ],
+    "extra": [
+     34,
+     17
+    ],
+    "extra_labels": [
+     "Extra",
+     "Extra"
+    ]
+   }
+  ],
+  "extra_text": "Machine numbers: 62, 32, 30, 64, 23"
+ }
+]

@@ -1,0 +1,551 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 8203,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     5,
+     4,
+     8,
+     4
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     8,
+     7,
+     9,
+     9
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     7,
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     0,
+     5,
+     6,
+     4
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: FP · Evening Multi-X: FP"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 8199,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     4,
+     1,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     7,
+     8,
+     4,
+     0
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     6,
+     3,
+     0,
+     3
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     1,
+     0,
+     1,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: 3X · Afternoon Multi-X: FP · Evening Multi-X: 7X",
+  "game": "daily-cash-4",
+  "game_name": "Daily Cash 4",
+  "source_url": "https://about.nla.gd/daily-cash-4/"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 8195,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     6,
+     4,
+     4,
+     9
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     0,
+     9,
+     3,
+     0
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     4,
+     7,
+     8,
+     0
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     8,
+     7,
+     5,
+     0
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: FP · Evening Multi-X: FP",
+  "game": "daily-cash-4",
+  "game_name": "Daily Cash 4",
+  "source_url": "https://about.nla.gd/daily-cash-4/"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 8191,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     3,
+     3,
+     7,
+     7
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     2,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     1,
+     2,
+     3,
+     3
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     7,
+     1,
+     9,
+     2
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: 3X · Afternoon Multi-X: FP · Evening Multi-X: FP",
+  "game": "daily-cash-4",
+  "game_name": "Daily Cash 4",
+  "source_url": "https://about.nla.gd/daily-cash-4/"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 8187,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     9,
+     2,
+     5,
+     9
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     8,
+     7,
+     7,
+     9
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     9,
+     4,
+     8,
+     2
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     9,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: FP · Evening Multi-X: FP",
+  "game": "daily-cash-4",
+  "game_name": "Daily Cash 4",
+  "source_url": "https://about.nla.gd/daily-cash-4/"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 8183,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     6,
+     9,
+     0,
+     3
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     9,
+     9,
+     8,
+     0
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     3,
+     5,
+     3,
+     5
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     7,
+     3,
+     2,
+     4
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: FP · Evening Multi-X: FP",
+  "game": "daily-cash-4",
+  "game_name": "Daily Cash 4",
+  "source_url": "https://about.nla.gd/daily-cash-4/"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 8179,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     7,
+     6,
+     1,
+     7
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     3,
+     1,
+     5,
+     8
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     7,
+     0,
+     8,
+     5
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     6,
+     6,
+     5,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: FP · Evening Multi-X: FP",
+  "game": "daily-cash-4",
+  "game_name": "Daily Cash 4",
+  "source_url": "https://about.nla.gd/daily-cash-4/"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 8175,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     5,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     7,
+     6,
+     6,
+     1
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     4,
+     7,
+     9,
+     9
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     6,
+     7,
+     9,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: FP · Evening Multi-X: 7X",
+  "game": "daily-cash-4",
+  "game_name": "Daily Cash 4",
+  "source_url": "https://about.nla.gd/daily-cash-4/"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 8171,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     6,
+     7,
+     9,
+     5
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     5,
+     6,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     2,
+     2,
+     4,
+     8
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     1,
+     7,
+     1,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: FP · Evening Multi-X: FP",
+  "game": "daily-cash-4",
+  "game_name": "Daily Cash 4",
+  "source_url": "https://about.nla.gd/daily-cash-4/"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 8167,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     6,
+     3,
+     6,
+     2
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     4,
+     1,
+     7,
+     7
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     4,
+     3,
+     1,
+     6
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     8,
+     9,
+     6,
+     2
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: 7X · Evening Multi-X: FP",
+  "game": "daily-cash-4",
+  "game_name": "Daily Cash 4",
+  "source_url": "https://about.nla.gd/daily-cash-4/"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 8163,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     3,
+     0,
+     6,
+     0
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     6,
+     7,
+     3,
+     1
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     1,
+     9,
+     9,
+     3
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     4,
+     7,
+     6,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: 3X · Evening Multi-X: FP",
+  "game": "daily-cash-4",
+  "game_name": "Daily Cash 4",
+  "source_url": "https://about.nla.gd/daily-cash-4/"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 8159,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     7,
+     7,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Midday",
+    "main": [
+     1,
+     9,
+     5,
+     2
+    ]
+   },
+   {
+    "label": "Afternoon",
+    "main": [
+     5,
+     4,
+     0,
+     4
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     6,
+     6,
+     9,
+     8
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: FP · Evening Multi-X: FP",
+  "game": "daily-cash-4",
+  "game_name": "Daily Cash 4",
+  "source_url": "https://about.nla.gd/daily-cash-4/"
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-23",
+ "draw_no": 2760,
+ "rounds": [
+  {
+   "main": [
+    8,
+    19,
+    24,
+    33,
+    34
+   ],
+   "extra": [
+    35
+   ],
+   "extra_labels": [
+    "Joker"
+   ]
+  }
+ ],
+ "extra_text": "Free letter: L",
+ "game": "lotto-5",
+ "game_name": "Lotto 5",
+ "source_url": "https://www.lottoaruba.com/?results=2",
+ "next_jackpot": "Afl. 200.000,-",
+ "scraped_at": "2026-12-29T07:30:06+00:00"
+}

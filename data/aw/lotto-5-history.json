@@ -1,0 +1,299 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 2760,
+  "rounds": [
+   {
+    "main": [
+     8,
+     19,
+     24,
+     33,
+     34
+    ],
+    "extra": [
+     35
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: L"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 2759,
+  "rounds": [
+   {
+    "main": [
+     1,
+     9,
+     15,
+     25,
+     27
+    ],
+    "extra": [
+     28
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: B",
+  "game": "lotto-5",
+  "game_name": "Lotto 5",
+  "source_url": "https://www.lottoaruba.com/?results=2"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 2758,
+  "rounds": [
+   {
+    "main": [
+     13,
+     27,
+     30,
+     33,
+     35
+    ],
+    "extra": [
+     24
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: H",
+  "game": "lotto-5",
+  "game_name": "Lotto 5",
+  "source_url": "https://www.lottoaruba.com/?results=2"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 2757,
+  "rounds": [
+   {
+    "main": [
+     7,
+     13,
+     17,
+     19,
+     23
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: M",
+  "game": "lotto-5",
+  "game_name": "Lotto 5",
+  "source_url": "https://www.lottoaruba.com/?results=2"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 2756,
+  "rounds": [
+   {
+    "main": [
+     5,
+     21,
+     30,
+     31,
+     33
+    ],
+    "extra": [
+     35
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: D",
+  "game": "lotto-5",
+  "game_name": "Lotto 5",
+  "source_url": "https://www.lottoaruba.com/?results=2"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 2755,
+  "rounds": [
+   {
+    "main": [
+     7,
+     15,
+     20,
+     23,
+     32
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: L",
+  "game": "lotto-5",
+  "game_name": "Lotto 5",
+  "source_url": "https://www.lottoaruba.com/?results=2"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 2754,
+  "rounds": [
+   {
+    "main": [
+     5,
+     14,
+     18,
+     27,
+     33
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: I",
+  "game": "lotto-5",
+  "game_name": "Lotto 5",
+  "source_url": "https://www.lottoaruba.com/?results=2"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 2753,
+  "rounds": [
+   {
+    "main": [
+     5,
+     6,
+     13,
+     14,
+     22
+    ],
+    "extra": [
+     31
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: C",
+  "game": "lotto-5",
+  "game_name": "Lotto 5",
+  "source_url": "https://www.lottoaruba.com/?results=2"
+ },
+ {
+  "date": "2026-11-25",
+  "draw_no": 2752,
+  "rounds": [
+   {
+    "main": [
+     6,
+     9,
+     14,
+     27,
+     35
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: F",
+  "game": "lotto-5",
+  "game_name": "Lotto 5",
+  "source_url": "https://www.lottoaruba.com/?results=2"
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": 2751,
+  "rounds": [
+   {
+    "main": [
+     4,
+     8,
+     9,
+     10,
+     12
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: J",
+  "game": "lotto-5",
+  "game_name": "Lotto 5",
+  "source_url": "https://www.lottoaruba.com/?results=2"
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": 2750,
+  "rounds": [
+   {
+    "main": [
+     16,
+     19,
+     26,
+     29,
+     34
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: F",
+  "game": "lotto-5",
+  "game_name": "Lotto 5",
+  "source_url": "https://www.lottoaruba.com/?results=2"
+ },
+ {
+  "date": "2026-11-14",
+  "draw_no": 2749,
+  "rounds": [
+   {
+    "main": [
+     1,
+     2,
+     8,
+     11,
+     15
+    ],
+    "extra": [
+     28
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Free letter: K",
+  "game": "lotto-5",
+  "game_name": "Lotto 5",
+  "source_url": "https://www.lottoaruba.com/?results=2"
+ }
+]

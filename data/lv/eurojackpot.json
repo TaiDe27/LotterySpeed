@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-25",
+ "draw_no": 553,
+ "game": "eurojackpot",
+ "game_name": "Eurojackpot",
+ "rounds": [
+  {
+   "main": [
+    8,
+    29,
+    34,
+    44,
+    49
+   ],
+   "extra": [
+    2,
+    6
+   ],
+   "extra_labels": [
+    "Papildskaitlis",
+    "Papildskaitlis"
+   ]
+  }
+ ],
+ "source_url": "https://www.latloto.lv/lv/rezultati"
+}
