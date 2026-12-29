@@ -1,106 +1,106 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "draw_time": "21:45",
  "game": "euromillions",
  "game_name": "EuroMillions",
  "fdj_game_name": "euromillions",
- "draw_no": 26103,
+ "draw_no": 26104,
  "rounds": [
   {
    "label": null,
    "main": [
-    7,
-    16,
-    27,
-    39,
-    41
+    13,
+    26,
+    35,
+    36,
+    37
    ],
    "extra": [
-    1,
-    3
+    6,
+    10
    ]
   }
  ],
  "extra_label": "Étoiles",
- "extra_text": "My Million : WQ 068 6128",
+ "extra_text": "My Million : LK 524 3054",
  "prize_breakdown": [
   {
    "tier": "5+2",
-   "winners": 1,
-   "prize_per_winner": "53 926 034 €",
+   "winners": 0,
+   "prize_per_winner": "—",
    "france_winners": 0
   },
   {
    "tier": "5+1",
-   "winners": 4,
-   "prize_per_winner": "189 424,60 €",
+   "winners": 2,
+   "prize_per_winner": "266 405,90 €",
    "france_winners": 0
   },
   {
    "tier": "5",
-   "winners": 14,
-   "prize_per_winner": "12 649 €",
-   "france_winners": 3
+   "winners": 2,
+   "prize_per_winner": "62 263,40 €",
+   "france_winners": 1
   },
   {
    "tier": "4+2",
-   "winners": 42,
-   "prize_per_winner": "1 313,20 €",
-   "france_winners": 7
+   "winners": 22,
+   "prize_per_winner": "1 763 €",
+   "france_winners": 3
   },
   {
    "tier": "4+1",
-   "winners": 1028,
-   "prize_per_winner": "98,80 €",
-   "france_winners": 215
+   "winners": 472,
+   "prize_per_winner": "151,30 €",
+   "france_winners": 96
   },
   {
    "tier": "3+2",
-   "winners": 1746,
-   "prize_per_winner": "61,50 €",
-   "france_winners": 307
+   "winners": 1089,
+   "prize_per_winner": "69,30 €",
+   "france_winners": 189
   },
   {
    "tier": "4",
-   "winners": 2299,
-   "prize_per_winner": "32,80 €",
-   "france_winners": 479
+   "winners": 1095,
+   "prize_per_winner": "48,40 €",
+   "france_winners": 190
   },
   {
    "tier": "2+2",
-   "winners": 25080,
-   "prize_per_winner": "15 €",
-   "france_winners": 4782
+   "winners": 16286,
+   "prize_per_winner": "16,20 €",
+   "france_winners": 3126
   },
   {
    "tier": "3+1",
-   "winners": 39605,
-   "prize_per_winner": "10,60 €",
-   "france_winners": 7835
+   "winners": 22066,
+   "prize_per_winner": "13,40 €",
+   "france_winners": 4220
   },
   {
    "tier": "3",
-   "winners": 89945,
-   "prize_per_winner": "8,70 €",
-   "france_winners": 17634
+   "winners": 51358,
+   "prize_per_winner": "10,70 €",
+   "france_winners": 9586
   },
   {
    "tier": "1+2",
-   "winners": 133925,
-   "prize_per_winner": "7 €",
-   "france_winners": 26584
+   "winners": 89580,
+   "prize_per_winner": "7,40 €",
+   "france_winners": 17639
   },
   {
    "tier": "2+1",
-   "winners": 555933,
-   "prize_per_winner": "5,30 €",
-   "france_winners": 111111
+   "winners": 334913,
+   "prize_per_winner": "6,20 €",
+   "france_winners": 66790
   },
   {
    "tier": "2",
-   "winners": 1236937,
-   "prize_per_winner": "3,80 €",
-   "france_winners": 242368
+   "winners": 798207,
+   "prize_per_winner": "4,20 €",
+   "france_winners": 153821
   },
   {
    "tier": "My Million (France)",
@@ -108,10 +108,10 @@
    "prize_per_winner": "1 000 000 €"
   }
  ],
- "jackpot": "54 000 000 €",
- "next_draw_date": "2026-12-29",
- "next_jackpot": "17 000 000 €",
+ "jackpot": "17 000 000 €",
+ "next_draw_date": null,
+ "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.fdj.fr/jeux-de-tirage/euromillions-my-million/resultats",
- "scraped_at": "seed-2026-12-26-fdj-official-page"
+ "scraped_at": "2026-12-29T20:50:46+00:00"
 }
