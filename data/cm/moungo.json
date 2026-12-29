@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "moungo",
+ "game_name": "Premier Loto Moungo",
+ "rounds": [
+  {
+   "label": "5 premiers",
+   "main": [
+    89,
+    71,
+    20,
+    55,
+    2
+   ],
+   "extra": [
+    9,
+    57,
+    39,
+    59,
+    22
+   ]
+  }
+ ],
+ "source_url": "https://www.lattaquant.com/loto-premier-bet-5-90-resultats-du-lundi-28-decembre-2026/",
+ "extra_text": "Xtras : 29 – 26 · 5 derniers après les 5 premiers",
+ "scraped_at": "2026-12-29T11:09:24+00:00"
+}

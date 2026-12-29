@@ -1,0 +1,200 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 261223,
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     7,
+     9,
+     11,
+     28
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Months"
+    ]
+   }
+  ],
+  "extra_text": "Lucky Chance AED 50,000 IDs: DL8740323 · CY7589266 · DN9028258 — draws of 26 & 30 Dec 2026 postponed by the operator (technical issue); rescheduled date to be announced on official channels"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 261219,
+  "game": "lucky-day",
+  "game_name": "Lucky Day",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     9,
+     17,
+     25,
+     30
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Months"
+    ]
+   }
+  ],
+  "source_url": "https://www.indexuae.com/uae-lottery-results/"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 261216,
+  "game": "lucky-day",
+  "game_name": "Lucky Day",
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     10,
+     19,
+     25,
+     26
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Months"
+    ]
+   }
+  ],
+  "source_url": "https://www.indexuae.com/uae-lottery-results/"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 261212,
+  "game": "lucky-day",
+  "game_name": "Lucky Day",
+  "rounds": [
+   {
+    "main": [
+     6,
+     11,
+     12,
+     18,
+     19,
+     20
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Months"
+    ]
+   }
+  ],
+  "source_url": "https://www.indexuae.com/uae-lottery-results/"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 261209,
+  "game": "lucky-day",
+  "game_name": "Lucky Day",
+  "rounds": [
+   {
+    "main": [
+     2,
+     10,
+     17,
+     20,
+     21,
+     30
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Months"
+    ]
+   }
+  ],
+  "source_url": "https://www.indexuae.com/uae-lottery-results/"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 261205,
+  "game": "lucky-day",
+  "game_name": "Lucky Day",
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     4,
+     24,
+     28,
+     30
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Months"
+    ]
+   }
+  ],
+  "source_url": "https://www.indexuae.com/uae-lottery-results/"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 261202,
+  "game": "lucky-day",
+  "game_name": "Lucky Day",
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     9,
+     15,
+     17,
+     29
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Months"
+    ]
+   }
+  ],
+  "source_url": "https://www.indexuae.com/uae-lottery-results/"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 261128,
+  "game": "lucky-day",
+  "game_name": "Lucky Day",
+  "rounds": [
+   {
+    "main": [
+     7,
+     8,
+     9,
+     14,
+     19,
+     22
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Months"
+    ]
+   }
+  ],
+  "source_url": "https://www.indexuae.com/uae-lottery-results/"
+ }
+]

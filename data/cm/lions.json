@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "lions",
+ "game_name": "Premier Loto Lions",
+ "rounds": [
+  {
+   "label": "5 premiers",
+   "main": [
+    73,
+    66,
+    4,
+    58,
+    84
+   ],
+   "extra": [
+    17,
+    29,
+    67,
+    60,
+    41
+   ]
+  }
+ ],
+ "source_url": "https://www.lattaquant.com/loto-premier-bet-5-90-resultats-du-lundi-28-decembre-2026/",
+ "extra_text": "Xtras : 63 – 42 · 5 derniers après les 5 premiers",
+ "scraped_at": "2026-12-29T11:09:25+00:00"
+}

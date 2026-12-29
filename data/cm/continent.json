@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "continent",
+ "game_name": "Premier Loto Continent",
+ "rounds": [
+  {
+   "label": "5 premiers",
+   "main": [
+    3,
+    50,
+    14,
+    72,
+    51
+   ],
+   "extra": [
+    71,
+    54,
+    66,
+    16,
+    42
+   ]
+  }
+ ],
+ "source_url": "https://www.lattaquant.com/loto-premier-bet-5-90-resultats-du-lundi-28-decembre-2026/",
+ "extra_text": "Xtras : 24 – 25 · 5 derniers après les 5 premiers",
+ "scraped_at": "2026-12-29T11:09:25+00:00"
+}

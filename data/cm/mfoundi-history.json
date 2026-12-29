@@ -1,0 +1,290 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     20,
+     9,
+     19,
+     62,
+     3
+    ],
+    "extra": [
+     42,
+     52,
+     45,
+     60,
+     79
+    ]
+   }
+  ],
+  "extra_text": "Xtras : 34 – 44 · 5 derniers après les 5 premiers"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     72,
+     4,
+     47,
+     23,
+     40
+    ],
+    "extra": [
+     27,
+     41,
+     21,
+     9,
+     87
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     76,
+     12,
+     11,
+     24,
+     81
+    ],
+    "extra": [
+     16,
+     5,
+     17,
+     75,
+     29
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     56,
+     52,
+     65,
+     29,
+     1
+    ],
+    "extra": [
+     2,
+     84,
+     21,
+     22,
+     45
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     59,
+     85,
+     40,
+     45,
+     79
+    ],
+    "extra": [
+     43,
+     28,
+     89,
+     21,
+     32
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     11,
+     79,
+     39,
+     64,
+     52
+    ],
+    "extra": [
+     36,
+     69,
+     28,
+     8,
+     20
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     63,
+     34,
+     7,
+     35,
+     72
+    ],
+    "extra": [
+     49,
+     68,
+     82,
+     5,
+     73
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     31,
+     32,
+     43,
+     25,
+     45
+    ],
+    "extra": [
+     22,
+     76,
+     53,
+     24,
+     56
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     90,
+     7,
+     80,
+     70,
+     34
+    ],
+    "extra": [
+     84,
+     38,
+     22,
+     21,
+     23
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     32,
+     84,
+     66,
+     27,
+     90
+    ],
+    "extra": [
+     12,
+     38,
+     53,
+     73,
+     42
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     14,
+     63,
+     41,
+     7,
+     47
+    ],
+    "extra": [
+     6,
+     21,
+     17,
+     37,
+     73
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     3,
+     11,
+     64,
+     50,
+     14
+    ],
+    "extra": [
+     46,
+     51,
+     34,
+     75,
+     36
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ }
+]

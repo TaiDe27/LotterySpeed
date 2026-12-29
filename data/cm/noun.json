@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "noun",
+ "game_name": "Premier Loto Noun",
+ "rounds": [
+  {
+   "label": "5 premiers",
+   "main": [
+    59,
+    28,
+    40,
+    4,
+    65
+   ],
+   "extra": [
+    70,
+    85,
+    5,
+    63,
+    15
+   ]
+  }
+ ],
+ "source_url": "https://www.lattaquant.com/loto-premier-bet-5-90-resultats-du-lundi-28-decembre-2026/",
+ "extra_text": "Xtras : 60 – 12 · 5 derniers après les 5 premiers",
+ "scraped_at": "2026-12-29T11:09:25+00:00"
+}

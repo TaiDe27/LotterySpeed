@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "1st Prize",
+   "main": [
+    9,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "label": "2nd Prize",
+   "main": [
+    0,
+    5,
+    5,
+    1
+   ]
+  },
+  {
+   "label": "3rd Prize",
+   "main": [
+    2,
+    3,
+    2,
+    6
+   ]
+  }
+ ],
+ "game": "wega-di-number-bonaire",
+ "game_name": "Wega di Number Bonaire",
+ "source_url": "https://www.bonairelottery.com/pap/results/",
+ "scraped_at": "2026-12-29T11:05:16+00:00"
+}
