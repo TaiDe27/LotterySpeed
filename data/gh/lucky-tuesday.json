@@ -1,16 +1,16 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-29",
  "game": "lucky-tuesday",
  "game_name": "Lucky Tuesday",
- "draw_no": 1004,
+ "draw_no": 1005,
  "rounds": [
   {
    "label": null,
    "main": [
-    13,
-    33,
-    34,
-    77,
+    1,
+    5,
+    40,
+    69,
     90
    ],
    "extra": []
@@ -23,5 +23,7 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://nla.com.gh/winning-numbers.html",
- "scraped_at": "2026-12-28T08:23:38+00:00"
+ "scraped_at": "2026-12-29T20:24:42+00:00-live-nla-facebook",
+ "provisional": true,
+ "source": "live"
 }
