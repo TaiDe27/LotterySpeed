@@ -1,42 +1,62 @@
 [
- {
-  "date": "2026-12-22",
-  "draw_no": 1418,
-  "rounds": [
-   {
-    "label": null,
-    "main": [
-     3,
-     8,
-     9,
-     15,
-     22
+  {
+    "date": "2026-12-29",
+    "draw_no": 1419,
+    "rounds": [
+      {
+        "label": null,
+        "main": [
+          2,
+          18,
+          21,
+          24,
+          28
+        ],
+        "extra": [
+          19
+        ]
+      }
     ],
-    "extra": [
-     20
-    ]
-   }
-  ],
-  "jackpot": null
- },
- {
-  "date": "2026-12-15",
-  "draw_no": 1417,
-  "rounds": [
-   {
-    "label": null,
-    "main": [
-     4,
-     9,
-     21,
-     22,
-     25
+    "jackpot": null
+  },
+  {
+    "date": "2026-12-22",
+    "draw_no": 1418,
+    "rounds": [
+      {
+        "label": null,
+        "main": [
+          3,
+          8,
+          9,
+          15,
+          22
+        ],
+        "extra": [
+          20
+        ]
+      }
     ],
-    "extra": [
-     28
-    ]
-   }
-  ],
-  "jackpot": null
- }
+    "jackpot": null
+  },
+  {
+    "date": "2026-12-15",
+    "draw_no": 1417,
+    "rounds": [
+      {
+        "label": null,
+        "main": [
+          4,
+          9,
+          21,
+          22,
+          25
+        ],
+        "extra": [
+          28
+        ]
+      }
+    ],
+    "jackpot": null
+  }
 ]

@@ -1,50 +1,31 @@
 {
- "date": "2026-12-22",
- "game": "miniloto",
- "game_name": "ミニロト",
- "draw_no": 1418,
- "rounds": [
-  {
-   "label": null,
-   "main": [
-    3,
-    8,
-    9,
-    15,
-    22
-   ],
-   "extra": [
-    20
-   ]
-  }
- ],
- "prize_breakdown": [
-  {
-   "tier": "1等",
-   "winners": 26,
-   "prize_per_winner": "6,362,600円"
-  },
-  {
-   "tier": "2等",
-   "winners": 70,
-   "prize_per_winner": "169,700円"
-  },
-  {
-   "tier": "3等",
-   "winners": 2533,
-   "prize_per_winner": "8,100円"
-  },
-  {
-   "tier": "4等",
-   "winners": 60218,
-   "prize_per_winner": "800円"
-  }
- ],
- "next_draw_date": "2026-12-29",
- "next_jackpot": null,
- "next_draw_promo": null,
- "carryover": null,
- "jackpot": null,
- "source_url": "https://www.mizuhobank.co.jp/retail/takarakuji/check/loto/miniloto/index.html",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+  "date": "2026-12-29",
+  "game": "miniloto",
+  "game_name": "ミニロト",
+  "draw_no": 1419,
+  "rounds": [
+    {
+      "label": null,
+      "main": [
+        2,
+        18,
+        21,
+        24,
+        28
+      ],
+      "extra": [
+        19
+      ]
+    }
+  ],
+  "prize_breakdown": [],
+  "next_draw_date": null,
+  "next_jackpot": null,
+  "next_draw_promo": null,
+  "carryover": null,
+  "jackpot": null,
+  "source_url": "https://www.mizuhobank.co.jp/retail/takarakuji/check/loto/miniloto/index.html",
+  "scraped_at": "2026-12-29T10:08:21.834594+00:00",
+  "provisional": true,
+  "live_source_url": "https://takarakuji.webcdn.stream.ne.jp/www11/takarakuji/live/index.html"
 }
