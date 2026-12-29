@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 34844,
+ "game": "double-draw",
+ "game_name": "Double Draw",
+ "source_url": "https://www.mybarbadoslottery.com/games/double-draw",
+ "rounds": [
+  {
+   "label": "Night",
+   "main": [
+    1,
+    2,
+    4,
+    8,
+    9,
+    19,
+    28
+   ]
+  }
+ ],
+ "extra_text": "Bullseye: 1",
+ "jackpot": "BDS $42,000",
+ "next_jackpot": "BDS $42,250",
+ "next_draw_date": "2026-12-29",
+ "scraped_at": "2026-12-29T05:57:14+00:00"
+}

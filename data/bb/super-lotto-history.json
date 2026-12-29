@@ -1,0 +1,224 @@
+[
+ {
+  "date": "2026-12-22",
+  "draw_no": 1779,
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     19,
+     31,
+     33
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "jackpot": "BDS $3,835,258"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 1778,
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.mybarbadoslottery.com/games/super-lotto",
+  "rounds": [
+   {
+    "main": [
+     12,
+     19,
+     27,
+     30,
+     35
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "jackpot": "BDS $3,819,311"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 1776,
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.mybarbadoslottery.com/games/super-lotto",
+  "rounds": [
+   {
+    "main": [
+     6,
+     18,
+     28,
+     30,
+     35
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "jackpot": "BDS $3,787,417"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 1775,
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.mybarbadoslottery.com/games/super-lotto",
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     14,
+     31,
+     33
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "jackpot": "BDS $3,771,470"
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 1774,
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.mybarbadoslottery.com/games/super-lotto",
+  "rounds": [
+   {
+    "main": [
+     12,
+     18,
+     24,
+     26,
+     35
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "jackpot": "BDS $3,755,523"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": 1773,
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.mybarbadoslottery.com/games/super-lotto",
+  "rounds": [
+   {
+    "main": [
+     3,
+     9,
+     17,
+     22,
+     30
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "jackpot": "BDS $3,739,576"
+ },
+ {
+  "date": "2026-11-27",
+  "draw_no": 1772,
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.mybarbadoslottery.com/games/super-lotto",
+  "rounds": [
+   {
+    "main": [
+     11,
+     19,
+     23,
+     27,
+     32
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "jackpot": "BDS $3,723,629"
+ },
+ {
+  "date": "2026-11-24",
+  "draw_no": 1771,
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.mybarbadoslottery.com/games/super-lotto",
+  "rounds": [
+   {
+    "main": [
+     4,
+     17,
+     20,
+     26,
+     34
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "jackpot": "BDS $3,707,682"
+ },
+ {
+  "date": "2026-11-20",
+  "draw_no": 1770,
+  "game": "super-lotto",
+  "game_name": "Super Lotto",
+  "source_url": "https://www.mybarbadoslottery.com/games/super-lotto",
+  "rounds": [
+   {
+    "main": [
+     1,
+     13,
+     14,
+     20,
+     32
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Super Ball"
+    ]
+   }
+  ],
+  "jackpot": "BDS $3,691,735"
+ }
+]

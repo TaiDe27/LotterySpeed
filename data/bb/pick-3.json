@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 31050,
+ "game": "pick-3",
+ "game_name": "Pick 3",
+ "source_url": "https://www.mybarbadoslottery.com/games/pick-3",
+ "rounds": [
+  {
+   "label": "Evening — 1st Prize",
+   "main": [
+    9,
+    9,
+    7
+   ]
+  },
+  {
+   "label": "Evening — 2nd Prize",
+   "main": [
+    3,
+    5,
+    2
+   ]
+  },
+  {
+   "label": "Evening — 3rd Prize",
+   "main": [
+    9,
+    5,
+    1
+   ]
+  }
+ ],
+ "scraped_at": "2026-12-29T05:57:14+00:00"
+}
