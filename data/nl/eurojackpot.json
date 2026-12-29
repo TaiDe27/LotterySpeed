@@ -1,20 +1,20 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "draw_no": null,
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
  "rounds": [
   {
    "main": [
-    8,
-    29,
-    34,
-    44,
-    49
+    6,
+    7,
+    21,
+    35,
+    47
    ],
    "extra": [
-    2,
-    6
+    4,
+    12
    ],
    "extra_labels": [
     "Bonusgetal",
@@ -30,36 +30,36 @@
   },
   {
    "tier": "5 getallen + 0 bonusgetallen goed",
-   "winners": 4,
-   "prize_per_winner": "€ 321.121,50"
+   "winners": 7,
+   "prize_per_winner": "€ 179.951,60"
   },
   {
    "tier": "4 getallen + 2 bonusgetallen goed",
-   "winners": 36,
-   "prize_per_winner": "€ 5.885,30"
+   "winners": 32,
+   "prize_per_winner": "€ 6.493,10"
   },
   {
    "tier": "3 getallen + 2 bonusgetallen goed",
-   "winners": 1798,
-   "prize_per_winner": "€ 162,00"
+   "winners": 1587,
+   "prize_per_winner": "€ 180,00"
   },
   {
    "tier": "4 getallen + 0 bonusgetallen goed",
-   "winners": 1710,
-   "prize_per_winner": "€ 123,90"
+   "winners": 2081,
+   "prize_per_winner": "€ 99,80"
   },
   {
    "tier": "2 getallen + 2 bonusgetallen goed",
-   "winners": 26494,
-   "prize_per_winner": "€ 25,40"
+   "winners": 22429,
+   "prize_per_winner": "€ 29,50"
   },
   {
    "tier": "3 getallen + 0 bonusgetallen goed",
-   "winners": 77742,
-   "prize_per_winner": "€ 18,30"
+   "winners": 90289,
+   "prize_per_winner": "€ 15,50"
   }
  ],
  "source_url": "https://eurojackpot.nederlandseloterij.nl/uitslag",
- "next_jackpot": "€79 miljoen",
- "scraped_at": "2026-12-28T08:39:40+00:00"
+ "next_jackpot": "€93 miljoen",
+ "scraped_at": "2026-12-29T21:05:52+00:00"
 }
