@@ -1,7 +1,35 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 1020,
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     21,
+     35,
+     47
+    ],
+    "extra": [
+     4,
+     12
+    ],
+    "extra_labels": [
+     "Tähtinumero",
+     "Tähtinumero"
+    ]
+   }
+  ],
+  "extra_text": "Jokeri: 2 3 1 0 2 8 2",
+  "jackpot": "79 000 000,00 €"
+ },
+ {
   "date": "2026-12-25",
   "draw_no": 1019,
+  "game": "eurojackpot",
+  "game_name": "Eurojackpot",
+  "source_url": "https://www.veikkaus.fi/fi/tulokset",
   "rounds": [
    {
     "main": [
@@ -22,6 +50,68 @@
    }
   ],
   "extra_text": "Jokeri: 8 5 6 8 8 5 1",
+  "prize_breakdown": [
+   {
+    "tier": "5+2 oikein",
+    "winners": 0,
+    "prize_per_winner": "0,00 €"
+   },
+   {
+    "tier": "5+1 oikein",
+    "winners": 1,
+    "prize_per_winner": "2 277 645,40 €"
+   },
+   {
+    "tier": "5+0 oikein",
+    "winners": 4,
+    "prize_per_winner": "321 121,50 €"
+   },
+   {
+    "tier": "4+2 oikein",
+    "winners": 36,
+    "prize_per_winner": "5 885,30 €"
+   },
+   {
+    "tier": "4+1 oikein",
+    "winners": 750,
+    "prize_per_winner": "353,10 €"
+   },
+   {
+    "tier": "3+2 oikein",
+    "winners": 1798,
+    "prize_per_winner": "162,00 €"
+   },
+   {
+    "tier": "4+0 oikein",
+    "winners": 1710,
+    "prize_per_winner": "123,90 €"
+   },
+   {
+    "tier": "2+2 oikein",
+    "winners": 26494,
+    "prize_per_winner": "25,40 €"
+   },
+   {
+    "tier": "3+1 oikein",
+    "winners": 34291,
+    "prize_per_winner": "22,00 €"
+   },
+   {
+    "tier": "3+0 oikein",
+    "winners": 77742,
+    "prize_per_winner": "18,30 €"
+   },
+   {
+    "tier": "1+2 oikein",
+    "winners": 150161,
+    "prize_per_winner": "11,90 €"
+   },
+   {
+    "tier": "2+1 oikein",
+    "winners": 517880,
+    "prize_per_winner": "10,30 €"
+   }
+  ],
   "jackpot": "68 000 000,00 €"
  },
  {
