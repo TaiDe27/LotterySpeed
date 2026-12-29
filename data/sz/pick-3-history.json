@@ -1,7 +1,24 @@
 [
  {
   "date": "2026-12-29",
+  "draw_no": 1902261,
+  "rounds": [
+   {
+    "main": [
+     5,
+     3,
+     5
+    ]
+   }
+  ],
+  "extra_text": "Draw time 19:30 (Eswatini time)"
+ },
+ {
+  "date": "2026-12-29",
   "draw_no": 1902260,
+  "game": "pick-3",
+  "game_name": "Pick 3",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
   "rounds": [
    {
     "main": [
@@ -182,22 +199,5 @@
    }
   ],
   "extra_text": "Draw time 10:30 (Eswatini time)"
- },
- {
-  "date": "2026-12-26",
-  "draw_no": 1901974,
-  "game": "pick-3",
-  "game_name": "Pick 3",
-  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
-  "rounds": [
-   {
-    "main": [
-     3,
-     3,
-     0
-    ]
-   }
-  ],
-  "extra_text": "Draw time 19:30 (Eswatini time)"
  }
 ]
