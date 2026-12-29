@@ -1,5 +1,43 @@
 [
  {
+  "date": "2026-12-28",
+  "draw_no": 248,
+  "rounds": [
+   {
+    "main": [
+     2,
+     2,
+     4,
+     2,
+     4,
+     6
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Colores: 2 amarillo, 2 rojo, 4 rojo, 2 blanco, 4 negro, 6 negro"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "game": "colorloto",
+  "game_name": "ColorLOTO",
+  "rounds": [
+   {
+    "main": [
+     2,
+     2,
+     4,
+     2,
+     4,
+     6
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.baloto.com/colorloto/resultados"
+ },
+ {
   "date": "2026-12-24",
   "draw_no": 247,
   "rounds": [
@@ -191,26 +229,6 @@
      3,
      7,
      3
-    ],
-    "extra": []
-   }
-  ],
-  "source_url": "https://www.baloto.com/colorloto/resultados"
- },
- {
-  "date": "2026-11-23",
-  "draw_no": null,
-  "game": "colorloto",
-  "game_name": "ColorLOTO",
-  "rounds": [
-   {
-    "main": [
-     6,
-     7,
-     4,
-     1,
-     3,
-     7
     ],
     "extra": []
    }
