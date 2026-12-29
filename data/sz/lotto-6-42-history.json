@@ -1,0 +1,170 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 1890802,
+  "rounds": [
+   {
+    "main": [
+     3,
+     12,
+     20,
+     26,
+     30,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 1890801,
+  "game": "lotto-6-42",
+  "game_name": "Lotto 6/42",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     1,
+     13,
+     14,
+     17,
+     35,
+     41
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 1890800,
+  "game": "lotto-6-42",
+  "game_name": "Lotto 6/42",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     23,
+     28,
+     35,
+     41
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 1889618,
+  "game": "lotto-6-42",
+  "game_name": "Lotto 6/42",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     18,
+     31,
+     37,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 1889617,
+  "game": "lotto-6-42",
+  "game_name": "Lotto 6/42",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     12,
+     18,
+     19,
+     20,
+     22,
+     32
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": 1889616,
+  "game": "lotto-6-42",
+  "game_name": "Lotto 6/42",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     4,
+     13,
+     25,
+     30,
+     36,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-14",
+  "draw_no": 1889615,
+  "game": "lotto-6-42",
+  "game_name": "Lotto 6/42",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     14,
+     26,
+     34,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-07",
+  "draw_no": 1889614,
+  "game": "lotto-6-42",
+  "game_name": "Lotto 6/42",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     9,
+     32,
+     36,
+     39
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-31",
+  "draw_no": 1888325,
+  "game": "lotto-6-42",
+  "game_name": "Lotto 6/42",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     13,
+     19,
+     27,
+     30,
+     32,
+     37
+    ]
+   }
+  ]
+ }
+]

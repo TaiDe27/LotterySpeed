@@ -1,0 +1,215 @@
+[
+ {
+  "date": "2026-12-23",
+  "draw_no": 1890806,
+  "rounds": [
+   {
+    "main": [
+     4,
+     12,
+     17,
+     31,
+     33
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 1890805,
+  "game": "powerball-5-40",
+  "game_name": "Powerball 5/40",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     15,
+     17,
+     19,
+     23,
+     27
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 1890804,
+  "game": "powerball-5-40",
+  "game_name": "Powerball 5/40",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     2,
+     9,
+     27,
+     31,
+     33
+    ],
+    "extra": [
+     12
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 1889623,
+  "game": "powerball-5-40",
+  "game_name": "Powerball 5/40",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     8,
+     15,
+     24,
+     30,
+     33
+    ],
+    "extra": [
+     15
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "draw_no": 1889622,
+  "game": "powerball-5-40",
+  "game_name": "Powerball 5/40",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     4,
+     8,
+     9,
+     17,
+     40
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": 1889621,
+  "game": "powerball-5-40",
+  "game_name": "Powerball 5/40",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     12,
+     16,
+     18,
+     27,
+     30
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-11",
+  "draw_no": 1889620,
+  "game": "powerball-5-40",
+  "game_name": "Powerball 5/40",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     4,
+     13,
+     16,
+     32,
+     37
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-04",
+  "draw_no": 1889619,
+  "game": "powerball-5-40",
+  "game_name": "Powerball 5/40",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     15,
+     18,
+     25,
+     28,
+     39
+    ],
+    "extra": [
+     12
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-28",
+  "draw_no": 1888329,
+  "game": "powerball-5-40",
+  "game_name": "Powerball 5/40",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
+  "rounds": [
+   {
+    "main": [
+     4,
+     13,
+     25,
+     30,
+     34
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "PowerBall"
+    ]
+   }
+  ]
+ }
+]
