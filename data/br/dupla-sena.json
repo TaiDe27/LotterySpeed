@@ -1,17 +1,17 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-28",
  "game": "dupla-sena",
  "game_name": "Dupla Sena",
- "draw_no": 3048,
+ "draw_no": 3049,
  "rounds": [
   {
    "label": "1º sorteio",
    "main": [
-    13,
-    32,
-    35,
-    36,
-    38,
+    15,
+    19,
+    28,
+    41,
+    42,
     48
    ],
    "extra": []
@@ -19,22 +19,24 @@
   {
    "label": "2º sorteio",
    "main": [
-    18,
-    21,
+    3,
+    12,
+    17,
     25,
-    28,
-    39,
-    44
+    41,
+    48
    ],
    "extra": []
   }
  ],
  "prize_breakdown": [],
- "next_draw_date": "2026-12-28",
- "next_jackpot": "R$ 1.100.000,00",
+ "next_draw_date": null,
+ "next_jackpot": null,
  "next_draw_promo": null,
- "acumulado": true,
+ "acumulado": false,
  "jackpot": "R$ 1.100.000,00",
- "source_url": "https://loterias.caixa.gov.br/",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+ "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1832616798043969/",
+ "scraped_at": "2026-12-29T00:51:19+00:00",
+ "provisional": true,
+ "source": "live"
 }
