@@ -1,20 +1,20 @@
 {
- "date": "2026-12-25",
- "draw_no": 916,
+ "date": "2026-12-29",
+ "draw_no": 917,
  "game": "lotto-6-42",
  "game_name": "ლოტო 6/42",
  "rounds": [
   {
    "main": [
-    2,
-    15,
-    17,
-    28,
-    30,
+    9,
+    19,
+    26,
+    27,
+    34,
     41
    ],
    "extra": [
-    24
+    7
    ],
    "extra_labels": [
     "ბონუსი"
@@ -39,22 +39,22 @@
   },
   {
    "tier": "4 კატეგორია",
-   "winners": 3,
-   "prize_per_winner": "1 251,50 ₾"
+   "winners": 11,
+   "prize_per_winner": "196,00 ₾"
   },
   {
    "tier": "5 კატეგორია",
-   "winners": 29,
-   "prize_per_winner": "97,00 ₾"
+   "winners": 54,
+   "prize_per_winner": "57,50 ₾"
   },
   {
    "tier": "6 კატეგორია",
-   "winners": 46,
-   "prize_per_winner": "47,00 ₾"
+   "winners": 86,
+   "prize_per_winner": "27,50 ₾"
   }
  ],
  "source_url": "https://lotto.ge/",
- "next_jackpot": "1 007 918,00 ₾",
- "next_draw_date": "2026-12-29",
- "scraped_at": "2026-12-28T14:09:11+00:00"
+ "next_jackpot": "1 011 101,00 ₾",
+ "next_draw_date": "2027-01-01",
+ "scraped_at": "2026-12-29T16:50:22+00:00"
 }
