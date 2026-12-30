@@ -31,14 +31,33 @@
    "extra": []
   }
  ],
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "tier": "7 találat",
+   "winners": 0,
+   "prize_per_winner": "0 Ft"
+  },
+  {
+   "tier": "6 találat",
+   "winners": 54,
+   "prize_per_winner": "401 925 Ft"
+  },
+  {
+   "tier": "5 találat",
+   "winners": 2340,
+   "prize_per_winner": "9 275 Ft"
+  },
+  {
+   "tier": "4 találat",
+   "winners": 32604,
+   "prize_per_winner": "2 930 Ft"
+  }
+ ],
  "jackpot": null,
  "devretti": true,
  "next_draw_date": null,
  "next_jackpot": "575 millió Ft",
  "next_draw_promo": null,
  "source_url": "https://bet.szerencsejatek.hu/jatekok/skandinavlotto/sorsolasok",
- "scraped_at": "2026-12-30T20:56+01:00-live-duna-tv-mediaklikk",
- "provisional": true,
- "source": "live"
+ "scraped_at": "2026-12-30T20:52:16+00:00"
 }
