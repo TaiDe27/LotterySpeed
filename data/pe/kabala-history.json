@@ -1,7 +1,39 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 2062,
+  "rounds": [
+   {
+    "label": "Pozo Buenazo",
+    "main": [
+     2,
+     10,
+     15,
+     16,
+     24,
+     37
+    ],
+    "extra": []
+   },
+   {
+    "label": "Chau Chamba",
+    "main": [
+     3,
+     5,
+     8,
+     13,
+     35,
+     39
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 2061,
+  "game": "kabala",
+  "game_name": "Kábala",
   "rounds": [
    {
     "label": "Pozo Buenazo",
@@ -27,7 +59,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://www.latinka.com.pe/"
  },
  {
   "date": "2026-12-24",

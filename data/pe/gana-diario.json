@@ -1,21 +1,21 @@
 {
- "date": "2026-12-28",
- "draw_no": 4809,
+ "date": "2026-12-29",
+ "draw_no": 4810,
  "game": "gana-diario",
  "game_name": "Gana Diario",
  "rounds": [
   {
    "main": [
-    17,
-    25,
-    27,
-    28,
-    33
+    3,
+    10,
+    16,
+    18,
+    27
    ],
    "extra": []
   }
  ],
  "source_url": "https://www.latinka.com.pe/",
  "next_jackpot": "S/ 200,000",
- "scraped_at": "2026-12-29T01:54:28+00:00"
+ "scraped_at": "2026-12-30T03:20:10+00:00"
 }

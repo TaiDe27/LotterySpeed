@@ -1,35 +1,35 @@
 {
- "date": "2026-12-26",
- "draw_no": 2061,
+ "date": "2026-12-29",
+ "draw_no": 2062,
  "game": "kabala",
  "game_name": "Kábala",
  "rounds": [
   {
    "label": "Pozo Buenazo",
    "main": [
-    17,
-    19,
-    30,
-    33,
-    34,
-    39
+    2,
+    10,
+    15,
+    16,
+    24,
+    37
    ],
    "extra": []
   },
   {
    "label": "Chau Chamba",
    "main": [
-    4,
-    12,
-    19,
-    26,
-    31,
+    3,
+    5,
+    8,
+    13,
+    35,
     39
    ],
    "extra": []
   }
  ],
  "source_url": "https://www.latinka.com.pe/",
- "next_jackpot": "S/ 3,051,574",
- "scraped_at": "2026-12-28T12:02:13+00:00"
+ "next_jackpot": "S/ 3,125,301",
+ "scraped_at": "2026-12-30T03:20:10+00:00"
 }

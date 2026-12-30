@@ -1,7 +1,25 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 4810,
+  "rounds": [
+   {
+    "main": [
+     3,
+     10,
+     16,
+     18,
+     27
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 4809,
+  "game": "gana-diario",
+  "game_name": "Gana Diario",
   "rounds": [
    {
     "main": [
@@ -13,7 +31,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://www.latinka.com.pe/"
  },
  {
   "date": "2026-12-27",
