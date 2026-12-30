@@ -1,6 +1,36 @@
 [
  {
   "date": "2026-12-30",
+  "draw_no": 15722,
+  "rounds": [
+   {
+    "label": "Afternoon — Big D",
+    "main": [
+     1,
+     6,
+     4
+    ]
+   },
+   {
+    "label": "Afternoon — Mid D",
+    "main": [
+     8,
+     4,
+     2
+    ]
+   },
+   {
+    "label": "Afternoon — Little D",
+    "main": [
+     5,
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
   "draw_no": 15721,
   "rounds": [
    {
