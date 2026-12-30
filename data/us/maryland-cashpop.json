@@ -6,11 +6,11 @@
  "rounds": [
   {
    "main": [
-    8
+    1
    ]
   }
  ],
  "source_url": "https://www.mdlottery.com/games/cash-pop/",
- "session": "morning",
- "scraped_at": "2026-12-30T18:05:50+00:00"
+ "session": "afternoon",
+ "scraped_at": "2026-12-30T18:15:51+00:00"
 }
