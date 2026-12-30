@@ -1,65 +1,86 @@
 [
-  {
-    "date": "2026-12-27",
-    "draw_no": 1382,
-    "rounds": [
-      {
-        "label": null,
-        "main": [
-          7,
-          10,
-          13,
-          17,
-          20,
-          25,
-          26
-        ],
-        "extra": []
-      }
+ {
+  "date": "2026-12-28",
+  "draw_no": 1383,
+  "rounds": [
+   {
+    "label": null,
+    "extra": [],
+    "main": [
+     8,
+     9,
+     12,
+     13,
+     16,
+     28,
+     29
+    ]
+   }
+  ],
+  "jackpot": "R$ 2.400.000,00",
+  "extra_text": "Junho"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 1382,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     10,
+     13,
+     17,
+     20,
+     25,
+     26
     ],
-    "jackpot": "R$ 2.000.000,00",
-    "extra_text": "Outubro"
-  },
-  {
-    "date": "2026-12-24",
-    "draw_no": 1381,
-    "rounds": [
-      {
-        "label": null,
-        "main": [
-          4,
-          8,
-          15,
-          20,
-          22,
-          26,
-          30
-        ],
-        "extra": []
-      }
+    "extra": []
+   }
+  ],
+  "jackpot": "R$ 2.000.000,00",
+  "extra_text": "Outubro"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 1381,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     8,
+     15,
+     20,
+     22,
+     26,
+     30
     ],
-    "jackpot": "R$ 2.000.000,00",
-    "extra_text": "Outubro"
-  },
-  {
-    "date": "2026-12-23",
-    "draw_no": 1380,
-    "rounds": [
-      {
-        "label": null,
-        "main": [
-          3,
-          4,
-          9,
-          17,
-          23,
-          25,
-          26
-        ],
-        "extra": []
-      }
+    "extra": []
+   }
+  ],
+  "jackpot": "R$ 2.000.000,00",
+  "extra_text": "Outubro"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 1380,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     4,
+     9,
+     17,
+     23,
+     25,
+     26
     ],
-    "jackpot": null,
-    "extra_text": "Outubro"
-  }
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Outubro"
+ }
 ]

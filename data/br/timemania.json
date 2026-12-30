@@ -18,15 +18,44 @@
    "extra": []
   }
  ],
- "prize_breakdown": [],
- "next_draw_date": null,
- "next_jackpot": null,
+ "prize_breakdown": [
+  {
+   "tier": "7 acertos",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "6 acertos",
+   "winners": 1,
+   "prize_per_winner": "R$ 76.239,80"
+  },
+  {
+   "tier": "5 acertos",
+   "winners": 67,
+   "prize_per_winner": "R$ 1.625,58"
+  },
+  {
+   "tier": "4 acertos",
+   "winners": 1315,
+   "prize_per_winner": "R$ 10,50"
+  },
+  {
+   "tier": "3 acertos",
+   "winners": 12762,
+   "prize_per_winner": "R$ 3,50"
+  },
+  {
+   "tier": "Time do Coração",
+   "winners": 2288,
+   "prize_per_winner": "R$ 8,50"
+  }
+ ],
+ "next_draw_date": "2027-01-05",
+ "next_jackpot": "R$ 1.800.000,00",
  "next_draw_promo": null,
- "acumulado": false,
+ "acumulado": true,
  "jackpot": "R$ 1.500.000,00",
  "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1763684905176937/",
- "scraped_at": "2026-12-30T00:39:44+00:00",
- "extra_text": "TOMBENSE/MG",
- "provisional": true,
- "source": "live"
+ "scraped_at": "third-party-dual-source-reconciled-2026-12-29-uol+resultadohoje (dia-de-sorte: resultadohoje+independent)",
+ "extra_text": "TOMBENSE/MG"
 }

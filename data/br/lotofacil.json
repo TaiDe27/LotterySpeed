@@ -26,14 +26,38 @@
    "extra": []
   }
  ],
- "prize_breakdown": [],
- "next_draw_date": null,
- "next_jackpot": null,
+ "prize_breakdown": [
+  {
+   "tier": "15 acertos",
+   "winners": 2,
+   "prize_per_winner": "R$ 736.807,95"
+  },
+  {
+   "tier": "14 acertos",
+   "winners": 259,
+   "prize_per_winner": "R$ 1.704,26"
+  },
+  {
+   "tier": "13 acertos",
+   "winners": 8589,
+   "prize_per_winner": "R$ 35,00"
+  },
+  {
+   "tier": "12 acertos",
+   "winners": 107443,
+   "prize_per_winner": "R$ 14,00"
+  },
+  {
+   "tier": "11 acertos",
+   "winners": 578046,
+   "prize_per_winner": "R$ 7,00"
+  }
+ ],
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "R$ 2.000.000,00",
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": "R$ 2.000.000,00",
  "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1763684905176937/",
- "scraped_at": "2026-12-30T00:39:44+00:00",
- "provisional": true,
- "source": "live"
+ "scraped_at": "third-party-dual-source-reconciled-2026-12-29-uol+resultadohoje (dia-de-sorte: resultadohoje+independent)"
 }

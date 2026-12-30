@@ -18,15 +18,39 @@
    "extra": []
   }
  ],
- "prize_breakdown": [],
- "next_draw_date": null,
- "next_jackpot": null,
+ "prize_breakdown": [
+  {
+   "tier": "7 acertos",
+   "winners": 1,
+   "prize_per_winner": "R$ 2.807.926,57"
+  },
+  {
+   "tier": "6 acertos",
+   "winners": 56,
+   "prize_per_winner": "R$ 3.249,93"
+  },
+  {
+   "tier": "5 acertos",
+   "winners": 2591,
+   "prize_per_winner": "R$ 25,00"
+  },
+  {
+   "tier": "4 acertos",
+   "winners": 35748,
+   "prize_per_winner": "R$ 5,00"
+  },
+  {
+   "tier": "Mês da Sorte",
+   "winners": 105916,
+   "prize_per_winner": "R$ 2,50"
+  }
+ ],
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "R$ 100.000,00",
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": "R$ 2.900.000,00",
  "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1763684905176937/",
- "scraped_at": "2026-12-30T00:39:44+00:00",
- "extra_text": "Agosto",
- "provisional": true,
- "source": "live"
+ "scraped_at": "third-party-dual-source-reconciled-2026-12-29-uol+resultadohoje (dia-de-sorte: resultadohoje+independent)",
+ "extra_text": "Agosto"
 }
