@@ -1,44 +1,44 @@
 {
- "date": "2026-12-29",
- "draw_no": 5622,
+ "date": "2026-12-30",
+ "draw_no": 5623,
  "game": "pools",
  "game_name": "Mozambique Pools",
  "rounds": [
   {
    "label": "1.º Prémio",
    "main": [
-    0,
-    9,
     7,
-    4,
-    8
+    8,
+    2,
+    6,
+    4
    ],
    "extra": []
   },
   {
    "label": "2.º Prémio",
    "main": [
+    7,
     1,
     2,
-    6,
-    3,
-    9
+    7,
+    4
    ],
    "extra": []
   },
   {
    "label": "3.º Prémio",
    "main": [
-    3,
+    7,
+    9,
     4,
-    0,
-    4,
-    6
+    1,
+    0
    ],
    "extra": []
   }
  ],
- "extra_text": "Starter / Consolation: 17824 94647 86553 53046 33183 42969 91523 39847 33877 10237 47827 22397",
+ "extra_text": "Starter / Consolation: 47816 00314 16590 50312 64613 14999 41325 63562 54765 56815 98564 76111",
  "source_url": "https://www.mozambiquepools.com/results",
- "scraped_at": "2026-12-29T19:08:24+00:00"
+ "scraped_at": "2026-12-30T18:05:34+00:00"
 }
