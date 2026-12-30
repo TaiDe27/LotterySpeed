@@ -1,7 +1,32 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     13,
+     26,
+     35,
+     36,
+     37
+    ],
+    "extra": [
+     6,
+     10
+    ],
+    "extra_labels": [
+     "Stern",
+     "Stern"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "draw_no": null,
+  "game": "euromillionen",
+  "game_name": "EuroMillionen",
   "rounds": [
    {
     "main": [
@@ -20,7 +45,75 @@
      "Stern"
     ]
    }
-  ]
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Rang 1 · 5+2",
+    "winners": 1,
+    "prize_per_winner": "€53.926.034,00"
+   },
+   {
+    "tier": "Rang 2 · 5+1",
+    "winners": 4,
+    "prize_per_winner": "€189.424,60"
+   },
+   {
+    "tier": "Rang 3 · 5+0",
+    "winners": 14,
+    "prize_per_winner": "€12.649,00"
+   },
+   {
+    "tier": "Rang 4 · 4+2",
+    "winners": 42,
+    "prize_per_winner": "€1.313,20"
+   },
+   {
+    "tier": "Rang 5 · 4+1",
+    "winners": 1028,
+    "prize_per_winner": "€98,80"
+   },
+   {
+    "tier": "Rang 6 · 3+2",
+    "winners": 1746,
+    "prize_per_winner": "€61,50"
+   },
+   {
+    "tier": "Rang 7 · 4+0",
+    "winners": 2299,
+    "prize_per_winner": "€32,80"
+   },
+   {
+    "tier": "Rang 8 · 2+2",
+    "winners": 25080,
+    "prize_per_winner": "€15,00"
+   },
+   {
+    "tier": "Rang 9 · 3+1",
+    "winners": 39605,
+    "prize_per_winner": "€10,60"
+   },
+   {
+    "tier": "Rang 10 · 3+0",
+    "winners": 89945,
+    "prize_per_winner": "€8,70"
+   },
+   {
+    "tier": "Rang 11 · 1+2",
+    "winners": 133925,
+    "prize_per_winner": "€7,00"
+   },
+   {
+    "tier": "Rang 12 · 2+1",
+    "winners": 555933,
+    "prize_per_winner": "€5,30"
+   },
+   {
+    "tier": "Rang 13 · 2+0",
+    "winners": 1236937,
+    "prize_per_winner": "€3,80"
+   }
+  ],
+  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_EUML_2026.pdf"
  },
  {
   "date": "2026-12-22",
