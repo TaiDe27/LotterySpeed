@@ -1,19 +1,19 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "kounandia",
  "game_name": "Faso Loto Kounandia",
  "rounds": [
   {
    "main": [
-    22,
-    32,
-    34,
-    62,
-    89
+    35,
+    49,
+    56,
+    58,
+    83
    ]
   }
  ],
  "source_url": "https://www.fasoloto.bf/resultats",
- "scraped_at": "2026-12-29T05:52:24+00:00"
+ "scraped_at": "2026-12-30T15:35:23+00:00"
 }
