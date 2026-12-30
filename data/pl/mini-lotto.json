@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29",
- "draw_no": 7548,
+ "date": "2026-12-30",
+ "draw_no": 7549,
  "game": "mini-lotto",
  "game_name": "Mini Lotto",
  "rounds": [
   {
    "main": [
-    15,
     19,
-    21,
-    27,
-    35
+    20,
+    28,
+    30,
+    38
    ]
   }
  ],

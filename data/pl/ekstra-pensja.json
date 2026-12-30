@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "draw_no": 3888,
+ "date": "2026-12-30",
+ "draw_no": 3889,
  "game": "ekstra-pensja",
  "game_name": "Ekstra Pensja",
  "rounds": [
@@ -13,27 +13,27 @@
    ],
    "label": "Ekstra Pensja",
    "main": [
-    9,
-    12,
-    13,
-    19,
-    28
+    2,
+    4,
+    8,
+    29,
+    31
    ]
   },
   {
    "extra": [
-    4
+    1
    ],
    "extra_labels": [
     "Liczba dodatkowa"
    ],
    "label": "Ekstra Premia",
    "main": [
-    8,
-    9,
-    12,
-    17,
-    18
+    1,
+    15,
+    24,
+    30,
+    35
    ]
   }
  ],
