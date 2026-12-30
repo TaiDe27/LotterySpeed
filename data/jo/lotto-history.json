@@ -1,7 +1,26 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 344,
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     8,
+     11,
+     14,
+     19
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "draw_no": 343,
+  "game": "lotto",
+  "game_name": "Lotto Jordan",
   "rounds": [
    {
     "main": [
@@ -14,7 +33,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://www.lottojordan.com/en/results/344"
  },
  {
   "date": "2026-12-23",
