@@ -1,7 +1,26 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     51,
+     70,
+     71,
+     86
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Intsinzi"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
   "rounds": [
    {
     "main": [
