@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "digital-reveil-7h",
  "game_name": "Loto Bonheur Digital Reveil 7h",
@@ -7,26 +7,26 @@
   {
    "label": "Gagnants",
    "main": [
-    5,
-    9,
-    55,
-    60,
-    79
+    7,
+    45,
+    50,
+    56,
+    76
    ],
    "extra": []
   },
   {
    "label": "Machine",
    "main": [
+    10,
+    12,
+    13,
     18,
-    45,
-    69,
-    85,
-    87
+    51
    ],
    "extra": []
   }
  ],
  "source_url": "https://lotobonheur.ci/resultats",
- "scraped_at": "2026-12-29T20:05:26+00:00"
+ "scraped_at": "2026-12-30T20:05:26+00:00"
 }

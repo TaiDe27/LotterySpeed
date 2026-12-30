@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "soleil",
  "game_name": "Loto Bonheur Soleil",
@@ -7,26 +7,26 @@
   {
    "label": "Gagnants",
    "main": [
-    23,
-    25,
-    62,
-    83,
-    84
+    13,
+    14,
+    34,
+    35,
+    36
    ],
    "extra": []
   },
   {
    "label": "Machine",
    "main": [
-    16,
-    50,
-    71,
-    80,
-    85
+    8,
+    10,
+    37,
+    51,
+    68
    ],
    "extra": []
   }
  ],
  "source_url": "https://lotobonheur.ci/resultats",
- "scraped_at": "2026-12-29T20:05:26+00:00"
+ "scraped_at": "2026-12-30T20:05:26+00:00"
 }

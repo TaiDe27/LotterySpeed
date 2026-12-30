@@ -1,7 +1,37 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     17,
+     22,
+     24,
+     27,
+     64
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     5,
+     14,
+     43,
+     52,
+     61
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "draw_no": null,
+  "game": "fortune",
+  "game_name": "Loto Bonheur Fortune",
   "rounds": [
    {
     "label": "Gagnants",
@@ -25,7 +55,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
  },
  {
   "date": "2026-12-16",
