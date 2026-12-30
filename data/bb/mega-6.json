@@ -1,24 +1,24 @@
 {
- "date": "2026-12-26",
- "draw_no": 5887,
+ "date": "2026-12-29",
+ "draw_no": 5888,
  "game": "mega-6",
  "game_name": "Mega 6",
  "source_url": "https://www.mybarbadoslottery.com/games/mega-6",
  "rounds": [
   {
    "main": [
-    9,
-    10,
-    12,
+    1,
+    2,
     13,
-    14,
-    24
+    16,
+    20,
+    32
    ]
   }
  ],
- "jackpot": "BDS $900,000",
- "next_jackpot": "BDS $920,000",
- "next_draw_date": "2026-12-29",
+ "jackpot": "BDS $920,000",
+ "next_jackpot": "BDS $940,000",
+ "next_draw_date": "2026-12-31",
  "prize_breakdown": [
   {
    "tier": "Match 5 of 6",
@@ -27,14 +27,14 @@
   },
   {
    "tier": "Match 4 of 6",
-   "winners": 31,
+   "winners": 68,
    "prize_per_winner": "BDS $50"
   },
   {
    "tier": "Match 3 of 6",
-   "winners": 356,
+   "winners": 874,
    "prize_per_winner": "BDS $4"
   }
  ],
- "scraped_at": "2026-12-29T05:57:14+00:00"
+ "scraped_at": "2026-12-30T01:06:01+00:00"
 }

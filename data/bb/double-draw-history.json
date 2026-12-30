@@ -1,7 +1,76 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 34847,
+  "rounds": [
+   {
+    "label": "Evening",
+    "main": [
+     5,
+     9,
+     13,
+     17,
+     18,
+     27,
+     30
+    ]
+   }
+  ],
+  "extra_text": "Bullseye: 17",
+  "jackpot": "BDS $42,750"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 34846,
+  "game": "double-draw",
+  "game_name": "Double Draw",
+  "source_url": "https://www.mybarbadoslottery.com/games/double-draw",
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     1,
+     3,
+     17,
+     18,
+     20,
+     21,
+     29
+    ]
+   }
+  ],
+  "extra_text": "Bullseye: 3",
+  "jackpot": "BDS $42,500"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 34845,
+  "game": "double-draw",
+  "game_name": "Double Draw",
+  "source_url": "https://www.mybarbadoslottery.com/games/double-draw",
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     3,
+     8,
+     13,
+     16,
+     22,
+     23,
+     28
+    ]
+   }
+  ],
+  "extra_text": "Bullseye: 3",
+  "jackpot": "BDS $42,250"
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 34844,
+  "game": "double-draw",
+  "game_name": "Double Draw",
+  "source_url": "https://www.mybarbadoslottery.com/games/double-draw",
   "rounds": [
    {
     "label": "Night",
