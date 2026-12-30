@@ -1,23 +1,23 @@
 {
  "date": "2026-12-30",
- "draw_no": 202612300200,
+ "draw_no": 202612300300,
  "game": "supreme-luck-5-ball",
  "game_name": "Supreme Luck 5 Ball",
  "rounds": [
   {
    "label": "5 Ball",
    "main": [
-    5,
+    9,
+    7,
+    3,
     6,
-    5,
-    4,
-    9
+    0
    ]
   }
  ],
- "extra_text": "02:00 Turks and Caicos time · hourly draw",
+ "extra_text": "03:00 Turks and Caicos time · hourly draw",
  "source_url": "https://supremelucktci.com/results/pick-5-tci",
  "next_draw_date": "2026-12-30",
  "jackpot": "$200,000",
- "scraped_at": "2026-12-30T07:46:44+00:00"
+ "scraped_at": "2026-12-30T08:12:13+00:00"
 }
