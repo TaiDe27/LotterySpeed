@@ -15,7 +15,6 @@
  "next_draw_date": "2026-12-31",
  "numero": 364,
  "prize_breakdown": [],
- "provisional": true,
  "rounds": [
   {
    "extra": [
@@ -32,7 +31,6 @@
    ]
   }
  ],
- "scraped_at": "2026-12-30T20:34:19+00:00",
- "source": "live",
- "source_url": "https://www.loteriasyapuestas.es/es/sorteos-en-directo"
+ "scraped_at": "2026-12-30T20:42:39+00:00",
+ "source_url": "https://www.loteriasyapuestas.es/es/resultados/bonoloto"
 }
