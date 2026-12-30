@@ -1,21 +1,21 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-30",
  "game": "sportka",
  "game_name": "Sportka",
- "draw_no": 2026527,
+ "draw_no": 2026533,
  "rounds": [
   {
    "label": "1. tah",
    "main": [
-    6,
-    16,
-    18,
-    41,
-    43,
-    49
+    4,
+    5,
+    27,
+    28,
+    44,
+    45
    ],
    "extra": [
-    28
+    15
    ],
    "extra_labels": [
     "Dodatkové číslo"
@@ -24,22 +24,22 @@
   {
    "label": "2. tah",
    "main": [
-    7,
-    8,
+    1,
+    4,
     9,
-    31,
-    38,
-    41
+    22,
+    29,
+    46
    ],
    "extra": [
-    43
+    12
    ],
    "extra_labels": [
     "Dodatkové číslo"
    ]
   }
  ],
- "extra_text": "Šance: 8 1 9 4 5 9",
+ "extra_text": "Šance: 5 8 3 2 9 7",
  "prize_breakdown": [
   {
    "tier": "Bonus (1. tah)",
@@ -63,50 +63,50 @@
   },
   {
    "tier": "2. pořadí (1. tah)",
-   "winners": 1,
-   "prize_per_winner": "1 000 000 Kč"
+   "winners": 0,
+   "prize_per_winner": "0 Kč"
   },
   {
    "tier": "2. pořadí (2. tah)",
    "winners": 1,
-   "prize_per_winner": "1 000 000 Kč"
+   "prize_per_winner": "721 107 Kč"
   },
   {
    "tier": "3. pořadí (1. tah)",
-   "winners": 38,
-   "prize_per_winner": "29 184 Kč"
+   "winners": 28,
+   "prize_per_winner": "36 055 Kč"
   },
   {
    "tier": "3. pořadí (2. tah)",
-   "winners": 32,
-   "prize_per_winner": "34 656 Kč"
+   "winners": 48,
+   "prize_per_winner": "21 032 Kč"
   },
   {
    "tier": "4. pořadí (1. tah)",
-   "winners": 1704,
-   "prize_per_winner": "1 115 Kč"
+   "winners": 1626,
+   "prize_per_winner": "1 064 Kč"
   },
   {
    "tier": "4. pořadí (2. tah)",
-   "winners": 1975,
-   "prize_per_winner": "962 Kč"
+   "winners": 2058,
+   "prize_per_winner": "840 Kč"
   },
   {
    "tier": "5. pořadí (1. tah)",
-   "winners": 35036,
-   "prize_per_winner": "187 Kč"
+   "winners": 32517,
+   "prize_per_winner": "183 Kč"
   },
   {
    "tier": "5. pořadí (2. tah)",
-   "winners": 38104,
-   "prize_per_winner": "172 Kč"
+   "winners": 35081,
+   "prize_per_winner": "170 Kč"
   }
  ],
  "jackpot": null,
  "devretti": null,
- "next_draw_date": "2026-12-30",
+ "next_draw_date": "2027-01-01",
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.allwyn.cz/loterie/sportka/kontrola-a-vysledky",
- "scraped_at": "2026-12-28T19:21:31+00:00"
+ "scraped_at": "2026-12-30T19:23:13+00:00"
 }

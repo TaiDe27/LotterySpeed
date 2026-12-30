@@ -1,1 +1,43 @@
-{"date": "2026-12-29", "game": "stastnych-10", "game_name": "Šťastných 10", "draw_no": 20265322, "rounds": [{"label": null, "main": [3, 6, 10, 11, 22, 25, 26, 28, 30, 33, 41, 52, 54, 55, 56, 60, 61, 67, 68, 80], "extra": []}], "extra_text": null, "prize_breakdown": [], "jackpot": null, "devretti": null, "next_draw_date": "2026-12-30", "next_jackpot": null, "next_draw_promo": null, "source_url": "https://www.allwyn.cz/loterie/sportka/kontrola-a-vysledky", "scraped_at": "2026-12-29T19:57:32.546776+00:00", "provisional": false, "source": "dual-source"}
+{
+ "date": "2026-12-30",
+ "game": "stastnych-10",
+ "game_name": "Šťastných 10",
+ "draw_no": 20265332,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    1,
+    5,
+    10,
+    12,
+    20,
+    22,
+    25,
+    35,
+    39,
+    40,
+    42,
+    43,
+    46,
+    52,
+    57,
+    64,
+    65,
+    66,
+    74,
+    77
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Šance: 7 8 6 8 2 2",
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.allwyn.cz/loterie/sportka/kontrola-a-vysledky",
+ "scraped_at": "2026-12-30T19:23:13+00:00"
+}
