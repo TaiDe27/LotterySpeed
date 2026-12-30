@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 503,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     9,
+     15,
+     19,
+     24,
+     27,
+     31,
+     36
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
   "date": "2026-12-23",
   "draw_no": 502,
   "rounds": [
