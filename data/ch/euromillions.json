@@ -22,8 +22,75 @@
    ]
   }
  ],
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "tier": "5 + 2 Sterne",
+   "winners": 0,
+   "prize_per_winner": "CHF 0.00"
+  },
+  {
+   "tier": "5 + 1 Sterne",
+   "winners": 2,
+   "prize_per_winner": "CHF 246'441.45"
+  },
+  {
+   "tier": "5",
+   "winners": 2,
+   "prize_per_winner": "CHF 57'597.45"
+  },
+  {
+   "tier": "4 + 2 Sterne",
+   "winners": 22,
+   "prize_per_winner": "CHF 1'630.95"
+  },
+  {
+   "tier": "4 + 1 Sterne",
+   "winners": 472,
+   "prize_per_winner": "CHF 325.60"
+  },
+  {
+   "tier": "3 + 2 Sterne",
+   "winners": 1089,
+   "prize_per_winner": "CHF 149.20"
+  },
+  {
+   "tier": "4",
+   "winners": 1095,
+   "prize_per_winner": "CHF 104.25"
+  },
+  {
+   "tier": "2 + 2 Sterne",
+   "winners": 16286,
+   "prize_per_winner": "CHF 35.05"
+  },
+  {
+   "tier": "3 + 1 Sterne",
+   "winners": 22066,
+   "prize_per_winner": "CHF 28.85"
+  },
+  {
+   "tier": "3",
+   "winners": 51358,
+   "prize_per_winner": "CHF 23.10"
+  },
+  {
+   "tier": "1 + 2 Sterne",
+   "winners": 89580,
+   "prize_per_winner": "CHF 16.05"
+  },
+  {
+   "tier": "2 + 1 Sterne",
+   "winners": 334913,
+   "prize_per_winner": "CHF 13.50"
+  },
+  {
+   "tier": "2",
+   "winners": 798207,
+   "prize_per_winner": "CHF 9.15"
+  }
+ ],
  "source_url": "https://www.swisslos.ch/de/euromillions/information/gewinnzahlen/gewinnzahlen-quoten.html",
  "next_jackpot": "CHF 23'000'000",
- "scraped_at": "2026-12-29T21:01:09+00:00"
+ "devretti": true,
+ "scraped_at": "2026-12-30T20:20:15+00:00"
 }
