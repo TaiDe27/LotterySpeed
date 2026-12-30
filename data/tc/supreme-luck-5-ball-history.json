@@ -1,6 +1,24 @@
 [
  {
   "date": "2026-12-30",
+  "draw_no": 202612300500,
+  "rounds": [
+   {
+    "label": "5 Ball",
+    "main": [
+     0,
+     2,
+     4,
+     3,
+     6
+    ]
+   }
+  ],
+  "extra_text": "05:00 Turks and Caicos time · hourly draw",
+  "jackpot": "$200,000"
+ },
+ {
+  "date": "2026-12-30",
   "draw_no": 202612300400,
   "rounds": [
    {
