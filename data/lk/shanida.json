@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "game": "shanida",
  "game_name": "Shanida",
- "draw_no": 5551,
+ "draw_no": 5552,
  "rounds": [
   {
    "label": null,
    "main": [
-    20,
-    26,
-    43,
-    76
+    9,
+    38,
+    39,
+    54
    ],
    "extra": []
   }
@@ -22,6 +22,6 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
- "extra_text": "Letter S",
- "scraped_at": "2026-12-29T16:10:57+00:00"
+ "extra_text": "Letter O",
+ "scraped_at": "2026-12-30T16:05:36+00:00"
 }

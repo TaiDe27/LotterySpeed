@@ -1,17 +1,17 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "game": "kapruka",
  "game_name": "Kapruka",
- "draw_no": 2566,
+ "draw_no": 2567,
  "rounds": [
   {
    "label": null,
    "main": [
-    4,
-    25,
-    31,
-    54,
-    13
+    27,
+    43,
+    51,
+    60,
+    26
    ],
    "extra": []
   }
@@ -23,6 +23,6 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
- "extra_text": "Letter V",
- "scraped_at": "2026-12-29T16:10:57+00:00"
+ "extra_text": "Letter I",
+ "scraped_at": "2026-12-30T16:05:36+00:00"
 }
