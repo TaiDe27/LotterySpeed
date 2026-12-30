@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 1608,
+  "draw_time": "18:00",
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     14,
+     29,
+     31,
+     33,
+     39
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "12.000.000.000 đồng",
+  "provisional": true
+ },
+ {
   "date": "2026-12-27",
   "draw_no": 1607,
   "draw_time": "18:00",
