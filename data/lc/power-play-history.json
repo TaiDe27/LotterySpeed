@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5,
+     15,
+     20,
+     30
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "PowerPick"
+    ]
+   }
+  ],
+  "extra_text": "Free-ticket letter: H",
+  "jackpot": "EC$4,000"
+ },
+ {
   "date": "2026-12-23",
   "draw_no": null,
   "rounds": [
@@ -19,7 +41,10 @@
    }
   ],
   "extra_text": "Free-ticket letter: K",
-  "jackpot": "EC$2,700"
+  "jackpot": "EC$2,700",
+  "game": "power-play",
+  "game_name": "Power Play",
+  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=7"
  },
  {
   "date": "2026-12-19",
@@ -267,31 +292,6 @@
   ],
   "extra_text": "Free-ticket letter: G",
   "jackpot": "EC$102,600",
-  "game": "power-play",
-  "game_name": "Power Play",
-  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=7"
- },
- {
-  "date": "2026-11-14",
-  "draw_no": null,
-  "rounds": [
-   {
-    "main": [
-     1,
-     8,
-     12,
-     30
-    ],
-    "extra": [
-     5
-    ],
-    "extra_labels": [
-     "PowerPick"
-    ]
-   }
-  ],
-  "extra_text": "Free-ticket letter: L",
-  "jackpot": "EC$98,600",
   "game": "power-play",
   "game_name": "Power Play",
   "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=7"
