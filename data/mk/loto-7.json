@@ -1,23 +1,23 @@
 {
- "date": "2026-12-26",
- "draw_no": 103,
+ "date": "2026-12-30",
+ "draw_no": 104,
  "game": "loto-7",
  "game_name": "Лото 7",
  "rounds": [
   {
    "main": [
-    7,
-    8,
-    15,
-    19,
-    22,
-    30,
-    32
+    4,
+    5,
+    16,
+    18,
+    20,
+    23,
+    35
    ],
    "extra": []
   }
  ],
- "extra_text": "Џокер: 5 7 1 9 2 6",
+ "extra_text": "Џокер: 1 9 6 0 8 5",
  "prize_breakdown": [
   {
    "tier": "7",
@@ -27,21 +27,21 @@
   {
    "tier": "6",
    "winners": 1,
-   "prize_per_winner": "372.933,00 МКД"
+   "prize_per_winner": "425.331,00 МКД"
   },
   {
    "tier": "5",
-   "winners": 134,
-   "prize_per_winner": "1.855,39 МКД"
+   "winners": 69,
+   "prize_per_winner": "4.109,48 МКД"
   },
   {
    "tier": "4",
-   "winners": 1643,
+   "winners": 1651,
    "prize_per_winner": "300,00 МКД"
   }
  ],
  "source_url": "https://loto.mk/Results?gameNo=6",
- "next_jackpot": "31.306.000 МКД",
+ "next_jackpot": "31.863.000 МКД",
  "devretti": true,
- "scraped_at": "2026-12-28T14:07:40+00:00"
+ "scraped_at": "2026-12-30T19:50:38+00:00"
 }
