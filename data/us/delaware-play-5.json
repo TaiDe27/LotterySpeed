@@ -1,20 +1,20 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "delaware-play-5",
  "game_name": "Delaware Play 5",
  "rounds": [
   {
    "main": [
-    4,
-    4,
-    6,
-    9,
-    2
+    2,
+    5,
+    2,
+    0,
+    1
    ]
   }
  ],
  "source_url": "https://www.delottery.com/Drawing-Games/Play-5",
- "session": "night",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "session": "day",
+ "scraped_at": "2026-12-30T19:35:52+00:00"
 }

@@ -1,19 +1,19 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "arkansas-cash-4",
  "game_name": "Arkansas Cash 4",
  "rounds": [
   {
    "main": [
+    5,
     7,
-    9,
-    1,
-    8
+    3,
+    5
    ]
   }
  ],
- "source_url": "https://www.lotteryusa.com/arkansas/cash-4/",
- "session": "evening",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "source_url": "https://www.lotteryusa.com/arkansas/midday-cash-4/",
+ "session": "midday",
+ "scraped_at": "2026-12-30T19:35:52+00:00"
 }
