@@ -1,17 +1,17 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "loto",
  "game_name": "Loto",
  "rounds": [
   {
    "main": [
-    15,
-    18,
-    27,
+    2,
+    10,
+    17,
+    26,
     29,
-    30,
-    32
+    36
    ]
   }
  ],
@@ -23,21 +23,21 @@
   },
   {
    "tier": "5 of 6",
-   "winners": 51,
-   "prize_per_winner": "Rs 61,975.00"
+   "winners": 41,
+   "prize_per_winner": "Rs 15,749.00"
   },
   {
    "tier": "4 of 6",
-   "winners": 1619,
-   "prize_per_winner": "Rs 805.00"
+   "winners": 1487,
+   "prize_per_winner": "Rs 895.00"
   },
   {
    "tier": "3 of 6",
-   "winners": 23262,
+   "winners": 22985,
    "prize_per_winner": "Rs 150.00"
   }
  ],
  "source_url": "https://www.lottotech.mu/loto/",
- "next_jackpot": "Approx. Rs 13 million",
- "scraped_at": "2026-12-29T21:45:20+00:00"
+ "next_jackpot": "Approx. Rs 18 million",
+ "scraped_at": "2026-12-30T21:50:15+00:00"
 }
