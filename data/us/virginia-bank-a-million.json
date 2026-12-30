@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "virginia-bank-a-million",
+ "game_name": "Virginia Bank A Million",
+ "rounds": [
+  {
+   "main": [
+    1,
+    8,
+    16,
+    25,
+    28,
+    33
+   ],
+   "extra": [
+    22
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://www.valottery.com/data/draw-games/bankamillion?gameId=1070",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$1,000,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

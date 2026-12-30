@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-15",
+ "draw_no": null,
+ "game": "virginia-cash-pop",
+ "game_name": "Virginia Cash Pop",
+ "rounds": [
+  {
+   "main": [
+    4
+   ]
+  }
+ ],
+ "source_url": "https://www.valottery.com/data/draw-games/cashpop?gameId=40",
+ "session": "after-hours",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

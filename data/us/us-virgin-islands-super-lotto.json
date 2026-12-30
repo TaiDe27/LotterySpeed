@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "us-virgin-islands-super-lotto",
+ "game_name": "US Virgin Islands Super Lotto",
+ "rounds": [
+  {
+   "main": [
+    10,
+    13,
+    16,
+    23,
+    29
+   ],
+   "extra": [
+    8
+   ],
+   "extra_labels": [
+    "Super Ball"
+   ]
+  }
+ ],
+ "source_url": "https://www.thecaribbeanlottery.com/games/super-lotto",
+ "next_draw_date": "2027-01-01",
+ "next_jackpot": "$1,940,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

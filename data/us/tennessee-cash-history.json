@@ -1,0 +1,254 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     9,
+     10,
+     17,
+     33
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     10,
+     16,
+     19,
+     20,
+     27
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     7,
+     12,
+     32
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     12,
+     13,
+     15,
+     22
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     11,
+     20,
+     27,
+     31,
+     35
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     16,
+     32,
+     34
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     17,
+     18,
+     20,
+     24
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     9,
+     11,
+     27,
+     31
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     15,
+     21,
+     26,
+     31
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     14,
+     15,
+     33
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     12,
+     16,
+     17,
+     35
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     18,
+     23,
+     24,
+     27,
+     29
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ]
+ }
+]

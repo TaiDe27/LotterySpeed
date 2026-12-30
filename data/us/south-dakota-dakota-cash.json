@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "south-dakota-dakota-cash",
+ "game_name": "South Dakota Dakota Cash",
+ "rounds": [
+  {
+   "main": [
+    1,
+    4,
+    6,
+    29,
+    33
+   ]
+  }
+ ],
+ "source_url": "https://lottery.sd.gov/game/dakota-cash/",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$37000.0",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

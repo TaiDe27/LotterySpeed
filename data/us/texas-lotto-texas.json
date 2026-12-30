@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "texas-lotto-texas",
+ "game_name": "Lotto Texas",
+ "rounds": [
+  {
+   "main": [
+    3,
+    6,
+    20,
+    33,
+    40,
+    53
+   ]
+  }
+ ],
+ "source_url": "https://www.texaslottery.com/",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$6 Million",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

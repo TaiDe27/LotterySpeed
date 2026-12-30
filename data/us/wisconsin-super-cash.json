@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "wisconsin-super-cash",
+ "game_name": "Wisconsin Super Cash",
+ "rounds": [
+  {
+   "main": [
+    8,
+    10,
+    20,
+    22,
+    34,
+    37
+   ]
+  }
+ ],
+ "source_url": "https://www.lottery.net/wisconsin/supercash/numbers",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$350,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

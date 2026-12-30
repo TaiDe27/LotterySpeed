@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "south-carolina-pick4-evening",
+ "game_name": "South Carolina Pick 4 Evening",
+ "rounds": [
+  {
+   "main": [
+    0,
+    3,
+    5,
+    9
+   ],
+   "extra": [
+    9
+   ],
+   "extra_labels": [
+    "Fireball"
+   ]
+  }
+ ],
+ "source_url": "https://www.sceducationlottery.com/Games/Pick4",
+ "session": "evening",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

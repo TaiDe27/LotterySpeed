@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "wyoming-cowboy-draw",
+ "game_name": "Wyoming Cowboy Draw",
+ "rounds": [
+  {
+   "main": [
+    27,
+    32,
+    36,
+    42,
+    14
+   ]
+  }
+ ],
+ "source_url": "https://www.wyolotto.com/games/cowboy-draw",
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": "$735,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

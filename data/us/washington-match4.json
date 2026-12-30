@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "washington-match4",
+ "game_name": "Washington Match4",
+ "rounds": [
+  {
+   "main": [
+    10,
+    15,
+    17,
+    21
+   ]
+  }
+ ],
+ "source_url": "https://walottery.com/WinningNumbers/PastDrawings.aspx?gamename=match4",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

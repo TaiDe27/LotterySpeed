@@ -1,0 +1,182 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 5 - 4 - 5 · 3rd draw: 3 - 8 - 1",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     0
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 2 - 0 - 5 · 3rd draw: 3 - 9 - 9",
+  "session": "sunset"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     0,
+     7
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 8 - 5 - 3 · 3rd draw: 0 - 1 - 2",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     7
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 9 - 3 - 9 · 3rd draw: 0 - 2 - 5",
+  "session": "morning"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     9,
+     7
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 3 - 5 - 2 · 3rd draw: 9 - 5 - 1",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     5
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 7 - 6 - 2 · 3rd draw: 5 - 2 - 2",
+  "session": "sunset"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     6,
+     7
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 8 - 4 - 9 · 3rd draw: 6 - 0 - 3",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     4
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 3 - 0 - 5 · 3rd draw: 6 - 7 - 0",
+  "session": "morning"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     2
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 7 - 5 - 4 · 3rd draw: 9 - 1 - 6",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     0,
+     4
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 2 - 0 - 3 · 3rd draw: 7 - 9 - 5",
+  "session": "sunset"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     7,
+     7
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 7 - 0 - 0 · 3rd draw: 6 - 0 - 6",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     0,
+     8,
+     7
+    ]
+   }
+  ],
+  "extra_text": "2nd draw: 8 - 7 - 8 · 3rd draw: 2 - 1 - 3",
+  "session": "morning"
+ }
+]

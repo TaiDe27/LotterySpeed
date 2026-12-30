@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "us-virgin-islands-pick-4",
+ "game_name": "US Virgin Islands Pick 4",
+ "rounds": [
+  {
+   "main": [
+    4,
+    5,
+    0,
+    3
+   ]
+  }
+ ],
+ "source_url": "https://www.thecaribbeanlottery.com/games/pick-4",
+ "session": "evening",
+ "extra_text": "2nd draw: 8 - 3 - 9 - 4 · 3rd draw: 3 - 5 - 1 - 1",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "west-virginia-cash-25",
+ "game_name": "West Virginia Cash 25",
+ "rounds": [
+  {
+   "main": [
+    2,
+    3,
+    14,
+    20,
+    22,
+    24
+   ]
+  }
+ ],
+ "source_url": "https://wvlottery.com/games/draw-games/daily-3",
+ "next_draw_date": "2026-12-31",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

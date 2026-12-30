@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "tennessee-cash",
+ "game_name": "Tennessee Cash",
+ "rounds": [
+  {
+   "main": [
+    8,
+    9,
+    10,
+    17,
+    33
+   ],
+   "extra": [
+    5
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://www.lottery.net/",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$320,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

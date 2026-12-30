@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "wisconsin-megabucks",
+ "game_name": "Wisconsin Megabucks",
+ "rounds": [
+  {
+   "main": [
+    1,
+    11,
+    19,
+    26,
+    34,
+    46
+   ]
+  }
+ ],
+ "source_url": "https://www.lottery.net/wisconsin/megabucks/numbers",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$6.1 Million",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

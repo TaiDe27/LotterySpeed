@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "tennessee-cash4",
+ "game_name": "Tennessee Cash 4",
+ "rounds": [
+  {
+   "main": [
+    7,
+    4,
+    9,
+    2
+   ],
+   "extra": [
+    8
+   ],
+   "extra_labels": [
+    "Wild Ball"
+   ]
+  }
+ ],
+ "source_url": "https://www.lottery.net/",
+ "session": "midday",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

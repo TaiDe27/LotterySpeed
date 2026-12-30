@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "us-virgin-islands-caribbean-numbers",
+ "game_name": "US Virgin Islands Caribbean Numbers",
+ "rounds": [
+  {
+   "main": [
+    45,
+    38,
+    49
+   ]
+  }
+ ],
+ "source_url": "https://www.thecaribbeanlottery.com/games/caribbean-numbers",
+ "session": "9pm",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}
