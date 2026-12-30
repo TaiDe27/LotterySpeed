@@ -1,22 +1,22 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-30",
  "game": "cilgin-sayisal-loto",
  "game_name": "Çılgın Sayısal Loto",
- "draw_no": 155,
+ "draw_no": 156,
  "rounds": [
   {
    "label": null,
    "main": [
+    3,
     22,
-    32,
-    48,
-    56,
-    59,
-    82
+    34,
+    46,
+    54,
+    86
    ],
    "extra": [
-    68,
-    56
+    57,
+    86
    ],
    "extra_labels": [
     "Joker",
@@ -24,83 +24,14 @@
    ]
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "6 bilen",
-   "winners": 0,
-   "prize_per_winner": "376.462.902,1 TL"
-  },
-  {
-   "tier": "5+1 bilen (Joker)",
-   "winners": 0,
-   "prize_per_winner": "0 TL"
-  },
-  {
-   "tier": "5 bilen",
-   "winners": 2,
-   "prize_per_winner": "1.395.097,55 TL"
-  },
-  {
-   "tier": "4 bilen",
-   "winners": 198,
-   "prize_per_winner": "14.091,85 TL"
-  },
-  {
-   "tier": "3 bilen",
-   "winners": 7723,
-   "prize_per_winner": "903,2 TL"
-  },
-  {
-   "tier": "2 bilen",
-   "winners": 117594,
-   "prize_per_winner": "88,95 TL"
-  },
-  {
-   "tier": "6+SüperStar bilen",
-   "winners": 0,
-   "prize_per_winner": "0 TL"
-  },
-  {
-   "tier": "5+1+SüperStar bilen",
-   "winners": 0,
-   "prize_per_winner": "0 TL"
-  },
-  {
-   "tier": "5+SüperStar bilen",
-   "winners": 0,
-   "prize_per_winner": "0 TL"
-  },
-  {
-   "tier": "4+SüperStar bilen",
-   "winners": 0,
-   "prize_per_winner": "0 TL"
-  },
-  {
-   "tier": "3+SüperStar bilen",
-   "winners": 21,
-   "prize_per_winner": "90.320 TL"
-  },
-  {
-   "tier": "2+SüperStar bilen",
-   "winners": 338,
-   "prize_per_winner": "2.500 TL"
-  },
-  {
-   "tier": "1+SüperStar bilen",
-   "winners": 2096,
-   "prize_per_winner": "250 TL"
-  },
-  {
-   "tier": "0+SüperStar bilen",
-   "winners": 4242,
-   "prize_per_winner": "125 TL"
-  }
- ],
- "jackpot": "376.462.902,1 TL",
- "devretti": true,
+ "prize_breakdown": [],
+ "jackpot": "381.310.037 TL",
+ "devretti": null,
  "next_draw_date": null,
- "next_jackpot": "376.462.902,1 TL",
+ "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.millipiyangoonline.com/sayisal-loto/cekilis-sonuclari",
- "scraped_at": "2026-12-28T21:53+03:00-official-millipiyangoonline-browser"
+ "provisional": true,
+ "source": "live",
+ "scraped_at": "2026-12-30T21:38+03:00-live-millipiyangotv-youtube"
 }

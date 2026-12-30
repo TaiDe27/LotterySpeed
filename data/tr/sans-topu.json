@@ -1,20 +1,20 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-30",
  "game": "sans-topu",
  "game_name": "Şans Topu",
- "draw_no": 103,
+ "draw_no": 104,
  "rounds": [
   {
    "label": null,
    "main": [
-    10,
-    13,
-    15,
-    22,
+    6,
+    14,
+    25,
+    29,
     31
    ],
    "extra": [
-    9
+    13
    ],
    "extra_labels": [
     "Şans Topu (+)"
@@ -24,55 +24,57 @@
  "prize_breakdown": [
   {
    "tier": "5+1 bilen",
-   "winners": 2,
-   "prize_per_winner": "3.753.731,1 TL"
+   "winners": 0,
+   "prize_per_winner": "3.560.500,19 TL"
   },
   {
    "tier": "5 bilen",
-   "winners": 4,
-   "prize_per_winner": "62.758,9 TL"
+   "winners": 2,
+   "prize_per_winner": "109.418,90 TL"
   },
   {
    "tier": "4+1 bilen",
-   "winners": 81,
-   "prize_per_winner": "3.099,2 TL"
+   "winners": 79,
+   "prize_per_winner": "2.770,05 TL"
   },
   {
    "tier": "4 bilen",
-   "winners": 1011,
-   "prize_per_winner": "310,35 TL"
+   "winners": 819,
+   "prize_per_winner": "334 TL"
   },
   {
    "tier": "3+1 bilen",
-   "winners": 2283,
-   "prize_per_winner": "164,9 TL"
+   "winners": 1832,
+   "prize_per_winner": "179,15 TL"
   },
   {
    "tier": "3 bilen",
-   "winners": 28529,
-   "prize_per_winner": "52,75 TL"
+   "winners": 23971,
+   "prize_per_winner": "54,75 TL"
   },
   {
    "tier": "2+1 bilen",
-   "winners": 20107,
-   "prize_per_winner": "68,65 TL"
+   "winners": 16960,
+   "prize_per_winner": "70,95 TL"
   },
   {
    "tier": "1+1 bilen",
-   "winners": 64093,
-   "prize_per_winner": "34,25 TL"
+   "winners": 54938,
+   "prize_per_winner": "34,85 TL"
   },
   {
    "tier": "0+1 bilen",
-   "winners": 64285,
-   "prize_per_winner": "34,15 TL"
+   "winners": 54823,
+   "prize_per_winner": "34,90 TL"
   }
  ],
- "jackpot": "3.753.731,1 TL",
- "devretti": false,
+ "jackpot": "3.560.500,19 TL",
+ "devretti": true,
  "next_draw_date": null,
- "next_jackpot": null,
+ "next_jackpot": "3.560.500,19 TL",
  "next_draw_promo": null,
  "source_url": "https://www.millipiyangoonline.com/sans-topu/cekilis-sonuclari",
- "scraped_at": "2026-12-27T22:33+03:00-official-millipiyangoonline-browser"
+ "provisional": true,
+ "source": "dual-third-party-official-blocked",
+ "scraped_at": "2026-12-30T21:40+03:00-dual-sosyalvadi-kayitlarda"
 }
