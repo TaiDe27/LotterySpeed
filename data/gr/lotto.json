@@ -1,18 +1,18 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-30",
  "game": "lotto",
  "game_name": "ΛΟΤΤΟ",
- "draw_no": 2791,
+ "draw_no": 2792,
  "rounds": [
   {
    "label": null,
    "main": [
-    14,
+    8,
+    13,
     18,
-    20,
-    32,
-    36,
-    42
+    26,
+    48,
+    49
    ],
    "extra": []
   }
@@ -25,30 +25,30 @@
   },
   {
    "tier": "5",
-   "winners": 138,
+   "winners": 239,
    "prize_per_winner": "30,00 €"
   },
   {
    "tier": "4",
-   "winners": 2698,
+   "winners": 4475,
    "prize_per_winner": "2,00 €"
   },
   {
    "tier": "3",
-   "winners": 23450,
+   "winners": 32181,
    "prize_per_winner": "1,00 €"
   },
   {
    "tier": "2",
-   "winners": 6,
+   "winners": 3,
    "prize_per_winner": "12.000,00 €"
   }
  ],
  "jackpot": null,
  "devretti": null,
- "next_draw_date": "2026-12-30",
+ "next_draw_date": "2027-01-02",
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.opap.gr/",
- "scraped_at": "2026-12-29T20:20:26+00:00"
+ "scraped_at": "2026-12-30T20:05:27+00:00"
 }

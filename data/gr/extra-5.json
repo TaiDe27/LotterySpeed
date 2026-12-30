@@ -1,17 +1,17 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "game": "extra-5",
  "game_name": "EXTRA 5",
- "draw_no": 14479,
+ "draw_no": 14481,
  "rounds": [
   {
    "label": null,
    "main": [
-    4,
     14,
     15,
-    18,
-    33
+    19,
+    25,
+    30
    ],
    "extra": []
   }
@@ -24,20 +24,20 @@
   },
   {
    "tier": "4",
-   "winners": 3,
+   "winners": 4,
    "prize_per_winner": "125,00 €"
   },
   {
    "tier": "3",
-   "winners": 175,
+   "winners": 144,
    "prize_per_winner": "5,00 €"
   }
  ],
  "jackpot": null,
  "devretti": null,
- "next_draw_date": "2026-12-30",
+ "next_draw_date": "2026-12-31",
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.opap.gr/",
- "scraped_at": "2026-12-29T20:20:26+00:00"
+ "scraped_at": "2026-12-30T20:05:27+00:00"
 }
