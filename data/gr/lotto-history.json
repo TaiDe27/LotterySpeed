@@ -1,7 +1,7 @@
 [
  {
   "date": "2026-12-30",
-  "draw_no": 2792,
+  "draw_no": null,
   "rounds": [
    {
     "label": null,
@@ -15,7 +15,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "provisional": true
  },
  {
   "date": "2026-12-26",
