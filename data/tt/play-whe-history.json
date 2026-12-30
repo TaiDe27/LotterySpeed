@@ -1,7 +1,87 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 27844,
+  "rounds": [
+   {
+    "label": "Afternoon 4:00 p.m.",
+    "main": [
+     10
+    ]
+   },
+   {
+    "label": "Play Whe Jackpot numbers",
+    "main": [
+     2,
+     5,
+     7,
+     20,
+     28
+    ]
+   }
+  ],
+  "extra_text": "Mega Mixx: MB, MX"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 27843,
+  "game": "play-whe",
+  "game_name": "Play Whe",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "label": "Midday 1:00 p.m.",
+    "main": [
+     14
+    ]
+   },
+   {
+    "label": "Play Whe Jackpot numbers",
+    "main": [
+     3,
+     10,
+     32,
+     34,
+     35
+    ]
+   }
+  ],
+  "extra_text": "Mega Mixx: MU",
+  "next_jackpot": "TT$74,885.88"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 27842,
+  "game": "play-whe",
+  "game_name": "Play Whe",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "label": "Morning 10:30 a.m.",
+    "main": [
+     14
+    ]
+   },
+   {
+    "label": "Play Whe Jackpot numbers",
+    "main": [
+     4,
+     6,
+     15,
+     19,
+     29
+    ]
+   }
+  ],
+  "extra_text": "Mega Mixx: MX",
+  "next_jackpot": "TT$67,053.79"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 27841,
+  "game": "play-whe",
+  "game_name": "Play Whe",
+  "source_url": "https://www.nlcbgames.com/",
   "rounds": [
    {
     "label": "Evening 7:00 p.m.",
@@ -20,7 +100,8 @@
     ]
    }
   ],
-  "extra_text": "Mega Mixx: MB, MX"
+  "extra_text": "Mega Mixx: MB, MX",
+  "next_jackpot": "TT$59,937.02"
  },
  {
   "date": "2026-12-29",
@@ -235,85 +316,5 @@
   ],
   "extra_text": "Mega Mixx: MX",
   "next_jackpot": "TT$75,719.75"
- },
- {
-  "date": "2026-12-27",
-  "draw_no": 27832,
-  "game": "play-whe",
-  "game_name": "Play Whe",
-  "source_url": "https://www.nlcbgames.com/",
-  "rounds": [
-   {
-    "label": "Afternoon 4:00 p.m.",
-    "main": [
-     2
-    ]
-   },
-   {
-    "label": "Play Whe Jackpot numbers",
-    "main": [
-     5,
-     16,
-     25,
-     28,
-     35
-    ]
-   }
-  ],
-  "extra_text": "Mega Mixx: MB, MX",
-  "next_jackpot": "TT$68,547.07"
- },
- {
-  "date": "2026-12-27",
-  "draw_no": 27831,
-  "game": "play-whe",
-  "game_name": "Play Whe",
-  "source_url": "https://www.nlcbgames.com/",
-  "rounds": [
-   {
-    "label": "Midday 1:00 p.m.",
-    "main": [
-     36
-    ]
-   },
-   {
-    "label": "Play Whe Jackpot numbers",
-    "main": [
-     3,
-     12,
-     16,
-     18,
-     25
-    ]
-   }
-  ],
-  "next_jackpot": "TT$61,356.20"
- },
- {
-  "date": "2026-12-27",
-  "draw_no": 27830,
-  "game": "play-whe",
-  "game_name": "Play Whe",
-  "source_url": "https://www.nlcbgames.com/",
-  "rounds": [
-   {
-    "label": "Morning 10:30 a.m.",
-    "main": [
-     22
-    ]
-   },
-   {
-    "label": "Play Whe Jackpot numbers",
-    "main": [
-     16,
-     24,
-     25,
-     28,
-     33
-    ]
-   }
-  ],
-  "extra_text": "Mega Mixx: MX",
-  "next_jackpot": "TT$65,593.76"
  }
 ]

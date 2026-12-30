@@ -1,7 +1,55 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 26616,
+  "rounds": [
+   {
+    "label": "Afternoon 4:00 p.m.",
+    "main": [
+     29,
+     27
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 26615,
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "label": "Midday 1:00 p.m.",
+    "main": [
+     6,
+     17
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 26614,
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "label": "Morning 10:30 a.m.",
+    "main": [
+     5,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 26613,
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://www.nlcbgames.com/",
   "rounds": [
    {
     "label": "Evening 7:00 p.m.",
@@ -139,55 +187,6 @@
     "label": "Evening 7:00 p.m.",
     "main": [
      28,
-     19
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-27",
-  "draw_no": 26604,
-  "game": "pick-2",
-  "game_name": "Pick 2",
-  "source_url": "https://www.nlcbgames.com/",
-  "rounds": [
-   {
-    "label": "Afternoon 4:00 p.m.",
-    "main": [
-     25,
-     22
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-27",
-  "draw_no": 26603,
-  "game": "pick-2",
-  "game_name": "Pick 2",
-  "source_url": "https://www.nlcbgames.com/",
-  "rounds": [
-   {
-    "label": "Midday 1:00 p.m.",
-    "main": [
-     17,
-     12
-    ]
-   }
-  ],
-  "extra_text": "Mega Ball drawn (M)"
- },
- {
-  "date": "2026-12-27",
-  "draw_no": 26602,
-  "game": "pick-2",
-  "game_name": "Pick 2",
-  "source_url": "https://www.nlcbgames.com/",
-  "rounds": [
-   {
-    "label": "Morning 10:30 a.m.",
-    "main": [
-     26,
      19
     ]
    }
