@@ -1,21 +1,21 @@
 {
- "date": "2026-12-27",
- "draw_no": 281,
+ "date": "2026-12-30",
+ "draw_no": 284,
  "game": "star-14h",
  "game_name": "Loto 5/90 Star 14H",
  "rounds": [
   {
    "label": "Gagnants",
    "main": [
-    6,
-    8,
-    46,
-    68,
-    78
+    21,
+    22,
+    48,
+    51,
+    52
    ],
    "extra": []
   }
  ],
  "source_url": "https://lnbloto.bj/results",
- "scraped_at": "2026-12-29T05:48:53+00:00"
+ "scraped_at": "2026-12-30T13:35:16+00:00"
 }
