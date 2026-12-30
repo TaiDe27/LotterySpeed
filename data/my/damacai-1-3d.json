@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "game": "damacai-1-3d",
  "game_name": "Da Ma Cai 1+3D",
  "draw_no": null,
@@ -7,41 +7,41 @@
   {
    "label": "1st Prize",
    "main": [
+    2,
+    2,
     4,
-    9,
-    5,
-    8
+    6
    ],
    "extra": []
   },
   {
    "label": "2nd Prize",
    "main": [
+    4,
+    8,
     0,
-    5,
-    7,
-    9
+    3
    ],
    "extra": []
   },
   {
    "label": "3rd Prize",
    "main": [
-    8,
+    4,
     7,
-    2,
-    3
+    7,
+    2
    ],
    "extra": []
   }
  ],
- "extra_text": "Draw 6179/26 · Starter: 5550 0146 9526 4448 4912 6539 5070 9647 7829 2177 · Consolation: 2652 1196 5035 4474 1608 4437 5238 2487 9802 8301",
+ "extra_text": "Draw 6180/26 · Starter: 4012 9396 6582 6495 2153 6048 1338 9198 4251 0860 · Consolation: 0309 0097 6212 6122 2047 7070 4814 6573 0933 1972",
  "prize_breakdown": [],
- "jackpot": "RM 10,655,564.40",
+ "jackpot": "RM 11,548,804.60",
  "devretti": null,
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.damacai.com.my/",
- "scraped_at": "2026-12-29T12:05:26+00:00"
+ "scraped_at": "2026-12-30T11:40:33+00:00"
 }
