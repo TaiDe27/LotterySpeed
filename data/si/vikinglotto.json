@@ -1,20 +1,20 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "vikinglotto",
  "game_name": "Vikinglotto",
  "rounds": [
   {
    "main": [
-    6,
-    15,
-    31,
-    39,
-    44,
-    48
+    4,
+    21,
+    29,
+    32,
+    37,
+    43
    ],
    "extra": [
-    2
+    1
    ],
    "extra_labels": [
     "Viking"
@@ -30,46 +30,46 @@
   {
    "tier": "6+0",
    "winners": 1,
-   "prize_per_winner": "148.973,90 €"
+   "prize_per_winner": "145.686,80 €"
   },
   {
    "tier": "5+1",
    "winners": 0,
-   "prize_per_winner": "11.820,34 €"
+   "prize_per_winner": "15.777,38 €"
   },
   {
    "tier": "5+0",
-   "winners": 2,
-   "prize_per_winner": "599,30 €"
+   "winners": 0,
+   "prize_per_winner": "1.187,11 €"
   },
   {
    "tier": "4+1",
-   "winners": 26,
-   "prize_per_winner": "46,10 €"
+   "winners": 20,
+   "prize_per_winner": "59,30 €"
   },
   {
    "tier": "4+0",
-   "winners": 81,
-   "prize_per_winner": "39,40 €"
+   "winners": 115,
+   "prize_per_winner": "27,50 €"
   },
   {
    "tier": "3+1",
-   "winners": 399,
-   "prize_per_winner": "12,00 €"
+   "winners": 336,
+   "prize_per_winner": "14,10 €"
   },
   {
    "tier": "3+0",
-   "winners": 1693,
+   "winners": 1686,
    "prize_per_winner": "6,80 €"
   },
   {
    "tier": "2+1",
-   "winners": 3247,
-   "prize_per_winner": "4,30 €"
+   "winners": 2826,
+   "prize_per_winner": "4,90 €"
   }
  ],
  "source_url": "https://www.loterija.si/vikinglotto/rezultati",
- "extra_text": "Joker 6: 4 1 5 7 3 9",
+ "extra_text": "Joker 6: 0 2 2 6 3 3",
  "devretti": true,
- "scraped_at": "2026-12-28T12:03:46+00:00"
+ "scraped_at": "2026-12-30T19:05:45+00:00"
 }
