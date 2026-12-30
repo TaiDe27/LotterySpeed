@@ -1,17 +1,17 @@
 {
- "date": "2026-12-26",
- "draw_no": 2791,
+ "date": "2026-12-30",
+ "draw_no": 2792,
  "game": "lotto",
  "game_name": "ΛΟΤΤΟ",
  "rounds": [
   {
    "main": [
-    14,
+    8,
+    13,
     18,
-    20,
-    32,
-    36,
-    42
+    26,
+    48,
+    49
    ],
    "extra": [],
    "extra_labels": []
@@ -25,25 +25,25 @@
   },
   {
    "tier": "5",
-   "winners": 6,
+   "winners": 3,
    "prize_per_winner": "€1.000,00 κάθε μήνα για 1 χρόνο"
   },
   {
    "tier": "4",
-   "winners": 138,
+   "winners": 239,
    "prize_per_winner": "€30,00"
   },
   {
    "tier": "3",
-   "winners": 2698,
+   "winners": 4475,
    "prize_per_winner": "€2,00"
   },
   {
    "tier": "2",
-   "winners": 23450,
+   "winners": 32181,
    "prize_per_winner": "€1,00"
   }
  ],
  "source_url": "https://allwyn.cy/el/games/lotto/",
- "scraped_at": "2026-12-28T14:06:32+00:00"
+ "scraped_at": "2026-12-30T20:06:20+00:00"
 }
