@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Vinstlott",
+    "main": [
+     1,
+     2,
+     6,
+     1,
+     8,
+     6,
+     1,
+     5,
+     1
+    ]
+   }
+  ],
+  "extra_text": "Vinstlott: 126186151 · 500 €"
+ },
+ {
   "date": "2026-11-25",
   "draw_no": null,
   "rounds": [

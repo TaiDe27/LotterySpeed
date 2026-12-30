@@ -1,5 +1,5 @@
 {
- "date": "2026-11-25",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "manadschansen",
  "game_name": "Månadschansen",
@@ -9,17 +9,17 @@
    "main": [
     1,
     2,
-    9,
     6,
+    1,
+    8,
+    6,
+    1,
     5,
-    6,
-    3,
-    3,
-    5
+    1
    ]
   }
  ],
- "extra_text": "Vinstlott: 129656335 · 500 €",
+ "extra_text": "Vinstlott: 126186151 · 500 €",
  "prize_breakdown": [
   {
    "tier": "Månadschansen",
@@ -28,6 +28,6 @@
   }
  ],
  "source_url": "https://xn--pafltt-luac.ax/",
- "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T07:01:43+00:00"
+ "next_draw_date": "2027-01-27",
+ "scraped_at": "2026-12-30T17:45:20+00:00"
 }
