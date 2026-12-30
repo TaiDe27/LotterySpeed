@@ -1,16 +1,16 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "draw_no": null,
  "game": "connecticut-cash5",
  "game_name": "Connecticut Cash5",
  "rounds": [
   {
    "main": [
+    4,
     5,
-    7,
     16,
-    28,
-    35
+    22,
+    32
    ]
   }
  ],
@@ -18,5 +18,5 @@
  "jackpot": "$100,000",
  "next_draw_date": "2026-12-30",
  "next_jackpot": "$100,000",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "scraped_at": "2026-12-30T11:30:29+00:00"
 }

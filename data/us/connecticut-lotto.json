@@ -1,22 +1,23 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "draw_no": null,
  "game": "connecticut-lotto",
  "game_name": "Connecticut LOTTO!",
  "rounds": [
   {
    "main": [
-    1,
-    3,
-    13,
-    15,
-    16,
-    18
+    14,
+    19,
+    23,
+    25,
+    38,
+    44
    ]
   }
  ],
  "source_url": "https://www.lotteryusa.com/connecticut/classic-lotto/",
- "jackpot": "$5.8 Million",
+ "jackpot": "$5.9 Million",
  "next_draw_date": "2027-01-01",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "next_jackpot": "$6 Million",
+ "scraped_at": "2026-12-30T11:30:29+00:00"
 }

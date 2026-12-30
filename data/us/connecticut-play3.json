@@ -6,20 +6,20 @@
  "rounds": [
   {
    "main": [
-    6,
-    6,
-    8
+    7,
+    3,
+    1
    ],
    "extra": [
-    0
+    6
    ],
    "extra_labels": [
     "Wild Ball"
    ]
   }
  ],
- "source_url": "https://www.lotteryusa.com/connecticut/midday-3/",
- "session": "midday",
+ "source_url": "https://www.lotteryusa.com/connecticut/play-3/",
+ "session": "evening",
  "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "scraped_at": "2026-12-30T11:30:29+00:00"
 }
