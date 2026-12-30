@@ -1,6 +1,23 @@
 [
  {
   "date": "2026-12-30",
+  "draw_no": 202612302230,
+  "rounds": [
+   {
+    "main": [
+     6,
+     24,
+     38,
+     45,
+     65
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw time: 22:30 CAT"
+ },
+ {
+  "date": "2026-12-30",
   "draw_no": 202612302215,
   "rounds": [
    {
@@ -185,22 +202,5 @@
    }
   ],
   "extra_text": "Draw time: 23:45 CAT"
- },
- {
-  "date": "2026-12-29",
-  "draw_no": 202612292330,
-  "rounds": [
-   {
-    "main": [
-     9,
-     33,
-     47,
-     53,
-     70
-    ],
-    "extra": []
-   }
-  ],
-  "extra_text": "Draw time: 23:30 CAT"
  }
 ]
