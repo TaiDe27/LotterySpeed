@@ -1,5 +1,30 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     34,
+     89,
+     78,
+     86,
+     82
+    ],
+    "extra": [
+     87,
+     25
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Double Chance : 65 – 24 – 53 – 11 – 21 + bonus 16 – 47"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
   "rounds": [

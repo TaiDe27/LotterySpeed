@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "yigui",
  "game_name": "Loto Fortune Yigui",
@@ -7,15 +7,15 @@
   {
    "label": null,
    "main": [
-    30,
-    2,
-    13,
-    36,
-    67
+    3,
+    75,
+    14,
+    50,
+    19
    ],
    "extra": [
-    85,
-    66
+    28,
+    32
    ],
    "extra_labels": [
     "Bonus",
@@ -23,7 +23,7 @@
    ]
   }
  ],
- "extra_text": "Double Chance : 39 – 42 – 27 – 61 – 24 + bonus 71 – 23",
+ "extra_text": "Double Chance : 74 – 2 – 61 – 47 – 48 + bonus 17 – 77",
  "source_url": "https://lotolonagui.com/resultats-loto/",
- "scraped_at": "2026-12-30T04:41:16+00:00"
+ "scraped_at": "2026-12-30T21:41:05+00:00"
 }
