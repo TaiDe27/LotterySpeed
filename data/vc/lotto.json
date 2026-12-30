@@ -3,7 +3,7 @@
  "draw_no": 3556,
  "game": "lotto",
  "game_name": "Lotto",
- "provisional": true,
+ "provisional": false,
  "rounds": [
   {
    "main": [

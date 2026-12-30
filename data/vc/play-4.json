@@ -3,7 +3,7 @@
  "draw_no": 6800,
  "game": "play-4",
  "game_name": "Play 4",
- "provisional": true,
+ "provisional": false,
  "rounds": [
   {
    "label": "Night",
