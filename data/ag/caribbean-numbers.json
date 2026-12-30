@@ -1,29 +1,29 @@
 {
- "date": "2026-12-28",
- "draw_no": 4431,
+ "date": "2026-12-29",
+ "draw_no": 4434,
  "rounds": [
   {
    "label": "1 PM",
    "main": [
-    43,
-    23,
-    69
+    68,
+    11,
+    79
    ]
   },
   {
    "label": "3 PM",
    "main": [
-    36,
-    64,
-    75
+    84,
+    94,
+    5
    ]
   },
   {
    "label": "9 PM",
    "main": [
-    12,
-    61,
-    63
+    45,
+    38,
+    49
    ]
   }
  ],
@@ -31,5 +31,5 @@
  "game_name": "Caribbean Numbers!",
  "source_url": "https://www.thecaribbeanlottery.com/check-history/caribbean-numbers",
  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua",
- "scraped_at": "2026-12-29T07:28:28+00:00"
+ "scraped_at": "2026-12-30T01:16:15+00:00"
 }
