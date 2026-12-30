@@ -1,5 +1,134 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 208,
+  "rounds": [
+   {
+    "label": "Bari",
+    "main": [
+     79,
+     58,
+     34,
+     68,
+     43
+    ],
+    "extra": []
+   },
+   {
+    "label": "Cagliari",
+    "main": [
+     11,
+     38,
+     68,
+     6,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "Firenze",
+    "main": [
+     25,
+     20,
+     87,
+     76,
+     72
+    ],
+    "extra": []
+   },
+   {
+    "label": "Genova",
+    "main": [
+     63,
+     88,
+     34,
+     6,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "Milano",
+    "main": [
+     85,
+     77,
+     51,
+     49,
+     17
+    ],
+    "extra": []
+   },
+   {
+    "label": "Napoli",
+    "main": [
+     2,
+     23,
+     29,
+     59,
+     48
+    ],
+    "extra": []
+   },
+   {
+    "label": "Palermo",
+    "main": [
+     6,
+     42,
+     16,
+     43,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "Roma",
+    "main": [
+     61,
+     53,
+     58,
+     84,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "Torino",
+    "main": [
+     89,
+     85,
+     24,
+     86,
+     75
+    ],
+    "extra": []
+   },
+   {
+    "label": "Venezia",
+    "main": [
+     17,
+     79,
+     68,
+     5,
+     27
+    ],
+    "extra": []
+   },
+   {
+    "label": "Nazionale",
+    "main": [
+     5,
+     4,
+     89,
+     83,
+     26
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Simbolotto (Venezia): 39 Forbici, 28 Ombrello, 33 Elica, 42 Caffè, 1 Italia"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 207,
   "rounds": [
