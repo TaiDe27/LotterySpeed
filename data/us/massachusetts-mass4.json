@@ -1,18 +1,18 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "draw_no": null,
  "game": "massachusetts-mass4",
  "game_name": "Massachusetts mass_4",
  "rounds": [
   {
    "main": [
-    2,
+    4,
+    0,
     6,
-    1,
-    4
+    2
    ]
   }
  ],
  "source_url": "https://www.masslottery.com/api/v1/draw-results",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "scraped_at": "2026-12-30T08:44:47+00:00"
 }
