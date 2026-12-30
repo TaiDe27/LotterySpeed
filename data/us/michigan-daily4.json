@@ -1,19 +1,19 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "michigan-daily4",
  "game_name": "Michigan Daily 4",
  "rounds": [
   {
    "main": [
-    6,
-    5,
+    1,
+    8,
     9,
-    6
+    7
    ]
   }
  ],
  "source_url": "https://api.michiganlottery.com/api",
- "session": "evening",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "session": "midday",
+ "scraped_at": "2026-12-30T18:25:52+00:00"
 }

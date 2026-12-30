@@ -1,17 +1,17 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "south-carolina-pick3-midday",
  "game_name": "South Carolina Pick 3 Midday",
  "rounds": [
   {
    "main": [
-    9,
-    1,
-    2
+    7,
+    8,
+    8
    ],
    "extra": [
-    3
+    6
    ],
    "extra_labels": [
     "Fireball"
@@ -20,6 +20,6 @@
  ],
  "source_url": "https://www.sceducationlottery.com/Games/Pick3",
  "session": "midday",
- "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "next_draw_date": "2026-12-31",
+ "scraped_at": "2026-12-30T18:25:52+00:00"
 }
