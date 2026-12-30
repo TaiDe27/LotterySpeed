@@ -1,17 +1,17 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "mississippi-cash3",
  "game_name": "Mississippi Cash 3",
  "rounds": [
   {
    "main": [
-    4,
+    9,
     0,
-    8
+    9
    ],
    "extra": [
-    7
+    3
    ],
    "extra_labels": [
     "Fireball"
@@ -19,7 +19,7 @@
   }
  ],
  "source_url": "https://www.mslottery.com/games/cash-3/",
- "session": "evening",
+ "session": "midday",
  "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "scraped_at": "2026-12-30T20:55:52+00:00"
 }

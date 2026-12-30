@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     0,
+     9
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "midday"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
   "rounds": [
@@ -218,25 +238,5 @@
    }
   ],
   "session": "evening"
- },
- {
-  "date": "2026-12-24",
-  "draw_no": null,
-  "rounds": [
-   {
-    "main": [
-     4,
-     7,
-     3
-    ],
-    "extra": [
-     9
-    ],
-    "extra_labels": [
-     "Fireball"
-    ]
-   }
-  ],
-  "session": "midday"
  }
 ]
