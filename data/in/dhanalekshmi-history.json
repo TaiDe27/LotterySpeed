@@ -15,23 +15,23 @@
   "jackpot": "₹1,00,00,000",
   "first_prize": {
    "ticket": "DT 275799",
-   "place": "",
+   "place": "Chittur",
    "amount_inr": 10000000,
    "amount": "₹1,00,00,000"
   },
   "second_prize": {
    "ticket": "DS 696038",
-   "place": "",
+   "place": "Pattambi",
    "amount_inr": 3000000,
    "amount": "₹30,00,000"
   },
   "third_prize": {
    "ticket": "DV 312847",
-   "place": "",
+   "place": "Pattambi",
    "amount_inr": 500000,
    "amount": "₹5,00,000"
   },
-  "document_url": null
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/8e28ae73-3ef7-1508-ef9e-76fada4d9092"
  },
  {
   "date": "2026-12-23",
