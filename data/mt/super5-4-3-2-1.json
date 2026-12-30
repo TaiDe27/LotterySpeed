@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "draw_no": 413,
+ "date": "2026-12-30",
+ "draw_no": 414,
  "game": "super5-4-3-2-1",
  "game_name": "Super5-4-3-2-1",
  "rounds": [
@@ -8,27 +8,27 @@
    "label": "Super5-4-3-2-1",
    "main": [
     40,
-    7,
-    11,
-    15,
-    47
+    9,
+    37,
+    27,
+    14
    ],
    "extra": []
   },
   {
    "label": "Super5-4-3-2-1 PLUS",
    "main": [
-    15,
     1,
     14,
-    41,
-    47
+    44,
+    32,
+    7
    ],
    "extra": []
   }
  ],
  "prize_breakdown": [],
  "source_url": "https://instore.lottery.mt/",
- "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-28T14:04:35+00:00"
+ "next_draw_date": "2027-01-02",
+ "scraped_at": "2026-12-30T20:08:21+00:00"
 }
