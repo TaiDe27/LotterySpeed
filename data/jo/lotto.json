@@ -1,23 +1,24 @@
 {
- "date": "2026-12-27",
- "draw_no": 343,
+ "date": "2026-12-30",
+ "draw_no": 344,
  "game": "lotto",
  "game_name": "Lotto Jordan",
  "rounds": [
   {
    "main": [
-    3,
-    5,
-    12,
-    16,
-    23,
-    30
+    6,
+    7,
+    8,
+    11,
+    14,
+    19
    ],
    "extra": []
   }
  ],
  "source_url": "https://www.lottojordan.com/en/results",
- "next_jackpot": "More than JOD 61,974",
- "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-28T13:39:26+00:00"
+ "next_draw_date": "2027-01-03",
+ "provisional": true,
+ "source": "live",
+ "scraped_at": "2026-12-30T16:55:12+00:00"
 }
