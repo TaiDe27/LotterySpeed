@@ -1,7 +1,33 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 1764,
+  "rounds": [
+   {
+    "main": [
+     4,
+     21,
+     29,
+     32,
+     37,
+     43
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Vikingnummer"
+    ]
+   }
+  ],
+  "extra_text": "Joker: 1 1 9 1 5 6 6"
+ },
+ {
   "date": "2026-12-23",
   "draw_no": 1763,
+  "game": "vikinglotto",
+  "source_url": "https://www.svenskaspel.se/vikinglotto/resultat",
+  "game_name": "Vikinglotto",
   "rounds": [
    {
     "main": [
@@ -18,6 +44,33 @@
     "extra_labels": [
      "Vikingnummer"
     ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "6 rätt + 1",
+    "winners": 0,
+    "prize_per_winner": "—"
+   },
+   {
+    "tier": "6 rätt",
+    "winners": 0,
+    "prize_per_winner": "1 683 181 kr"
+   },
+   {
+    "tier": "5 rätt",
+    "winners": 6,
+    "prize_per_winner": "16 822 kr"
+   },
+   {
+    "tier": "4 rätt",
+    "winners": 240,
+    "prize_per_winner": "630 kr"
+   },
+   {
+    "tier": "3 rätt",
+    "winners": 4799,
+    "prize_per_winner": "52 kr"
    }
   ],
   "extra_text": "Joker: 5 0 6 4 3 5 0"
