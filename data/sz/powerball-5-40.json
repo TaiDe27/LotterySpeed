@@ -1,25 +1,25 @@
 {
- "date": "2026-12-23",
- "draw_no": 1890806,
+ "date": "2026-12-30",
+ "draw_no": 1890807,
  "game": "powerball-5-40",
  "game_name": "Powerball 5/40",
  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
  "rounds": [
   {
    "main": [
-    4,
-    12,
+    3,
+    14,
     17,
-    31,
-    33
+    34,
+    37
    ],
    "extra": [
-    19
+    1
    ],
    "extra_labels": [
     "PowerBall"
    ]
   }
  ],
- "scraped_at": "2026-12-29T05:52:31+00:00"
+ "scraped_at": "2026-12-30T18:35:41+00:00"
 }
