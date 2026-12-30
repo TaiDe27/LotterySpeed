@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29",
- "draw_no": 14479,
+ "date": "2026-12-30",
+ "draw_no": 14481,
  "game": "extra-5",
  "game_name": "EXTRA 5",
  "rounds": [
   {
    "main": [
-    4,
     14,
     15,
-    18,
-    33
+    19,
+    25,
+    30
    ],
    "extra": [],
    "extra_labels": []
@@ -24,15 +24,15 @@
   },
   {
    "tier": "4",
-   "winners": 3,
+   "winners": 4,
    "prize_per_winner": "€125,00"
   },
   {
    "tier": "3",
-   "winners": 175,
+   "winners": 144,
    "prize_per_winner": "€5,00"
   }
  ],
  "source_url": "https://allwyn.cy/el/games/extra-5/",
- "scraped_at": "2026-12-29T19:10:09+00:00"
+ "scraped_at": "2026-12-30T18:06:08+00:00"
 }

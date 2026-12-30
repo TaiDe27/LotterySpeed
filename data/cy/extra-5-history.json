@@ -1,7 +1,63 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 14481,
+  "rounds": [
+   {
+    "main": [
+     14,
+     15,
+     19,
+     25,
+     30
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 14480,
+  "game": "extra-5",
+  "game_name": "EXTRA 5",
+  "rounds": [
+   {
+    "main": [
+     3,
+     7,
+     8,
+     12,
+     25
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "4",
+    "winners": 14,
+    "prize_per_winner": "€125,00"
+   },
+   {
+    "tier": "3",
+    "winners": 207,
+    "prize_per_winner": "€5,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/extra-5/"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 14479,
+  "game": "extra-5",
+  "game_name": "EXTRA 5",
   "rounds": [
    {
     "main": [
@@ -14,7 +70,25 @@
     "extra": [],
     "extra_labels": []
    }
-  ]
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "5",
+    "winners": 0,
+    "prize_per_winner": "€50.000,00"
+   },
+   {
+    "tier": "4",
+    "winners": 3,
+    "prize_per_winner": "€125,00"
+   },
+   {
+    "tier": "3",
+    "winners": 175,
+    "prize_per_winner": "€5,00"
+   }
+  ],
+  "source_url": "https://allwyn.cy/el/games/extra-5/"
  },
  {
   "date": "2026-12-29",
@@ -344,43 +418,6 @@
    {
     "tier": "3",
     "winners": 102,
-    "prize_per_winner": "€5,00"
-   }
-  ],
-  "source_url": "https://allwyn.cy/el/games/extra-5/"
- },
- {
-  "date": "2026-12-24",
-  "draw_no": 14469,
-  "game": "extra-5",
-  "game_name": "EXTRA 5",
-  "rounds": [
-   {
-    "main": [
-     17,
-     19,
-     26,
-     33,
-     35
-    ],
-    "extra": [],
-    "extra_labels": []
-   }
-  ],
-  "prize_breakdown": [
-   {
-    "tier": "5",
-    "winners": 0,
-    "prize_per_winner": "€50.000,00"
-   },
-   {
-    "tier": "4",
-    "winners": 2,
-    "prize_per_winner": "€125,00"
-   },
-   {
-    "tier": "3",
-    "winners": 141,
     "prize_per_winner": "€5,00"
    }
   ],
