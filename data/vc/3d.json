@@ -1,34 +1,34 @@
 {
  "date": "2026-12-29",
- "draw_no": 15719,
+ "draw_no": 15720,
  "game": "3d",
  "game_name": "3D",
  "provisional": true,
  "rounds": [
   {
-   "label": "Afternoon — Big D",
+   "label": "Night — Big D",
    "main": [
     3,
-    4,
-    6
-   ]
-  },
-  {
-   "label": "Afternoon — Mid D",
-   "main": [
-    9,
-    2,
-    0
-   ]
-  },
-  {
-   "label": "Afternoon — Little D",
-   "main": [
-    1,
-    4,
+    0,
     2
+   ]
+  },
+  {
+   "label": "Night — Mid D",
+   "main": [
+    4,
+    2,
+    5
+   ]
+  },
+  {
+   "label": "Night — Little D",
+   "main": [
+    8,
+    1,
+    5
    ]
   }
  ],
- "source_url": "https://www.youtube.com/watch?v=M9dFocjicZo"
+ "source_url": "https://www.youtube.com/watch?v=3ly9zf_9_3s"
 }
