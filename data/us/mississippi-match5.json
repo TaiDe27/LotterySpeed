@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "mississippi-match5",
+ "game_name": "Mississippi Match5",
+ "rounds": [
+  {
+   "main": [
+    3,
+    5,
+    9,
+    13,
+    14
+   ]
+  }
+ ],
+ "source_url": "https://www.mslottery.com/games/mm5/",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$235,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

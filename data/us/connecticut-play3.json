@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "connecticut-play3",
+ "game_name": "Connecticut Play 3",
+ "rounds": [
+  {
+   "main": [
+    6,
+    6,
+    8
+   ],
+   "extra": [
+    0
+   ],
+   "extra_labels": [
+    "Wild Ball"
+   ]
+  }
+ ],
+ "source_url": "https://www.lotteryusa.com/connecticut/midday-3/",
+ "session": "midday",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "new-york-take5",
+ "game_name": "New York Take5",
+ "rounds": [
+  {
+   "main": [
+    3,
+    10,
+    17,
+    32,
+    36
+   ]
+  }
+ ],
+ "source_url": "https://github.com/TaiDe27/Lotto-Live-Data",
+ "extra_text": "Midday: 8 - 18 - 19 - 21 - 32",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

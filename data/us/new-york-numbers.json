@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "new-york-numbers",
+ "game_name": "New York Numbers",
+ "rounds": [
+  {
+   "main": [
+    6,
+    1,
+    9
+   ]
+  }
+ ],
+ "source_url": "https://github.com/TaiDe27/Lotto-Live-Data",
+ "extra_text": "Midday: 2 - 0 - 8",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

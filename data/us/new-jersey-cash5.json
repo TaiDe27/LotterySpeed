@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "new-jersey-cash5",
+ "game_name": "New Jersey Cash 5",
+ "rounds": [
+  {
+   "main": [
+    4,
+    7,
+    14,
+    43,
+    32
+   ],
+   "extra": [
+    32
+   ],
+   "extra_labels": [
+    "Bullseye"
+   ]
+  }
+ ],
+ "source_url": "https://www.lotteryusa.com/new-jersey/cash-5/",
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": "$456,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

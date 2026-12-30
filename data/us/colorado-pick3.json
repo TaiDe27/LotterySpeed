@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "colorado-pick3",
+ "game_name": "Colorado Pick 3",
+ "rounds": [
+  {
+   "main": [
+    3,
+    4,
+    8
+   ]
+  }
+ ],
+ "source_url": "https://www.coloradolottery.com/en/games/pick3/",
+ "session": "evening",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

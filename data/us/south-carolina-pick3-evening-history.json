@@ -1,0 +1,242 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     4,
+     3
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     9,
+     7
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     3
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     7
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     4,
+     9
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     5,
+     7
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     6
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     6,
+     6
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     3,
+     1
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     1,
+     7
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5,
+     5,
+     3
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     0,
+     0
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "evening"
+ }
+]

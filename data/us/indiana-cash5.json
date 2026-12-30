@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "indiana-cash5",
+ "game_name": "Indiana CA$H 5",
+ "rounds": [
+  {
+   "main": [
+    12,
+    17,
+    39,
+    42,
+    44
+   ]
+  }
+ ],
+ "source_url": "https://www.hoosierlottery.com/games/draw/cash-5/",
+ "jackpot": "$1,179,500",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$1,179,500",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

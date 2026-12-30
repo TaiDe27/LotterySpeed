@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-29",
+ "draw_no": 10571,
+ "game": "california-daily-derby",
+ "game_name": "California Daily Derby",
+ "rounds": [
+  {
+   "main": [
+    5,
+    6,
+    4
+   ]
+  }
+ ],
+ "source_url": "https://www.calottery.com/en/draw-games/daily-derby",
+ "extra_text": "05 - California Classic · 06 - Whirl Win · 04 - Big Ben · Race time 1:45.92",
+ "jackpot": "$111,441",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$112,000",
+ "prize_breakdown": [
+  {
+   "tier": "Grand Prize",
+   "winners": 0,
+   "prize_per_winner": "$111,441"
+  },
+  {
+   "tier": "Exacta / RT",
+   "winners": 0,
+   "prize_per_winner": "$65"
+  },
+  {
+   "tier": "Win / RT",
+   "winners": 1,
+   "prize_per_winner": "$48"
+  },
+  {
+   "tier": "Race Time",
+   "winners": 34,
+   "prize_per_winner": "$45"
+  },
+  {
+   "tier": "Trifecta",
+   "winners": 30,
+   "prize_per_winner": "$379"
+  },
+  {
+   "tier": "Exacta",
+   "winners": 242,
+   "prize_per_winner": "$20"
+  },
+  {
+   "tier": "Win",
+   "winners": 2459,
+   "prize_per_winner": "$3"
+  }
+ ],
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "new-york-win4",
+ "game_name": "New York Win4",
+ "rounds": [
+  {
+   "main": [
+    4,
+    5,
+    2,
+    2
+   ]
+  }
+ ],
+ "source_url": "https://github.com/TaiDe27/Lotto-Live-Data",
+ "extra_text": "Midday: 3 - 5 - 7 - 8",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

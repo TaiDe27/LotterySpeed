@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "idaho-pick3",
+ "game_name": "Idaho Pick 3",
+ "rounds": [
+  {
+   "main": [
+    4,
+    9,
+    8
+   ]
+  }
+ ],
+ "source_url": "https://www.idaholottery.com/games/draw/pick-3",
+ "session": "evening",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

@@ -1,0 +1,254 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": 5254,
+  "rounds": [
+   {
+    "main": [
+     1,
+     10,
+     14,
+     27,
+     30
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 5253,
+  "rounds": [
+   {
+    "main": [
+     8,
+     12,
+     23,
+     26,
+     37
+    ],
+    "extra": [
+     35
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 5252,
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     16,
+     29,
+     35
+    ],
+    "extra": [
+     20
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 5251,
+  "rounds": [
+   {
+    "main": [
+     7,
+     13,
+     22,
+     28,
+     33
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 5250,
+  "rounds": [
+   {
+    "main": [
+     6,
+     18,
+     23,
+     26,
+     36
+    ],
+    "extra": [
+     12
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 5249,
+  "rounds": [
+   {
+    "main": [
+     5,
+     13,
+     25,
+     30,
+     36
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 5248,
+  "rounds": [
+   {
+    "main": [
+     13,
+     23,
+     25,
+     31,
+     32
+    ],
+    "extra": [
+     18
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 5247,
+  "rounds": [
+   {
+    "main": [
+     9,
+     16,
+     18,
+     30,
+     31
+    ],
+    "extra": [
+     34
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 5246,
+  "rounds": [
+   {
+    "main": [
+     7,
+     8,
+     9,
+     32,
+     35
+    ],
+    "extra": [
+     24
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 5245,
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     15,
+     23,
+     31
+    ],
+    "extra": [
+     34
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 5244,
+  "rounds": [
+   {
+    "main": [
+     10,
+     14,
+     25,
+     30,
+     35
+    ],
+    "extra": [
+     17
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 5243,
+  "rounds": [
+   {
+    "main": [
+     6,
+     10,
+     13,
+     20,
+     33
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Special"
+    ]
+   }
+  ]
+ }
+]

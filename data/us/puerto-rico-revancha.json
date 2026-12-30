@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 3412,
+ "game": "puerto-rico-revancha",
+ "game_name": "Puerto Rico Revancha",
+ "rounds": [
+  {
+   "main": [
+    13,
+    14,
+    23,
+    24,
+    28
+   ],
+   "extra": [
+    3
+   ],
+   "extra_labels": [
+    "Special"
+   ]
+  }
+ ],
+ "source_url": "https://wordpresswebapi.azurewebsites.net/api/ElectronicDrawing",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$115000.0",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

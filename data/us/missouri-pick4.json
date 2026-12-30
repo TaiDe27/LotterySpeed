@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "missouri-pick4",
+ "game_name": "Missouri Pick 4",
+ "rounds": [
+  {
+   "main": [
+    9,
+    7,
+    5,
+    6
+   ],
+   "extra": [
+    8
+   ],
+   "extra_labels": [
+    "Wild Ball"
+   ]
+  }
+ ],
+ "source_url": "https://www.molottery.com/pick4/winning-numbers.do",
+ "session": "evening",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

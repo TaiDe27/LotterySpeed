@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "kansas-super-kansas-cash",
+ "game_name": "Super Kansas Cash",
+ "rounds": [
+  {
+   "main": [
+    5,
+    7,
+    13,
+    18,
+    22
+   ],
+   "extra": [
+    4
+   ],
+   "extra_labels": [
+    "Cash Ball"
+   ]
+  }
+ ],
+ "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=8&jackpotStatus=COMPLETE&page=0&size=100&sort=externalId,drawDate,desc&doublePlay=FALSE",
+ "jackpot": "$270000.0",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$280,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

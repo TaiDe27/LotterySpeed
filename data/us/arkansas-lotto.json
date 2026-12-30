@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "arkansas-lotto",
+ "game_name": "Arkansas LOTTO",
+ "rounds": [
+  {
+   "main": [
+    12,
+    13,
+    18,
+    27,
+    38,
+    39
+   ],
+   "extra": [
+    40
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://www.lotteryusa.com/arkansas/lotto/",
+ "jackpot": "$280,000",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$292,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "new-mexico-pick4plus",
+ "game_name": "New Mexico Pick4plus",
+ "rounds": [
+  {
+   "main": [
+    2,
+    8,
+    2,
+    2
+   ]
+  }
+ ],
+ "source_url": "https://nmlotterydynamic.sks.com/rts/games/pastdrawings/search/?game=pick4plus",
+ "session": "eve",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

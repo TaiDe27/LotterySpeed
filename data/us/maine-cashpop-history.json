@@ -1,0 +1,146 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     13
+    ]
+   }
+  ],
+  "session": "night_owl"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4
+    ]
+   }
+  ],
+  "session": "supper_time"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     15
+    ]
+   }
+  ],
+  "session": "early_bird"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6
+    ]
+   }
+  ],
+  "session": "brunch"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     10
+    ]
+   }
+  ],
+  "session": "matinee"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7
+    ]
+   }
+  ],
+  "session": "night_owl"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7
+    ]
+   }
+  ],
+  "session": "supper_time"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     12
+    ]
+   }
+  ],
+  "session": "early_bird"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5
+    ]
+   }
+  ],
+  "session": "brunch"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6
+    ]
+   }
+  ],
+  "session": "matinee"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     12
+    ]
+   }
+  ],
+  "session": "early_bird"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     11
+    ]
+   }
+  ],
+  "session": "brunch"
+ }
+]

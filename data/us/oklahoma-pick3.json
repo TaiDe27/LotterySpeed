@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "oklahoma-pick3",
+ "game_name": "Oklahoma Pick 3",
+ "rounds": [
+  {
+   "main": [
+    3,
+    9,
+    9
+   ]
+  }
+ ],
+ "source_url": "https://www.lotteryusa.com/oklahoma/pick-3/",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

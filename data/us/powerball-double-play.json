@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "powerball-double-play",
+ "game_name": "Powerball Double Play",
+ "rounds": [
+  {
+   "main": [
+    2,
+    29,
+    40,
+    46,
+    67
+   ],
+   "extra": [
+    7
+   ],
+   "extra_labels": [
+    "Powerball"
+   ]
+  }
+ ],
+ "source_url": "https://www.powerball.com/double-play",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

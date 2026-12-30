@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "florida-fantasy5",
+ "game_name": "Florida FANTASY 5",
+ "rounds": [
+  {
+   "main": [
+    12,
+    23,
+    29,
+    34,
+    35
+   ]
+  }
+ ],
+ "source_url": "https://floridalottery.com/",
+ "session": "evening",
+ "jackpot": "$0",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$200,000",
+ "prize_breakdown": [
+  {
+   "tier": "5-of-5",
+   "winners": 0,
+   "prize_per_winner": "$0"
+  },
+  {
+   "tier": "4-of-5",
+   "winners": 159,
+   "prize_per_winner": "$555"
+  },
+  {
+   "tier": "3-of-5",
+   "winners": 4387,
+   "prize_per_winner": "$19"
+  },
+  {
+   "tier": "2-of-5",
+   "winners": 43263,
+   "prize_per_winner": "$Free Ticket"
+  }
+ ],
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "florida-cash-pop",
+ "game_name": "Florida CASH POP",
+ "rounds": [
+  {
+   "main": [
+    4
+   ]
+  }
+ ],
+ "source_url": "https://floridalottery.com/",
+ "session": "lat",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

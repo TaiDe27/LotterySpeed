@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "powerball",
+ "game_name": "Powerball",
+ "rounds": [
+  {
+   "main": [
+    12,
+    39,
+    40,
+    43,
+    53
+   ],
+   "extra": [
+    18
+   ],
+   "extra_labels": [
+    "Powerball"
+   ]
+  }
+ ],
+ "source_url": "https://www.powerball.com/",
+ "extra_text": "Power Play: 2x",
+ "jackpot": "$116 MILLION",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$146 Million",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

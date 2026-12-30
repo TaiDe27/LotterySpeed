@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "louisiana-lotto",
+ "game_name": "Louisiana Lotto",
+ "rounds": [
+  {
+   "main": [
+    2,
+    6,
+    17,
+    18,
+    21,
+    41
+   ]
+  }
+ ],
+ "source_url": "https://louisianalottery.com/winning-numbers/",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$1,550,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

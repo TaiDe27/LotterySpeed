@@ -1,0 +1,86 @@
+[
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": []
+   }
+  ],
+  "extra_text": "Teams: ARI, ATL, HOU, KC, MIA, NO, TB, WAS",
+  "jackpot": "$3.20 MILLION"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": []
+   }
+  ],
+  "extra_text": "Teams: BAL, CIN, DAL, HOU, IND, LAR, TB, WAS",
+  "jackpot": "$3.20 MILLION"
+ },
+ {
+  "date": "2026-11-08",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": []
+   }
+  ],
+  "extra_text": "Teams: ATL, CAR, DAL, DEN, DET, NE, PHI, SF",
+  "jackpot": "$1.99 MILLION"
+ },
+ {
+  "date": "2026-11-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": []
+   }
+  ],
+  "extra_text": "Teams: ARI, ATL, BAL, DET, GB, LV, PIT, WAS",
+  "jackpot": "$1.99 MILLION"
+ },
+ {
+  "date": "2026-10-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": []
+   }
+  ],
+  "extra_text": "Teams: CAR, CLE, DAL, GB, LV, NE, NYG, SF"
+ },
+ {
+  "date": "2026-10-18",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": []
+   }
+  ],
+  "extra_text": "Teams: BAL, DET, GB, JAX, LV, MIA, SEA, TB"
+ },
+ {
+  "date": "2026-10-11",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": []
+   }
+  ],
+  "extra_text": "Teams: ARI, DEN, DET, MIA, MIN, NYG, TEN, WAS"
+ },
+ {
+  "date": "2026-09-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": []
+   }
+  ],
+  "extra_text": "Teams: ARI, CLE, DET, HOU, MIA, MIN, NE, WAS"
+ }
+]

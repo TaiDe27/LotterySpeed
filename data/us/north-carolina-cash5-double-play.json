@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "north-carolina-cash5-double-play",
+ "game_name": "North Carolina Cash 5 Double Play",
+ "rounds": [
+  {
+   "main": [
+    5,
+    8,
+    10,
+    14,
+    21
+   ]
+  }
+ ],
+ "source_url": "https://www.lotteryusa.com/north-carolina/cash-5/",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

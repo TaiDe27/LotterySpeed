@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "indiana-quickdraw",
+ "game_name": "Indiana Quick Draw",
+ "rounds": [
+  {
+   "main": [
+    11,
+    13,
+    14,
+    16,
+    19,
+    26,
+    32,
+    33,
+    43,
+    46,
+    50,
+    55,
+    60,
+    61,
+    63,
+    65,
+    72,
+    75,
+    76,
+    80
+   ],
+   "extra": [
+    11
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://www.hoosierlottery.com/games/draw/quick-draw/",
+ "session": "evening",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

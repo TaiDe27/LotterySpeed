@@ -1,0 +1,287 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     14,
+     24,
+     34,
+     36,
+     48
+    ],
+    "extra": [
+     3,
+     5
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$6.33 MILLION"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     14,
+     15,
+     22,
+     34,
+     41
+    ],
+    "extra": [
+     8,
+     3
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$6.08 MILLION"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     13,
+     16,
+     20,
+     31
+    ],
+    "extra": [
+     5,
+     2
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$5.88 MILLION"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     10,
+     13,
+     15,
+     39
+    ],
+    "extra": [
+     2,
+     4
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$5.88 MILLION"
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     9,
+     36,
+     47,
+     50
+    ],
+    "extra": [
+     1,
+     4
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$3.17 MILLION"
+ },
+ {
+  "date": "2026-11-11",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     27,
+     32,
+     39,
+     44,
+     47
+    ],
+    "extra": [
+     3,
+     3
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$2.75 MILLION"
+ },
+ {
+  "date": "2026-11-09",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     21,
+     33,
+     37,
+     48,
+     49
+    ],
+    "extra": [
+     9,
+     2
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$2.70 MILLION"
+ },
+ {
+  "date": "2026-11-07",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     10,
+     16,
+     20,
+     35
+    ],
+    "extra": [
+     1,
+     2
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$2.65 MILLION"
+ },
+ {
+  "date": "2026-11-04",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     10,
+     25,
+     28,
+     42,
+     45
+    ],
+    "extra": [
+     7,
+     3
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$2.65 MILLION"
+ },
+ {
+  "date": "2026-11-02",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     20,
+     47,
+     48,
+     50
+    ],
+    "extra": [
+     9,
+     4
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     11,
+     23,
+     35,
+     42
+    ],
+    "extra": [
+     6,
+     3
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     14,
+     15,
+     33,
+     43
+    ],
+    "extra": [
+     8,
+     2
+    ],
+    "extra_labels": [
+     "Star Ball",
+     "All Star Bonus"
+    ]
+   }
+  ]
+ }
+]

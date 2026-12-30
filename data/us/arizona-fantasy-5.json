@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "arizona-fantasy-5",
+ "game_name": "Arizona Fantasy 5",
+ "rounds": [
+  {
+   "main": [
+    10,
+    11,
+    27,
+    34,
+    35
+   ]
+  }
+ ],
+ "source_url": "https://api.arizonalottery.com/v2/drawgames/4/drawings",
+ "jackpot": "$51,000",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$52,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "new-jersey-pick6",
+ "game_name": "New Jersey Pick 6",
+ "rounds": [
+  {
+   "main": [
+    5,
+    15,
+    16,
+    29,
+    31,
+    39
+   ]
+  }
+ ],
+ "source_url": "https://www.lotteryusa.com/new-jersey/pick-6/",
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": "$5.9 Million",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

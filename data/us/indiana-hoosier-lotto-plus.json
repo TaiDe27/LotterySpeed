@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "indiana-hoosier-lotto-plus",
+ "game_name": "Indiana Hoosier Lotto +PLUS",
+ "rounds": [
+  {
+   "main": [
+    6,
+    11,
+    13,
+    17,
+    34,
+    46
+   ]
+  }
+ ],
+ "source_url": "https://www.hoosierlottery.com/games/draw/hoosier-lotto/",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$1,000,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "new-jersey-pick4-midday",
+ "game_name": "New Jersey Pick 4 Midday",
+ "rounds": [
+  {
+   "main": [
+    3,
+    8,
+    1,
+    5
+   ],
+   "extra": [
+    7
+   ],
+   "extra_labels": [
+    "Fireball"
+   ]
+  }
+ ],
+ "source_url": "https://www.lotteryusa.com/new-jersey/midday-pick-4/",
+ "next_draw_date": "2026-12-31",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

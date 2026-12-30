@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "ohio-classic-lotto",
+ "game_name": "Ohio Classic Lotto",
+ "rounds": [
+  {
+   "main": [
+    5,
+    15,
+    26,
+    41,
+    45,
+    48
+   ]
+  }
+ ],
+ "source_url": "https://www.ohiolottery.com/games/draw-games",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$2.4 Million",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

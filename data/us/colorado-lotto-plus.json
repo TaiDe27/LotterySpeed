@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "colorado-lotto-plus",
+ "game_name": "Colorado Lotto+",
+ "rounds": [
+  {
+   "main": [
+    22,
+    25,
+    28,
+    29,
+    32,
+    36
+   ]
+  }
+ ],
+ "source_url": "https://www.coloradolottery.com/en/games/lotto/",
+ "jackpot": "$7,598,537",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$7,700,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

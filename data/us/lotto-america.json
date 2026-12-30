@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "lotto-america",
+ "game_name": "Lotto America",
+ "rounds": [
+  {
+   "main": [
+    14,
+    24,
+    34,
+    36,
+    48
+   ],
+   "extra": [
+    3,
+    5
+   ],
+   "extra_labels": [
+    "Star Ball",
+    "All Star Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://www.powerball.com/lotto-america",
+ "jackpot": "$6.33 MILLION",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$6.69 Million",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

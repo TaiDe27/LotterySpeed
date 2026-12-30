@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "louisiana-pick4",
+ "game_name": "Louisiana Pick 4",
+ "rounds": [
+  {
+   "main": [
+    6,
+    5,
+    8,
+    4
+   ]
+  }
+ ],
+ "source_url": "https://louisianalottery.com/winning-numbers/",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-28",
+ "draw_no": 4048,
+ "game": "oregon-win-for-life",
+ "game_name": "Oregon Win For Life",
+ "rounds": [
+  {
+   "main": [
+    19,
+    24,
+    45,
+    51
+   ]
+  }
+ ],
+ "source_url": "https://api2.oregonlottery.org/drawresults/MostRecentDraws",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

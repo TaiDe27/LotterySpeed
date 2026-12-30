@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "delaware-multi-win-lotto",
+ "game_name": "Delaware Multi-Win Lotto",
+ "rounds": [
+  {
+   "main": [
+    2,
+    5,
+    8,
+    14,
+    19,
+    23
+   ]
+  }
+ ],
+ "source_url": "https://www.delottery.com/Drawing-Games/Multi-Win-Lotto",
+ "jackpot": "$50,000",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$50,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

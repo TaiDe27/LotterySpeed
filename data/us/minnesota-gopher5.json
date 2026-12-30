@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "minnesota-gopher5",
+ "game_name": "Minnesota Gopher5",
+ "rounds": [
+  {
+   "main": [
+    5,
+    15,
+    18,
+    22,
+    36
+   ]
+  }
+ ],
+ "source_url": "https://www.mnlottery.com/games/lotto/gopher-5",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$190,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-27",
+ "draw_no": null,
+ "game": "powerball-xo",
+ "game_name": "Powerball Xo",
+ "rounds": [
+  {
+   "main": []
+  }
+ ],
+ "source_url": "https://www.powerball.com/xo",
+ "extra_text": "Teams: ARI, ATL, HOU, KC, MIA, NO, TB, WAS",
+ "jackpot": "$3.20 MILLION",
+ "next_draw_date": "2027-01-03",
+ "next_jackpot": "$3.50 Million",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-29",
+ "draw_no": 8677,
+ "game": "puerto-rico-pega3",
+ "game_name": "Puerto Rico Pega3",
+ "rounds": [
+  {
+   "main": [
+    1,
+    4,
+    8
+   ],
+   "extra": [
+    1
+   ],
+   "extra_labels": [
+    "Wild Ball"
+   ]
+  }
+ ],
+ "source_url": "https://wordpresswebapi.azurewebsites.net/api/ElectronicDrawing",
+ "session": "night",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

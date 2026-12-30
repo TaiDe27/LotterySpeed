@@ -1,0 +1,242 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     2,
+     9
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     2,
+     4
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     0,
+     2
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     7,
+     8
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     2,
+     9
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     0,
+     0,
+     6
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     0,
+     7,
+     3
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     2,
+     6
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     8
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     6,
+     6
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5,
+     3,
+     3
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     2,
+     9
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Superball"
+    ]
+   }
+  ],
+  "session": "midday"
+ }
+]

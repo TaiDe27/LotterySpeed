@@ -1,0 +1,206 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     12,
+     23,
+     29,
+     34,
+     35
+    ]
+   }
+  ],
+  "jackpot": "$0",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     8,
+     11,
+     20
+    ]
+   }
+  ],
+  "jackpot": "$0",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     11,
+     17,
+     24
+    ]
+   }
+  ],
+  "jackpot": "$35247.1",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     15,
+     21,
+     27,
+     31,
+     32
+    ]
+   }
+  ],
+  "jackpot": "$0",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     12,
+     13,
+     22,
+     25,
+     31
+    ]
+   }
+  ],
+  "jackpot": "$0",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     11,
+     16,
+     20,
+     23,
+     34
+    ]
+   }
+  ],
+  "jackpot": "$26817.48",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     8,
+     13,
+     22,
+     25
+    ]
+   }
+  ],
+  "jackpot": "$120045.33",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     11,
+     13,
+     22,
+     30,
+     33
+    ]
+   }
+  ],
+  "jackpot": "$0",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     17,
+     28,
+     33
+    ]
+   }
+  ],
+  "jackpot": "$81301.22",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     10,
+     31,
+     32
+    ]
+   }
+  ],
+  "jackpot": "$0",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     12,
+     14,
+     20,
+     23
+    ]
+   }
+  ],
+  "jackpot": "$117668.87",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     15,
+     28,
+     31,
+     34
+    ]
+   }
+  ],
+  "jackpot": "$34374.81",
+  "session": "midday"
+ }
+]

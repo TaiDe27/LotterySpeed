@@ -1,0 +1,266 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     8,
+     28,
+     52,
+     55
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$100000000.0"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     18,
+     30,
+     42,
+     65
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$90000000.0"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     13,
+     17,
+     20,
+     32,
+     50
+    ],
+    "extra": [
+     20
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$80000000.0"
+ },
+ {
+  "date": "2026-11-17",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     10,
+     19,
+     28,
+     33
+    ],
+    "extra": [
+     21
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$600000000.0"
+ },
+ {
+  "date": "2026-11-13",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     10,
+     22,
+     33,
+     49,
+     57
+    ],
+    "extra": [
+     18
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$555000000.0"
+ },
+ {
+  "date": "2026-11-10",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     18,
+     25,
+     30,
+     65
+    ],
+    "extra": [
+     22
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$529000000.0"
+ },
+ {
+  "date": "2026-11-06",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     27,
+     34,
+     44,
+     53,
+     64
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$505000000.0"
+ },
+ {
+  "date": "2026-11-03",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     24,
+     31,
+     62,
+     70
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$482000000.0"
+ },
+ {
+  "date": "2026-10-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5,
+     10,
+     38,
+     49,
+     68
+    ],
+    "extra": [
+     17
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$463000000.0"
+ },
+ {
+  "date": "2026-10-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     14,
+     19,
+     21,
+     45,
+     67
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$443000000.0"
+ },
+ {
+  "date": "2026-10-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     7,
+     46,
+     49,
+     51
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$433000000.0"
+ },
+ {
+  "date": "2026-10-20",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     13,
+     28,
+     33,
+     35,
+     48
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Mega Ball"
+    ]
+   }
+  ],
+  "jackpot": "$413000000.0"
+ }
+]

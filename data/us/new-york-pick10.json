@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "new-york-pick10",
+ "game_name": "New York Pick10",
+ "rounds": [
+  {
+   "main": [
+    1,
+    6,
+    12,
+    13,
+    21,
+    29,
+    31,
+    36,
+    42,
+    43,
+    47,
+    48,
+    49,
+    54,
+    59,
+    60,
+    72,
+    73,
+    74,
+    77
+   ]
+  }
+ ],
+ "source_url": "https://github.com/TaiDe27/Lotto-Live-Data",
+ "next_draw_date": "2026-12-30",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

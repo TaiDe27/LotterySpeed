@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "montana-montana-cash",
+ "game_name": "Montana Cash",
+ "rounds": [
+  {
+   "main": [
+    31,
+    35,
+    36,
+    43,
+    44
+   ]
+  }
+ ],
+ "source_url": "https://www.lotteryusa.com/montana/montana-cash/",
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": "$320,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

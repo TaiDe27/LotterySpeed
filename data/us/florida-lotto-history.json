@@ -1,0 +1,206 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     12,
+     22,
+     28,
+     44,
+     45
+    ]
+   }
+  ],
+  "jackpot": "$8.75 Million"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     16,
+     30,
+     32,
+     38,
+     44,
+     51
+    ]
+   }
+  ],
+  "jackpot": "$7.5 Million"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     39,
+     41,
+     43,
+     52
+    ]
+   }
+  ],
+  "jackpot": "$6.5 Million"
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     19,
+     20,
+     27,
+     34,
+     51
+    ]
+   }
+  ],
+  "jackpot": "$13 Million"
+ },
+ {
+  "date": "2026-11-14",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     21,
+     26,
+     27,
+     34,
+     44
+    ]
+   }
+  ],
+  "jackpot": "$11.75 Million"
+ },
+ {
+  "date": "2026-11-11",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5,
+     18,
+     21,
+     30,
+     42,
+     50
+    ]
+   }
+  ],
+  "jackpot": "$11 Million"
+ },
+ {
+  "date": "2026-11-07",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     2,
+     5,
+     14,
+     28,
+     40
+    ]
+   }
+  ],
+  "jackpot": "$10.25 Million"
+ },
+ {
+  "date": "2026-11-04",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     12,
+     18,
+     24,
+     27,
+     46
+    ]
+   }
+  ],
+  "jackpot": "$9.25 Million"
+ },
+ {
+  "date": "2026-10-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5,
+     29,
+     31,
+     36,
+     43,
+     50
+    ]
+   }
+  ],
+  "jackpot": "$8.5 Million"
+ },
+ {
+  "date": "2026-10-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     9,
+     13,
+     21,
+     45,
+     47
+    ]
+   }
+  ],
+  "jackpot": "$7.5 Million"
+ },
+ {
+  "date": "2026-10-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     12,
+     13,
+     25,
+     36,
+     52
+    ]
+   }
+  ],
+  "jackpot": "$6.5 Million"
+ },
+ {
+  "date": "2026-10-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     10,
+     16,
+     37,
+     51,
+     53
+    ]
+   }
+  ],
+  "jackpot": "$6 Million"
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "michigan-classiclotto47",
+ "game_name": "Michigan Classic Lotto 47",
+ "rounds": [
+  {
+   "main": [
+    4,
+    8,
+    10,
+    30,
+    35,
+    43
+   ]
+  }
+ ],
+ "source_url": "https://api.michiganlottery.com/api",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$6.65 Million",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

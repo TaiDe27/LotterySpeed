@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "arizona-the-pick",
+ "game_name": "Arizona The Pick",
+ "rounds": [
+  {
+   "main": [
+    12,
+    14,
+    17,
+    19,
+    30,
+    37
+   ]
+  }
+ ],
+ "source_url": "https://api.arizonalottery.com/v2/drawgames/26/drawings",
+ "jackpot": "$1,000,000",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$1,000,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

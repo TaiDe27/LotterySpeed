@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 4146,
+ "game": "california-superlotto-plus",
+ "game_name": "California SuperLotto Plus",
+ "rounds": [
+  {
+   "main": [
+    8,
+    12,
+    21,
+    24,
+    46
+   ],
+   "extra": [
+    4
+   ],
+   "extra_labels": [
+    "Mega Number"
+   ]
+  }
+ ],
+ "source_url": "https://www.calottery.com/en/draw-games/superlotto-plus",
+ "jackpot": "$7,000,000",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$8 MILLION",
+ "prize_breakdown": [
+  {
+   "tier": "5 + Mega",
+   "winners": 0,
+   "prize_per_winner": "$7,000,000"
+  },
+  {
+   "tier": "5",
+   "winners": 0,
+   "prize_per_winner": "$24,702"
+  },
+  {
+   "tier": "4 + Mega",
+   "winners": 16,
+   "prize_per_winner": "$771"
+  },
+  {
+   "tier": "4",
+   "winners": 237,
+   "prize_per_winner": "$86"
+  },
+  {
+   "tier": "3 + Mega",
+   "winners": 381,
+   "prize_per_winner": "$48"
+  },
+  {
+   "tier": "3",
+   "winners": 9640,
+   "prize_per_winner": "$9"
+  },
+  {
+   "tier": "2 + Mega",
+   "winners": 4919,
+   "prize_per_winner": "$10"
+  },
+  {
+   "tier": "1 + Mega",
+   "winners": 22712,
+   "prize_per_winner": "$2"
+  },
+  {
+   "tier": "Mega",
+   "winners": 32689,
+   "prize_per_winner": "$1"
+  }
+ ],
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

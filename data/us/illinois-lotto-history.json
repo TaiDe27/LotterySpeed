@@ -1,0 +1,410 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     35,
+     39,
+     42,
+     45,
+     49
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     9,
+     24,
+     29,
+     31,
+     38,
+     49
+    ]
+   }
+  ],
+  "jackpot": "$5.9 Million"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     18,
+     21,
+     22,
+     41,
+     44
+    ],
+    "extra": [
+     25
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     2,
+     12,
+     20,
+     24,
+     36,
+     38
+    ]
+   }
+  ],
+  "jackpot": "$5.75 Million"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     6,
+     8,
+     10,
+     11,
+     27
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     11,
+     17,
+     19,
+     34,
+     39,
+     46
+    ]
+   }
+  ],
+  "jackpot": "$5.6 Million"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5,
+     11,
+     23,
+     28,
+     33,
+     36
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     2,
+     13,
+     17,
+     20,
+     22,
+     26
+    ]
+   }
+  ],
+  "jackpot": "$5.45 Million"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     14,
+     16,
+     27,
+     38,
+     49
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     6,
+     9,
+     12,
+     21,
+     33,
+     38
+    ]
+   }
+  ],
+  "jackpot": "$5.3 Million"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     14,
+     26,
+     27,
+     32,
+     48,
+     50
+    ],
+    "extra": [
+     12
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     1,
+     12,
+     20,
+     30,
+     34,
+     36
+    ]
+   }
+  ],
+  "jackpot": "$5.15 Million"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     5,
+     9,
+     12,
+     18,
+     40
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     1,
+     4,
+     14,
+     21,
+     31,
+     45
+    ]
+   }
+  ],
+  "jackpot": "$5 Million"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     12,
+     15,
+     25,
+     38,
+     48
+    ],
+    "extra": [
+     17
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     7,
+     11,
+     14,
+     21,
+     27,
+     31
+    ]
+   }
+  ],
+  "jackpot": "$4.85 Million"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     12,
+     15,
+     25,
+     26,
+     29
+    ],
+    "extra": [
+     12
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     4,
+     25,
+     29,
+     36,
+     44,
+     46
+    ]
+   }
+  ],
+  "jackpot": "$4.7 Million"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     9,
+     20,
+     21,
+     40,
+     41
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     6,
+     13,
+     19,
+     24,
+     31,
+     41
+    ]
+   }
+  ],
+  "jackpot": "$4.55 Million"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     10,
+     12,
+     26,
+     37,
+     49
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     5,
+     9,
+     21,
+     26,
+     36,
+     44
+    ]
+   }
+  ],
+  "jackpot": "$4.4 Million"
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     13,
+     26,
+     36,
+     38,
+     40
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   },
+   {
+    "label": "Lotto Million 2",
+    "main": [
+     3,
+     16,
+     33,
+     34,
+     38,
+     46
+    ]
+   }
+  ],
+  "jackpot": "$4.25 Million"
+ }
+]

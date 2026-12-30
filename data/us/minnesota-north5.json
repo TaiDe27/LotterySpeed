@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "minnesota-north5",
+ "game_name": "Minnesota North5",
+ "rounds": [
+  {
+   "main": [
+    3,
+    18,
+    19,
+    26,
+    31
+   ]
+  }
+ ],
+ "source_url": "https://www.mnlottery.com/games/lotto/north-5",
+ "next_draw_date": "2026-12-30",
+ "next_jackpot": "$35,000",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}

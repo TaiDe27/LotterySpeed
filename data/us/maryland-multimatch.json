@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-28",
+ "draw_no": null,
+ "game": "maryland-multimatch",
+ "game_name": "Maryland Multi-Match",
+ "rounds": [
+  {
+   "main": [
+    11,
+    14,
+    16,
+    25,
+    28,
+    35
+   ]
+  }
+ ],
+ "source_url": "https://www.mdlottery.com/games/multi-match/",
+ "next_draw_date": "2026-12-31",
+ "scraped_at": "2026-12-30T08:34:54+00:00"
+}
