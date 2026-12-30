@@ -19,14 +19,48 @@
    "extra": []
   }
  ],
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "tier": "1等",
+   "winners": 2,
+   "prize_per_winner": "10,251,200円"
+  },
+  {
+   "tier": "2等",
+   "winners": 47,
+   "prize_per_winner": "348,400円"
+  },
+  {
+   "tier": "3等",
+   "winners": 109,
+   "prize_per_winner": "67,600円"
+  },
+  {
+   "tier": "4等",
+   "winners": 458,
+   "prize_per_winner": "26,000円"
+  },
+  {
+   "tier": "5等",
+   "winners": 3448,
+   "prize_per_winner": "3,100円"
+  },
+  {
+   "tier": "6等",
+   "winners": 20437,
+   "prize_per_winner": "700円"
+  },
+  {
+   "tier": "7等",
+   "winners": 181721,
+   "prize_per_winner": "200円"
+  }
+ ],
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
  "carryover": null,
  "jackpot": null,
- "source_url": "https://takarakuji.webcdn.stream.ne.jp/www11/takarakuji/live/index.html",
- "scraped_at": "2026-12-30T10:06:35.531678+00:00",
- "provisional": true,
- "live_source_url": "https://takarakuji.webcdn.stream.ne.jp/www11/takarakuji/live/index.html"
+ "source_url": "https://www.mizuhobank.co.jp/takarakuji/check/bingo/bingo5/index.html",
+ "scraped_at": "2026-12-30T10:49:36+00:00"
 }
