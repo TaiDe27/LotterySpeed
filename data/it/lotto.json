@@ -132,9 +132,7 @@
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": null,
- "source_url": "https://www.lotto-italia.it/lotto/il-lotto-in-diretta",
+ "source_url": "https://www.lotto-italia.it/lotto/estratti-ruote",
  "extra_text": "Simbolotto (Venezia): 39 Forbici, 28 Ombrello, 33 Elica, 42 Caffè, 1 Italia",
- "provisional": true,
- "source": "live",
- "scraped_at": "2026-12-30T19:20:00+00:00"
+ "scraped_at": "2026-12-30T19:26:00+00:00"
 }

@@ -1,5 +1,67 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 208,
+  "rounds": [
+   {
+    "label": "Estrazione serale",
+    "main": [
+     2,
+     6,
+     11,
+     17,
+     20,
+     23,
+     25,
+     34,
+     38,
+     42,
+     53,
+     58,
+     61,
+     63,
+     68,
+     77,
+     79,
+     85,
+     88,
+     89
+    ],
+    "extra": [
+     79,
+     58
+    ],
+    "extra_labels": [
+     "Numero Oro",
+     "Doppio Oro"
+    ]
+   },
+   {
+    "label": "Numeri Extra",
+    "main": [
+     4,
+     5,
+     7,
+     16,
+     24,
+     29,
+     43,
+     49,
+     51,
+     59,
+     72,
+     76,
+     84,
+     86,
+     87
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "extra_text": null
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 207,
   "rounds": [
