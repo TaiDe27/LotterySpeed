@@ -1,18 +1,18 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "wisconsin-pick3-midday",
  "game_name": "Wisconsin Pick 3 Midday",
  "rounds": [
   {
    "main": [
-    2,
-    7,
-    7
+    6,
+    6,
+    5
    ]
   }
  ],
  "source_url": "https://www.lottery.net/wisconsin/pick-3/numbers",
  "session": "midday",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "scraped_at": "2026-12-30T19:55:52+00:00"
 }
