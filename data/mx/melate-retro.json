@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-29",
  "game": "melate-retro",
  "game_name": "Melate Retro",
  "prize_breakdown": [],
@@ -7,23 +7,23 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
- "draw_no": 1698,
+ "draw_no": 1699,
  "rounds": [
   {
    "main": [
-    4,
-    6,
-    10,
-    14,
-    23,
-    26
+    7,
+    16,
+    17,
+    27,
+    31,
+    36
    ],
    "extra": [
-    39
+    1
    ]
   }
  ],
  "extra_label": "Adicional",
- "jackpot": "$5 millones",
- "scraped_at": "2026-12-28T03:55:38+00:00"
+ "jackpot": "$5.1 millones",
+ "scraped_at": "2026-12-30T03:56:57+00:00"
 }

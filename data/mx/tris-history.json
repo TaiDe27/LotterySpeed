@@ -1,5 +1,82 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 37167,
+  "rounds": [
+   {
+    "label": "Medio día",
+    "time": "13:00",
+    "draw_no": 37163,
+    "main": [
+     8,
+     8,
+     2,
+     4,
+     0
+    ],
+    "extra": [],
+    "digits": "88240"
+   },
+   {
+    "label": "De las 3",
+    "time": "15:00",
+    "draw_no": 37164,
+    "main": [
+     0,
+     7,
+     3,
+     5,
+     0
+    ],
+    "extra": [],
+    "digits": "07350"
+   },
+   {
+    "label": "Extra",
+    "time": "17:00",
+    "draw_no": 37165,
+    "main": [
+     7,
+     2,
+     1,
+     0,
+     8
+    ],
+    "extra": [],
+    "digits": "72108"
+   },
+   {
+    "label": "De las 7",
+    "time": "19:00",
+    "draw_no": 37166,
+    "main": [
+     9,
+     5,
+     4,
+     7,
+     5
+    ],
+    "extra": [],
+    "digits": "95475"
+   },
+   {
+    "label": "Clásico",
+    "time": "21:00",
+    "draw_no": 37167,
+    "main": [
+     8,
+     8,
+     6,
+     1,
+     8
+    ],
+    "extra": [],
+    "digits": "88618"
+   }
+  ],
+  "jackpot": null
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 37162,
   "rounds": [
