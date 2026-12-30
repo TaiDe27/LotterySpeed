@@ -1,21 +1,21 @@
 {
- "date": "2026-12-29",
- "draw_no": 227,
+ "date": "2026-12-30",
+ "draw_no": 228,
  "game": "development-lottery",
  "game_name": "ຫວຍພັດທະນາ (Lao Development Lottery)",
  "source_url": "https://laodl.com/",
  "rounds": [
   {
    "main": [
-    7,
-    6,
+    2,
+    5,
     1,
-    6,
     4,
-    9
+    9,
+    6
    ]
   }
  ],
- "extra_text": "5 ໂຕ: 61649 · 4 ໂຕ: 1649 · 3 ໂຕ: 649 · 2 ໂຕ: 49 · 1 ໂຕ: 9",
- "scraped_at": "2026-12-29T13:35:23+00:00"
+ "extra_text": "5 ໂຕ: 51496 · 4 ໂຕ: 1496 · 3 ໂຕ: 496 · 2 ໂຕ: 96 · 1 ໂຕ: 6",
+ "scraped_at": "2026-12-30T13:35:23+00:00"
 }
