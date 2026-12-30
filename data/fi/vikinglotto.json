@@ -1,22 +1,22 @@
 {
- "date": "2026-12-23",
- "draw_no": 1928,
+ "date": "2026-12-30",
+ "draw_no": 1929,
  "game": "vikinglotto",
  "game_name": "Vikinglotto",
  "source_url": "https://www.veikkaus.fi/fi/tulokset",
  "rounds": [
   {
    "main": [
-    6,
-    15,
-    31,
-    39,
-    44,
-    48
+    4,
+    21,
+    29,
+    32,
+    37,
+    43
    ],
    "extra": [
-    2,
-    25
+    1,
+    10
    ],
    "extra_labels": [
     "Vikingnumero",
@@ -24,7 +24,7 @@
    ]
   }
  ],
- "extra_text": "Jokeri: 1 5 2 2 2 9 2",
+ "extra_text": "Jokeri: 6 7 4 6 1 9 7",
  "prize_breakdown": [
   {
    "tier": "6+1 oikein",
@@ -34,39 +34,39 @@
   {
    "tier": "6+0 oikein",
    "winners": 1,
-   "prize_per_winner": "148 973,90 €"
+   "prize_per_winner": "145 686,80 €"
   },
   {
    "tier": "5+1 oikein",
-   "winners": 5,
-   "prize_per_winner": "10 855,95 €"
+   "winners": 2,
+   "prize_per_winner": "25 268,41 €"
   },
   {
    "tier": "5+0 oikein",
-   "winners": 13,
-   "prize_per_winner": "1 144,85 €"
+   "winners": 5,
+   "prize_per_winner": "2 771,37 €"
   },
   {
    "tier": "4+1 oikein",
-   "winners": 132,
-   "prize_per_winner": "72,95 €"
+   "winners": 134,
+   "prize_per_winner": "66,91 €"
   },
   {
    "tier": "4+0 oikein",
-   "winners": 564,
-   "prize_per_winner": "34,14 €"
+   "winners": 615,
+   "prize_per_winner": "29,15 €"
   },
   {
    "tier": "3+1 oikein",
-   "winners": 2904,
-   "prize_per_winner": "11,45 €"
+   "winners": 2501,
+   "prize_per_winner": "12,38 €"
   },
   {
    "tier": "3+0 oikein",
-   "winners": 11445,
-   "prize_per_winner": "5,73 €"
+   "winners": 11905,
+   "prize_per_winner": "5,13 €"
   }
  ],
- "jackpot": "21 000 000,00 €",
- "scraped_at": "2026-12-28T13:42:38+00:00"
+ "jackpot": "23 000 000,00 €",
+ "scraped_at": "2026-12-30T18:35:59+00:00"
 }
