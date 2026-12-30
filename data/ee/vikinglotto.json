@@ -1,28 +1,28 @@
 {
- "date": "2026-12-23",
- "draw_no": 1763,
+ "date": "2026-12-30",
+ "draw_no": 1764,
  "game": "vikinglotto",
  "game_name": "Vikinglotto",
  "source_url": "https://www.eestiloto.ee/",
  "rounds": [
   {
    "main": [
-    6,
-    15,
-    31,
-    39,
-    44,
-    48
+    4,
+    21,
+    29,
+    32,
+    37,
+    43
    ],
    "extra": [
-    2
+    1
    ],
    "extra_labels": [
     "Vikingnumber"
    ]
   }
  ],
- "next_draw_date": "2026-12-30",
- "next_jackpot": "22 800 000,00 €",
- "scraped_at": "2026-12-28T13:41:52+00:00"
+ "next_draw_date": "2027-01-06",
+ "next_jackpot": "24 700 000,00 €",
+ "scraped_at": "2026-12-30T19:50:58+00:00"
 }
