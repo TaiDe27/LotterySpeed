@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     14,
+     15,
+     32,
+     33
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "extra_text": "JOKER: 1 6 4 2 0 5"
+ },
+ {
   "date": "2026-12-27",
   "draw_no": null,
   "rounds": [
