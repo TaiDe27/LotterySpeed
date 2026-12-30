@@ -1,19 +1,19 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "pennsylvania-pick5",
  "game_name": "Pennsylvania Pick 5",
  "rounds": [
   {
    "main": [
-    5,
     0,
-    8,
     4,
-    1
+    9,
+    8,
+    6
    ],
    "extra": [
-    7
+    5
    ],
    "extra_labels": [
     "Wild Ball"
@@ -21,7 +21,7 @@
   }
  ],
  "source_url": "https://www.lottery.net/pennsylvania/pick-5/numbers",
- "session": "evening",
+ "session": "day",
  "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "scraped_at": "2026-12-30T19:05:54+00:00"
 }

@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     11,
+     35,
+     37,
+     41
+    ]
+   }
+  ],
+  "jackpot": "$600,000",
+  "session": "midday"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
   "rounds": [
@@ -185,22 +202,5 @@
   ],
   "jackpot": "$550,000",
   "session": "evening"
- },
- {
-  "date": "2026-12-24",
-  "draw_no": null,
-  "rounds": [
-   {
-    "main": [
-     4,
-     21,
-     31,
-     32,
-     35
-    ]
-   }
-  ],
-  "jackpot": "$500,000",
-  "session": "midday"
  }
 ]
