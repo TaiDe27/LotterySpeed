@@ -21,8 +21,40 @@
    ]
   }
  ],
- "provisional": true,
- "source": "live",
- "source_url": "https://www.norsk-tipping.no/lotteri/vikinglotto/trekninger",
- "scraped_at": "2026-12-30T20:04:20+00:00"
+ "prize_breakdown": [
+  {
+   "tier": "6+1",
+   "winners": 0,
+   "prize_per_winner": "Jackpot"
+  },
+  {
+   "tier": "6+0",
+   "winners": 1,
+   "prize_per_winner": "1 547 555 kr"
+  },
+  {
+   "tier": "5+1",
+   "winners": 26,
+   "prize_per_winner": "48 355 kr"
+  },
+  {
+   "tier": "5+0",
+   "winners": 95,
+   "prize_per_winner": "5 440 kr"
+  },
+  {
+   "tier": "4",
+   "winners": 6558,
+   "prize_per_winner": "180 kr"
+  },
+  {
+   "tier": "3",
+   "winners": 118730,
+   "prize_per_winner": "90 kr"
+  }
+ ],
+ "source_url": "https://www.norsk-tipping.no/lotteri/vikinglotto",
+ "jackpot": "262 375 750 kr",
+ "devretti": true,
+ "scraped_at": "2026-12-30T20:21:15+00:00"
 }
