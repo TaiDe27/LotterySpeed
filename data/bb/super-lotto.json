@@ -1,28 +1,28 @@
 {
- "date": "2026-12-22",
- "draw_no": 1779,
+ "date": "2026-12-29",
+ "draw_no": 1780,
  "game": "super-lotto",
  "game_name": "Super Lotto",
  "source_url": "https://www.mybarbadoslottery.com/games/super-lotto",
  "rounds": [
   {
    "main": [
-    2,
-    7,
-    19,
-    31,
-    33
+    10,
+    13,
+    16,
+    23,
+    29
    ],
    "extra": [
-    10
+    8
    ],
    "extra_labels": [
     "Super Ball"
    ]
   }
  ],
- "jackpot": "BDS $3,835,258",
+ "jackpot": "BDS $3,851,205",
  "next_jackpot": "BDS $3,852,000",
  "next_draw_date": "2026-12-29",
- "scraped_at": "2026-12-29T05:57:14+00:00"
+ "scraped_at": "2026-12-30T01:51:00+00:00"
 }
