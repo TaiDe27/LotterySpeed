@@ -1,26 +1,26 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "illinois-pick4",
  "game_name": "Illinois Pick 4",
  "rounds": [
   {
    "main": [
+    2,
     4,
     9,
-    7,
-    4
+    8
    ],
    "extra": [
-    0
+    5
    ],
    "extra_labels": [
     "Fireball"
    ]
   }
  ],
- "source_url": "https://www.lotteryusa.com/illinois/daily-4/",
- "session": "evening",
+ "source_url": "https://www.lotteryusa.com/illinois/midday-4/",
+ "session": "midday",
  "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "scraped_at": "2026-12-30T19:15:53+00:00"
 }
