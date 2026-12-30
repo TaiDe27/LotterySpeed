@@ -1,6 +1,36 @@
 [
  {
   "date": "2026-12-30",
+  "draw_no": 728,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     15,
+     21,
+     38,
+     46,
+     55
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     7,
+     10,
+     34,
+     48,
+     54
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.000.000,00 €",
+  "extra_text": "Estrazione delle 20:30"
+ },
+ {
+  "date": "2026-12-30",
   "draw_no": 727,
   "rounds": [
    {

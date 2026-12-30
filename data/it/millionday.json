@@ -2,27 +2,27 @@
  "date": "2026-12-30",
  "game": "millionday",
  "game_name": "MillionDay",
- "draw_no": 727,
+ "draw_no": 728,
  "rounds": [
   {
    "label": null,
    "main": [
-    3,
-    18,
-    30,
-    31,
-    44
+    15,
+    21,
+    38,
+    46,
+    55
    ],
    "extra": []
   },
   {
    "label": "Extra",
    "main": [
-    13,
-    22,
-    39,
-    46,
-    53
+    7,
+    10,
+    34,
+    48,
+    54
    ],
    "extra": []
   }
@@ -69,12 +69,12 @@
    "prize_per_winner": "4,00 €"
   }
  ],
- "next_draw_date": "2026-12-30",
+ "next_draw_date": "2026-12-31",
  "next_jackpot": "1.000.000,00 €",
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": "1.000.000,00 €",
  "source_url": "https://www.lotto-italia.it/millionday/estratti",
- "extra_text": "Estrazione delle 13:00",
- "scraped_at": "2026-12-30T19:26:00+00:00"
+ "extra_text": "Estrazione delle 20:30",
+ "scraped_at": "2026-12-30T19:44:00+00:00"
 }
