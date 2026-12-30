@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "indiana-cashpop",
  "game_name": "Indiana Cash POP",
  "rounds": [
   {
    "main": [
-    13
+    4
    ]
   }
  ],
  "source_url": "https://www.hoosierlottery.com/games/draw/cash-pop/",
- "session": "latenight",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "session": "morning",
+ "scraped_at": "2026-12-30T18:05:50+00:00"
 }

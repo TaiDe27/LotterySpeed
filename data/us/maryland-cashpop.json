@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "maryland-cashpop",
  "game_name": "Maryland Cash POP",
  "rounds": [
   {
    "main": [
-    7
+    8
    ]
   }
  ],
  "source_url": "https://www.mdlottery.com/games/cash-pop/",
- "session": "latenight",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "session": "morning",
+ "scraped_at": "2026-12-30T18:05:50+00:00"
 }
