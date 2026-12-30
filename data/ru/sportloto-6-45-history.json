@@ -1,7 +1,69 @@
 [
  {
   "date": "2026-12-30",
+  "draw_no": 19929,
+  "rounds": [
+   {
+    "main": [
+     14,
+     16,
+     20,
+     21,
+     33,
+     41
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:55 (московское время)"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 19928,
+  "game": "sportloto-6-45",
+  "game_name": "Спортлото «6 из 45»",
+  "source_url": "https://www.stoloto.ru/6x45/archive",
+  "rounds": [
+   {
+    "main": [
+     4,
+     8,
+     15,
+     20,
+     21,
+     43
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:40 (московское время)",
+  "next_jackpot": "23 600 178 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 19927,
+  "game": "sportloto-6-45",
+  "game_name": "Спортлото «6 из 45»",
+  "source_url": "https://www.stoloto.ru/6x45/archive",
+  "rounds": [
+   {
+    "main": [
+     3,
+     11,
+     17,
+     27,
+     31,
+     42
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:25 (московское время)",
+  "next_jackpot": "23 555 546 ₽"
+ },
+ {
+  "date": "2026-12-30",
   "draw_no": 19926,
+  "game": "sportloto-6-45",
+  "game_name": "Спортлото «6 из 45»",
+  "source_url": "https://www.stoloto.ru/6x45/archive",
   "rounds": [
    {
     "main": [
@@ -14,7 +76,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 17:30 (московское время)"
+  "extra_text": "Время тиража: 17:30 (московское время)",
+  "next_jackpot": "23 234 218 ₽"
  },
  {
   "date": "2026-12-30",
@@ -183,68 +246,5 @@
   ],
   "extra_text": "Время тиража: 19:55 (московское время)",
   "next_jackpot": "23 009 250 ₽"
- },
- {
-  "date": "2026-12-29",
-  "draw_no": 19917,
-  "game": "sportloto-6-45",
-  "game_name": "Спортлото «6 из 45»",
-  "source_url": "https://www.stoloto.ru/6x45/archive",
-  "rounds": [
-   {
-    "main": [
-     6,
-     10,
-     13,
-     18,
-     30,
-     44
-    ]
-   }
-  ],
-  "extra_text": "Время тиража: 19:40 (московское время)",
-  "next_jackpot": "22 970 456 ₽"
- },
- {
-  "date": "2026-12-29",
-  "draw_no": 19916,
-  "game": "sportloto-6-45",
-  "game_name": "Спортлото «6 из 45»",
-  "source_url": "https://www.stoloto.ru/6x45/archive",
-  "rounds": [
-   {
-    "main": [
-     3,
-     9,
-     16,
-     27,
-     31,
-     33
-    ]
-   }
-  ],
-  "extra_text": "Время тиража: 19:25 (московское время)",
-  "next_jackpot": "22 906 994 ₽"
- },
- {
-  "date": "2026-12-29",
-  "draw_no": 19915,
-  "game": "sportloto-6-45",
-  "game_name": "Спортлото «6 из 45»",
-  "source_url": "https://www.stoloto.ru/6x45/archive",
-  "rounds": [
-   {
-    "main": [
-     16,
-     29,
-     32,
-     35,
-     41,
-     45
-    ]
-   }
-  ],
-  "extra_text": "Время тиража: 17:30 (московское время)",
-  "next_jackpot": "22 712 940 ₽"
  }
 ]
