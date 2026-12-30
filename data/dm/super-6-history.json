@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5,
+     6,
+     13,
+     18,
+     19,
+     27
+    ]
+   }
+  ],
+  "extra_text": "Free-ticket letter: E · Windward Islands regional draw — same result in Dominica, Grenada, Saint Lucia & Saint Vincent and the Grenadines"
+ },
+ {
   "date": "2026-12-22",
   "draw_no": null,
   "rounds": [
@@ -14,7 +31,10 @@
     ]
    }
   ],
-  "extra_text": "Free-ticket letter: O · Windward Islands regional draw — same result in Dominica, Grenada, Saint Lucia & Saint Vincent and the Grenadines"
+  "extra_text": "Free-ticket letter: O · Windward Islands regional draw — same result in Dominica, Grenada, Saint Lucia & Saint Vincent and the Grenadines",
+  "game": "super-6",
+  "game_name": "Super 6",
+  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=3"
  },
  {
   "date": "2026-12-18",
@@ -221,27 +241,6 @@
   ],
   "extra_text": "Free-ticket letter: B · Windward Islands regional draw — same result in Dominica, Grenada, Saint Lucia & Saint Vincent and the Grenadines",
   "jackpot": "EC$200",
-  "game": "super-6",
-  "game_name": "Super 6",
-  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=3"
- },
- {
-  "date": "2026-11-13",
-  "draw_no": null,
-  "rounds": [
-   {
-    "main": [
-     11,
-     14,
-     15,
-     23,
-     24,
-     26
-    ]
-   }
-  ],
-  "extra_text": "Free-ticket letter: M · Windward Islands regional draw — same result in Dominica, Grenada, Saint Lucia & Saint Vincent and the Grenadines",
-  "jackpot": "EC$369",
   "game": "super-6",
   "game_name": "Super 6",
   "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=3"
