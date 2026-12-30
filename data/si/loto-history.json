@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Loto",
+    "main": [
+     5,
+     6,
+     13,
+     19,
+     21,
+     39
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Dodatna številka"
+    ]
+   },
+   {
+    "label": "Loto plus",
+    "main": [
+     13,
+     14,
+     30,
+     32,
+     38,
+     39
+    ],
+    "extra": [
+     44
+    ],
+    "extra_labels": [
+     "Dodatna številka"
+    ]
+   }
+  ],
+  "extra_text": "Joker 6: 0 2 2 6 3 3",
+  "devretti": true
+ },
+ {
   "date": "2026-12-27",
   "draw_no": null,
   "rounds": [
