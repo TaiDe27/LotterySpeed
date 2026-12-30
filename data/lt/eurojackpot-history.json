@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 975,
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     21,
+     35,
+     47
+    ],
+    "extra": [
+     4,
+     12
+    ],
+    "extra_labels": [
+     "Euronumeris",
+     "Euronumeris"
+    ]
+   }
+  ],
+  "extra_text": "Džokeris: 15447"
+ },
+ {
   "date": "2026-12-25",
   "draw_no": 974,
   "rounds": [
