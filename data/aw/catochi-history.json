@@ -1,6 +1,67 @@
 [
  {
   "date": "2026-12-30",
+  "draw_no": 9041,
+  "rounds": [
+   {
+    "label": "Midday — 1st Prize",
+    "main": [
+     4,
+     0,
+     5,
+     9
+    ]
+   },
+   {
+    "label": "Midday — 2nd Prize",
+    "main": [
+     7,
+     3,
+     3,
+     9
+    ]
+   },
+   {
+    "label": "Midday — 3rd Prize",
+    "main": [
+     3,
+     8,
+     5,
+     6
+    ]
+   },
+   {
+    "label": "Evening — 1st Prize",
+    "main": [
+     4,
+     3,
+     7,
+     8
+    ]
+   },
+   {
+    "label": "Evening — 2nd Prize",
+    "main": [
+     8,
+     7,
+     7,
+     5
+    ]
+   },
+   {
+    "label": "Evening — 3rd Prize",
+    "main": [
+     6,
+     9,
+     2,
+     0
+    ]
+   }
+  ],
+  "extra_text": "Midday Multi-X: X2 · Evening Multi-X: X2"
+ },
+ {
+  "date": "2026-12-30",
   "draw_no": 5201,
   "rounds": [
    {
@@ -585,70 +646,6 @@
    }
   ],
   "extra_text": "Midday Multi-X: X2 · Evening Multi-X: FP",
-  "game": "catochi",
-  "game_name": "Catochi",
-  "source_url": "https://www.lottoaruba.com/?results=5"
- },
- {
-  "date": "2026-12-18",
-  "draw_no": 9033,
-  "rounds": [
-   {
-    "label": "Midday — 1st Prize",
-    "main": [
-     2,
-     3,
-     9,
-     8
-    ]
-   },
-   {
-    "label": "Midday — 2nd Prize",
-    "main": [
-     7,
-     1,
-     0,
-     2
-    ]
-   },
-   {
-    "label": "Midday — 3rd Prize",
-    "main": [
-     9,
-     1,
-     9,
-     3
-    ]
-   },
-   {
-    "label": "Evening — 1st Prize",
-    "main": [
-     0,
-     7,
-     9,
-     6
-    ]
-   },
-   {
-    "label": "Evening — 2nd Prize",
-    "main": [
-     1,
-     9,
-     3,
-     0
-    ]
-   },
-   {
-    "label": "Evening — 3rd Prize",
-    "main": [
-     6,
-     0,
-     9,
-     7
-    ]
-   }
-  ],
-  "extra_text": "Midday Multi-X: FP · Evening Multi-X: FP",
   "game": "catochi",
   "game_name": "Catochi",
   "source_url": "https://www.lottoaruba.com/?results=5"

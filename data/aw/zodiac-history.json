@@ -1,6 +1,31 @@
 [
  {
   "date": "2026-12-30",
+  "draw_no": 6844,
+  "rounds": [
+   {
+    "label": "Midday",
+    "main": [
+     9,
+     9,
+     1,
+     4
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     9,
+     5,
+     3,
+     4
+    ]
+   }
+  ],
+  "extra_text": "Midday sign: Acuario · Evening sign: Sagitario"
+ },
+ {
+  "date": "2026-12-30",
   "draw_no": 5201,
   "rounds": [
    {
@@ -261,34 +286,6 @@
    }
   ],
   "extra_text": "Midday sign: Scorpio · Evening sign: Tauro",
-  "game": "zodiac",
-  "game_name": "Zodiac",
-  "source_url": "https://www.lottoaruba.com/?results=6"
- },
- {
-  "date": "2026-12-18",
-  "draw_no": 6836,
-  "rounds": [
-   {
-    "label": "Midday",
-    "main": [
-     3,
-     5,
-     5,
-     3
-    ]
-   },
-   {
-    "label": "Evening",
-    "main": [
-     6,
-     6,
-     9,
-     1
-    ]
-   }
-  ],
-  "extra_text": "Midday sign: Sagitario · Evening sign: Geminis",
   "game": "zodiac",
   "game_name": "Zodiac",
   "source_url": "https://www.lottoaruba.com/?results=6"

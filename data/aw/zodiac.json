@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "draw_no": 5201,
+ "draw_no": 6844,
  "rounds": [
   {
    "label": "Midday",
@@ -10,11 +10,20 @@
     1,
     4
    ]
+  },
+  {
+   "label": "Evening",
+   "main": [
+    9,
+    5,
+    3,
+    4
+   ]
   }
  ],
- "extra_text": "Midday sign: Acuario",
+ "extra_text": "Midday sign: Acuario · Evening sign: Sagitario",
  "game": "zodiac",
  "game_name": "Zodiac",
  "source_url": "https://www.lottoaruba.com/?results=6",
- "scraped_at": "2026-12-30T18:37:23+00:00"
+ "scraped_at": "2026-12-30T23:52:17+00:00"
 }
