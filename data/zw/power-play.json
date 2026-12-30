@@ -1,28 +1,28 @@
 {
- "date": "2026-12-29",
- "draw_no": 202612291945,
+ "date": "2026-12-30",
+ "draw_no": 202612301945,
  "game": "power-play",
  "game_name": "Power Play 12/24",
  "rounds": [
   {
    "main": [
-    2,
+    3,
+    4,
     5,
-    7,
+    8,
     9,
     10,
-    13,
+    12,
     14,
-    15,
-    19,
-    20,
-    21,
-    24
+    16,
+    17,
+    18,
+    19
    ],
    "extra": []
   }
  ],
  "extra_text": "Draw time: 19:45 CAT",
  "source_url": "https://www.africalotto.co.zw/en/result?controller=result_bonus",
- "scraped_at": "2026-12-29T19:20:15+00:00"
+ "scraped_at": "2026-12-30T18:05:15+00:00"
 }
