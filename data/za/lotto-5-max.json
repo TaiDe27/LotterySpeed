@@ -1,26 +1,28 @@
 {
- "date": "2026-12-26",
- "draw_no": 2710,
+ "date": "2026-12-30",
+ "draw_no": 2711,
  "game": "lotto-5-max",
  "game_name": "Lotto 5 Max",
  "rounds": [
   {
    "main": [
-    9,
-    10,
-    12,
-    28,
-    32,
-    33
+    11,
+    16,
+    25,
+    30,
+    34,
+    38
    ],
    "extra": [
-    22
+    4
    ],
    "extra_labels": [
     "Bonus Ball"
    ]
   }
  ],
- "source_url": "https://www.lottery.co.za/lotto-5-max/results",
- "scraped_at": "2026-12-29T19:57:56+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=4cj49_FVL_s",
+ "scraped_at": "2026-12-30T19:36:36+00:00"
 }

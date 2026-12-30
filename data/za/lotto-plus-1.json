@@ -1,26 +1,28 @@
 {
- "date": "2026-12-26",
- "draw_no": 2710,
+ "date": "2026-12-30",
+ "draw_no": 2711,
  "game": "lotto-plus-1",
  "game_name": "Lotto Plus 1",
  "rounds": [
   {
    "main": [
-    11,
-    22,
-    25,
-    31,
-    33,
-    48
+    3,
+    4,
+    15,
+    32,
+    49,
+    51
    ],
    "extra": [
-    24
+    7
    ],
    "extra_labels": [
     "Bonus Ball"
    ]
   }
  ],
- "source_url": "https://www.lottery.co.za/lotto-plus-1/results",
- "scraped_at": "2026-12-29T19:57:56+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=4cj49_FVL_s",
+ "scraped_at": "2026-12-30T19:36:36+00:00"
 }

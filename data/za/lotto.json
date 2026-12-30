@@ -1,26 +1,28 @@
 {
- "date": "2026-12-26",
- "draw_no": 2710,
+ "date": "2026-12-30",
+ "draw_no": 2711,
  "game": "lotto",
  "game_name": "Lotto",
  "rounds": [
   {
    "main": [
-    4,
+    5,
     6,
-    29,
-    36,
-    42,
-    45
+    7,
+    8,
+    26,
+    46
    ],
    "extra": [
-    10
+    52
    ],
    "extra_labels": [
     "Bonus Ball"
    ]
   }
  ],
- "source_url": "https://www.lottery.co.za/lotto/results",
- "scraped_at": "2026-12-29T19:57:56+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=4cj49_FVL_s",
+ "scraped_at": "2026-12-30T19:36:36+00:00"
 }
