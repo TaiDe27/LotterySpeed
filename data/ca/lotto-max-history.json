@@ -1,5 +1,30 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     10,
+     12,
+     34,
+     35,
+     37
+    ],
+    "extra": [
+     33
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Maxplus: 90 prizes of $100,000 (see official Loto-Québec results for the Maxplus selections)",
+  "jackpot": "$2,000,000.00"
+ },
+ {
   "date": "2026-12-25",
   "draw_no": null,
   "rounds": [

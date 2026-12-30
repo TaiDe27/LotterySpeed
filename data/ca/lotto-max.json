@@ -1,76 +1,81 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "draw_no": null,
  "game": "lotto-max",
  "game_name": "Lotto Max",
  "rounds": [
   {
    "main": [
-    8,
-    14,
-    16,
-    32,
-    45,
-    49,
-    50
+    3,
+    4,
+    10,
+    12,
+    34,
+    35,
+    37
    ],
    "extra": [
-    42
+    33
    ],
    "extra_labels": [
     "Bonus"
    ]
   }
  ],
- "jackpot": "$85,000,000.00",
+ "jackpot": "$2,000,000.00",
  "prize_breakdown": [
   {
    "tier": "7/7",
    "winners": 0,
-   "prize_per_winner": "$85,000,000.00"
+   "prize_per_winner": "$2,000,000.00"
   },
   {
    "tier": "6/7+B",
-   "winners": 3,
-   "prize_per_winner": "$150,931.90"
+   "winners": 0,
+   "prize_per_winner": "$200,000.00"
   },
   {
    "tier": "6/7",
-   "winners": 101,
-   "prize_per_winner": "$4,567.90"
+   "winners": 4,
+   "prize_per_winner": "$4,000.00"
   },
   {
    "tier": "5/7+B",
-   "winners": 273,
-   "prize_per_winner": "$1,098.30"
+   "winners": 16,
+   "prize_per_winner": "$850.00"
   },
   {
    "tier": "5/7",
-   "winners": 6018,
-   "prize_per_winner": "$111.80"
+   "winners": 436,
+   "prize_per_winner": "$125.00"
   },
   {
    "tier": "4/7+B",
-   "winners": 10080,
-   "prize_per_winner": "$55.60"
+   "winners": 752,
+   "prize_per_winner": "$50.00"
   },
   {
    "tier": "4/7",
-   "winners": 139288,
-   "prize_per_winner": "$20.00"
+   "winners": 10760,
+   "prize_per_winner": "$15.00"
   },
   {
    "tier": "3/7+B",
-   "winners": 138737,
-   "prize_per_winner": "$20.00"
+   "winners": 10734,
+   "prize_per_winner": "$15.00"
   },
   {
    "tier": "3/7",
-   "winners": 1433101,
+   "winners": 111462,
+   "prize_per_winner": "Free Play"
+  },
+  {
+   "tier": "2/7+B",
+   "winners": 66360,
    "prize_per_winner": "Free Play"
   }
  ],
- "extra_text": "Maxplus: 85 prizes of $100,000 (see official Loto-Québec results for the Maxplus selections)",
+ "extra_text": "Maxplus: 90 prizes of $100,000 (see official Loto-Québec results for the Maxplus selections)",
  "source_url": "https://loteries.lotoquebec.com/en/lotteries/lotto-max-resultats",
- "scraped_at": "2026-12-29T10:10:58+00:00"
+ "scraped_at": "2026-12-30T04:58:33+00:00"
 }
