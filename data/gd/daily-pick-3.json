@@ -1,43 +1,43 @@
 {
- "date": "2026-12-28",
- "draw_no": 13434,
+ "date": "2026-12-29",
+ "draw_no": 13438,
  "rounds": [
   {
    "label": "Morning",
    "main": [
+    7,
     3,
-    2,
-    0
+    9
    ]
   },
   {
    "label": "Midday",
    "main": [
-    5,
-    3,
-    9
+    9,
+    6,
+    2
    ]
   },
   {
    "label": "Afternoon",
    "main": [
-    0,
-    8,
-    9
+    2,
+    5,
+    5
    ]
   },
   {
    "label": "Evening",
    "main": [
-    1,
-    1,
-    0
+    2,
+    2,
+    1
    ]
   }
  ],
- "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: FP · Evening Multi-X: 3X",
+ "extra_text": "Morning Multi-X: 7X · Midday Multi-X: FP · Afternoon Multi-X: FP · Evening Multi-X: FP",
  "game": "daily-pick-3",
  "game_name": "Daily Pick 3",
  "source_url": "https://about.nla.gd/daily-pick-3/",
- "scraped_at": "2026-12-29T07:24:52+00:00"
+ "scraped_at": "2026-12-30T01:15:22+00:00"
 }

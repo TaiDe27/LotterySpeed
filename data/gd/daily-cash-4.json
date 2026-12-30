@@ -1,47 +1,47 @@
 {
- "date": "2026-12-28",
- "draw_no": 8203,
+ "date": "2026-12-29",
+ "draw_no": 8207,
  "rounds": [
   {
    "label": "Morning",
    "main": [
-    5,
-    4,
     8,
-    4
+    6,
+    0,
+    2
    ]
   },
   {
    "label": "Midday",
    "main": [
-    8,
+    6,
     7,
-    9,
+    1,
     9
    ]
   },
   {
    "label": "Afternoon",
    "main": [
-    7,
     0,
+    2,
     0,
-    3
+    6
    ]
   },
   {
    "label": "Evening",
    "main": [
     0,
-    5,
-    6,
-    4
+    8,
+    8,
+    9
    ]
   }
  ],
- "extra_text": "Morning Multi-X: FP · Midday Multi-X: FP · Afternoon Multi-X: FP · Evening Multi-X: FP",
+ "extra_text": "Morning Multi-X: 5X · Midday Multi-X: 3X · Afternoon Multi-X: FP · Evening Multi-X: FP",
  "game": "daily-cash-4",
  "game_name": "Daily Cash 4",
  "source_url": "https://about.nla.gd/daily-cash-4/",
- "scraped_at": "2026-12-29T07:24:52+00:00"
+ "scraped_at": "2026-12-30T01:15:22+00:00"
 }
