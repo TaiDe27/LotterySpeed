@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-12-29",
+  "draw_no": 554,
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     21,
+     35,
+     47
+    ],
+    "extra": [
+     4,
+     12
+    ],
+    "extra_labels": [
+     "Papildskaitlis",
+     "Papildskaitlis"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "draw_no": 553,
   "rounds": [
@@ -194,29 +217,6 @@
      23,
      25,
      26
-    ],
-    "extra": [
-     3,
-     9
-    ],
-    "extra_labels": [
-     "Papildskaitlis",
-     "Papildskaitlis"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-24",
-  "draw_no": 544,
-  "rounds": [
-   {
-    "main": [
-     22,
-     32,
-     35,
-     36,
-     40
     ],
     "extra": [
      3,
