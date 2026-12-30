@@ -1,7 +1,26 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 2651,
+  "rounds": [
+   {
+    "main": [
+     15,
+     12,
+     9,
+     35
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Strike numbers in draw order"
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 2650,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "strike",
+  "game_name": "Strike",
   "rounds": [
    {
     "main": [
@@ -13,7 +32,29 @@
     "extra": []
    }
   ],
-  "extra_text": "Strike numbers in draw order"
+  "extra_text": "Strike numbers in draw order",
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 1,
+    "prize_per_winner": "$400,000.00"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 107,
+    "prize_per_winner": "$669.00"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 5942,
+    "prize_per_winner": "$67.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 152763,
+    "prize_per_winner": "Bonus Ticket"
+   }
+  ]
  },
  {
   "date": "2026-12-23",
