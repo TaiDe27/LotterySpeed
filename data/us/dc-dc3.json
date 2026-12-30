@@ -1,18 +1,18 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "dc-dc3",
  "game_name": "Washington DC DC 3",
  "rounds": [
   {
    "main": [
-    7,
     2,
-    3
+    0,
+    0
    ]
   }
  ],
  "source_url": "https://dclottery.com/games/dc-3",
- "session": "night",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "session": "day",
+ "scraped_at": "2026-12-30T19:45:51+00:00"
 }
