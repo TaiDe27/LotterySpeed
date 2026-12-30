@@ -1,65 +1,38 @@
 {
- "date": "2026-12-29",
- "draw_no": 9040,
+ "date": "2026-12-30",
+ "draw_no": 5201,
  "rounds": [
   {
    "label": "Midday — 1st Prize",
    "main": [
-    3,
-    7,
     4,
-    0
+    0,
+    5,
+    9
    ]
   },
   {
    "label": "Midday — 2nd Prize",
    "main": [
-    2,
     7,
-    9,
-    4
+    3,
+    3,
+    9
    ]
   },
   {
    "label": "Midday — 3rd Prize",
    "main": [
-    4,
-    6,
-    5,
-    8
-   ]
-  },
-  {
-   "label": "Evening — 1st Prize",
-   "main": [
     3,
-    0,
-    7,
-    1
-   ]
-  },
-  {
-   "label": "Evening — 2nd Prize",
-   "main": [
-    1,
-    5,
-    9,
-    8
-   ]
-  },
-  {
-   "label": "Evening — 3rd Prize",
-   "main": [
     8,
-    4,
-    2,
-    8
+    5,
+    6
    ]
   }
  ],
- "extra_text": "Midday Multi-X: X2 · Evening Multi-X: FP",
+ "extra_text": "Midday Multi-X: X2",
  "game": "catochi",
  "game_name": "Catochi",
  "source_url": "https://www.lottoaruba.com/?results=5",
- "scraped_at": "2026-12-29T23:57:18+00:00"
+ "scraped_at": "2026-12-30T18:37:23+00:00"
 }
