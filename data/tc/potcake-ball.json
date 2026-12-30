@@ -1,42 +1,42 @@
 {
  "date": "2026-12-30",
- "draw_no": 202612300535,
+ "draw_no": 202612300550,
  "game": "potcake-ball",
  "game_name": "Potcake Ball",
  "rounds": [
   {
    "label": "1 Ball",
    "main": [
-    5
+    2
    ]
   },
   {
    "label": "2 Balls",
    "main": [
-    7,
-    9
+    0,
+    3
    ]
   },
   {
    "label": "3 Balls",
    "main": [
     3,
-    0,
-    5
+    1,
+    9
    ]
   },
   {
    "label": "4 Balls",
    "main": [
-    1,
-    9,
+    7,
     0,
-    5
+    3,
+    7
    ]
   }
  ],
- "extra_text": "Draw #94 · 05:35 Turks and Caicos time · every 15 minutes",
+ "extra_text": "Draw #95 · 05:50 Turks and Caicos time · every 15 minutes",
  "source_url": "https://turksandcaicosgames.com/en/lotto/flowerball/",
  "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T10:42:13+00:00"
+ "scraped_at": "2026-12-30T10:57:12+00:00"
 }
