@@ -1,21 +1,21 @@
 {
- "date": "2026-12-28",
- "draw_no": 4800,
+ "date": "2026-12-30",
+ "draw_no": 4801,
  "game": "millionaire-medley",
  "game_name": "Millionaire Medley",
  "rounds": [
   {
    "main": [
-    5,
-    17,
-    19,
-    29,
-    31,
-    34
+    3,
+    15,
+    24,
+    28,
+    34,
+    40
    ],
    "extra": [
-    35,
-    45
+    33,
+    35
    ],
    "extra_labels": [
     "Supplementary",
@@ -23,40 +23,9 @@
    ]
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "Division 1 — 6 Winning Numbers",
-   "winners": 1,
-   "prize_per_winner": "$1,000,000.00"
-  },
-  {
-   "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
-   "winners": 7,
-   "prize_per_winner": "$6,593.20"
-  },
-  {
-   "tier": "Division 3 — 5 Winning Numbers",
-   "winners": 175,
-   "prize_per_winner": "$408.15"
-  },
-  {
-   "tier": "Division 4 — 4 Winning Numbers",
-   "winners": 7607,
-   "prize_per_winner": "$26.70"
-  },
-  {
-   "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
-   "winners": 15834,
-   "prize_per_winner": "$18.25"
-  },
-  {
-   "tier": "Division 6 — 1 or 2 Winning Numbers + 2 Supplementary Numbers",
-   "winners": 31394,
-   "prize_per_winner": "$15.60"
-  }
- ],
- "source_url": "https://www.lotterywest.wa.gov.au/results",
+ "source_url": "https://www.youtube.com/watch?v=CFjK2PpoZVk",
  "next_jackpot": "$1 million",
- "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-29T17:10:59+00:00"
+ "next_draw_date": "2027-01-01",
+ "provisional": true,
+ "scraped_at": "2026-12-30T10:34:04+00:00"
 }
