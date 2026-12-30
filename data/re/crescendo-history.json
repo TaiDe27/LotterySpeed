@@ -1,0 +1,129 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 26364,
+  "rounds": [
+   {
+    "label": "Tirage 1 — 13h Paris · Lettre S",
+    "main": [
+     1,
+     6,
+     7,
+     11,
+     14,
+     17,
+     19,
+     20,
+     21,
+     24
+    ],
+    "extra": [],
+    "extra_labels": []
+   },
+   {
+    "label": "Tirage 2 — 14h Paris · Lettre D",
+    "main": [
+     1,
+     2,
+     5,
+     8,
+     12,
+     15,
+     18,
+     21,
+     24,
+     25
+    ],
+    "extra": [],
+    "extra_labels": []
+   },
+   {
+    "label": "Tirage 3 — 15h Paris · Lettre D",
+    "main": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     9,
+     13,
+     14,
+     17,
+     20
+    ],
+    "extra": [],
+    "extra_labels": []
+   },
+   {
+    "label": "Tirage 4 — 16h Paris · Lettre S",
+    "main": [
+     1,
+     2,
+     5,
+     7,
+     9,
+     12,
+     19,
+     21,
+     22,
+     24
+    ],
+    "extra": [],
+    "extra_labels": []
+   },
+   {
+    "label": "Tirage 5 — 17h Paris · Lettre M",
+    "main": [
+     4,
+     8,
+     10,
+     11,
+     12,
+     14,
+     19,
+     23,
+     24,
+     25
+    ],
+    "extra": [],
+    "extra_labels": []
+   },
+   {
+    "label": "Tirage 6 — 18h Paris · Lettre A",
+    "main": [
+     3,
+     6,
+     8,
+     9,
+     14,
+     15,
+     16,
+     18,
+     23,
+     25
+    ],
+    "extra": [],
+    "extra_labels": []
+   },
+   {
+    "label": "Tirage 7 — 19h Paris · Lettre S",
+    "main": [
+     2,
+     4,
+     7,
+     10,
+     12,
+     14,
+     19,
+     21,
+     22,
+     25
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "extra_text": "7 tirages le samedi (13h-19h, heure de Paris)",
+  "jackpot": "500 000 €"
+ }
+]

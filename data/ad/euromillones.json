@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-29",
+ "draw_time": "21:30",
+ "draw_no": 2026104,
+ "numero": 104,
+ "anyo": 2026,
+ "id_sorteo": null,
+ "rounds": [
+  {
+   "main": [
+    13,
+    26,
+    35,
+    36,
+    37
+   ],
+   "extra": [
+    6,
+    10
+   ],
+   "extra_labels": [
+    "Estrellas",
+    "Estrellas"
+   ]
+  }
+ ],
+ "jackpot": "17.000.000 €",
+ "millon": "JMM16468",
+ "game": "euromillones",
+ "game_name": "Euromillones",
+ "extra_label": "Estrellas",
+ "extra_labels": [
+  "Estrellas",
+  "Estrellas"
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "1ª (5 + 2)",
+   "winners": 0,
+   "prize_per_winner": "0 €"
+  },
+  {
+   "tier": "2ª (5 + 1)",
+   "winners": 0,
+   "prize_per_winner": "0 €"
+  },
+  {
+   "tier": "3ª (5 + 0)",
+   "winners": 0,
+   "prize_per_winner": "0 €"
+  },
+  {
+   "tier": "4ª (4 + 2)",
+   "winners": 25,
+   "prize_per_winner": "3.140,63 €"
+  },
+  {
+   "tier": "5ª (4 + 1)",
+   "winners": 384,
+   "prize_per_winner": "174,75 €"
+  },
+  {
+   "tier": "6ª (3 + 2)",
+   "winners": 1005,
+   "prize_per_winner": "79,73 €"
+  },
+  {
+   "tier": "7ª (4 + 0)",
+   "winners": 925,
+   "prize_per_winner": "43,02 €"
+  },
+  {
+   "tier": "8ª (2 + 2)",
+   "winners": 11940,
+   "prize_per_winner": "16,67 €"
+  },
+  {
+   "tier": "9ª (3 + 1)",
+   "winners": 14967,
+   "prize_per_winner": "12,25 €"
+  },
+  {
+   "tier": "10ª (3 + 0)",
+   "winners": 35952,
+   "prize_per_winner": "9,58 €"
+  },
+  {
+   "tier": "11ª (1 + 2)",
+   "winners": 66912,
+   "prize_per_winner": "8,33 €"
+  },
+  {
+   "tier": "12ª (2 + 1)",
+   "winners": 198660,
+   "prize_per_winner": "5,99 €"
+  },
+  {
+   "tier": "13ª (2 + 0)",
+   "winners": 456030,
+   "prize_per_winner": "4,17 €"
+  }
+ ],
+ "next_draw_date": "2027-01-01",
+ "source_url": "https://www.loteriasyapuestas.es/es/resultados/euromillones",
+ "scraped_at": "2026-12-30T07:03:30+00:00",
+ "extra_text": "El Millón: JMM16468"
+}

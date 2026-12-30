@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "swiss-lotto",
+ "game_name": "Swiss Lotto",
+ "rounds": [
+  {
+   "main": [
+    1,
+    4,
+    7,
+    10,
+    12,
+    37
+   ],
+   "extra": [
+    4,
+    4
+   ],
+   "extra_labels": [
+    "Glückszahl",
+    "Replay"
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "6 + 1",
+   "winners": 0,
+   "prize_per_winner": "CHF 0.00"
+  },
+  {
+   "tier": "6",
+   "winners": 0,
+   "prize_per_winner": "CHF 0.00"
+  },
+  {
+   "tier": "5 + 1",
+   "winners": 8,
+   "prize_per_winner": "CHF 7'951.85"
+  },
+  {
+   "tier": "5",
+   "winners": 36,
+   "prize_per_winner": "CHF 1'000.00"
+  },
+  {
+   "tier": "4 + 1",
+   "winners": 426,
+   "prize_per_winner": "CHF 111.50"
+  },
+  {
+   "tier": "4",
+   "winners": 1786,
+   "prize_per_winner": "CHF 69.05"
+  },
+  {
+   "tier": "3 + 1",
+   "winners": 5902,
+   "prize_per_winner": "CHF 20.25"
+  },
+  {
+   "tier": "3",
+   "winners": 25987,
+   "prize_per_winner": "CHF 9.80"
+  }
+ ],
+ "source_url": "https://www.swisslos.ch/de/swisslotto/information/gewinnzahlen/gewinnzahlen-quoten.html",
+ "next_jackpot": "CHF 9'000'000",
+ "devretti": true,
+ "scraped_at": "2026-12-30T07:03:31+00:00"
+}

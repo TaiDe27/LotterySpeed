@@ -1,0 +1,164 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": 26104,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     13,
+     26,
+     35,
+     36,
+     37
+    ],
+    "extra": [
+     6,
+     10
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   }
+  ],
+  "extra_text": "My Million : LK 524 3054",
+  "jackpot": "17 000 000 €",
+  "fdj_game_name": "euromillions"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 26103,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     16,
+     27,
+     39,
+     41
+    ],
+    "extra": [
+     1,
+     3
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   }
+  ],
+  "jackpot": "54 000 000 €",
+  "extra_text": "My Million : WQ 068 6128",
+  "fdj_game_name": "euromillions"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 26102,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     14,
+     18,
+     19,
+     36
+    ],
+    "extra": [
+     4,
+     6
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   }
+  ],
+  "jackpot": "38 000 000 €",
+  "extra_text": "My Million : KK 648 3517",
+  "fdj_game_name": "euromillions"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 26101,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     34,
+     36,
+     42,
+     44,
+     48
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   }
+  ],
+  "jackpot": "28 000 000 €",
+  "extra_text": "My Million : AR 947 3209",
+  "fdj_game_name": "euromillions"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 26100,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     11,
+     19,
+     25,
+     43,
+     50
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   }
+  ],
+  "jackpot": "17 000 000 €",
+  "extra_text": "My Million : DF 176 0356",
+  "fdj_game_name": "euromillions"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 26099,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     22,
+     25,
+     32,
+     37,
+     39
+    ],
+    "extra": [
+     3,
+     4
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   }
+  ],
+  "jackpot": "157 000 000 €",
+  "extra_text": "My Million : PK 313 7998",
+  "fdj_game_name": "euromillions"
+ }
+]

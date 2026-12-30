@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-24",
+ "draw_time": "19:00",
+ "draw_no": 2026103,
+ "numero": 103,
+ "anyo": 2026,
+ "id_sorteo": null,
+ "nacional": {
+  "primer": "38986",
+  "segundo": "05500",
+  "terceros": [],
+  "cuartos": [],
+  "quintos": [],
+  "extracciones_4": [
+   "1442",
+   "1863",
+   "4970",
+   "8754"
+  ],
+  "extracciones_3": [
+   "233",
+   "269",
+   "309",
+   "672",
+   "674",
+   "698",
+   "866"
+  ],
+  "extracciones_2": [
+   "15",
+   "35",
+   "59",
+   "60",
+   "73",
+   "73",
+   "74",
+   "76",
+   "80"
+  ],
+  "reintegros": [
+   "6",
+   "7",
+   "8"
+  ],
+  "precio_decimo": 3.0
+ },
+ "rounds": [
+  {
+   "main": [
+    38986
+   ],
+   "extra": [],
+   "extra_labels": []
+  }
+ ],
+ "draw_name": "Sorteo del jueves",
+ "jackpot": "30.000 €",
+ "game": "loteria-nacional",
+ "game_name": "Lotería Nacional",
+ "extra_label": null,
+ "extra_labels": [],
+ "prize_breakdown": [
+  {
+   "tier": "1er Premio",
+   "winners": 1,
+   "prize_per_winner": "30.000 €",
+   "resultado": "38986"
+  },
+  {
+   "tier": "2º Premio",
+   "winners": 1,
+   "prize_per_winner": "6.000 €",
+   "resultado": "05500"
+  },
+  {
+   "tier": "Reintegro",
+   "winners": 1,
+   "prize_per_winner": "3 €",
+   "resultado": "00006"
+  }
+ ],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.loteriasyapuestas.es/es/loteria-nacional/resultados",
+ "scraped_at": "2026-12-30T07:03:30+00:00",
+ "extra_text": "Segundo premio: 05500 · Reintegros: 6, 7, 8 · Extracciones de 4 cifras: 1442, 1863, 4970, 8754 · de 3 cifras: 233, 269, 309, 672, 674, 698, 866 · de 2 cifras: 15, 35, 59, 60, 73, 73, 74, 76, 80"
+}

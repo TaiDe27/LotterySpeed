@@ -1,0 +1,143 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": 2026156,
+  "rounds": [
+   {
+    "main": [
+     4,
+     11,
+     18,
+     19,
+     33,
+     34
+    ],
+    "extra": [
+     17,
+     5
+    ],
+    "extra_labels": [
+     "Complementario",
+     "Reintegro"
+    ]
+   }
+  ],
+  "extra_text": "Joker: 2714853",
+  "jackpot": "25.500.000 €",
+  "numero": 156,
+  "anyo": 2026,
+  "joker": "2714853"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 2026155,
+  "numero": 155,
+  "anyo": 2026,
+  "rounds": [
+   {
+    "main": [
+     14,
+     33,
+     38,
+     41,
+     45,
+     46
+    ],
+    "extra": [
+     32,
+     3
+    ],
+    "extra_labels": [
+     "Complementario",
+     "Reintegro"
+    ]
+   }
+  ],
+  "joker": "2265715",
+  "extra_text": "Joker: 2265715"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 2026154,
+  "numero": 154,
+  "anyo": 2026,
+  "rounds": [
+   {
+    "main": [
+     3,
+     7,
+     8,
+     22,
+     23,
+     27
+    ],
+    "extra": [
+     47,
+     7
+    ],
+    "extra_labels": [
+     "Complementario",
+     "Reintegro"
+    ]
+   }
+  ],
+  "joker": "9395880",
+  "extra_text": "Joker: 9395880"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 2026153,
+  "numero": 153,
+  "anyo": 2026,
+  "rounds": [
+   {
+    "main": [
+     5,
+     10,
+     17,
+     18,
+     29,
+     49
+    ],
+    "extra": [
+     2,
+     0
+    ],
+    "extra_labels": [
+     "Complementario",
+     "Reintegro"
+    ]
+   }
+  ],
+  "joker": "4594374",
+  "extra_text": "Joker: 4594374"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 2026152,
+  "numero": 152,
+  "anyo": 2026,
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     6,
+     10,
+     14,
+     49
+    ],
+    "extra": [
+     43,
+     9
+    ],
+    "extra_labels": [
+     "Complementario",
+     "Reintegro"
+    ]
+   }
+  ],
+  "joker": "5921301",
+  "extra_text": "Joker: 5921301"
+ }
+]

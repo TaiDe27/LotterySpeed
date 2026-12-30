@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-29",
+ "game": "eurojackpot",
+ "game_name": "Eurojackpot",
+ "draw_no": 105,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    6,
+    7,
+    21,
+    35,
+    47
+   ],
+   "extra": [
+    4,
+    12
+   ],
+   "extra_labels": [
+    "EuroNumeri",
+    "EuroNumeri"
+   ]
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2027-01-01",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": null,
+ "source_url": "https://www.sisal.it/eurojackpot/estrazioni",
+ "scraped_at": "2026-12-30T07:03:31+00:00"
+}

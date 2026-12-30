@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 26364,
+ "game": "crescendo",
+ "game_name": "Crescendo",
+ "rounds": [
+  {
+   "label": "Tirage 1 — 13h Paris · Lettre S",
+   "main": [
+    1,
+    6,
+    7,
+    11,
+    14,
+    17,
+    19,
+    20,
+    21,
+    24
+   ],
+   "extra": [],
+   "extra_labels": []
+  },
+  {
+   "label": "Tirage 2 — 14h Paris · Lettre D",
+   "main": [
+    1,
+    2,
+    5,
+    8,
+    12,
+    15,
+    18,
+    21,
+    24,
+    25
+   ],
+   "extra": [],
+   "extra_labels": []
+  },
+  {
+   "label": "Tirage 3 — 15h Paris · Lettre D",
+   "main": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    9,
+    13,
+    14,
+    17,
+    20
+   ],
+   "extra": [],
+   "extra_labels": []
+  },
+  {
+   "label": "Tirage 4 — 16h Paris · Lettre S",
+   "main": [
+    1,
+    2,
+    5,
+    7,
+    9,
+    12,
+    19,
+    21,
+    22,
+    24
+   ],
+   "extra": [],
+   "extra_labels": []
+  },
+  {
+   "label": "Tirage 5 — 17h Paris · Lettre M",
+   "main": [
+    4,
+    8,
+    10,
+    11,
+    12,
+    14,
+    19,
+    23,
+    24,
+    25
+   ],
+   "extra": [],
+   "extra_labels": []
+  },
+  {
+   "label": "Tirage 6 — 18h Paris · Lettre A",
+   "main": [
+    3,
+    6,
+    8,
+    9,
+    14,
+    15,
+    16,
+    18,
+    23,
+    25
+   ],
+   "extra": [],
+   "extra_labels": []
+  },
+  {
+   "label": "Tirage 7 — 19h Paris · Lettre S",
+   "main": [
+    2,
+    4,
+    7,
+    10,
+    12,
+    14,
+    19,
+    21,
+    22,
+    25
+   ],
+   "extra": [],
+   "extra_labels": []
+  }
+ ],
+ "extra_text": "7 tirages le samedi (13h-19h, heure de Paris)",
+ "prize_breakdown": [
+  {
+   "tier": "10 / 10",
+   "winners": 0,
+   "prize_per_winner": "0 €"
+  },
+  {
+   "tier": "9 / 10 + L",
+   "winners": 10,
+   "prize_per_winner": "1 480 €"
+  },
+  {
+   "tier": "9 / 10",
+   "winners": 70,
+   "prize_per_winner": "685,70 €"
+  },
+  {
+   "tier": "8 / 10 + L",
+   "winners": 298,
+   "prize_per_winner": "167,10 €"
+  },
+  {
+   "tier": "8 / 10",
+   "winners": 1428,
+   "prize_per_winner": "85 €"
+  },
+  {
+   "tier": "7 / 10 + L",
+   "winners": 2769,
+   "prize_per_winner": "27,30 €"
+  },
+  {
+   "tier": "7 / 10",
+   "winners": 13535,
+   "prize_per_winner": "16 €"
+  },
+  {
+   "tier": "6 / 10 + L",
+   "winners": 13166,
+   "prize_per_winner": "5,60 €"
+  },
+  {
+   "tier": "6 / 10",
+   "winners": 65862,
+   "prize_per_winner": "2,80 €"
+  },
+  {
+   "tier": "Lettre",
+   "winners": 130398,
+   "prize_per_winner": "1,60 €"
+  }
+ ],
+ "jackpot": "500 000 €",
+ "next_draw_date": "2027-01-02",
+ "next_jackpot": null,
+ "source_url": "https://www.fdj.fr/jeux-de-tirage/crescendo/resultats",
+ "scraped_at": "2026-12-30T07:03:31+00:00"
+}

@@ -1,0 +1,106 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": 208,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     18,
+     42,
+     57,
+     66,
+     73,
+     74
+    ],
+    "extra": [
+     8,
+     63
+    ],
+    "extra_labels": [
+     "Jolly",
+     "SuperStar"
+    ]
+   }
+  ],
+  "jackpot": "75.000.000,00 €"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 207,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     10,
+     18,
+     60,
+     65,
+     85,
+     89
+    ],
+    "extra": [
+     86,
+     21
+    ],
+    "extra_labels": [
+     "Jolly",
+     "SuperStar"
+    ]
+   }
+  ],
+  "jackpot": "74.100.000,00 €"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 206,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     42,
+     46,
+     52,
+     55,
+     60,
+     74
+    ],
+    "extra": [
+     21,
+     57
+    ],
+    "extra_labels": [
+     "Jolly",
+     "SuperStar"
+    ]
+   }
+  ],
+  "jackpot": "73.200.000,00 €"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 205,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     16,
+     30,
+     32,
+     53,
+     74
+    ],
+    "extra": [
+     75,
+     52
+    ],
+    "extra_labels": [
+     "Jolly",
+     "SuperStar"
+    ]
+   }
+  ],
+  "jackpot": null
+ }
+]

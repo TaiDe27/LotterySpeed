@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-26",
+ "draw_no": 3236,
+ "game": "lotto",
+ "game_name": "Lotto",
+ "rounds": [
+  {
+   "main": [
+    21,
+    23,
+    24,
+    32,
+    40,
+    46
+   ],
+   "extra": [
+    12
+   ],
+   "extra_labels": [
+    "Bonus"
+   ],
+   "label": "Round 1"
+  },
+  {
+   "main": [
+    6,
+    14,
+    20,
+    31,
+    52,
+    58
+   ],
+   "extra": [
+    48
+   ],
+   "extra_labels": [
+    "Bonus"
+   ],
+   "label": "Round 2"
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Match 6",
+   "winners": 0,
+   "prize_per_winner": "£0",
+   "prize_fund": "£0"
+  },
+  {
+   "tier": "Match 5 + Bonus",
+   "winners": 0,
+   "prize_per_winner": "£0",
+   "prize_fund": "£0"
+  },
+  {
+   "tier": "Match 5",
+   "winners": 82,
+   "prize_per_winner": "£1,000",
+   "prize_fund": "£82,000"
+  },
+  {
+   "tier": "Match 4",
+   "winners": 6305,
+   "prize_per_winner": "£50",
+   "prize_fund": "£315,250"
+  },
+  {
+   "tier": "Match 3",
+   "winners": 158457,
+   "prize_per_winner": "£10",
+   "prize_fund": "£1,584,570"
+  },
+  {
+   "tier": "Match 2",
+   "winners": 1568382,
+   "prize_per_winner": "£1",
+   "prize_fund": "£1,568,382"
+  }
+ ],
+ "source_url": "https://www.national-lottery.co.uk/results/lotto/draw-details?drawNo=3236",
+ "jackpot": "£2,000,000",
+ "scraped_at": "2026-12-30T07:03:31+00:00"
+}

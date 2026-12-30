@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-23",
+ "draw_no": null,
+ "game": "paf-latta",
+ "game_name": "Paf Låttå",
+ "rounds": [
+  {
+   "main": [
+    5,
+    6,
+    7,
+    10,
+    11,
+    14,
+    16,
+    17,
+    26,
+    28,
+    29,
+    30,
+    38,
+    44,
+    46
+   ]
+  }
+ ],
+ "source_url": "https://xn--pafltt-luac.ax/",
+ "prize_breakdown": [
+  {
+   "tier": "8 rätt",
+   "winners": 0,
+   "prize_per_winner": "Jackpott"
+  },
+  {
+   "tier": "7 rätt",
+   "winners": 5,
+   "prize_per_winner": "1000 €"
+  },
+  {
+   "tier": "6 rätt",
+   "winners": 30,
+   "prize_per_winner": "100 €"
+  },
+  {
+   "tier": "5 rätt",
+   "winners": 227,
+   "prize_per_winner": "20 €"
+  },
+  {
+   "tier": "4 rätt",
+   "winners": 931,
+   "prize_per_winner": "5 € (ny kupong)"
+  }
+ ],
+ "jackpot": "52 202 €",
+ "devretti": true,
+ "scraped_at": "2026-12-30T07:01:43+00:00"
+}

@@ -1,0 +1,302 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": 726,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     30,
+     38,
+     43,
+     54,
+     55
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     24,
+     25,
+     32,
+     35,
+     46
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Estrazione delle 20:30",
+  "jackpot": "1.000.000,00 €"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 725,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     8,
+     10,
+     21,
+     44,
+     48
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     19,
+     25,
+     41,
+     52,
+     54
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.000.000,00 €",
+  "extra_text": "Estrazione delle 13:00"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 724,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     24,
+     51,
+     52,
+     55
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     10,
+     14,
+     21,
+     53,
+     54
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.000.000,00 €",
+  "extra_text": "Estrazione delle 20:30"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 723,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     4,
+     5,
+     25,
+     45
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     10,
+     19,
+     43,
+     54,
+     55
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.000.000,00 €",
+  "extra_text": "Estrazione delle 13:00"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 722,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     10,
+     33,
+     34,
+     39,
+     53
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     4,
+     7,
+     16,
+     43,
+     55
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.000.000,00 €",
+  "extra_text": "Estrazione delle 20:30"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 721,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     29,
+     36,
+     37,
+     40,
+     49
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     2,
+     13,
+     25,
+     33,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.000.000,00 €",
+  "extra_text": "Estrazione delle 13:00"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 720,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     28,
+     29,
+     32,
+     40,
+     53
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     14,
+     30,
+     45,
+     48,
+     49
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.000.000,00 €",
+  "extra_text": "Estrazione delle 20:30"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 719,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     10,
+     31,
+     38,
+     40
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     5,
+     23,
+     27,
+     33,
+     47
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.000.000,00 €",
+  "extra_text": "Estrazione delle 13:00"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 718,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     9,
+     11,
+     20,
+     45
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     14,
+     21,
+     22,
+     33,
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Estrazione delle 20:30"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 717,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     12,
+     34,
+     46,
+     53
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     9,
+     25,
+     28,
+     38,
+     52
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Estrazione delle 13:00"
+ }
+]

@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-29",
+ "draw_time": "21:45",
+ "game": "euromillions",
+ "game_name": "EuroMillions",
+ "fdj_game_name": "euromillions",
+ "draw_no": 26104,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    13,
+    26,
+    35,
+    36,
+    37
+   ],
+   "extra": [
+    6,
+    10
+   ],
+   "extra_labels": [
+    "Étoile",
+    "Étoile"
+   ]
+  }
+ ],
+ "extra_label": "Étoiles",
+ "extra_text": "My Million : LK 524 3054",
+ "prize_breakdown": [
+  {
+   "tier": "5+2",
+   "winners": 0,
+   "prize_per_winner": "—",
+   "france_winners": 0
+  },
+  {
+   "tier": "5+1",
+   "winners": 2,
+   "prize_per_winner": "266 405,90 €",
+   "france_winners": 0
+  },
+  {
+   "tier": "5",
+   "winners": 2,
+   "prize_per_winner": "62 263,40 €",
+   "france_winners": 1
+  },
+  {
+   "tier": "4+2",
+   "winners": 22,
+   "prize_per_winner": "1 763 €",
+   "france_winners": 3
+  },
+  {
+   "tier": "4+1",
+   "winners": 472,
+   "prize_per_winner": "151,30 €",
+   "france_winners": 96
+  },
+  {
+   "tier": "3+2",
+   "winners": 1089,
+   "prize_per_winner": "69,30 €",
+   "france_winners": 189
+  },
+  {
+   "tier": "4",
+   "winners": 1095,
+   "prize_per_winner": "48,40 €",
+   "france_winners": 190
+  },
+  {
+   "tier": "2+2",
+   "winners": 16286,
+   "prize_per_winner": "16,20 €",
+   "france_winners": 3126
+  },
+  {
+   "tier": "3+1",
+   "winners": 22066,
+   "prize_per_winner": "13,40 €",
+   "france_winners": 4220
+  },
+  {
+   "tier": "3",
+   "winners": 51358,
+   "prize_per_winner": "10,70 €",
+   "france_winners": 9586
+  },
+  {
+   "tier": "1+2",
+   "winners": 89580,
+   "prize_per_winner": "7,40 €",
+   "france_winners": 17639
+  },
+  {
+   "tier": "2+1",
+   "winners": 334913,
+   "prize_per_winner": "6,20 €",
+   "france_winners": 66790
+  },
+  {
+   "tier": "2",
+   "winners": 798207,
+   "prize_per_winner": "4,20 €",
+   "france_winners": 153821
+  },
+  {
+   "tier": "My Million (France)",
+   "winners": 1,
+   "prize_per_winner": "1 000 000 €"
+  }
+ ],
+ "jackpot": "17 000 000 €",
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.fdj.fr/jeux-de-tirage/euromillions-my-million/resultats",
+ "scraped_at": "2026-12-30T07:03:30+00:00"
+}
