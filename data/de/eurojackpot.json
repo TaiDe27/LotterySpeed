@@ -1,21 +1,21 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
- "draw_no": 20261225,
+ "draw_no": 20261229,
  "rounds": [
   {
    "label": null,
    "main": [
-    8,
-    29,
-    34,
-    44,
-    49
+    6,
+    7,
+    21,
+    35,
+    47
    ],
    "extra": [
-    2,
-    6
+    4,
+    12
    ]
   }
  ],
@@ -27,64 +27,64 @@
   },
   {
    "tier": "Klasse 2: 5 Richtige + 1 Eurozahl",
-   "winners": 1,
-   "prize_per_winner": "2.277.645,40 €"
+   "winners": 2,
+   "prize_per_winner": "1.116.813,50 €"
   },
   {
    "tier": "Klasse 3: 5 Richtige + 0 Eurozahlen",
-   "winners": 4,
-   "prize_per_winner": "321.121,50 €"
+   "winners": 7,
+   "prize_per_winner": "179.951,60 €"
   },
   {
    "tier": "Klasse 4: 4 Richtige + 2 Eurozahlen",
-   "winners": 36,
-   "prize_per_winner": "5.885,30 €"
+   "winners": 32,
+   "prize_per_winner": "6.493,10 €"
   },
   {
    "tier": "Klasse 5: 4 Richtige + 1 Eurozahl",
-   "winners": 750,
-   "prize_per_winner": "353,10 €"
+   "winners": 888,
+   "prize_per_winner": "292,40 €"
   },
   {
    "tier": "Klasse 6: 3 Richtige + 2 Eurozahlen",
-   "winners": 1798,
-   "prize_per_winner": "162,00 €"
+   "winners": 1587,
+   "prize_per_winner": "180,00 €"
   },
   {
    "tier": "Klasse 7: 4 Richtige + 0 Eurozahlen",
-   "winners": 1710,
-   "prize_per_winner": "123,90 €"
+   "winners": 2081,
+   "prize_per_winner": "99,80 €"
   },
   {
    "tier": "Klasse 8: 2 Richtige + 2 Eurozahlen",
-   "winners": 26494,
-   "prize_per_winner": "25,40 €"
+   "winners": 22429,
+   "prize_per_winner": "29,50 €"
   },
   {
    "tier": "Klasse 9: 3 Richtige + 1 Eurozahl",
-   "winners": 34291,
-   "prize_per_winner": "22,00 €"
+   "winners": 36147,
+   "prize_per_winner": "20,40 €"
   },
   {
    "tier": "Klasse 10: 3 Richtige + 0 Eurozahlen",
-   "winners": 77742,
-   "prize_per_winner": "18,30 €"
+   "winners": 90289,
+   "prize_per_winner": "15,50 €"
   },
   {
    "tier": "Klasse 11: 1 Richtige + 2 Eurozahlen",
-   "winners": 150161,
-   "prize_per_winner": "11,90 €"
+   "winners": 116294,
+   "prize_per_winner": "15,00 €"
   },
   {
    "tier": "Klasse 12: 2 Richtige + 1 Eurozahl",
-   "winners": 517880,
-   "prize_per_winner": "10,30 €"
+   "winners": 519470,
+   "prize_per_winner": "10,10 €"
   }
  ],
  "next_draw_date": null,
- "next_jackpot": "ca. 79 Mio. €",
+ "next_jackpot": "ca. 93 Mio. €",
  "next_draw_promo": null,
  "source_url": "https://www.lotto.de/eurojackpot/zahlen",
- "jackpot": "ca. 79 Mio. €",
- "scraped_at": "2026-12-26T20:05:56+00:00"
+ "jackpot": "ca. 93 Mio. €",
+ "scraped_at": "2026-12-30T17:33:47+00:00"
 }
