@@ -1,26 +1,28 @@
 {
- "date": "2026-12-29",
- "draw_no": 1225,
+ "date": "2026-12-30",
+ "draw_no": null,
  "game": "loto-6-49",
  "game_name": "LOTO 6/49",
  "rounds": [
   {
    "main": [
-    13,
-    16,
+    10,
+    12,
     19,
-    29,
-    43,
-    49
+    21,
+    27,
+    38
    ],
    "extra": [
-    23
+    25
    ],
    "extra_labels": [
     "Bonus"
    ]
   }
  ],
- "source_url": "https://statlotto.com/lottery/kz/6x49/latest-result",
- "scraped_at": "2026-12-29T23:40:59+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=axSLih_G-gA",
+ "scraped_at": "2026-12-30T17:08:36+00:00"
 }

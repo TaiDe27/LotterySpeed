@@ -1,21 +1,21 @@
 {
- "date": "2026-12-29",
- "draw_no": 1740,
+ "date": "2026-12-30",
+ "draw_no": 1741,
  "game": "4-20",
  "game_name": "4/20",
  "rounds": [
   {
    "main": [
-    1,
-    9,
-    12,
-    19
+    4,
+    11,
+    13,
+    17
    ],
    "extra": [
-    8,
-    13,
-    19,
-    20
+    3,
+    5,
+    7,
+    14
    ],
    "extra_labels": [
     "Field 2",
@@ -25,6 +25,8 @@
    ]
   }
  ],
- "source_url": "https://statlotto.com/lottery/kz/4x20/latest-result",
- "scraped_at": "2026-12-29T23:40:59+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=dYb0mIjBS5k",
+ "scraped_at": "2026-12-30T17:08:36+00:00"
 }

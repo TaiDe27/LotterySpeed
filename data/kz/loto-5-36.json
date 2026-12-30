@@ -1,19 +1,21 @@
 {
- "date": "2026-12-29",
- "draw_no": 1708,
+ "date": "2026-12-30",
+ "draw_no": null,
  "game": "loto-5-36",
  "game_name": "LOTO 5/36",
  "rounds": [
   {
    "main": [
-    1,
-    2,
-    6,
+    4,
+    5,
+    7,
     8,
-    30
+    31
    ]
   }
  ],
- "source_url": "https://statlotto.com/lottery/kz/5x36/latest-result",
- "scraped_at": "2026-12-29T23:40:59+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=NMNcJc6R1aA",
+ "scraped_at": "2026-12-30T17:08:36+00:00"
 }
