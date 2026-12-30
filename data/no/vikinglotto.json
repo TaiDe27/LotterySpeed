@@ -1,60 +1,28 @@
 {
- "date": "2026-12-23",
- "draw_no": 1599,
+ "date": "2026-12-30",
+ "draw_no": 1600,
  "game": "vikinglotto",
  "game_name": "Vikinglotto",
  "rounds": [
   {
    "main": [
-    6,
-    15,
-    31,
-    39,
-    44,
-    48
+    4,
+    21,
+    29,
+    32,
+    37,
+    43
    ],
    "extra": [
-    2
+    1
    ],
    "extra_labels": [
     "Vikingtall"
    ]
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "6+1",
-   "winners": 0,
-   "prize_per_winner": "Jackpot"
-  },
-  {
-   "tier": "6+0",
-   "winners": 1,
-   "prize_per_winner": "1 582 845 kr"
-  },
-  {
-   "tier": "5+1",
-   "winners": 34,
-   "prize_per_winner": "39 290 kr"
-  },
-  {
-   "tier": "5+0",
-   "winners": 129,
-   "prize_per_winner": "4 255 kr"
-  },
-  {
-   "tier": "4",
-   "winners": 6937,
-   "prize_per_winner": "180 kr"
-  },
-  {
-   "tier": "3",
-   "winners": 125456,
-   "prize_per_winner": "90 kr"
-  }
- ],
- "source_url": "https://www.norsk-tipping.no/lotteri/vikinglotto",
- "jackpot": "242 250 000 kr",
- "devretti": true,
- "scraped_at": "2026-12-29T21:20:32+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.norsk-tipping.no/lotteri/vikinglotto/trekninger",
+ "scraped_at": "2026-12-30T20:04:20+00:00"
 }
