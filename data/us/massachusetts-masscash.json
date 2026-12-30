@@ -1,22 +1,22 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "massachusetts-masscash",
  "game_name": "Massachusetts mass_cash",
  "rounds": [
   {
    "main": [
-    2,
-    5,
-    9,
-    13,
-    26
+    11,
+    12,
+    15,
+    18,
+    31
    ]
   }
  ],
  "source_url": "https://www.masslottery.com/api/v1/draw-results",
- "session": "evening",
+ "session": "midday",
  "next_draw_date": "2026-12-30",
  "next_jackpot": "$100,000",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "scraped_at": "2026-12-30T19:25:52+00:00"
 }

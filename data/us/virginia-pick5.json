@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "virginia-pick5",
  "game_name": "Virginia Pick 5",
  "rounds": [
   {
    "main": [
-    4,
     1,
-    1,
-    0,
-    9
+    7,
+    7,
+    7,
+    0
    ],
    "extra": [
     0
@@ -20,8 +20,8 @@
    ]
   }
  ],
- "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035",
- "session": "night",
+ "source_url": "https://www.valottery.com/data/draw-games/pick5",
+ "session": "day",
  "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "scraped_at": "2026-12-30T19:25:52+00:00"
 }
