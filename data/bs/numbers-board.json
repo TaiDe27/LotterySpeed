@@ -1,0 +1,982 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "numbers-board",
+ "game_name": "Bahamas Numbers Board",
+ "houses": [
+  {
+   "code": "MTN",
+   "name": "Morning Tennessee",
+   "time": "10:15",
+   "two": "50",
+   "three": "150",
+   "four": "2782",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "MTX",
+   "name": "Morning Texas",
+   "time": "10:45",
+   "two": "18",
+   "three": "718",
+   "four": "9259",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EOHIO",
+   "name": "Early Ohio",
+   "time": "12:10",
+   "two": "38",
+   "three": "638",
+   "four": "9330",
+   "five": "06087",
+   "reconciled": true
+  },
+  {
+   "code": "MGA",
+   "name": "Midday Georgia",
+   "time": "12:15",
+   "two": "37",
+   "three": "837",
+   "four": "7268",
+   "five": "38292",
+   "reconciled": true
+  },
+  {
+   "code": "EMD",
+   "name": "Early Maryland",
+   "time": "12:18",
+   "two": "34",
+   "three": "934",
+   "four": "9935",
+   "five": "38996",
+   "reconciled": true
+  },
+  {
+   "code": "EMIC",
+   "name": "Early Michigan",
+   "time": "12:34",
+   "two": "08",
+   "three": "808",
+   "four": "0545",
+   "five": "43747",
+   "reconciled": true
+  },
+  {
+   "code": "ESC",
+   "name": "Early South Carolina",
+   "time": "12:45",
+   "two": "12",
+   "three": "912",
+   "four": "3005",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "ENJ",
+   "name": "Early New Jersey",
+   "time": "12:48",
+   "two": "91",
+   "three": "491",
+   "four": "3815",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EIN",
+   "name": "Early Indiana",
+   "time": "12:50",
+   "two": "24",
+   "three": "324",
+   "four": "9332",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EME",
+   "name": "Early Maine",
+   "time": "12:55",
+   "two": "53",
+   "three": "053",
+   "four": "0595",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "ENH",
+   "name": "Early New Hampshire",
+   "time": "12:55",
+   "two": "53",
+   "three": "053",
+   "four": "0595",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "ETRI",
+   "name": "Early Tri State",
+   "time": "12:55",
+   "two": "53",
+   "three": "053",
+   "four": "0595",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EVT",
+   "name": "Early Vermont",
+   "time": "12:55",
+   "two": "53",
+   "three": "053",
+   "four": "0595",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EPA",
+   "name": "Early Pennsylvania",
+   "time": "13:00",
+   "two": "87",
+   "three": "487",
+   "four": "9021",
+   "five": "08731",
+   "reconciled": true
+  },
+  {
+   "code": "MKS",
+   "name": "Midday Kansas",
+   "time": "13:00",
+   "two": "72",
+   "three": "672",
+   "four": "",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "DTN",
+   "name": "Daytime Tennessee",
+   "time": "13:03",
+   "two": "42",
+   "three": "142",
+   "four": "7492",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EIOWA",
+   "name": "Early Iowa",
+   "time": "13:10",
+   "two": "09",
+   "three": "609",
+   "four": "7956",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EKY",
+   "name": "Early Kentucky",
+   "time": "13:10",
+   "two": "88",
+   "three": "388",
+   "four": "5432",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "DTX",
+   "name": "Daytime Texas",
+   "time": "13:15",
+   "two": "89",
+   "three": "989",
+   "four": "1981",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EMI",
+   "name": "Early Miami",
+   "time": "13:20",
+   "two": "30",
+   "three": "230",
+   "four": "0099",
+   "five": "21791",
+   "reconciled": true
+  },
+  {
+   "code": "ERI",
+   "name": "Early Rhode Island",
+   "time": "13:20",
+   "two": "",
+   "three": "",
+   "four": "1777",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EMO",
+   "name": "Early Missouri",
+   "time": "13:30",
+   "two": "10",
+   "three": "210",
+   "four": "3644",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "ECH",
+   "name": "Early Chicago",
+   "time": "13:35",
+   "two": "92",
+   "three": "392",
+   "four": "0861",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EDE",
+   "name": "Early Delaware",
+   "time": "13:35",
+   "two": "75",
+   "three": "275",
+   "four": "2936",
+   "five": "44437",
+   "reconciled": true
+  },
+  {
+   "code": "ECT",
+   "name": "Early Connecticut",
+   "time": "13:40",
+   "two": "68",
+   "three": "668",
+   "four": "4241",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EDC",
+   "name": "Early Washington DC",
+   "time": "13:40",
+   "two": "91",
+   "three": "891",
+   "four": "9227",
+   "five": "60198",
+   "reconciled": true
+  },
+  {
+   "code": "EVA",
+   "name": "Early Virginia",
+   "time": "13:45",
+   "two": "92",
+   "three": "292",
+   "four": "0198",
+   "five": "89113",
+   "reconciled": true
+  },
+  {
+   "code": "MAZ",
+   "name": "Midday Arizona",
+   "time": "13:45",
+   "two": "62",
+   "three": "062",
+   "four": "4870",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EAR",
+   "name": "Early Arkansas",
+   "time": "13:49",
+   "two": "41",
+   "three": "641",
+   "four": "5730",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EMA",
+   "name": "Early Massachusetts",
+   "time": "13:50",
+   "two": "",
+   "three": "",
+   "four": "7944",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EON",
+   "name": "Early Ontario",
+   "time": "13:50",
+   "two": "87",
+   "three": "187",
+   "four": "3872",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "ENY",
+   "name": "Early New York",
+   "time": "14:10",
+   "two": "08",
+   "three": "208",
+   "four": "3578",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EWI",
+   "name": "Early Wisconsin",
+   "time": "14:15",
+   "two": "77",
+   "three": "277",
+   "four": "5066",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "ENC",
+   "name": "Early North Carolina",
+   "time": "14:40",
+   "two": "48",
+   "three": "548",
+   "four": "4173",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "ENM",
+   "name": "Early New Mexico",
+   "time": "14:50",
+   "two": "49",
+   "three": "449",
+   "four": "5604",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "MCO",
+   "name": "Midday Colorado",
+   "time": "15:15",
+   "two": "35",
+   "three": "035",
+   "four": "",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EMS",
+   "name": "Early Mississippi",
+   "time": "15:20",
+   "two": "46",
+   "three": "646",
+   "four": "9419",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EID",
+   "name": "Early Idaho",
+   "time": "15:45",
+   "two": "68",
+   "three": "168",
+   "four": "5942",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EOR",
+   "name": "Early Oregon",
+   "time": "15:50",
+   "two": "",
+   "three": "",
+   "four": "2097",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "ECA",
+   "name": "Early California",
+   "time": "15:55",
+   "two": "84",
+   "three": "384",
+   "four": "",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LME",
+   "name": "Late Maine",
+   "time": "18:30",
+   "two": "27",
+   "three": "927",
+   "four": "4070",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LNH",
+   "name": "Late New Hampshire",
+   "time": "18:30",
+   "two": "27",
+   "three": "927",
+   "four": "4070",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LPA",
+   "name": "Late Pennsylvania",
+   "time": "18:30",
+   "two": "33",
+   "three": "733",
+   "four": "4586",
+   "five": "50841",
+   "reconciled": true
+  },
+  {
+   "code": "LTRI",
+   "name": "Late Tri State",
+   "time": "18:30",
+   "two": "27",
+   "three": "927",
+   "four": "4070",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LVT",
+   "name": "Late Vermont",
+   "time": "18:30",
+   "two": "27",
+   "three": "927",
+   "four": "4070",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LSC",
+   "name": "Late South Carolina",
+   "time": "18:40",
+   "two": "43",
+   "three": "443",
+   "four": "0359",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LWV",
+   "name": "Late West Virginia",
+   "time": "18:44",
+   "two": "78",
+   "three": "978",
+   "four": "5086",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "ETX",
+   "name": "Evening Texas",
+   "time": "18:45",
+   "two": "63",
+   "three": "463",
+   "four": "8435",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EGA",
+   "name": "Evening Georgia",
+   "time": "18:50",
+   "two": "15",
+   "three": "415",
+   "four": "6329",
+   "five": "37726",
+   "reconciled": true
+  },
+  {
+   "code": "LRI",
+   "name": "Late Rhode Island",
+   "time": "18:50",
+   "two": "",
+   "three": "",
+   "four": "6042",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "VOR",
+   "name": "Evening Oregon",
+   "time": "18:50",
+   "two": "",
+   "three": "",
+   "four": "5338",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LMIC",
+   "name": "Late Michigan",
+   "time": "19:03",
+   "two": "06",
+   "three": "906",
+   "four": "6596",
+   "five": "05826",
+   "reconciled": true
+  },
+  {
+   "code": "LMN",
+   "name": "Late Minnesota",
+   "time": "19:15",
+   "two": "46",
+   "three": "146",
+   "four": "",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LTN",
+   "name": "Late Tennessee",
+   "time": "19:15",
+   "two": "26",
+   "three": "726",
+   "four": "4521",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LOHIO",
+   "name": "Late Ohio",
+   "time": "19:19",
+   "two": "97",
+   "three": "097",
+   "four": "7304",
+   "five": "24085",
+   "reconciled": true
+  },
+  {
+   "code": "LDE",
+   "name": "Late Delaware",
+   "time": "19:25",
+   "two": "05",
+   "three": "405",
+   "four": "5186",
+   "five": "44692",
+   "reconciled": true
+  },
+  {
+   "code": "LDC",
+   "name": "Late Washington DC",
+   "time": "19:40",
+   "two": "42",
+   "three": "542",
+   "four": "6724",
+   "five": "09933",
+   "reconciled": true
+  },
+  {
+   "code": "LMD",
+   "name": "Late Maryland",
+   "time": "19:46",
+   "two": "34",
+   "three": "734",
+   "four": "0015",
+   "five": "58827",
+   "reconciled": true
+  },
+  {
+   "code": "LAR",
+   "name": "Late Arkansas",
+   "time": "19:49",
+   "two": "25",
+   "three": "625",
+   "four": "7918",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LAZ",
+   "name": "Late Arizona",
+   "time": "20:49",
+   "two": "89",
+   "three": "189",
+   "four": "4160",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LMA",
+   "name": "Late Massachusetts",
+   "time": "20:50",
+   "two": "",
+   "three": "",
+   "four": "5073",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LNE",
+   "name": "Late Nebraska",
+   "time": "21:10",
+   "two": "11",
+   "three": "411",
+   "four": "5291",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "ECO",
+   "name": "Evening Colorado",
+   "time": "21:20",
+   "two": "48",
+   "three": "348",
+   "four": "",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LCA",
+   "name": "Late California",
+   "time": "21:20",
+   "two": "21",
+   "three": "421",
+   "four": "5654",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LIOWA",
+   "name": "Late Iowa",
+   "time": "21:30",
+   "two": "38",
+   "three": "138",
+   "four": "0018",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LMI",
+   "name": "Late Miami",
+   "time": "21:30",
+   "two": "42",
+   "three": "942",
+   "four": "9898",
+   "five": "91753",
+   "reconciled": true
+  },
+  {
+   "code": "LNJ",
+   "name": "Late New Jersey",
+   "time": "21:45",
+   "two": "41",
+   "three": "441",
+   "four": "0724",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LID",
+   "name": "Late Idaho",
+   "time": "21:49",
+   "two": "98",
+   "three": "498",
+   "four": "8742",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LMO",
+   "name": "Late Missouri",
+   "time": "21:49",
+   "two": "42",
+   "three": "242",
+   "four": "9756",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "EKS",
+   "name": "Evening Kansas",
+   "time": "21:50",
+   "two": "65",
+   "three": "465",
+   "four": "",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LOK",
+   "name": "Late Oklahoma",
+   "time": "21:50",
+   "two": "99",
+   "three": "399",
+   "four": "",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LOR",
+   "name": "Late Oregon",
+   "time": "21:50",
+   "two": "",
+   "three": "",
+   "four": "3140",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LWI",
+   "name": "Evening Wisconsin",
+   "time": "21:50",
+   "two": "52",
+   "three": "652",
+   "four": "7848",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LCH",
+   "name": "Late Chicago",
+   "time": "22:10",
+   "two": "19",
+   "three": "119",
+   "four": "4974",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LCT",
+   "name": "Late Connecticut",
+   "time": "22:10",
+   "two": "31",
+   "three": "731",
+   "four": "0747",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LNY",
+   "name": "Late New York",
+   "time": "22:10",
+   "two": "19",
+   "three": "619",
+   "four": "4522",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LLA",
+   "name": "Late Louisiana",
+   "time": "22:15",
+   "two": "50",
+   "three": "650",
+   "four": "6584",
+   "five": "91683",
+   "reconciled": true
+  },
+  {
+   "code": "LAC",
+   "name": "Late Atlantic Canada",
+   "time": "22:20",
+   "two": "",
+   "three": "",
+   "four": "6915",
+   "five": "",
+   "reconciled": false
+  },
+  {
+   "code": "LMS",
+   "name": "Late Mississippi",
+   "time": "22:20",
+   "two": "08",
+   "three": "408",
+   "four": "8926",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LON",
+   "name": "Late Ontario",
+   "time": "22:20",
+   "two": "27",
+   "three": "727",
+   "four": "5601",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LQC",
+   "name": "Late Quebec",
+   "time": "22:20",
+   "two": "22",
+   "three": "322",
+   "four": "3281",
+   "five": "",
+   "reconciled": false
+  },
+  {
+   "code": "LWC",
+   "name": "Late West Canada",
+   "time": "22:20",
+   "two": "82",
+   "three": "182",
+   "four": "2730",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LIN",
+   "name": "Late Indiana",
+   "time": "22:34",
+   "two": "29",
+   "three": "729",
+   "four": "5502",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LVA",
+   "name": "Late Virginia",
+   "time": "22:40",
+   "two": "93",
+   "three": "393",
+   "four": "0015",
+   "five": "41109",
+   "reconciled": true
+  },
+  {
+   "code": "LWA",
+   "name": "Late Washington",
+   "time": "22:45",
+   "two": "60",
+   "three": "760",
+   "four": "",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LKY",
+   "name": "Late Kentucky",
+   "time": "22:50",
+   "two": "25",
+   "three": "825",
+   "four": "2809",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LNC",
+   "name": "Late North Carolina",
+   "time": "22:54",
+   "two": "17",
+   "three": "217",
+   "four": "7339",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LTX",
+   "name": "Late Texas",
+   "time": "22:55",
+   "two": "08",
+   "three": "908",
+   "four": "7692",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "LNM",
+   "name": "Late New Mexico",
+   "time": "23:20",
+   "two": "79",
+   "three": "079",
+   "four": "2822",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "NDC",
+   "name": "Night Washington DC",
+   "time": "23:20",
+   "two": "23",
+   "three": "723",
+   "four": "5616",
+   "five": "",
+   "reconciled": false
+  },
+  {
+   "code": "LGA",
+   "name": "Night Georgia",
+   "time": "23:35",
+   "two": "88",
+   "three": "488",
+   "four": "4019",
+   "five": "",
+   "reconciled": true
+  },
+  {
+   "code": "NOR",
+   "name": "Night Oregon",
+   "time": "23:59",
+   "two": "",
+   "three": "",
+   "four": "7862",
+   "five": "",
+   "reconciled": true
+  }
+ ],
+ "reconciled_houses": 89,
+ "island_luck_houses": 83,
+ "rounds": [
+  {
+   "label": "Morning Tennessee 10:15",
+   "main": [
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "label": "Morning Texas 10:45",
+   "main": [
+    7,
+    1,
+    8
+   ]
+  },
+  {
+   "label": "Early Ohio 12:10",
+   "main": [
+    6,
+    3,
+    8
+   ]
+  },
+  {
+   "label": "Midday Georgia 12:15",
+   "main": [
+    8,
+    3,
+    7
+   ]
+  },
+  {
+   "label": "Early Maryland 12:18",
+   "main": [
+    9,
+    3,
+    4
+   ]
+  },
+  {
+   "label": "Early Michigan 12:34",
+   "main": [
+    8,
+    0,
+    8
+   ]
+  }
+ ],
+ "source_url": "https://paradisegames.com/Home/Results",
+ "scraped_at": "2026-12-30T07:42:25+00:00"
+}

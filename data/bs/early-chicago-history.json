@@ -1,0 +1,74 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "game": "early-chicago",
+  "game_name": "Early Chicago",
+  "house_code": "ECH",
+  "house_time": "13:35",
+  "rounds": [
+   {
+    "label": "2 Ball",
+    "main": [
+     2,
+     5
+    ]
+   },
+   {
+    "label": "3 Ball",
+    "main": [
+     5,
+     2,
+     5
+    ]
+   },
+   {
+    "label": "4 Ball",
+    "main": [
+     3,
+     8,
+     2,
+     5
+    ]
+   }
+  ],
+  "extra_text": "Cross-checked: Paradise Games x Island Luck",
+  "source_url": "https://paradisegames.com/Home/Results"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "game": "early-chicago",
+  "game_name": "Early Chicago",
+  "house_code": "ECH",
+  "house_time": "13:35",
+  "rounds": [
+   {
+    "label": "2 Ball",
+    "main": [
+     1,
+     9
+    ]
+   },
+   {
+    "label": "3 Ball",
+    "main": [
+     4,
+     1,
+     9
+    ]
+   },
+   {
+    "label": "4 Ball",
+    "main": [
+     1,
+     0,
+     9,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Cross-checked: Paradise Games x Island Luck",
+  "source_url": "https://paradisegames.com/Home/Results"
+ }
+]

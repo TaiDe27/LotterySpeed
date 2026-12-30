@@ -1,0 +1,94 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "game": "early-miami",
+  "game_name": "Early Miami",
+  "house_code": "EMI",
+  "house_time": "13:20",
+  "rounds": [
+   {
+    "label": "2 Ball",
+    "main": [
+     5,
+     1
+    ]
+   },
+   {
+    "label": "3 Ball",
+    "main": [
+     8,
+     5,
+     1
+    ]
+   },
+   {
+    "label": "4 Ball",
+    "main": [
+     7,
+     4,
+     6,
+     1
+    ]
+   },
+   {
+    "label": "5 Ball",
+    "main": [
+     4,
+     1,
+     7,
+     6,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Cross-checked: Paradise Games x Island Luck",
+  "source_url": "https://paradisegames.com/Home/Results"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "game": "early-miami",
+  "game_name": "Early Miami",
+  "house_code": "EMI",
+  "house_time": "13:20",
+  "rounds": [
+   {
+    "label": "2 Ball",
+    "main": [
+     5,
+     7
+    ]
+   },
+   {
+    "label": "3 Ball",
+    "main": [
+     4,
+     5,
+     7
+    ]
+   },
+   {
+    "label": "4 Ball",
+    "main": [
+     8,
+     5,
+     8,
+     3
+    ]
+   },
+   {
+    "label": "5 Ball",
+    "main": [
+     7,
+     5,
+     9,
+     0,
+     3
+    ]
+   }
+  ],
+  "extra_text": "Cross-checked: Paradise Games x Island Luck",
+  "source_url": "https://paradisegames.com/Home/Results"
+ }
+]

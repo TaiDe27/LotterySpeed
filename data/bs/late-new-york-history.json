@@ -1,0 +1,74 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "game": "late-new-york",
+  "game_name": "Late New York",
+  "house_code": "LNY",
+  "house_time": "22:10",
+  "rounds": [
+   {
+    "label": "2 Ball",
+    "main": [
+     5,
+     4
+    ]
+   },
+   {
+    "label": "3 Ball",
+    "main": [
+     6,
+     5,
+     4
+    ]
+   },
+   {
+    "label": "4 Ball",
+    "main": [
+     2,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "extra_text": "Cross-checked: Paradise Games x Island Luck",
+  "source_url": "https://paradisegames.com/Home/Results"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "game": "late-new-york",
+  "game_name": "Late New York",
+  "house_code": "LNY",
+  "house_time": "22:10",
+  "rounds": [
+   {
+    "label": "2 Ball",
+    "main": [
+     2,
+     9
+    ]
+   },
+   {
+    "label": "3 Ball",
+    "main": [
+     9,
+     2,
+     9
+    ]
+   },
+   {
+    "label": "4 Ball",
+    "main": [
+     5,
+     2,
+     2,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Cross-checked: Paradise Games x Island Luck",
+  "source_url": "https://paradisegames.com/Home/Results"
+ }
+]

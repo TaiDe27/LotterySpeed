@@ -1,0 +1,94 @@
+[
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "game": "late-miami",
+  "game_name": "Late Miami",
+  "house_code": "LMI",
+  "house_time": "21:30",
+  "rounds": [
+   {
+    "label": "2 Ball",
+    "main": [
+     3,
+     7
+    ]
+   },
+   {
+    "label": "3 Ball",
+    "main": [
+     1,
+     3,
+     7
+    ]
+   },
+   {
+    "label": "4 Ball",
+    "main": [
+     2,
+     3,
+     7,
+     9
+    ]
+   },
+   {
+    "label": "5 Ball",
+    "main": [
+     0,
+     8,
+     8,
+     8,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Cross-checked: Paradise Games x Island Luck",
+  "source_url": "https://paradisegames.com/Home/Results"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "game": "late-miami",
+  "game_name": "Late Miami",
+  "house_code": "LMI",
+  "house_time": "21:30",
+  "rounds": [
+   {
+    "label": "2 Ball",
+    "main": [
+     4,
+     1
+    ]
+   },
+   {
+    "label": "3 Ball",
+    "main": [
+     0,
+     4,
+     1
+    ]
+   },
+   {
+    "label": "4 Ball",
+    "main": [
+     7,
+     1,
+     2,
+     9
+    ]
+   },
+   {
+    "label": "5 Ball",
+    "main": [
+     7,
+     4,
+     5,
+     0,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Cross-checked: Paradise Games x Island Luck",
+  "source_url": "https://paradisegames.com/Home/Results"
+ }
+]
