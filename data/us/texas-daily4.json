@@ -6,13 +6,13 @@
  "rounds": [
   {
    "main": [
-    5,
-    9,
-    7,
+    6,
+    8,
+    8,
     1
    ],
    "extra": [
-    4
+    6
    ],
    "extra_labels": [
     "Fireball"
@@ -20,7 +20,7 @@
   }
  ],
  "source_url": "https://www.texaslottery.com/",
- "session": "morning",
+ "session": "day",
  "next_draw_date": "2026-12-31",
- "scraped_at": "2026-12-30T18:05:51+00:00"
+ "scraped_at": "2026-12-30T18:55:49+00:00"
 }

@@ -6,12 +6,12 @@
  "rounds": [
   {
    "main": [
-    1,
-    5,
-    7
+    2,
+    9,
+    5
    ],
    "extra": [
-    9
+    1
    ],
    "extra_labels": [
     "Wild Ball"
@@ -19,7 +19,7 @@
   }
  ],
  "source_url": "https://www.lottery.net/",
- "session": "morning",
+ "session": "midday",
  "next_draw_date": "2026-12-31",
- "scraped_at": "2026-12-30T18:05:51+00:00"
+ "scraped_at": "2026-12-30T18:55:49+00:00"
 }

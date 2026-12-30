@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "florida-pick2",
  "game_name": "Florida PICK 2",
  "rounds": [
   {
    "main": [
-    4,
-    3
+    2,
+    7
    ],
    "extra": [
-    9
+    3
    ],
    "extra_labels": [
     "Fireball"
@@ -18,6 +18,6 @@
   }
  ],
  "source_url": "https://floridalottery.com/",
- "session": "evening",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "session": "midday",
+ "scraped_at": "2026-12-30T18:55:48+00:00"
 }
