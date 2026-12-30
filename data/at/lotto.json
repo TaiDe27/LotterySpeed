@@ -1,20 +1,20 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "lotto",
  "game_name": "Lotto 6 aus 45",
  "rounds": [
   {
    "main": [
-    7,
-    8,
+    10,
+    15,
+    20,
     21,
-    26,
-    30,
+    35,
     42
    ],
    "extra": [
-    35
+    5
    ],
    "extra_labels": [
     "Zusatzzahl"
@@ -25,25 +25,25 @@
   {
    "tier": "6er",
    "winners": 0,
-   "prize_per_winner": "€2.115.185,60"
+   "prize_per_winner": "€3.271.283,00"
   },
   {
    "tier": "5er + ZZ",
-   "winners": 2,
-   "prize_per_winner": "€77.886,30"
+   "winners": 3,
+   "prize_per_winner": "€46.929,70"
   },
   {
    "tier": "5er",
-   "winners": 73,
-   "prize_per_winner": "€1.024,00"
+   "winners": 121,
+   "prize_per_winner": "€1.141,10"
   },
   {
    "tier": "4er + ZZ",
-   "winners": 150,
-   "prize_per_winner": "€146,50"
+   "winners": 331,
+   "prize_per_winner": "€122,60"
   }
  ],
  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Lotto_2026.pdf",
- "jackpot": "€2.115.185,60",
- "scraped_at": "2026-12-28T08:40:09+00:00"
+ "jackpot": "€3.271.283,00",
+ "scraped_at": "2026-12-30T19:06:07+00:00"
 }
