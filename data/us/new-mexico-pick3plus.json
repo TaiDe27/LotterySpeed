@@ -1,19 +1,19 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "new-mexico-pick3plus",
  "game_name": "New Mexico Pick3plus",
  "rounds": [
   {
    "main": [
+    8,
     0,
-    7,
-    9
+    3
    ]
   }
  ],
  "source_url": "https://nmlotterydynamic.sks.com/rts/games/pastdrawings/search/?game=pick3plus",
- "session": "eve",
+ "session": "day",
  "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "scraped_at": "2026-12-30T20:25:52+00:00"
 }

@@ -1,17 +1,17 @@
 {
  "date": "2026-12-30",
- "draw_no": 11461,
+ "draw_no": 11462,
  "game": "oregon-cashpop",
  "game_name": "Oregon Cashpop",
  "rounds": [
   {
    "main": [
-    6
+    1
    ]
   }
  ],
  "source_url": "https://api2.oregonlottery.org/drawresults/MostRecentDraws",
- "session": "11am",
+ "session": "12pm",
  "next_draw_date": "2026-12-31",
- "scraped_at": "2026-12-30T19:25:52+00:00"
+ "scraped_at": "2026-12-30T20:25:52+00:00"
 }
