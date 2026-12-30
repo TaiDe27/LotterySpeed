@@ -1,21 +1,21 @@
 {
- "date": "2026-12-27",
- "draw_no": 280,
+ "date": "2026-12-30",
+ "draw_no": 283,
  "game": "star-11h",
  "game_name": "Loto 5/90 Star 11H",
  "rounds": [
   {
    "label": "Gagnants",
    "main": [
-    9,
-    14,
-    29,
-    41,
-    83
+    64,
+    65,
+    82,
+    83,
+    90
    ],
    "extra": []
   }
  ],
  "source_url": "https://lnbloto.bj/results",
- "scraped_at": "2026-12-29T05:48:53+00:00"
+ "scraped_at": "2026-12-30T10:35:17+00:00"
 }
