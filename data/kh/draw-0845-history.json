@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Prize A",
+    "main": [
+     1,
+     9,
+     8,
+     6,
+     0
+    ]
+   },
+   {
+    "label": "Prize B",
+    "main": [
+     2,
+     7,
+     4,
+     5,
+     4
+    ]
+   },
+   {
+    "label": "Prize C",
+    "main": [
+     0,
+     4,
+     1,
+     6,
+     6
+    ]
+   },
+   {
+    "label": "Prize D",
+    "main": [
+     7,
+     1,
+     9,
+     6,
+     4
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
   "rounds": [
