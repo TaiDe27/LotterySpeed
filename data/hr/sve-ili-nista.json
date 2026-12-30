@@ -1,25 +1,25 @@
 {
- "date": "2026-12-28",
- "draw_no": 362,
+ "date": "2026-12-29",
+ "draw_no": 363,
  "game": "sve-ili-nista",
  "game_name": "Sve ili ništa",
  "rounds": [
   {
    "main": [
+    3,
     4,
     5,
+    6,
     7,
-    10,
-    11,
+    9,
     13,
-    14,
-    15,
+    16,
     17,
-    20,
+    19,
     22
    ]
   }
  ],
  "source_url": "https://www.lotteryextreme.com/croatia/sve-ili-nista/results",
- "scraped_at": "2026-12-29T10:39:51+00:00"
+ "scraped_at": "2026-12-30T01:40:59+00:00"
 }

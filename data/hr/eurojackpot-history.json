@@ -25,6 +25,8 @@
  {
   "date": "2026-12-25",
   "draw_no": 1019,
+  "game": "eurojackpot",
+  "game_name": "Eurojackpot",
   "rounds": [
    {
     "main": [
@@ -43,7 +45,8 @@
      "Eurobroj"
     ]
    }
-  ]
+  ],
+  "source_url": "https://www.lotteryextreme.com/eurojackpot/results"
  },
  {
   "date": "2026-12-22",
