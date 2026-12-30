@@ -1,21 +1,21 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "mega-jackpot",
  "game_name": "Mega Jackpot",
  "rounds": [
   {
    "main": [
-    4,
+    2,
+    5,
     7,
-    14,
-    17,
-    29,
-    30
+    19,
+    24,
+    34
    ],
    "extra": []
   }
  ],
  "source_url": "https://mylottokenya.co.ke/jackpot-results",
- "scraped_at": "2026-12-28T12:16:01+00:00"
+ "scraped_at": "2026-12-30T18:35:07+00:00"
 }
