@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "indiana-daily3",
  "game_name": "Indiana Daily 3",
@@ -7,11 +7,11 @@
   {
    "main": [
     7,
-    2,
+    8,
     9
    ],
    "extra": [
-    4
+    7
    ],
    "extra_labels": [
     "Superball"
@@ -19,7 +19,7 @@
   }
  ],
  "source_url": "https://www.hoosierlottery.com/games/draw/daily-3/",
- "session": "evening",
+ "session": "midday",
  "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T08:34:54+00:00"
+ "scraped_at": "2026-12-30T18:45:50+00:00"
 }
