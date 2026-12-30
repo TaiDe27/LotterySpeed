@@ -1,17 +1,17 @@
 {
  "date": "2026-12-30",
- "draw_no": 26616,
+ "draw_no": 26617,
  "game": "pick-2",
  "game_name": "Pick 2",
  "source_url": "https://www.nlcbgames.com/",
  "rounds": [
   {
-   "label": "Afternoon 4:00 p.m.",
+   "label": "Evening 7:00 p.m.",
    "main": [
-    29,
-    27
+    8,
+    34
    ]
   }
  ],
- "scraped_at": "2026-12-30T23:21:16+00:00"
+ "scraped_at": "2026-12-30T23:41:05+00:00"
 }
