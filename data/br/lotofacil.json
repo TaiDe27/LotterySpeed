@@ -1,63 +1,39 @@
 {
-  "date": "2026-12-28",
-  "game": "lotofacil",
-  "game_name": "Lotofácil",
-  "draw_no": 3865,
-  "rounds": [
-    {
-      "label": null,
-      "main": [
-        1,
-        4,
-        8,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        18,
-        19,
-        20,
-        22,
-        23,
-        25
-      ],
-      "extra": []
-    }
-  ],
-  "prize_breakdown": [
-    {
-      "tier": "15 acertos",
-      "winners": 2,
-      "prize_per_winner": "R$ 865.126,56"
-    },
-    {
-      "tier": "14 acertos",
-      "winners": 219,
-      "prize_per_winner": "R$ 2.366,56"
-    },
-    {
-      "tier": "13 acertos",
-      "winners": 7077,
-      "prize_per_winner": "R$ 35,00"
-    },
-    {
-      "tier": "12 acertos",
-      "winners": 105443,
-      "prize_per_winner": "R$ 14,00"
-    },
-    {
-      "tier": "11 acertos",
-      "winners": 543325,
-      "prize_per_winner": "R$ 7,00"
-    }
-  ],
-  "next_draw_date": "2026-12-29",
-  "next_jackpot": "R$ 2.000.000,00",
-  "next_draw_promo": null,
-  "acumulado": false,
-  "jackpot": "R$ 2.000.000,00",
-  "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1832616798043969/",
-  "scraped_at": "third-party-dual-source-reconciled-2026-12-28-uol+independent (resultadohoje not yet updated for 28/12)"
+ "date": "2026-12-29",
+ "game": "lotofacil",
+ "game_name": "Lotofácil",
+ "draw_no": 3866,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    1,
+    2,
+    5,
+    7,
+    9,
+    12,
+    13,
+    14,
+    15,
+    16,
+    20,
+    22,
+    23,
+    24,
+    25
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": "R$ 2.000.000,00",
+ "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1763684905176937/",
+ "scraped_at": "2026-12-30T00:39:44+00:00",
+ "provisional": true,
+ "source": "live"
 }

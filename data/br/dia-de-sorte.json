@@ -1,56 +1,32 @@
 {
-  "date": "2026-12-28",
-  "game": "dia-de-sorte",
-  "game_name": "Dia de Sorte",
-  "draw_no": 1383,
-  "rounds": [
-    {
-      "label": null,
-      "main": [
-        8,
-        9,
-        12,
-        13,
-        16,
-        28,
-        29
-      ],
-      "extra": []
-    }
-  ],
-  "prize_breakdown": [
-    {
-      "tier": "7 acertos",
-      "winners": 0,
-      "prize_per_winner": "—"
-    },
-    {
-      "tier": "6 acertos",
-      "winners": 88,
-      "prize_per_winner": "R$ 1.994,93"
-    },
-    {
-      "tier": "5 acertos",
-      "winners": 2653,
-      "prize_per_winner": "R$ 25,00"
-    },
-    {
-      "tier": "4 acertos",
-      "winners": 33105,
-      "prize_per_winner": "R$ 5,00"
-    },
-    {
-      "tier": "Mês da Sorte",
-      "winners": 82422,
-      "prize_per_winner": "R$ 2,50"
-    }
-  ],
-  "next_draw_date": "2026-12-29",
-  "next_jackpot": "R$ 2.900.000,00",
-  "next_draw_promo": null,
-  "acumulado": true,
-  "jackpot": "R$ 2.400.000,00",
-  "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1832616798043969/",
-  "scraped_at": "third-party-dual-source-reconciled-2026-12-28-uol+independent (resultadohoje not yet updated for 28/12)",
-  "extra_text": "Junho"
+ "date": "2026-12-29",
+ "game": "dia-de-sorte",
+ "game_name": "Dia de Sorte",
+ "draw_no": 1384,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    8,
+    9,
+    11,
+    25,
+    27,
+    29,
+    30
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": "R$ 2.900.000,00",
+ "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1763684905176937/",
+ "scraped_at": "2026-12-30T00:39:44+00:00",
+ "extra_text": "Agosto",
+ "provisional": true,
+ "source": "live"
 }

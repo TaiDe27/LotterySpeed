@@ -1,61 +1,32 @@
 {
-  "date": "2026-12-27",
-  "game": "timemania",
-  "game_name": "Timemania",
-  "draw_no": 2486,
-  "rounds": [
-    {
-      "label": null,
-      "main": [
-        7,
-        17,
-        26,
-        31,
-        47,
-        51,
-        67
-      ],
-      "extra": []
-    }
-  ],
-  "prize_breakdown": [
-    {
-      "tier": "7 acertos",
-      "winners": 0,
-      "prize_per_winner": "—"
-    },
-    {
-      "tier": "6 acertos",
-      "winners": 1,
-      "prize_per_winner": "R$ 54.346,95"
-    },
-    {
-      "tier": "5 acertos",
-      "winners": 48,
-      "prize_per_winner": "R$ 1.617,46"
-    },
-    {
-      "tier": "4 acertos",
-      "winners": 992,
-      "prize_per_winner": "R$ 10,50"
-    },
-    {
-      "tier": "3 acertos",
-      "winners": 9053,
-      "prize_per_winner": "R$ 3,50"
-    },
-    {
-      "tier": "Time do Coração",
-      "winners": 1682,
-      "prize_per_winner": "R$ 8,50"
-    }
-  ],
-  "next_draw_date": "2026-12-29",
-  "next_jackpot": "R$ 1.500.000,00",
-  "next_draw_promo": null,
-  "acumulado": true,
-  "jackpot": "R$ 1.400.000,00",
-  "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1224805199988824/",
-  "scraped_at": "third-party-dual-source-reconciled-2026-12-27-uol+resultadohoje",
-  "extra_text": "BARRA/SC"
+ "date": "2026-12-29",
+ "game": "timemania",
+ "game_name": "Timemania",
+ "draw_no": 2487,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    5,
+    9,
+    16,
+    38,
+    43,
+    49,
+    51
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": "R$ 1.500.000,00",
+ "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1763684905176937/",
+ "scraped_at": "2026-12-30T00:39:44+00:00",
+ "extra_text": "TOMBENSE/MG",
+ "provisional": true,
+ "source": "live"
 }
