@@ -1,25 +1,26 @@
 {
- "date": "2026-12-29",
- "draw_no": 616,
+ "date": "2026-12-30",
+ "draw_no": 617,
  "game": "lotto-plus-1",
  "game_name": "LOTTO PLUS 1",
+ "provisional": true,
  "rounds": [
   {
    "extra": [
-    38
+    7
    ],
    "extra_labels": [
     "Mpira wa Bonasi"
    ],
    "main": [
-    12,
-    13,
-    15,
-    21,
-    41,
-    49
+    14,
+    23,
+    33,
+    37,
+    42,
+    47
    ]
   }
  ],
- "source_url": "https://www.instagram.com/nationallottery_tz/p/DhirHCqDoPp/"
+ "source_url": "https://www.instagram.com/nationallottery_tz/p/DhlPDqKGvfo/"
 }
