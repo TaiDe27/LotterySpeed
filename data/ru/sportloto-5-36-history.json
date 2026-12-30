@@ -1,7 +1,58 @@
 [
  {
   "date": "2026-12-30",
+  "draw_no": 172575,
+  "rounds": [
+   {
+    "main": [
+     10,
+     21,
+     31,
+     32,
+     33
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:00 (московское время)"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172574,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     25,
+     31,
+     32
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 18:30 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
   "draw_no": 172573,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
   "rounds": [
    {
     "main": [
@@ -19,7 +70,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 18:00 (московское время)"
+  "extra_text": "Время тиража: 18:00 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
  },
  {
   "date": "2026-12-30",
@@ -253,58 +305,6 @@
    }
   ],
   "extra_text": "Время тиража: 14:30 (московское время)",
-  "next_jackpot": "3 000 000 ₽"
- },
- {
-  "date": "2026-12-30",
-  "draw_no": 172563,
-  "game": "sportloto-5-36",
-  "game_name": "Спортлото «5 из 36»",
-  "source_url": "https://www.stoloto.ru/5x36plus/archive",
-  "rounds": [
-   {
-    "main": [
-     8,
-     10,
-     19,
-     24,
-     30
-    ],
-    "extra": [
-     2
-    ],
-    "extra_labels": [
-     "Бонус"
-    ]
-   }
-  ],
-  "extra_text": "Время тиража: 14:00 (московское время)",
-  "next_jackpot": "3 000 000 ₽"
- },
- {
-  "date": "2026-12-30",
-  "draw_no": 172562,
-  "game": "sportloto-5-36",
-  "game_name": "Спортлото «5 из 36»",
-  "source_url": "https://www.stoloto.ru/5x36plus/archive",
-  "rounds": [
-   {
-    "main": [
-     5,
-     10,
-     11,
-     14,
-     35
-    ],
-    "extra": [
-     1
-    ],
-    "extra_labels": [
-     "Бонус"
-    ]
-   }
-  ],
-  "extra_text": "Время тиража: 13:45 (московское время)",
   "next_jackpot": "3 000 000 ₽"
  }
 ]
