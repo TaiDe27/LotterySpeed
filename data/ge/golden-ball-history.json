@@ -1,7 +1,26 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 2992,
+  "rounds": [
+   {
+    "main": [
+     6,
+     12,
+     19,
+     26,
+     32
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 2991,
+  "game": "golden-ball",
+  "game_name": "ოქროს ბურთი",
   "rounds": [
    {
     "main": [
@@ -14,7 +33,9 @@
     "extra": [],
     "extra_labels": []
    }
-  ]
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://lotto.ge/"
  },
  {
   "date": "2026-12-28",
