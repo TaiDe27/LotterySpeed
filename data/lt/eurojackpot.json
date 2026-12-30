@@ -22,7 +22,7 @@
    ]
   }
  ],
- "source_url": "https://loto.lt/lt/statistic/eurojackpot",
+ "source_url": "https://www.lotteryextreme.com/eurojackpot/results",
  "extra_text": "Džokeris: 15447",
  "prize_breakdown": [
   {
@@ -85,5 +85,6 @@
    "winners": 2223,
    "prize_per_winner": "10,10 €"
   }
- ]
+ ],
+ "scraped_at": "2026-12-30T06:11:01+00:00"
 }
