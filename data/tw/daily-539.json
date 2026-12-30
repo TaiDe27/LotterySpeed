@@ -23,7 +23,5 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://lotto.ctbcbank.com/result_all.htm",
- "scraped_at": "2026-12-30T20:52+08:00-live-setn",
- "provisional": true,
- "source": "live"
+ "scraped_at": "2026-12-30T14:05:39+00:00"
 }
