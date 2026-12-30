@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gépi húzás",
+    "main": [
+     7,
+     14,
+     20,
+     21,
+     30,
+     32,
+     35
+    ],
+    "extra": []
+   },
+   {
+    "label": "Kézi húzás",
+    "main": [
+     9,
+     15,
+     17,
+     21,
+     27,
+     30,
+     35
+    ],
+    "extra": []
+   }
+  ],
+  "devretti": true,
+  "provisional": true
+ },
+ {
   "date": "2026-12-23",
   "draw_no": null,
   "rounds": [
