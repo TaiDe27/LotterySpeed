@@ -14,11 +14,14 @@
     "extra": []
    }
   ],
+  "extra_text": "Pozo Revancha: 21.557.019,00",
   "provisional": true
  },
  {
   "date": "2026-12-23",
   "draw_no": null,
+  "game": "5-de-oro-revancha",
+  "game_name": "5 de Oro Revancha",
   "rounds": [
    {
     "main": [
@@ -31,7 +34,9 @@
     "extra": []
    }
   ],
-  "extra_text": "Pozo Revancha: 13.255.429,00"
+  "extra_text": "Pozo Revancha: 13.255.429,00",
+  "source_url": "https://www.loteria.gub.uy/extractosweb/20261223o.pdf",
+  "next_draw_date": "2026-12-28"
  },
  {
   "date": "2026-12-20",

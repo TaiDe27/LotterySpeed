@@ -20,9 +20,8 @@
    ]
   }
  ],
- "provisional": true,
- "source": "live",
- "source_url": "https://www.youtube.com/watch?v=bblMp8CfUbg",
- "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-29T01:16:12+00:00"
+ "source_url": "https://www.loteria.gub.uy/extractosweb/20261228o.pdf",
+ "extra_text": "Pozo de Oro: 77.341.062,37 · Pozo de Plata: 1.173.744,00",
+ "next_draw_date": "2026-12-31",
+ "scraped_at": "2026-12-30T00:23:15+00:00"
 }

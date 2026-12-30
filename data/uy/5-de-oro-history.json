@@ -19,11 +19,14 @@
     ]
    }
   ],
+  "extra_text": "Pozo de Oro: 77.341.062,37 · Pozo de Plata: 1.173.744,00",
   "provisional": true
  },
  {
   "date": "2026-12-23",
   "draw_no": null,
+  "game": "5-de-oro",
+  "game_name": "5 de Oro",
   "rounds": [
    {
     "main": [
@@ -41,7 +44,9 @@
     ]
    }
   ],
-  "extra_text": "Pozo de Oro: 64.766.351,65 · Pozo de Plata: 887.479,50"
+  "source_url": "https://www.loteria.gub.uy/extractosweb/20261223o.pdf",
+  "extra_text": "Pozo de Oro: 64.766.351,65 · Pozo de Plata: 887.479,50",
+  "next_draw_date": "2026-12-28"
  },
  {
   "date": "2026-12-20",
