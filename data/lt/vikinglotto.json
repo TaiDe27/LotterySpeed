@@ -21,7 +21,7 @@
    ]
   }
  ],
- "source_url": "https://loto.lt/lt/statistic/vikinglotto",
+ "source_url": "https://wgl-eu.com/lottery/europe/lithuania/vikinglotto",
  "prize_breakdown": [
   {
    "tier": "6+1",
@@ -68,5 +68,6 @@
    "winners": 15265,
    "prize_per_winner": "3,00 €"
   }
- ]
+ ],
+ "scraped_at": "2026-12-31T05:58:36+00:00"
 }
