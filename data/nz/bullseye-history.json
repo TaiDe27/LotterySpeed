@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 6272,
+  "rounds": [
+   {
+    "main": [
+     2,
+     5,
+     3,
+     5,
+     1,
+     6
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Bullseye number: 253516"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 6271,
   "rounds": [

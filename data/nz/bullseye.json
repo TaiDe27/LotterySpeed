@@ -1,27 +1,27 @@
 {
- "date": "2026-12-30",
- "draw_no": 6271,
+ "date": "2026-12-31",
+ "draw_no": 6272,
  "game": "bullseye",
  "game_name": "Bullseye",
  "rounds": [
   {
    "main": [
-    3,
-    8,
+    2,
     5,
-    7,
-    4,
-    8
+    3,
+    5,
+    1,
+    6
    ],
    "extra": []
   }
  ],
- "extra_text": "Bullseye number: 385748",
+ "extra_text": "Bullseye number: 253516",
  "prize_breakdown": [
   {
    "tier": "Division 1",
-   "winners": 1,
-   "prize_per_winner": "$160,000.00"
+   "winners": 0,
+   "prize_per_winner": "Rollover"
   },
   {
    "tier": "Division 2",
@@ -30,25 +30,25 @@
   },
   {
    "tier": "Division 3",
-   "winners": 2,
-   "prize_per_winner": "$594.00"
+   "winners": 3,
+   "prize_per_winner": "$316.00"
   },
   {
    "tier": "Division 4",
-   "winners": 14,
-   "prize_per_winner": "$169.00"
+   "winners": 18,
+   "prize_per_winner": "$105.00"
   },
   {
    "tier": "Division 5",
-   "winners": 164,
-   "prize_per_winner": "$36.00"
+   "winners": 255,
+   "prize_per_winner": "$19.00"
   },
   {
    "tier": "Division 6",
-   "winners": 1813,
+   "winners": 2161,
    "prize_per_winner": "Bonus Ticket"
   }
  ],
  "source_url": "https://mylotto.co.nz/results/bullseye",
- "scraped_at": "2026-12-30T18:56:35+00:00"
+ "scraped_at": "2026-12-31T18:56:33+00:00"
 }
