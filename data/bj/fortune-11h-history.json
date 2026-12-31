@@ -1,7 +1,26 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 337,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     21,
+     33,
+     62,
+     81,
+     88
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 334,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
   "rounds": [
    {
     "label": "Gagnants",
@@ -14,7 +33,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://lnbloto.bj/results"
  },
  {
   "date": "2026-12-28",
@@ -230,6 +250,406 @@
      51,
      54,
      56
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 298,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     52,
+     56,
+     61,
+     72,
+     74
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 295,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     8,
+     59,
+     65,
+     77,
+     88
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 292,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     16,
+     24,
+     62,
+     73,
+     85
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": 289,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     17,
+     36,
+     50,
+     56,
+     74
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": 286,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     23,
+     24,
+     45,
+     66,
+     85
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-30",
+  "draw_no": 283,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     29,
+     33,
+     34,
+     62,
+     82
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-27",
+  "draw_no": 280,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     32,
+     33,
+     35,
+     60,
+     84
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-26",
+  "draw_no": 277,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     3,
+     26,
+     54,
+     66,
+     84
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-24",
+  "draw_no": 274,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     21,
+     22,
+     40,
+     63,
+     65
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-23",
+  "draw_no": 271,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     7,
+     11,
+     19,
+     38,
+     47
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-20",
+  "draw_no": 268,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     11,
+     15,
+     16,
+     62,
+     86
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-19",
+  "draw_no": 265,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     23,
+     45,
+     60,
+     61,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-17",
+  "draw_no": 262,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     9,
+     19,
+     53,
+     73,
+     83
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-16",
+  "draw_no": 259,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     3,
+     16,
+     39,
+     41,
+     80
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-13",
+  "draw_no": 256,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     1,
+     2,
+     26,
+     30,
+     63
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-12",
+  "draw_no": 253,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     11,
+     29,
+     55,
+     75,
+     88
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-10",
+  "draw_no": 250,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     17,
+     33,
+     53,
+     55,
+     62
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-09",
+  "draw_no": 247,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     8,
+     10,
+     20,
+     56,
+     79
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-06",
+  "draw_no": 244,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     22,
+     27,
+     56,
+     66,
+     77
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-11-05",
+  "draw_no": 241,
+  "game": "fortune-11h",
+  "game_name": "Loto 5/90 Fortune 11H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     10,
+     12,
+     37,
+     68,
+     73
     ],
     "extra": []
    }
