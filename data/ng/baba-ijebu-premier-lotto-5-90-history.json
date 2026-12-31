@@ -1,6 +1,126 @@
 [
  {
   "date": "2026-12-31",
+  "draw_time": "20:15",
+  "draw_name": "International",
+  "winning": [
+   81,
+   13,
+   29,
+   55,
+   19
+  ],
+  "machine": [
+   8,
+   18,
+   78,
+   31,
+   44
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "International",
+    "main": [
+     81,
+     13,
+     29,
+     55,
+     19
+    ],
+    "extra": [
+     8,
+     18,
+     78,
+     31,
+     44
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "15:45",
+  "draw_name": "Diamond",
+  "winning": [
+   44,
+   25,
+   66,
+   14,
+   74
+  ],
+  "machine": [
+   60,
+   16,
+   15,
+   35,
+   49
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Diamond",
+    "main": [
+     44,
+     25,
+     66,
+     14,
+     74
+    ],
+    "extra": [
+     60,
+     16,
+     15,
+     35,
+     49
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "12:45",
+  "draw_name": "Fairchance",
+  "winning": [
+   17,
+   12,
+   51,
+   15,
+   22
+  ],
+  "machine": [
+   85,
+   35,
+   81,
+   38,
+   83
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Fairchance",
+    "main": [
+     17,
+     12,
+     51,
+     15,
+     22
+    ],
+    "extra": [
+     85,
+     35,
+     81,
+     38,
+     83
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live"
+ },
+ {
+  "date": "2026-12-31",
   "draw_time": "09:45",
   "draw_name": "Peoples",
   "winning": [

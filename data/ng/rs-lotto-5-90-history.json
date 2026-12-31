@@ -1,6 +1,126 @@
 [
  {
   "date": "2026-12-31",
+  "draw_time": "16:30",
+  "draw_name": "Abia Special",
+  "winning": [
+   54,
+   70,
+   25,
+   64,
+   2
+  ],
+  "machine": [
+   17,
+   55,
+   60,
+   44,
+   81
+  ],
+  "extra": [
+   28,
+   19
+  ],
+  "rounds": [
+   {
+    "label": "Abia Special",
+    "main": [
+     54,
+     70,
+     25,
+     64,
+     2
+    ],
+    "extra": [
+     28,
+     19
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "14:30",
+  "draw_name": "Akwa Ibom Special",
+  "winning": [
+   66,
+   38,
+   34,
+   21,
+   54
+  ],
+  "machine": [
+   80,
+   85,
+   50,
+   2,
+   23
+  ],
+  "extra": [
+   75,
+   3
+  ],
+  "rounds": [
+   {
+    "label": "Akwa Ibom Special",
+    "main": [
+     66,
+     38,
+     34,
+     21,
+     54
+    ],
+    "extra": [
+     75,
+     3
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "12:30",
+  "draw_name": "Clubmaster's",
+  "winning": [
+   36,
+   43,
+   88,
+   47,
+   41
+  ],
+  "machine": [
+   29,
+   4,
+   54,
+   86,
+   37
+  ],
+  "extra": [
+   79,
+   85
+  ],
+  "rounds": [
+   {
+    "label": "Clubmaster's",
+    "main": [
+     36,
+     43,
+     88,
+     47,
+     41
+    ],
+    "extra": [
+     79,
+     85
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-31",
   "draw_time": "09:50",
   "draw_name": "R&S Special",
   "winning": [

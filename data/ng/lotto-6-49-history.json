@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_time": "17:00",
+  "draw_name": null,
+  "winning": [
+   5,
+   11,
+   13,
+   20,
+   21,
+   40
+  ],
+  "machine": [],
+  "extra": [],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     11,
+     13,
+     20,
+     21,
+     40
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.businesslist.com.ng/nationallottery/result/lotto649",
+  "draw_no": 1503
+ },
+ {
   "date": "2026-12-30",
   "draw_time": "17:00",
   "draw_name": null,

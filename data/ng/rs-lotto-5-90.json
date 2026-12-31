@@ -1,38 +1,38 @@
 {
  "date": "2026-12-31",
- "draw_time": "09:50",
- "draw_name": "R&S Special",
+ "draw_time": "16:30",
+ "draw_name": "Abia Special",
  "winning": [
-  85,
-  43,
-  46,
-  31,
-  25
+  54,
+  70,
+  25,
+  64,
+  2
  ],
  "machine": [
-  27,
-  35,
-  12,
-  90,
-  56
+  17,
+  55,
+  60,
+  44,
+  81
  ],
  "extra": [
-  63,
-  48
+  28,
+  19
  ],
  "rounds": [
   {
-   "label": "R&S Special",
+   "label": "Abia Special",
    "main": [
-    85,
-    43,
-    46,
-    31,
-    25
+    54,
+    70,
+    25,
+    64,
+    2
    ],
    "extra": [
-    63,
-    48
+    28,
+    19
    ]
   }
  ],
@@ -40,7 +40,7 @@
  "game": "rs-lotto-5-90",
  "game_name": "R&S Lotto 5/90",
  "operator": "R & S Lotto Limited",
- "source_name": "rslotto.com (operator) + businesslist.com.ng",
- "scraped_at": "2026-12-31-gapbuild-manual-dualcheck",
+ "source_name": "rslotto.com (operator) + lottevo.com + effi-lotto.com",
+ "scraped_at": "2026-12-31-gap-daily-dualcheck",
  "draw_no": null
 }

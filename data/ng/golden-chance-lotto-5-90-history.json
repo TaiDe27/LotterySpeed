@@ -1,6 +1,206 @@
 [
  {
   "date": "2026-12-31",
+  "draw_time": "19:55",
+  "draw_name": "Igwe",
+  "winning": [
+   43,
+   90,
+   84,
+   18,
+   77
+  ],
+  "machine": [
+   72,
+   10,
+   68,
+   66,
+   33
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Igwe",
+    "main": [
+     43,
+     90,
+     84,
+     18,
+     77
+    ],
+    "extra": [
+     72,
+     10,
+     68,
+     66,
+     33
+    ]
+   }
+  ],
+  "source_url": "https://lottoresult.com.ng/golden-chance"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "17:15",
+  "draw_name": "Success",
+  "winning": [
+   24,
+   15,
+   5,
+   13,
+   63
+  ],
+  "machine": [
+   45,
+   20,
+   26,
+   48,
+   4
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Success",
+    "main": [
+     24,
+     15,
+     5,
+     13,
+     63
+    ],
+    "extra": [
+     45,
+     20,
+     26,
+     48,
+     4
+    ]
+   }
+  ],
+  "source_url": "https://lottoresult.com.ng/golden-chance"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "15:15",
+  "draw_name": "Wazobia",
+  "winning": [
+   2,
+   42,
+   35,
+   28,
+   24
+  ],
+  "machine": [
+   55,
+   23,
+   73,
+   81,
+   53
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Wazobia",
+    "main": [
+     2,
+     42,
+     35,
+     28,
+     24
+    ],
+    "extra": [
+     55,
+     23,
+     73,
+     81,
+     53
+    ]
+   }
+  ],
+  "source_url": "https://lottoresult.com.ng/golden-chance"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "13:45",
+  "draw_name": "Noon Rush",
+  "winning": [
+   63,
+   1,
+   86,
+   45,
+   52
+  ],
+  "machine": [
+   76,
+   81,
+   44,
+   28,
+   68
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Noon Rush",
+    "main": [
+     63,
+     1,
+     86,
+     45,
+     52
+    ],
+    "extra": [
+     76,
+     81,
+     44,
+     28,
+     68
+    ]
+   }
+  ],
+  "source_url": "https://lottoresult.com.ng/golden-chance"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "12:15",
+  "draw_name": "Morning Dew",
+  "winning": [
+   52,
+   61,
+   14,
+   34,
+   7
+  ],
+  "machine": [
+   13,
+   1,
+   28,
+   59,
+   68
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Morning Dew",
+    "main": [
+     52,
+     61,
+     14,
+     34,
+     7
+    ],
+    "extra": [
+     13,
+     1,
+     28,
+     59,
+     68
+    ]
+   }
+  ],
+  "source_url": "https://lottoresult.com.ng/golden-chance"
+ },
+ {
+  "date": "2026-12-31",
   "draw_time": "09:15",
   "draw_name": "Vogue",
   "winning": [

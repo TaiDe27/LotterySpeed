@@ -1,38 +1,38 @@
 {
  "date": "2026-12-31",
- "draw_time": "09:15",
- "draw_name": "Vogue",
+ "draw_time": "19:55",
+ "draw_name": "Igwe",
  "winning": [
-  53,
-  41,
-  14,
-  77,
-  83
+  43,
+  90,
+  84,
+  18,
+  77
  ],
  "machine": [
-  17,
-  61,
-  39,
-  49,
-  79
+  72,
+  10,
+  68,
+  66,
+  33
  ],
  "extra": [],
  "rounds": [
   {
-   "label": "Vogue",
+   "label": "Igwe",
    "main": [
-    53,
-    41,
-    14,
-    77,
-    83
+    43,
+    90,
+    84,
+    18,
+    77
    ],
    "extra": [
-    17,
-    61,
-    39,
-    49,
-    79
+    72,
+    10,
+    68,
+    66,
+    33
    ]
   }
  ],
@@ -41,6 +41,6 @@
  "game_name": "Golden Chance Lotto",
  "operator": "Winners Golden Chance Venture Limited",
  "source_name": "lottoresult.com.ng + globelotto.com + awajis.com (exact agreement; operator goldenchancelotto.com bot-walled)",
- "scraped_at": "2026-12-31-gapbuild-manual-dualcheck",
+ "scraped_at": "2026-12-31-gap-daily-dualcheck",
  "draw_no": null
 }

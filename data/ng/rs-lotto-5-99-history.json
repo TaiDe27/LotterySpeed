@@ -1,6 +1,46 @@
 [
  {
   "date": "2026-12-31",
+  "draw_time": "15:30",
+  "draw_name": "Dream Naija (5/99)",
+  "winning": [
+   18,
+   53,
+   5,
+   74,
+   15
+  ],
+  "machine": [
+   48,
+   78,
+   68,
+   9,
+   51
+  ],
+  "extra": [
+   38,
+   81
+  ],
+  "rounds": [
+   {
+    "label": "Dream Naija (5/99)",
+    "main": [
+     18,
+     53,
+     5,
+     74,
+     15
+    ],
+    "extra": [
+     38,
+     81
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-31",
   "draw_time": "11:30",
   "draw_name": "Naija Star (5/99)",
   "winning": [
