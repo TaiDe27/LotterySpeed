@@ -1,30 +1,56 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-31",
  "game": "super-loto",
  "game_name": "Süper Loto",
- "draw_no": 156,
+ "draw_no": 157,
  "rounds": [
   {
    "label": null,
    "main": [
-    4,
-    27,
-    30,
-    36,
-    46,
-    58
+    13,
+    19,
+    22,
+    31,
+    39,
+    47
    ],
    "extra": []
   }
  ],
- "prize_breakdown": [],
- "jackpot": "1.391.747.101 TL",
- "devretti": null,
+ "prize_breakdown": [
+  {
+   "tier": "6 bilen",
+   "winners": 0,
+   "prize_per_winner": "Devretti"
+  },
+  {
+   "tier": "5 bilen",
+   "winners": 38,
+   "prize_per_winner": "135.896 TL"
+  },
+  {
+   "tier": "4 bilen",
+   "winners": 2453,
+   "prize_per_winner": "3.274,70 TL"
+  },
+  {
+   "tier": "3 bilen",
+   "winners": 48128,
+   "prize_per_winner": "202,65 TL"
+  },
+  {
+   "tier": "2 bilen",
+   "winners": 418038,
+   "prize_per_winner": "24,70 TL"
+  }
+ ],
+ "jackpot": "1.415.862.758 TL",
+ "devretti": true,
  "next_draw_date": null,
- "next_jackpot": null,
+ "next_jackpot": "1.415.862.758 TL",
  "next_draw_promo": null,
  "source_url": "https://www.millipiyangoonline.com/super-loto/cekilis-sonuclari",
  "provisional": true,
- "source": "live",
- "scraped_at": "2026-12-29T21:36+03:00-live-millipiyangotv-youtube"
+ "source": "official-video+dual-third-party-official-blocked",
+ "scraped_at": "2026-12-31T22:21+03:00-official-millipiyangotv-video-VhTVH8ceoOw+sosyalvadi"
 }
