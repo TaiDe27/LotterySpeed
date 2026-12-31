@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-30",
+ "game": "toto-4d",
+ "game_name": "Toto 4D",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "1st Prize",
+   "main": [
+    5,
+    4,
+    1,
+    5
+   ],
+   "extra": []
+  },
+  {
+   "label": "2nd Prize",
+   "main": [
+    5,
+    5,
+    3,
+    3
+   ],
+   "extra": []
+  },
+  {
+   "label": "3rd Prize",
+   "main": [
+    3,
+    9,
+    7,
+    2
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Draw 6233/26 · Special: 0090 1410 2231 3320 4166 4630 6327 8046 8594 9696 · Consolation: 0052 0142 0220 2312 3703 5036 6031 6422 7953 8139",
+ "prize_breakdown": [],
+ "jackpot": "RM 11,474,879.99",
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.sportstoto.com.my/results_past.asp",
+ "scraped_at": "2026-12-31T11:51:52+00:00"
+}

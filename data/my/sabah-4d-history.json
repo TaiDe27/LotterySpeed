@@ -1,0 +1,188 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     7,
+     9,
+     7,
+     1
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     2,
+     4,
+     3,
+     1
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     2,
+     3,
+     0,
+     5
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 4299/26 · Special: 2568 2764 2794 3840 5300 6280 6570 7103 9556 9704 · Consolation: 2236 4153 4273 4471 6544 6668 7103 8137 9073 9158",
+  "jackpot": "RM 7,301,618.83"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     7,
+     5,
+     2,
+     3
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     7,
+     0,
+     4,
+     1
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     8,
+     1,
+     5,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 4298/26 · Special: 0984 2041 3743 4315 4779 4975 5158 6637 7553 7734 · Consolation: 1092 1819 2138 2746 2807 4137 5786 7487 8032 8522"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     0,
+     1,
+     8,
+     8
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     3,
+     0,
+     5,
+     3
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     9,
+     5,
+     3,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 4297/26 · Special: 0721 1341 1745 5499 6233 6628 7079 9132 9303 9616 · Consolation: 1256 2208 3286 3964 4427 5240 6887 7544 7863 9583"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     5,
+     3,
+     3,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     6,
+     5,
+     5,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     2,
+     3,
+     1,
+     1
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 4296/26 · Special: 1370 2136 2150 2857 3801 5379 5460 5646 8115 9304 · Consolation: 0084 0796 1059 4906 5992 6533 7093 7352 7422 9944"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     3,
+     0,
+     0,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     3,
+     2,
+     5,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     4,
+     2,
+     1,
+     9
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 4295/26 · Special: 0241 1105 1931 3144 4041 4215 6099 7914 8031 9708 · Consolation: 0170 0632 2068 4173 4396 6236 6588 7311 8490 8845"
+ }
+]

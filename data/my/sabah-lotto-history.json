@@ -1,0 +1,123 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     7,
+     14,
+     22,
+     37,
+     38,
+     44
+    ],
+    "extra": [
+     15
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw 4299/26",
+  "jackpot": "RM 503,206.83"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     12,
+     22,
+     33,
+     34,
+     35,
+     39
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw 4298/26"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     22,
+     25,
+     28,
+     29,
+     30,
+     31
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw 4297/26"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     2,
+     10,
+     13,
+     23,
+     29,
+     42
+    ],
+    "extra": [
+     27
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw 4296/26"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     1,
+     11,
+     17,
+     20,
+     38,
+     39
+    ],
+    "extra": [
+     36
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw 4295/26"
+ }
+]

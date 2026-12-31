@@ -1,0 +1,481 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 8364,
+  "rounds": [
+   {
+    "label": "21:00",
+    "main": [
+     2,
+     6,
+     1
+    ],
+    "extra": [],
+    "digits": "261"
+   }
+  ],
+  "session": "night"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 8363,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "sunset",
+  "rounds": [
+   {
+    "label": "18:00",
+    "main": [
+     3,
+     2,
+     5
+    ],
+    "extra": [],
+    "digits": "325"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 2,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 4,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 8362,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "14:00",
+    "main": [
+     0,
+     6,
+     5
+    ],
+    "extra": [],
+    "digits": "065"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 4,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 4,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 8361,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "night",
+  "rounds": [
+   {
+    "label": "21:00",
+    "main": [
+     1,
+     5,
+     3
+    ],
+    "extra": [],
+    "digits": "153"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 2,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 8360,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "sunset",
+  "rounds": [
+   {
+    "label": "18:00",
+    "main": [
+     7,
+     7,
+     8
+    ],
+    "extra": [],
+    "digits": "778"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 0,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 8359,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "14:00",
+    "main": [
+     6,
+     7,
+     0
+    ],
+    "extra": [],
+    "digits": "670"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 17,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 8358,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "night",
+  "rounds": [
+   {
+    "label": "21:00",
+    "main": [
+     2,
+     2,
+     3
+    ],
+    "extra": [],
+    "digits": "223"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 2,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 8357,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "sunset",
+  "rounds": [
+   {
+    "label": "18:00",
+    "main": [
+     1,
+     5,
+     3
+    ],
+    "extra": [],
+    "digits": "153"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 3,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 8356,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "14:00",
+    "main": [
+     9,
+     8,
+     9
+    ],
+    "extra": [],
+    "digits": "989"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 2,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 8355,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "night",
+  "rounds": [
+   {
+    "label": "21:00",
+    "main": [
+     1,
+     2,
+     3
+    ],
+    "extra": [],
+    "digits": "123"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 1,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 8354,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "sunset",
+  "rounds": [
+   {
+    "label": "18:00",
+    "main": [
+     5,
+     1,
+     7
+    ],
+    "extra": [],
+    "digits": "517"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 2,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 5,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 2,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 8353,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "14:00",
+    "main": [
+     0,
+     6,
+     0
+    ],
+    "extra": [],
+    "digits": "060"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 9,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ }
+]

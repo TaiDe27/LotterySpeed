@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "game": "atlantic-49",
+ "game_name": "Atlantic 49",
+ "rounds": [
+  {
+   "main": [
+    6,
+    12,
+    27,
+    37,
+    38,
+    45
+   ],
+   "extra": [
+    35
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://www.alc.ca/content/alc/en/winning-numbers.html",
+ "jackpot": "$1,000,000",
+ "next_jackpot": "$1,000,000",
+ "prize_breakdown": [
+  {
+   "tier": "tlantic49 6/6",
+   "winners": 0,
+   "prize_per_winner": "$1,000,000"
+  },
+  {
+   "tier": "tlantic49 5/6+Bonus",
+   "winners": 0,
+   "prize_per_winner": "$64,900"
+  },
+  {
+   "tier": "tlantic49 5/6",
+   "winners": 3,
+   "prize_per_winner": "$649"
+  },
+  {
+   "tier": "tlantic49 4/6",
+   "winners": 198,
+   "prize_per_winner": "$64"
+  },
+  {
+   "tier": "tlantic49 3/6",
+   "winners": 3569,
+   "prize_per_winner": "$6"
+  },
+  {
+   "tier": "tlantic49 2/6+Bonus",
+   "winners": 2448,
+   "prize_per_winner": "$4"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

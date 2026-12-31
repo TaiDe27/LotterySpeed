@@ -1,0 +1,92 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 208,
+  "rounds": [
+   {
+    "label": "Napoli",
+    "main": [
+     2,
+     23,
+     29,
+     59,
+     48
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 207,
+  "rounds": [
+   {
+    "label": "Napoli",
+    "main": [
+     53,
+     5,
+     83,
+     10,
+     64
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 206,
+  "rounds": [
+   {
+    "label": "Napoli",
+    "main": [
+     47,
+     36,
+     10,
+     40,
+     67
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 205,
+  "rounds": [
+   {
+    "label": "Napoli",
+    "main": [
+     19,
+     59,
+     30,
+     43,
+     61
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 204,
+  "rounds": [
+   {
+    "label": "Napoli",
+    "main": [
+     84,
+     34,
+     83,
+     72,
+     24
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ }
+]

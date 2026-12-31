@@ -1,0 +1,495 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 6188,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     9,
+     14,
+     17,
+     18,
+     20
+    ],
+    "extra": [
+     20
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 23:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6187,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     3,
+     5,
+     6,
+     8,
+     11,
+     12,
+     13,
+     19,
+     20
+    ],
+    "extra": [
+     14
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 22:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6186,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     12,
+     16,
+     18
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 21:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6185,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     4,
+     5,
+     7,
+     8,
+     10,
+     11,
+     14,
+     16,
+     18
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 20:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6184,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     2,
+     6,
+     7,
+     10,
+     12,
+     13,
+     14,
+     16,
+     18
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 19:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6183,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     13,
+     15,
+     19
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 18:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6182,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     2,
+     5,
+     6,
+     11,
+     12,
+     14,
+     17,
+     18,
+     20
+    ],
+    "extra": [
+     18
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 17:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6181,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     6,
+     7,
+     8,
+     9,
+     13,
+     14,
+     17,
+     19,
+     20
+    ],
+    "extra": [
+     19
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 16:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6180,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     3,
+     4,
+     5,
+     9,
+     12,
+     13,
+     14,
+     15,
+     17
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 15:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6179,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     6,
+     8,
+     9,
+     10,
+     15,
+     16,
+     17,
+     18,
+     20
+    ],
+    "extra": [
+     14
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 14:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6178,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     2,
+     3,
+     4,
+     9,
+     10,
+     13,
+     15,
+     19,
+     20
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 13:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6177,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     6,
+     7,
+     10,
+     11,
+     12,
+     15,
+     17,
+     18,
+     20
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 12:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6176,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     7,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     18,
+     20
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 11:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6175,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     5,
+     6,
+     7,
+     10,
+     11,
+     13,
+     17,
+     18,
+     19
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 10:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6174,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     7,
+     8,
+     9,
+     10,
+     12,
+     16,
+     17,
+     18,
+     20
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 09:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6173,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     2,
+     9,
+     10,
+     11,
+     13,
+     17,
+     18,
+     19,
+     20
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 08:00"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 6172,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     3,
+     4,
+     7,
+     12,
+     14,
+     15,
+     16,
+     17,
+     20
+    ],
+    "extra": [
+     17
+    ],
+    "extra_labels": [
+     "Numerone"
+    ]
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Concorso delle ore 07:00"
+ }
+]

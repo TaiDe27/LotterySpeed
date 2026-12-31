@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 3181,
+ "game": "pick-4-west",
+ "game_name": "Pick 4 (West)",
+ "rounds": [
+  {
+   "main": [
+    4,
+    3,
+    2,
+    6
+   ]
+  }
+ ],
+ "source_url": "https://lottospot.ca/draw-games/results",
+ "jackpot": "$5,000",
+ "prize_breakdown": [
+  {
+   "tier": "Straight (exact order)",
+   "winners": 0,
+   "prize_per_winner": "$5,000"
+  },
+  {
+   "tier": "4-Way Box (any order) ",
+   "winners": 0,
+   "prize_per_winner": "$1,250"
+  },
+  {
+   "tier": "6-Way Box (any order) ",
+   "winners": 0,
+   "prize_per_winner": "$800"
+  },
+  {
+   "tier": "12-Way Box (any order) ",
+   "winners": 0,
+   "prize_per_winner": "$400"
+  },
+  {
+   "tier": "24-Way Box (any order) ",
+   "winners": 11,
+   "prize_per_winner": "$200"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

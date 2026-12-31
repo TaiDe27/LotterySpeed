@@ -1,0 +1,603 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 1492,
+  "rounds": [
+   {
+    "label": "Pozo Millonario",
+    "main": [
+     2,
+     16,
+     18,
+     20,
+     21,
+     27,
+     30
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Número de la Suerte"
+    ]
+   }
+  ],
+  "extra_text": "Sorteos adicionales Sueldazo publicados por Lotería de Concepción"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 1491,
+  "game": "al-fin-le-achunte",
+  "game_name": "Al Fin Le Achunté",
+  "rounds": [
+   {
+    "label": "Pozo Millonario",
+    "main": [
+     2,
+     9,
+     17,
+     21,
+     24,
+     25,
+     27
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Número de la Suerte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos + N° de la Suerte",
+    "winners": 1,
+    "prize_per_winner": "$115.590"
+   },
+   {
+    "tier": "6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "5 Aciertos + N° de la Suerte",
+    "winners": 3,
+    "prize_per_winner": "$15.120"
+   },
+   {
+    "tier": "5 Aciertos",
+    "winners": 6,
+    "prize_per_winner": "$6.650"
+   },
+   {
+    "tier": "4 Aciertos + N° de la Suerte",
+    "winners": 50,
+    "prize_per_winner": "$1.200"
+   },
+   {
+    "tier": "4 Aciertos",
+    "winners": 107,
+    "prize_per_winner": "$1.100"
+   },
+   {
+    "tier": "3 Aciertos + N° de la Suerte",
+    "winners": 210,
+    "prize_per_winner": "$1.000"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/",
+  "extra_text": "Sorteos adicionales Sueldazo publicados por Lotería de Concepción",
+  "next_draw_date": "2026-12-30",
+  "next_jackpot": "$2.185 millones"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 1490,
+  "game": "al-fin-le-achunte",
+  "game_name": "Al Fin Le Achunté",
+  "rounds": [
+   {
+    "label": "Pozo Millonario",
+    "main": [
+     3,
+     7,
+     10,
+     13,
+     18,
+     22,
+     27
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Número de la Suerte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos + N° de la Suerte",
+    "winners": 1,
+    "prize_per_winner": "$1.015.820"
+   },
+   {
+    "tier": "6 Aciertos",
+    "winners": 1,
+    "prize_per_winner": "$131.150"
+   },
+   {
+    "tier": "5 Aciertos + N° de la Suerte",
+    "winners": 7,
+    "prize_per_winner": "$4.600"
+   },
+   {
+    "tier": "5 Aciertos",
+    "winners": 12,
+    "prize_per_winner": "$2.360"
+   },
+   {
+    "tier": "4 Aciertos + N° de la Suerte",
+    "winners": 63,
+    "prize_per_winner": "$1.200"
+   },
+   {
+    "tier": "4 Aciertos",
+    "winners": 81,
+    "prize_per_winner": "$1.100"
+   },
+   {
+    "tier": "3 Aciertos + N° de la Suerte",
+    "winners": 277,
+    "prize_per_winner": "$1.000"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/",
+  "extra_text": "Sorteos adicionales Sueldazo publicados por Lotería de Concepción",
+  "next_draw_date": "2026-12-27",
+  "next_jackpot": "$2.184 millones"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 1489,
+  "game": "al-fin-le-achunte",
+  "game_name": "Al Fin Le Achunté",
+  "rounds": [
+   {
+    "label": "Pozo Millonario",
+    "main": [
+     3,
+     4,
+     10,
+     13,
+     18,
+     21,
+     28
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Número de la Suerte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos + N° de la Suerte",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "5 Aciertos + N° de la Suerte",
+    "winners": 11,
+    "prize_per_winner": "$5.060"
+   },
+   {
+    "tier": "5 Aciertos",
+    "winners": 8,
+    "prize_per_winner": "$4.920"
+   },
+   {
+    "tier": "4 Aciertos + N° de la Suerte",
+    "winners": 65,
+    "prize_per_winner": "$1.200"
+   },
+   {
+    "tier": "4 Aciertos",
+    "winners": 106,
+    "prize_per_winner": "$1.100"
+   },
+   {
+    "tier": "3 Aciertos + N° de la Suerte",
+    "winners": 341,
+    "prize_per_winner": "$1.000"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/",
+  "extra_text": "Sorteos adicionales Sueldazo publicados por Lotería de Concepción",
+  "next_draw_date": "2026-12-25",
+  "next_jackpot": "$2.183 millones"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 1488,
+  "game": "al-fin-le-achunte",
+  "game_name": "Al Fin Le Achunté",
+  "rounds": [
+   {
+    "label": "Pozo Millonario",
+    "main": [
+     2,
+     7,
+     9,
+     15,
+     19,
+     24,
+     29
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Número de la Suerte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos + N° de la Suerte",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "5 Aciertos + N° de la Suerte",
+    "winners": 4,
+    "prize_per_winner": "$11.760"
+   },
+   {
+    "tier": "5 Aciertos",
+    "winners": 9,
+    "prize_per_winner": "$4.600"
+   },
+   {
+    "tier": "4 Aciertos + N° de la Suerte",
+    "winners": 35,
+    "prize_per_winner": "$1.200"
+   },
+   {
+    "tier": "4 Aciertos",
+    "winners": 123,
+    "prize_per_winner": "$1.100"
+   },
+   {
+    "tier": "3 Aciertos + N° de la Suerte",
+    "winners": 216,
+    "prize_per_winner": "$1.000"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/",
+  "extra_text": "Sorteos adicionales Sueldazo publicados por Lotería de Concepción",
+  "next_draw_date": "2026-12-23",
+  "next_jackpot": "$2.182 millones"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 1487,
+  "game": "al-fin-le-achunte",
+  "game_name": "Al Fin Le Achunté",
+  "rounds": [
+   {
+    "label": "Pozo Millonario",
+    "main": [
+     1,
+     2,
+     6,
+     12,
+     19,
+     21,
+     30
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Número de la Suerte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos + N° de la Suerte",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos",
+    "winners": 1,
+    "prize_per_winner": "$205.820"
+   },
+   {
+    "tier": "5 Aciertos + N° de la Suerte",
+    "winners": 5,
+    "prize_per_winner": "$11.840"
+   },
+   {
+    "tier": "5 Aciertos",
+    "winners": 3,
+    "prize_per_winner": "$10.840"
+   },
+   {
+    "tier": "4 Aciertos + N° de la Suerte",
+    "winners": 35,
+    "prize_per_winner": "$1.200"
+   },
+   {
+    "tier": "4 Aciertos",
+    "winners": 92,
+    "prize_per_winner": "$1.100"
+   },
+   {
+    "tier": "3 Aciertos + N° de la Suerte",
+    "winners": 172,
+    "prize_per_winner": "$1.000"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/",
+  "extra_text": "Sorteos adicionales Sueldazo publicados por Lotería de Concepción",
+  "next_draw_date": "2026-12-20",
+  "next_jackpot": "$2.181 millones"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 1486,
+  "game": "al-fin-le-achunte",
+  "game_name": "Al Fin Le Achunté",
+  "rounds": [
+   {
+    "label": "Pozo Millonario",
+    "main": [
+     3,
+     12,
+     14,
+     15,
+     17,
+     22,
+     28
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Número de la Suerte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos + N° de la Suerte",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "5 Aciertos + N° de la Suerte",
+    "winners": 7,
+    "prize_per_winner": "$6.820"
+   },
+   {
+    "tier": "5 Aciertos",
+    "winners": 6,
+    "prize_per_winner": "$5.970"
+   },
+   {
+    "tier": "4 Aciertos + N° de la Suerte",
+    "winners": 48,
+    "prize_per_winner": "$1.200"
+   },
+   {
+    "tier": "4 Aciertos",
+    "winners": 86,
+    "prize_per_winner": "$1.100"
+   },
+   {
+    "tier": "3 Aciertos + N° de la Suerte",
+    "winners": 285,
+    "prize_per_winner": "$1.000"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/",
+  "extra_text": "Sorteos adicionales Sueldazo publicados por Lotería de Concepción",
+  "next_draw_date": "2026-12-18",
+  "next_jackpot": "$2.180 millones"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 1485,
+  "game": "al-fin-le-achunte",
+  "game_name": "Al Fin Le Achunté",
+  "rounds": [
+   {
+    "label": "Pozo Millonario",
+    "main": [
+     2,
+     11,
+     18,
+     19,
+     25,
+     27,
+     28
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Número de la Suerte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos + N° de la Suerte",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "5 Aciertos + N° de la Suerte",
+    "winners": 2,
+    "prize_per_winner": "$21.410"
+   },
+   {
+    "tier": "5 Aciertos",
+    "winners": 8,
+    "prize_per_winner": "$4.810"
+   },
+   {
+    "tier": "4 Aciertos + N° de la Suerte",
+    "winners": 41,
+    "prize_per_winner": "$1.200"
+   },
+   {
+    "tier": "4 Aciertos",
+    "winners": 86,
+    "prize_per_winner": "$1.100"
+   },
+   {
+    "tier": "3 Aciertos + N° de la Suerte",
+    "winners": 207,
+    "prize_per_winner": "$1.000"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/",
+  "extra_text": "Sorteos adicionales Sueldazo publicados por Lotería de Concepción",
+  "next_draw_date": "2026-12-16",
+  "next_jackpot": "$2.179 millones"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 1484,
+  "game": "al-fin-le-achunte",
+  "game_name": "Al Fin Le Achunté",
+  "rounds": [
+   {
+    "label": "Pozo Millonario",
+    "main": [
+     7,
+     8,
+     9,
+     11,
+     12,
+     16,
+     22
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Número de la Suerte"
+    ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos + N° de la Suerte",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "5 Aciertos + N° de la Suerte",
+    "winners": 1,
+    "prize_per_winner": "$34.410"
+   },
+   {
+    "tier": "5 Aciertos",
+    "winners": 9,
+    "prize_per_winner": "$3.430"
+   },
+   {
+    "tier": "4 Aciertos + N° de la Suerte",
+    "winners": 27,
+    "prize_per_winner": "$1.200"
+   },
+   {
+    "tier": "4 Aciertos",
+    "winners": 98,
+    "prize_per_winner": "$1.100"
+   },
+   {
+    "tier": "3 Aciertos + N° de la Suerte",
+    "winners": 178,
+    "prize_per_winner": "$1.000"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/",
+  "extra_text": "Sorteos adicionales Sueldazo publicados por Lotería de Concepción",
+  "next_draw_date": "2026-12-13",
+  "next_jackpot": "$2.178 millones"
+ }
+]

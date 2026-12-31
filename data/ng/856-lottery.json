@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-30",
+ "draw_time": "20:56",
+ "draw_name": "Night",
+ "winning": [
+  9,
+  23,
+  47,
+  48,
+  51
+ ],
+ "machine": [],
+ "extra": [],
+ "rounds": [
+  {
+   "label": "Night",
+   "main": [
+    9,
+    23,
+    47,
+    48,
+    51
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://www.magayo.com/lotto/nigeria/afrimillions-856-lottery-night-results/",
+ "game": "856-lottery",
+ "game_name": "856 Lottery",
+ "operator": "AfriMillions (Afri-Millions Limited)",
+ "source_name": "magayo.com (cross-checked vs worldlotterystats.com history; operator afrimillions.com results not machine-readable)",
+ "scraped_at": "2026-12-31-gapbuild-manual-dualcheck",
+ "jackpot": "NGN 85,600,000",
+ "draw_no": null
+}

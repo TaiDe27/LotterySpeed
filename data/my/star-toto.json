@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-30",
+ "game": "star-toto",
+ "game_name": "Star Toto 6/50",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "Winning numbers",
+   "main": [
+    8,
+    35,
+    37,
+    39,
+    41,
+    49
+   ],
+   "extra": [
+    36
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "extra_text": "Draw 6233/26",
+ "prize_breakdown": [],
+ "jackpot": "RM 1,754,685.98",
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.sportstoto.com.my/results_past.asp",
+ "scraped_at": "2026-12-31T11:51:52+00:00"
+}

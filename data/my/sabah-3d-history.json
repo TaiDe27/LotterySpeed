@@ -1,0 +1,172 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     3,
+     8,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     8,
+     0,
+     2
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     2,
+     5,
+     9
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 4299/26"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     3,
+     5,
+     5
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     4,
+     1,
+     2
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     0,
+     9,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 4298/26"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     9,
+     9,
+     8
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     7,
+     2,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     8,
+     7,
+     2
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 4297/26"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     7,
+     8,
+     0
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     6,
+     2,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     6,
+     9,
+     8
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 4296/26"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     6,
+     3,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     2,
+     8,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     5,
+     7,
+     8
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 4295/26"
+ }
+]

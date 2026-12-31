@@ -1,0 +1,63 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     1,
+     7,
+     8,
+     41,
+     43,
+     46
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "extra_text": "Draw 6233/26",
+  "jackpot": "RM 5,217,102.06"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     16,
+     20,
+     32,
+     36,
+     45,
+     54
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "extra_text": "Draw 6232/26"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     23,
+     33,
+     35,
+     41,
+     44,
+     51
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ],
+  "extra_text": "Draw 6231/26"
+ }
+]

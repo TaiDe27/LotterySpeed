@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "game": "bc-49",
+ "game_name": "BC/49",
+ "rounds": [
+  {
+   "main": [
+    2,
+    4,
+    5,
+    9,
+    28,
+    42
+   ],
+   "extra": [
+    29
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://lottevo.com/lotteries/british-columbia-bc-49",
+ "extra_text": "Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

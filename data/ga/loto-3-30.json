@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-30",
+ "game": "loto-3-30",
+ "game_name": "Loto 3/30",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    2,
+    11,
+    30
+   ],
+   "extra": [],
+   "extra_labels": []
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": null,
+ "source_url": "https://www.pmug.ga/draw-games/results",
+ "scraped_at": "2026-12-31T11:53:42+00:00"
+}

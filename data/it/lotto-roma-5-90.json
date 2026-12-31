@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-30",
+ "game": "lotto-roma-5-90",
+ "game_name": "Lotto Roma",
+ "draw_no": 208,
+ "rounds": [
+  {
+   "label": "Roma",
+   "main": [
+    61,
+    53,
+    58,
+    84,
+    7
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": null,
+ "source_url": "https://www.lotto-italia.it/lotto/estratti-ruote",
+ "scraped_at": "2026-12-31T11:49:03+00:00"
+}

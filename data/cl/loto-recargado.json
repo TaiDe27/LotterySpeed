@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-29",
+ "draw_no": 5523,
+ "game": "loto-recargado",
+ "game_name": "Loto Recargado",
+ "rounds": [
+  {
+   "label": "Loto Recargado",
+   "main": [
+    4,
+    11,
+    18,
+    24,
+    29,
+    34
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://chilenoticias.cl/loteria/loto/",
+ "scraped_at": "2026-12-31T12:01:50+00:00"
+}

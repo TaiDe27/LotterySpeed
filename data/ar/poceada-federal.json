@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 5860,
+ "game": "poceada-federal",
+ "game_name": "Poceada Federal",
+ "rounds": [
+  {
+   "label": "Poceada Federal",
+   "main": [
+    9,
+    14,
+    15,
+    19,
+    24,
+    35,
+    42,
+    48,
+    49,
+    51,
+    53,
+    61,
+    67,
+    68,
+    69,
+    72,
+    83,
+    85,
+    88,
+    99
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "1° Premio",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "2° Premio",
+   "winners": 1,
+   "prize_per_winner": "$1.572.952,50"
+  },
+  {
+   "tier": "3° Premio",
+   "winners": 6,
+   "prize_per_winner": "$70.147,50"
+  }
+ ],
+ "source_url": "https://apps.loteriasantafe.gov.ar/Extractos/paginas/mostrarPoceadaFederal.xhtml?display=0",
+ "scraped_at": "2026-12-31T12:03:14+00:00"
+}

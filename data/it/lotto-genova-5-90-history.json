@@ -1,0 +1,92 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 208,
+  "rounds": [
+   {
+    "label": "Genova",
+    "main": [
+     63,
+     88,
+     34,
+     6,
+     7
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 207,
+  "rounds": [
+   {
+    "label": "Genova",
+    "main": [
+     6,
+     79,
+     43,
+     44,
+     8
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 206,
+  "rounds": [
+   {
+    "label": "Genova",
+    "main": [
+     15,
+     84,
+     73,
+     71,
+     34
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 205,
+  "rounds": [
+   {
+    "label": "Genova",
+    "main": [
+     88,
+     87,
+     8,
+     89,
+     47
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 204,
+  "rounds": [
+   {
+    "label": "Genova",
+    "main": [
+     13,
+     23,
+     41,
+     15,
+     46
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ }
+]

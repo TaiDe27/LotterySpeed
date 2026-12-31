@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-31",
+ "draw_time": "09:45",
+ "draw_name": "Peoples",
+ "winning": [
+  81,
+  70,
+  10,
+  49,
+  76
+ ],
+ "machine": [
+  42,
+  38,
+  18,
+  79,
+  52
+ ],
+ "extra": [],
+ "rounds": [
+  {
+   "label": "Peoples",
+   "main": [
+    81,
+    70,
+    10,
+    49,
+    76
+   ],
+   "extra": [
+    42,
+    38,
+    18,
+    79,
+    52
+   ]
+  }
+ ],
+ "source_url": "https://babaijebu.live",
+ "game": "baba-ijebu-premier-lotto-5-90",
+ "game_name": "Baba Ijebu Premier Lotto",
+ "operator": "Premier Lotto Limited (Baba Ijebu)",
+ "source_name": "babaijebu.live",
+ "scraped_at": "2026-12-31-gapbuild-manual-dualcheck",
+ "draw_no": null
+}

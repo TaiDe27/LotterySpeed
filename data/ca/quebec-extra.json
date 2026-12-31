@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "game": "quebec-extra",
+ "game_name": "Extra (Québec)",
+ "rounds": [
+  {
+   "main": [
+    2,
+    7,
+    3,
+    3,
+    7,
+    1,
+    8
+   ]
+  }
+ ],
+ "source_url": "https://loteries.lotoquebec.com/en/lotteries/extra-resultats",
+ "jackpot": "$1,000,000",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

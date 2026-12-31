@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "game": "quebec-49",
+ "game_name": "Québec 49",
+ "rounds": [
+  {
+   "main": [
+    3,
+    13,
+    23,
+    24,
+    27,
+    40
+   ],
+   "extra": [
+    20
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://loteries.lotoquebec.com/en/lotteries/quebec-49-resultats",
+ "jackpot": "$2,000,000.00",
+ "prize_breakdown": [
+  {
+   "tier": "6/6",
+   "winners": 0,
+   "prize_per_winner": "$2,000,000.00"
+  },
+  {
+   "tier": "5/6+B",
+   "winners": 1,
+   "prize_per_winner": "$75,000.00"
+  },
+  {
+   "tier": "5/6",
+   "winners": 13,
+   "prize_per_winner": "$750.00"
+  },
+  {
+   "tier": "4/6",
+   "winners": 541,
+   "prize_per_winner": "$75.00"
+  },
+  {
+   "tier": "3/6",
+   "winners": 9755,
+   "prize_per_winner": "$10.00"
+  },
+  {
+   "tier": "2/6+B",
+   "winners": 6477,
+   "prize_per_winner": "$5.00"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

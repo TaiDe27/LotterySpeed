@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 3325,
+ "game": "chao-jefe-3-millones",
+ "game_name": "Chao Jefe $3.000.000",
+ "rounds": [
+  {
+   "label": "Chao Jefe $3.000.000",
+   "main": [
+    1,
+    4,
+    6,
+    9,
+    11,
+    12,
+    14,
+    15,
+    17,
+    18,
+    19,
+    21,
+    23,
+    24
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "14 Aciertos",
+   "winners": 0,
+   "prize_per_winner": "-"
+  }
+ ],
+ "source_url": "https://www.loteria.cl/",
+ "next_draw_date": "2027-01-01",
+ "scraped_at": "2026-12-31T12:01:50+00:00"
+}

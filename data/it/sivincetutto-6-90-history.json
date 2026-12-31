@@ -1,0 +1,629 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 52,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     28,
+     31,
+     49,
+     54,
+     80
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "122.079,00 €"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 51,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     12,
+     61,
+     69,
+     70,
+     78,
+     88
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 50,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     15,
+     26,
+     42,
+     43,
+     49,
+     63
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 49,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     26,
+     32,
+     58,
+     65,
+     90
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 48,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     10,
+     36,
+     66,
+     70,
+     75,
+     82
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-11-25",
+  "draw_no": 47,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     12,
+     34,
+     37,
+     66,
+     68,
+     80
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": 46,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     22,
+     39,
+     44,
+     68,
+     78,
+     83
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-11-11",
+  "draw_no": 45,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     29,
+     39,
+     40,
+     61,
+     62,
+     89
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-11-04",
+  "draw_no": 44,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     30,
+     51,
+     55,
+     61,
+     68
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-10-28",
+  "draw_no": 43,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     14,
+     35,
+     46,
+     74,
+     88
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-10-21",
+  "draw_no": 42,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     19,
+     20,
+     50,
+     62,
+     77,
+     87
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-10-14",
+  "draw_no": 41,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     26,
+     29,
+     35,
+     54,
+     68
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-10-07",
+  "draw_no": 40,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     13,
+     37,
+     40,
+     52,
+     64,
+     74
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-09-30",
+  "draw_no": 39,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     9,
+     25,
+     33,
+     56,
+     58,
+     88
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-09-23",
+  "draw_no": 38,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     14,
+     51,
+     56,
+     73,
+     85,
+     88
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-09-16",
+  "draw_no": 37,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     8,
+     11,
+     51,
+     56,
+     63
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-09-09",
+  "draw_no": 36,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     8,
+     14,
+     23,
+     45,
+     60
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-09-02",
+  "draw_no": 35,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     8,
+     16,
+     39,
+     75,
+     81
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-08-26",
+  "draw_no": 34,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     12,
+     38,
+     49,
+     57,
+     68,
+     77
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-08-19",
+  "draw_no": 33,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     8,
+     29,
+     33,
+     34,
+     63
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-08-12",
+  "draw_no": 32,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     35,
+     41,
+     48,
+     57,
+     76
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-08-05",
+  "draw_no": 31,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     6,
+     14,
+     21,
+     30,
+     73
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-07-29",
+  "draw_no": 30,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     4,
+     43,
+     59,
+     60,
+     80
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-07-22",
+  "draw_no": 29,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     35,
+     48,
+     58,
+     67,
+     87
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-07-15",
+  "draw_no": 28,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     10,
+     17,
+     27,
+     45,
+     54,
+     78
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-07-08",
+  "draw_no": 27,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     12,
+     16,
+     26,
+     40,
+     46,
+     78
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-07-01",
+  "draw_no": 26,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     21,
+     28,
+     48,
+     59,
+     89
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-06-24",
+  "draw_no": 25,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     12,
+     15,
+     35,
+     38,
+     59,
+     79
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-06-17",
+  "draw_no": 24,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     37,
+     38,
+     59,
+     67,
+     80
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-05-27",
+  "draw_no": 21,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     11,
+     21,
+     45,
+     54,
+     61
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-05-20",
+  "draw_no": 20,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     26,
+     32,
+     61,
+     70,
+     83
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-05-13",
+  "draw_no": 19,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     10,
+     20,
+     46,
+     70,
+     71
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-05-06",
+  "draw_no": 18,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     14,
+     33,
+     36,
+     55,
+     75,
+     83
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 12263,
+ "game": "loto-4",
+ "game_name": "Loto 4",
+ "session": "night",
+ "rounds": [
+  {
+   "label": "21:00",
+   "main": [
+    3,
+    19,
+    20,
+    21
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://chilenoticias.cl/loteria/loto-4/",
+ "scraped_at": "2026-12-31T12:01:50+00:00"
+}

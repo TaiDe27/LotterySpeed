@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-27",
+ "draw_no": 1386,
+ "game": "brinco-junior",
+ "game_name": "Brinco Junior Siempre Sale",
+ "rounds": [
+  {
+   "label": "Brinco Junior Siempre Sale",
+   "main": [
+    9,
+    12,
+    16,
+    30,
+    32,
+    37
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://apps.loteriasantafe.gov.ar/Extractos/paginas/mostrarBrinco.xhtml?display=0",
+ "prize_breakdown": [
+  {
+   "tier": "1° Premio",
+   "winners": 216,
+   "prize_per_winner": "$156.438,57"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:03:14+00:00"
+}

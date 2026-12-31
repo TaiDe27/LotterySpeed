@@ -1,0 +1,92 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 208,
+  "rounds": [
+   {
+    "label": "Bari",
+    "main": [
+     79,
+     58,
+     34,
+     68,
+     43
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 207,
+  "rounds": [
+   {
+    "label": "Bari",
+    "main": [
+     71,
+     65,
+     20,
+     77,
+     51
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 206,
+  "rounds": [
+   {
+    "label": "Bari",
+    "main": [
+     88,
+     42,
+     55,
+     9,
+     49
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 205,
+  "rounds": [
+   {
+    "label": "Bari",
+    "main": [
+     85,
+     29,
+     68,
+     37,
+     59
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 204,
+  "rounds": [
+   {
+    "label": "Bari",
+    "main": [
+     81,
+     9,
+     61,
+     21,
+     19
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ }
+]

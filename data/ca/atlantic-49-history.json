@@ -1,0 +1,117 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     12,
+     27,
+     37,
+     38,
+     45
+    ],
+    "extra": [
+     35
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$1,000,000"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     10,
+     29,
+     43,
+     44,
+     48
+    ],
+    "extra": [
+     46
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$1,000,000"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     12,
+     19,
+     23,
+     32,
+     36,
+     47
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$1,000,000"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     18,
+     21,
+     36,
+     37,
+     43,
+     48
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$1,000,000"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     20,
+     24,
+     25,
+     26,
+     28,
+     29
+    ],
+    "extra": [
+     38
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "jackpot": "$1,000,000"
+ }
+]

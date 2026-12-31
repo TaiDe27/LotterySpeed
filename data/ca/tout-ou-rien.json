@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "game": "tout-ou-rien",
+ "game_name": "Tout ou rien (Québec)",
+ "rounds": [
+  {
+   "main": [
+    3,
+    6,
+    7,
+    9,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    23
+   ]
+  }
+ ],
+ "source_url": "https://loteries.lotoquebec.com/en/lotteries/tout-ou-rien-resultats",
+ "jackpot": "$250,000",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

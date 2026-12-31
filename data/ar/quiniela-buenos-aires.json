@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 53354,
+ "game": "quiniela-buenos-aires",
+ "game_name": "Quiniela de la Provincia de Buenos Aires",
+ "session": "night",
+ "rounds": [
+  {
+   "label": "Nocturna 21:00",
+   "main": [
+    9283,
+    6456,
+    7640,
+    1515,
+    9463,
+    3462,
+    6697,
+    9586,
+    9868,
+    8730,
+    6706,
+    4500,
+    2867,
+    1413,
+    3866,
+    9398,
+    7421,
+    4393,
+    1843,
+    713
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Extracto (1° a 20°): 9283 · 6456 · 7640 · 1515 · 9463 · 3462 · 6697 · 9586 · 9868 · 8730 · 6706 · 4500 · 2867 · 1413 · 3866 · 9398 · 7421 · 4393 · 1843 · 0713",
+ "source_url": "https://quiniela.loteriadelaciudad.gob.ar/",
+ "scraped_at": "2026-12-31T12:03:14+00:00"
+}

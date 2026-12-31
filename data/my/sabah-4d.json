@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-30",
+ "game": "sabah-4d",
+ "game_name": "Sabah 88 4D",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "1st Prize",
+   "main": [
+    7,
+    9,
+    7,
+    1
+   ],
+   "extra": []
+  },
+  {
+   "label": "2nd Prize",
+   "main": [
+    2,
+    4,
+    3,
+    1
+   ],
+   "extra": []
+  },
+  {
+   "label": "3rd Prize",
+   "main": [
+    2,
+    3,
+    0,
+    5
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Draw 4299/26 · Special: 2568 2764 2794 3840 5300 6280 6570 7103 9556 9704 · Consolation: 2236 4153 4273 4471 6544 6668 7103 8137 9073 9158",
+ "prize_breakdown": [],
+ "jackpot": "RM 7,301,618.83",
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.diriwan88.com/",
+ "scraped_at": "2026-12-31T11:51:52+00:00"
+}

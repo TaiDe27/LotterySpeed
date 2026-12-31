@@ -1,0 +1,92 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 208,
+  "rounds": [
+   {
+    "label": "Palermo",
+    "main": [
+     6,
+     42,
+     16,
+     43,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 207,
+  "rounds": [
+   {
+    "label": "Palermo",
+    "main": [
+     56,
+     15,
+     62,
+     29,
+     65
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 206,
+  "rounds": [
+   {
+    "label": "Palermo",
+    "main": [
+     27,
+     17,
+     5,
+     81,
+     9
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 205,
+  "rounds": [
+   {
+    "label": "Palermo",
+    "main": [
+     26,
+     58,
+     22,
+     21,
+     34
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 204,
+  "rounds": [
+   {
+    "label": "Palermo",
+    "main": [
+     30,
+     9,
+     27,
+     62,
+     1
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 208,
+  "rounds": [
+   {
+    "label": "Firenze",
+    "main": [
+     25,
+     20,
+     87,
+     76,
+     72
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 207,
+  "rounds": [
+   {
+    "label": "Firenze",
+    "main": [
+     14,
+     78,
+     50,
+     84,
+     16
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 206,
+  "rounds": [
+   {
+    "label": "Firenze",
+    "main": [
+     75,
+     52,
+     12,
+     42,
+     36
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 205,
+  "rounds": [
+   {
+    "label": "Firenze",
+    "main": [
+     78,
+     36,
+     7,
+     28,
+     79
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 204,
+  "rounds": [
+   {
+    "label": "Firenze",
+    "main": [
+     80,
+     69,
+     78,
+     65,
+     64
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ }
+]

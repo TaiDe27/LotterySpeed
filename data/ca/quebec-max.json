@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-29",
+ "draw_no": null,
+ "game": "quebec-max",
+ "game_name": "Québec Max",
+ "rounds": [
+  {
+   "main": [
+    2,
+    25,
+    27,
+    28,
+    32,
+    41,
+    51
+   ],
+   "extra": [
+    37
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://loteries.lotoquebec.com/en/lotteries/quebec-max-resultats",
+ "jackpot": "$2,000,000.00",
+ "prize_breakdown": [
+  {
+   "tier": "7/7",
+   "winners": 0,
+   "prize_per_winner": "$2,000,000.00"
+  },
+  {
+   "tier": "6/7+B",
+   "winners": 0,
+   "prize_per_winner": "$200,000.00"
+  },
+  {
+   "tier": "6/7",
+   "winners": 4,
+   "prize_per_winner": "$4,000.00"
+  },
+  {
+   "tier": "5/7+B",
+   "winners": 16,
+   "prize_per_winner": "$850.00"
+  },
+  {
+   "tier": "5/7",
+   "winners": 436,
+   "prize_per_winner": "$125.00"
+  },
+  {
+   "tier": "4/7+B",
+   "winners": 752,
+   "prize_per_winner": "$50.00"
+  },
+  {
+   "tier": "4/7",
+   "winners": 10760,
+   "prize_per_winner": "$15.00"
+  },
+  {
+   "tier": "3/7+B",
+   "winners": 10734,
+   "prize_per_winner": "$15.00"
+  },
+  {
+   "tier": "3/7",
+   "winners": 111462,
+   "prize_per_winner": "Free Play"
+  },
+  {
+   "tier": "2/7+B",
+   "winners": 66360,
+   "prize_per_winner": "Free Play"
+  }
+ ],
+ "extra_text": "Québec Max million-dollar selections: 10 prizes of $1,000,000 (see official Loto-Québec results for the selections)",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

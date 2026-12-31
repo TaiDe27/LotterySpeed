@@ -1,0 +1,92 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 208,
+  "rounds": [
+   {
+    "label": "Nazionale",
+    "main": [
+     5,
+     4,
+     89,
+     83,
+     26
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 207,
+  "rounds": [
+   {
+    "label": "Nazionale",
+    "main": [
+     24,
+     46,
+     56,
+     50,
+     68
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 206,
+  "rounds": [
+   {
+    "label": "Nazionale",
+    "main": [
+     20,
+     33,
+     69,
+     37,
+     13
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 205,
+  "rounds": [
+   {
+    "label": "Nazionale",
+    "main": [
+     33,
+     56,
+     22,
+     43,
+     84
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 204,
+  "rounds": [
+   {
+    "label": "Nazionale",
+    "main": [
+     24,
+     44,
+     52,
+     56,
+     69
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ }
+]

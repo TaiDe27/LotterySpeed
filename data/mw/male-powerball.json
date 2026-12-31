@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-30",
+ "game": "male-powerball",
+ "game_name": "Male! Powerball",
+ "draw_no": 184,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    48,
+    46,
+    7,
+    5,
+    3
+   ],
+   "extra": [
+    2
+   ],
+   "extra_labels": [
+    "Powerball"
+   ]
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": "2027-01-02",
+ "next_jackpot": null,
+ "source_url": "https://www.zonselotto.co.mw/",
+ "extra_text": "Top prize: MWK 418,494,177",
+ "scraped_at": "2026-12-31T11:53:22+00:00"
+}

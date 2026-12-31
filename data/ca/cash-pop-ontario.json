@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "rounds": [
+  {
+   "main": [
+    3
+   ]
+  }
+ ],
+ "extra_text": "Night Owl 23:30 ET draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+ "session": "night_owl",
+ "game": "cash-pop-ontario",
+ "game_name": "Cash Pop (Ontario)",
+ "source_url": "https://lottevo.com/lotteries/ontario-cash-pop-1-15",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

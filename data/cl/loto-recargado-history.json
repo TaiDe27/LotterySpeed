@@ -1,0 +1,209 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": 5523,
+  "rounds": [
+   {
+    "label": "Loto Recargado",
+    "main": [
+     4,
+     11,
+     18,
+     24,
+     29,
+     34
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 5522,
+  "game": "loto-recargado",
+  "game_name": "Loto Recargado",
+  "rounds": [
+   {
+    "label": "Loto Recargado",
+    "main": [
+     11,
+     16,
+     22,
+     27,
+     29,
+     37
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 5521,
+  "game": "loto-recargado",
+  "game_name": "Loto Recargado",
+  "rounds": [
+   {
+    "label": "Loto Recargado",
+    "main": [
+     3,
+     9,
+     13,
+     14,
+     18,
+     31
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 5520,
+  "game": "loto-recargado",
+  "game_name": "Loto Recargado",
+  "rounds": [
+   {
+    "label": "Loto Recargado",
+    "main": [
+     7,
+     12,
+     18,
+     20,
+     32,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 5519,
+  "game": "loto-recargado",
+  "game_name": "Loto Recargado",
+  "rounds": [
+   {
+    "label": "Loto Recargado",
+    "main": [
+     15,
+     19,
+     31,
+     35,
+     40,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 5518,
+  "game": "loto-recargado",
+  "game_name": "Loto Recargado",
+  "rounds": [
+   {
+    "label": "Loto Recargado",
+    "main": [
+     2,
+     17,
+     24,
+     28,
+     32,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 5517,
+  "game": "loto-recargado",
+  "game_name": "Loto Recargado",
+  "rounds": [
+   {
+    "label": "Loto Recargado",
+    "main": [
+     6,
+     18,
+     20,
+     26,
+     28,
+     29
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 5516,
+  "game": "loto-recargado",
+  "game_name": "Loto Recargado",
+  "rounds": [
+   {
+    "label": "Loto Recargado",
+    "main": [
+     10,
+     13,
+     14,
+     28,
+     31,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 5515,
+  "game": "loto-recargado",
+  "game_name": "Loto Recargado",
+  "rounds": [
+   {
+    "label": "Loto Recargado",
+    "main": [
+     7,
+     26,
+     27,
+     35,
+     39,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 5514,
+  "game": "loto-recargado",
+  "game_name": "Loto Recargado",
+  "rounds": [
+   {
+    "label": "Loto Recargado",
+    "main": [
+     13,
+     15,
+     19,
+     23,
+     30,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ }
+]

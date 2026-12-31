@@ -1,0 +1,92 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 208,
+  "rounds": [
+   {
+    "label": "Cagliari",
+    "main": [
+     11,
+     38,
+     68,
+     6,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 207,
+  "rounds": [
+   {
+    "label": "Cagliari",
+    "main": [
+     47,
+     77,
+     7,
+     33,
+     55
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 206,
+  "rounds": [
+   {
+    "label": "Cagliari",
+    "main": [
+     53,
+     60,
+     34,
+     66,
+     32
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 205,
+  "rounds": [
+   {
+    "label": "Cagliari",
+    "main": [
+     7,
+     47,
+     64,
+     35,
+     73
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 204,
+  "rounds": [
+   {
+    "label": "Cagliari",
+    "main": [
+     24,
+     17,
+     59,
+     7,
+     18
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ }
+]

@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 2911,
+ "game": "western-649",
+ "game_name": "Western 6/49",
+ "rounds": [
+  {
+   "main": [
+    7,
+    11,
+    16,
+    21,
+    31,
+    37
+   ],
+   "extra": [
+    40
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://lottospot.ca/draw-games/results",
+ "jackpot": "$2,000,000",
+ "prize_breakdown": [
+  {
+   "tier": "6 of 6",
+   "winners": 0,
+   "prize_per_winner": "$2,000,000"
+  },
+  {
+   "tier": "5 of 6 + Bonus",
+   "winners": 0,
+   "prize_per_winner": "$50,000"
+  },
+  {
+   "tier": "5 of 6",
+   "winners": 9,
+   "prize_per_winner": "$500"
+  },
+  {
+   "tier": "4 of 6",
+   "winners": 592,
+   "prize_per_winner": "$50"
+  },
+  {
+   "tier": "3 of 6",
+   "winners": 9795,
+   "prize_per_winner": "$10"
+  },
+  {
+   "tier": "2 of 6 + Bonus",
+   "winners": 5648,
+   "prize_per_winner": "$3"
+  },
+  {
+   "tier": "2 of 6",
+   "winners": 64119,
+   "prize_per_winner": "$0"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "game": "quotidienne-2",
+ "game_name": "Quotidienne 2",
+ "rounds": [
+  {
+   "main": [
+    1,
+    4
+   ]
+  }
+ ],
+ "source_url": "https://loteries.lotoquebec.com/en/lotteries/la-quotidienne-resultats",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

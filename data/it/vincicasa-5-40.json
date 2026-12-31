@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-30",
+ "game": "vincicasa-5-40",
+ "game_name": "VinciCasa",
+ "draw_no": 364,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    17,
+    27,
+    29,
+    33,
+    39
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Punti 5",
+   "winners": 0,
+   "prize_per_winner": "0,00 €"
+  },
+  {
+   "tier": "Punti 4",
+   "winners": 6,
+   "prize_per_winner": "225,13 €"
+  },
+  {
+   "tier": "Punti 3",
+   "winners": 162,
+   "prize_per_winner": "29,48 €"
+  },
+  {
+   "tier": "Punti 2",
+   "winners": 2227,
+   "prize_per_winner": "2,95 €"
+  }
+ ],
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": "500.000,00 €",
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": "500.000,00 €",
+ "source_url": "https://www.vincicasa.it/archivio-estrazioni",
+ "scraped_at": "2026-12-31T11:49:03+00:00"
+}

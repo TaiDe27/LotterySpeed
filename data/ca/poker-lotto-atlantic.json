@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "game": "poker-lotto-atlantic",
+ "game_name": "Poker Lotto (Atlantic)",
+ "rounds": [
+  {
+   "main": [
+    7,
+    19,
+    45,
+    47,
+    52
+   ]
+  }
+ ],
+ "source_url": "https://www.alc.ca/content/alc/en/winning-numbers.html",
+ "jackpot": "$100,000",
+ "next_jackpot": "$100,000",
+ "prize_breakdown": [
+  {
+   "tier": "okerLotto 5/5",
+   "winners": 0,
+   "prize_per_winner": "$100,000"
+  },
+  {
+   "tier": "okerLotto 4/5",
+   "winners": 0,
+   "prize_per_winner": "$500"
+  },
+  {
+   "tier": "okerLotto 3/5",
+   "winners": 23,
+   "prize_per_winner": "$20"
+  },
+  {
+   "tier": "okerLotto 2/5",
+   "winners": 295,
+   "prize_per_winner": "$2"
+  },
+  {
+   "tier": "okerLotto RoyalFlush",
+   "winners": 0,
+   "prize_per_winner": "$10,000"
+  },
+  {
+   "tier": "okerLotto StraightFlush",
+   "winners": 0,
+   "prize_per_winner": "$1,000"
+  },
+  {
+   "tier": "okerLotto 4ofAKind",
+   "winners": 3,
+   "prize_per_winner": "$100"
+  },
+  {
+   "tier": "okerLotto FullHouse",
+   "winners": 7,
+   "prize_per_winner": "$50"
+  },
+  {
+   "tier": "okerLotto Flush",
+   "winners": 5,
+   "prize_per_winner": "$25"
+  },
+  {
+   "tier": "okerLotto Straight",
+   "winners": 19,
+   "prize_per_winner": "$15"
+  },
+  {
+   "tier": "okerLotto 3ofAKind",
+   "winners": 77,
+   "prize_per_winner": "$10"
+  },
+  {
+   "tier": "okerLotto 2Pairs",
+   "winners": 232,
+   "prize_per_winner": "$4"
+  },
+  {
+   "tier": "okerLotto PairsOfTenOrBetter",
+   "winners": 790,
+   "prize_per_winner": "$2"
+  }
+ ],
+ "extra_text": "Cards: Seven of Spades, Six of Hearts, Six of Clubs, Eight of Clubs, King of Clubs",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

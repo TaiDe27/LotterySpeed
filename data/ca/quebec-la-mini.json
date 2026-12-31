@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-25",
+ "draw_no": null,
+ "game": "quebec-la-mini",
+ "game_name": "La Mini (Québec)",
+ "rounds": [
+  {
+   "main": [
+    1,
+    4,
+    0,
+    2,
+    2,
+    4
+   ]
+  }
+ ],
+ "source_url": "https://loteries.lotoquebec.com/en/lotteries/la-mini-resultats",
+ "jackpot": "$50,000",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

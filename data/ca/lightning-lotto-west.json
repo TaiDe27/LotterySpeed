@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-31",
+ "draw_no": 976,
+ "game": "lightning-lotto-west",
+ "game_name": "Lightning Lotto (West)",
+ "rounds": [
+  {
+   "main": [
+    24,
+    36,
+    43,
+    44,
+    45,
+    47
+   ]
+  }
+ ],
+ "source_url": "https://lottospot.ca/draw-games/results",
+ "extra_text": "WCLC publishes the 5 winning numbers and the bonus number sorted together; the bonus is not identified separately in the official feed.",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

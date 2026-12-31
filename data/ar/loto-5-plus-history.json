@@ -1,0 +1,286 @@
+[
+ {
+  "date": "2026-12-26",
+  "draw_no": 1476,
+  "rounds": [
+   {
+    "label": "Loto 5 Plus",
+    "main": [
+     7,
+     11,
+     22,
+     33,
+     36
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "$50.000.000"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 1475,
+  "game": "loto-5-plus",
+  "game_name": "Loto 5 Plus",
+  "rounds": [
+   {
+    "label": "Loto 5 Plus",
+    "main": [
+     0,
+     2,
+     3,
+     20,
+     33
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto5.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 12,
+    "prize_per_winner": "$403.020,00"
+   },
+   {
+    "tier": "Tradicional — 3 Aciertos",
+    "winners": 392,
+    "prize_per_winner": "$11.720,48"
+   }
+  ],
+  "jackpot": "$50.000.000"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 1474,
+  "game": "loto-5-plus",
+  "game_name": "Loto 5 Plus",
+  "rounds": [
+   {
+    "label": "Loto 5 Plus",
+    "main": [
+     0,
+     1,
+     7,
+     9,
+     21
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto5.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 1,
+    "prize_per_winner": "$50.000.000,00"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 15,
+    "prize_per_winner": "$323.560,80"
+   },
+   {
+    "tier": "Tradicional — 3 Aciertos",
+    "winners": 530,
+    "prize_per_winner": "$8.699,51"
+   }
+  ],
+  "jackpot": "$50.000.000"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 1473,
+  "game": "loto-5-plus",
+  "game_name": "Loto 5 Plus",
+  "rounds": [
+   {
+    "label": "Loto 5 Plus",
+    "main": [
+     5,
+     20,
+     21,
+     24,
+     34
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto5.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 12,
+    "prize_per_winner": "$419.139,00"
+   },
+   {
+    "tier": "Tradicional — 3 Aciertos",
+    "winners": 385,
+    "prize_per_winner": "$12.410,87"
+   }
+  ],
+  "jackpot": "$50.000.000"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 1472,
+  "game": "loto-5-plus",
+  "game_name": "Loto 5 Plus",
+  "rounds": [
+   {
+    "label": "Loto 5 Plus",
+    "main": [
+     20,
+     24,
+     29,
+     34,
+     36
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto5.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 5,
+    "prize_per_winner": "$828.846,00"
+   },
+   {
+    "tier": "Tradicional — 3 Aciertos",
+    "winners": 248,
+    "prize_per_winner": "$15.875,07"
+   }
+  ],
+  "jackpot": "$50.000.000"
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": 1471,
+  "game": "loto-5-plus",
+  "game_name": "Loto 5 Plus",
+  "rounds": [
+   {
+    "label": "Loto 5 Plus",
+    "main": [
+     3,
+     8,
+     12,
+     18,
+     33
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto5.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 1,
+    "prize_per_winner": "$35.000.000,00"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 21,
+    "prize_per_winner": "$206.125,71"
+   },
+   {
+    "tier": "Tradicional — 3 Aciertos",
+    "winners": 841,
+    "prize_per_winner": "$4.889,66"
+   }
+  ],
+  "jackpot": "$35.000.000"
+ },
+ {
+  "date": "2026-11-14",
+  "draw_no": 1470,
+  "game": "loto-5-plus",
+  "game_name": "Loto 5 Plus",
+  "rounds": [
+   {
+    "label": "Loto 5 Plus",
+    "main": [
+     18,
+     23,
+     24,
+     28,
+     30
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto5.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 6,
+    "prize_per_winner": "$703.440,00"
+   },
+   {
+    "tier": "Tradicional — 3 Aciertos",
+    "winners": 394,
+    "prize_per_winner": "$10.176,67"
+   }
+  ],
+  "jackpot": "$35.000.000"
+ },
+ {
+  "date": "2026-11-07",
+  "draw_no": 1469,
+  "game": "loto-5-plus",
+  "game_name": "Loto 5 Plus",
+  "rounds": [
+   {
+    "label": "Loto 5 Plus",
+    "main": [
+     6,
+     9,
+     21,
+     22,
+     33
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto5.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 1,
+    "prize_per_winner": "$227.149.380,00"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 22,
+    "prize_per_winner": "$252.720,00"
+   },
+   {
+    "tier": "Tradicional — 3 Aciertos",
+    "winners": 868,
+    "prize_per_winner": "$6.085,08"
+   }
+  ],
+  "jackpot": "$35.000.000"
+ }
+]

@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "game": "keno-atlantic",
+ "game_name": "Keno Atlantic",
+ "rounds": [
+  {
+   "main": [
+    2,
+    4,
+    9,
+    12,
+    14,
+    17,
+    21,
+    22,
+    27,
+    30,
+    31,
+    32,
+    33,
+    36,
+    37,
+    38,
+    39,
+    60,
+    63,
+    64
+   ]
+  }
+ ],
+ "source_url": "https://www.alc.ca/content/alc/en/winning-numbers.html",
+ "jackpot": "$250,000",
+ "next_jackpot": "$250,000",
+ "prize_breakdown": [
+  {
+   "tier": "enoAtlantic 10/10",
+   "winners": 0,
+   "prize_per_winner": "$250,000"
+  },
+  {
+   "tier": "enoAtlantic 9/10",
+   "winners": 0,
+   "prize_per_winner": "$5,000"
+  },
+  {
+   "tier": "enoAtlantic 8/10",
+   "winners": 4,
+   "prize_per_winner": "$200"
+  },
+  {
+   "tier": "enoAtlantic 7/10",
+   "winners": 20,
+   "prize_per_winner": "$25"
+  },
+  {
+   "tier": "enoAtlantic 6/10",
+   "winners": 156,
+   "prize_per_winner": "$5"
+  },
+  {
+   "tier": "enoAtlantic 0/10",
+   "winners": 140,
+   "prize_per_winner": "$2"
+  },
+  {
+   "tier": "enoAtlantic 9/9",
+   "winners": 0,
+   "prize_per_winner": "$50,000"
+  },
+  {
+   "tier": "enoAtlantic 8/9",
+   "winners": 0,
+   "prize_per_winner": "$1,000"
+  },
+  {
+   "tier": "enoAtlantic 7/9",
+   "winners": 2,
+   "prize_per_winner": "$100"
+  },
+  {
+   "tier": "enoAtlantic 6/9",
+   "winners": 5,
+   "prize_per_winner": "$5"
+  },
+  {
+   "tier": "enoAtlantic 5/9",
+   "winners": 60,
+   "prize_per_winner": "$2"
+  },
+  {
+   "tier": "enoAtlantic 8/8",
+   "winners": 1,
+   "prize_per_winner": "$25,000"
+  },
+  {
+   "tier": "enoAtlantic 7/8",
+   "winners": 2,
+   "prize_per_winner": "$200"
+  },
+  {
+   "tier": "enoAtlantic 6/8",
+   "winners": 24,
+   "prize_per_winner": "$10"
+  },
+  {
+   "tier": "enoAtlantic 5/8",
+   "winners": 147,
+   "prize_per_winner": "$2"
+  },
+  {
+   "tier": "enoAtlantic 7/7",
+   "winners": 1,
+   "prize_per_winner": "$5,000"
+  },
+  {
+   "tier": "enoAtlantic 6/7",
+   "winners": 9,
+   "prize_per_winner": "$100"
+  },
+  {
+   "tier": "enoAtlantic 5/7",
+   "winners": 75,
+   "prize_per_winner": "$5"
+  },
+  {
+   "tier": "enoAtlantic 6/6",
+   "winners": 3,
+   "prize_per_winner": "$1,000"
+  },
+  {
+   "tier": "enoAtlantic 5/6",
+   "winners": 15,
+   "prize_per_winner": "$25"
+  },
+  {
+   "tier": "enoAtlantic 4/6",
+   "winners": 164,
+   "prize_per_winner": "$2"
+  },
+  {
+   "tier": "enoAtlantic 5/5",
+   "winners": 1,
+   "prize_per_winner": "$250"
+  },
+  {
+   "tier": "enoAtlantic 4/5",
+   "winners": 74,
+   "prize_per_winner": "$10"
+  },
+  {
+   "tier": "enoAtlantic 4/4",
+   "winners": 15,
+   "prize_per_winner": "$75"
+  },
+  {
+   "tier": "enoAtlantic 3/4",
+   "winners": 217,
+   "prize_per_winner": "$2"
+  },
+  {
+   "tier": "enoAtlantic 3/3",
+   "winners": 41,
+   "prize_per_winner": "$25"
+  },
+  {
+   "tier": "enoAtlantic 2/2",
+   "winners": 72,
+   "prize_per_winner": "$7"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

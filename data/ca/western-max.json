@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-29",
+ "draw_no": 1121,
+ "game": "western-max",
+ "game_name": "Western Max",
+ "rounds": [
+  {
+   "main": [
+    1,
+    13,
+    14,
+    15,
+    24,
+    38,
+    46
+   ],
+   "extra": [
+    29
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://lottospot.ca/draw-games/results",
+ "jackpot": "$2,000,000",
+ "prize_breakdown": [
+  {
+   "tier": "7 of 7",
+   "winners": 0,
+   "prize_per_winner": "$2,000,000"
+  },
+  {
+   "tier": "6 of 7 + Bonus",
+   "winners": 0,
+   "prize_per_winner": "$100,000"
+  },
+  {
+   "tier": "6 of 7",
+   "winners": 0,
+   "prize_per_winner": "$1,000"
+  },
+  {
+   "tier": "5 of 7 + Bonus",
+   "winners": 1,
+   "prize_per_winner": "$200"
+  },
+  {
+   "tier": "5 of 7",
+   "winners": 123,
+   "prize_per_winner": "$100"
+  },
+  {
+   "tier": "4 of 7 + Bonus",
+   "winners": 168,
+   "prize_per_winner": "$20"
+  },
+  {
+   "tier": "4 of 7",
+   "winners": 2383,
+   "prize_per_winner": "$10"
+  },
+  {
+   "tier": "3 of 7 + Bonus",
+   "winners": 2520,
+   "prize_per_winner": "$10"
+  },
+  {
+   "tier": "3 of 7",
+   "winners": 23820,
+   "prize_per_winner": "$0"
+  }
+ ],
+ "extra_text": "Western Max million-dollar selections: 14 prizes of $1,000,000 (see official LottoSpot results for the selections)",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

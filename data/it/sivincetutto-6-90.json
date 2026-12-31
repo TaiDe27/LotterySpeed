@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-30",
+ "game": "sivincetutto-6-90",
+ "game_name": "SiVinceTutto",
+ "draw_no": 52,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    5,
+    28,
+    31,
+    49,
+    54,
+    80
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "Punti 6",
+   "winners": 1,
+   "prize_per_winner": "39.309,44 €"
+  },
+  {
+   "tier": "Punti 5",
+   "winners": 2,
+   "prize_per_winner": "2.075,35 €"
+  },
+  {
+   "tier": "Punti 4",
+   "winners": 99,
+   "prize_per_winner": "101,11 €"
+  },
+  {
+   "tier": "Punti 3",
+   "winners": 1035,
+   "prize_per_winner": "36,56 €"
+  },
+  {
+   "tier": "Punti 2",
+   "winners": 6108,
+   "prize_per_winner": "5,03 €"
+  }
+ ],
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": "122.079,00 €",
+ "source_url": "https://www.sivincetutto.it/archivio-estrazioni",
+ "scraped_at": "2026-12-31T11:49:03+00:00"
+}

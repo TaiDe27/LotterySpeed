@@ -1,0 +1,27 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     25,
+     27,
+     28,
+     32,
+     41,
+     51
+    ],
+    "extra": [
+     37
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Québec Max million-dollar selections: 10 prizes of $1,000,000 (see official Loto-Québec results for the selections)",
+  "jackpot": "$2,000,000.00"
+ }
+]

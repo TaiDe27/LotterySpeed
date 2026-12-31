@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 3325,
+ "game": "super-combo-marraqueta",
+ "game_name": "Súper Combo Marraqueta",
+ "rounds": [
+  {
+   "label": "Súper Combo Marraqueta",
+   "main": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    11,
+    12,
+    13,
+    16,
+    19,
+    20,
+    21,
+    23,
+    24
+   ]
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "14 Aciertos",
+   "winners": 0,
+   "prize_per_winner": "-"
+  }
+ ],
+ "source_url": "https://www.loteria.cl/",
+ "next_draw_date": "2027-01-01",
+ "scraped_at": "2026-12-31T12:01:50+00:00"
+}

@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 53354,
+ "game": "quiniela-santa-fe",
+ "game_name": "Quiniela de Santa Fe",
+ "session": "night",
+ "rounds": [
+  {
+   "label": "Nocturna 21:00",
+   "main": [
+    773,
+    3628,
+    7702,
+    1491,
+    8599,
+    4121,
+    1464,
+    1386,
+    8594,
+    9274,
+    8611,
+    2458,
+    1581,
+    3013,
+    4318,
+    462,
+    1148,
+    6183,
+    7019,
+    3008
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Extracto (1° a 20°): 0773 · 3628 · 7702 · 1491 · 8599 · 4121 · 1464 · 1386 · 8594 · 9274 · 8611 · 2458 · 1581 · 3013 · 4318 · 0462 · 1148 · 6183 · 7019 · 3008",
+ "source_url": "https://quiniela.loteriadelaciudad.gob.ar/",
+ "scraped_at": "2026-12-31T12:03:14+00:00"
+}

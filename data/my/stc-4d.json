@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-30",
+ "game": "stc-4d",
+ "game_name": "STC 4D",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "1st Prize",
+   "main": [
+    3,
+    9,
+    0,
+    7
+   ],
+   "extra": []
+  },
+  {
+   "label": "2nd Prize",
+   "main": [
+    6,
+    9,
+    3,
+    5
+   ],
+   "extra": []
+  },
+  {
+   "label": "3rd Prize",
+   "main": [
+    0,
+    6,
+    6,
+    2
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Draw 164/26 · Special: 3780 4057 4360 9446 2756 7573 8503 6464 1260 9128 · Consolation: 8609 5600 2771 9757 6118 0379 1416 0556 4180 2661",
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://stc4d.com/results",
+ "scraped_at": "2026-12-31T11:51:52+00:00"
+}

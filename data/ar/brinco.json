@@ -29,6 +29,38 @@
    "extra": []
   }
  ],
+ "prize_breakdown": [
+  {
+   "tier": "Brinco — 1° Premio",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Brinco — 2° Premio",
+   "winners": 6,
+   "prize_per_winner": "$1.126.711,27"
+  },
+  {
+   "tier": "Brinco — 3° Premio",
+   "winners": 295,
+   "prize_per_winner": "$7.562,33"
+  },
+  {
+   "tier": "Brinco — 4° Premio",
+   "winners": 4953,
+   "prize_per_winner": "$2.080,44"
+  },
+  {
+   "tier": "Brinco — Estímulo",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Brinco Junior Siempre Sale — 1° Premio",
+   "winners": 216,
+   "prize_per_winner": "$156.438,57"
+  }
+ ],
  "source_url": "https://apps.loteriasantafe.gov.ar/Extractos/paginas/mostrarBrinco.xhtml?display=0",
- "scraped_at": "2026-12-31T07:40:54+00:00"
+ "scraped_at": "2026-12-31T12:03:14+00:00"
 }

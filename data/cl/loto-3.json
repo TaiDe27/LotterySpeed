@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 25041,
+ "game": "loto-3",
+ "game_name": "Loto 3",
+ "session": "night",
+ "rounds": [
+  {
+   "label": "21:00",
+   "main": [
+    4,
+    3,
+    0
+   ],
+   "extra": [],
+   "digits": "430"
+  }
+ ],
+ "source_url": "https://chilenoticias.cl/loteria/loto-3/",
+ "scraped_at": "2026-12-31T12:01:50+00:00"
+}

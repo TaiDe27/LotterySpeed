@@ -1,0 +1,195 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 3948,
+  "rounds": [
+   {
+    "label": "Sale o Sale",
+    "main": [
+     15,
+     19,
+     21,
+     23,
+     24,
+     27
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Número Plus: 5"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 3947,
+  "game": "loto-plus-sale-o-sale",
+  "game_name": "Loto Plus Sale o Sale",
+  "rounds": [
+   {
+    "label": "Sale o Sale",
+    "main": [
+     3,
+     7,
+     14,
+     16,
+     18,
+     23
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/",
+  "extra_text": "Número Plus: 4",
+  "prize_breakdown": [
+   {
+    "tier": "5 Aciertos",
+    "winners": 24,
+    "prize_per_winner": "$2.117.972,62"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 3946,
+  "game": "loto-plus-sale-o-sale",
+  "game_name": "Loto Plus Sale o Sale",
+  "rounds": [
+   {
+    "label": "Sale o Sale",
+    "main": [
+     1,
+     10,
+     18,
+     31,
+     32,
+     33
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/",
+  "extra_text": "Número Plus: 3",
+  "prize_breakdown": [
+   {
+    "tier": "5 Aciertos",
+    "winners": 6,
+    "prize_per_winner": "$8.053.767,00"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 3945,
+  "game": "loto-plus-sale-o-sale",
+  "game_name": "Loto Plus Sale o Sale",
+  "rounds": [
+   {
+    "label": "Sale o Sale",
+    "main": [
+     0,
+     9,
+     11,
+     23,
+     27,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/",
+  "extra_text": "Número Plus: 0",
+  "prize_breakdown": [
+   {
+    "tier": "5 Aciertos",
+    "winners": 8,
+    "prize_per_winner": "$8.044.261,88"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 3944,
+  "game": "loto-plus-sale-o-sale",
+  "game_name": "Loto Plus Sale o Sale",
+  "rounds": [
+   {
+    "label": "Sale o Sale",
+    "main": [
+     3,
+     24,
+     29,
+     41,
+     43,
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/",
+  "extra_text": "Número Plus: 5",
+  "prize_breakdown": [
+   {
+    "tier": "4 Aciertos",
+    "winners": 127,
+    "prize_per_winner": "$349.804,98"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 3943,
+  "game": "loto-plus-sale-o-sale",
+  "game_name": "Loto Plus Sale o Sale",
+  "rounds": [
+   {
+    "label": "Sale o Sale",
+    "main": [
+     0,
+     7,
+     36,
+     37,
+     41,
+     45
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/",
+  "extra_text": "Número Plus: 7",
+  "prize_breakdown": [
+   {
+    "tier": "5 Aciertos",
+    "winners": 7,
+    "prize_per_winner": "$8.293.430,57"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 3942,
+  "game": "loto-plus-sale-o-sale",
+  "game_name": "Loto Plus Sale o Sale",
+  "rounds": [
+   {
+    "label": "Sale o Sale",
+    "main": [
+     5,
+     7,
+     16,
+     19,
+     40,
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/",
+  "extra_text": "Número Plus: 0",
+  "prize_breakdown": [
+   {
+    "tier": "5 Aciertos",
+    "winners": 5,
+    "prize_per_winner": "$7.808.477,40"
+   }
+  ]
+ }
+]

@@ -1,0 +1,259 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 10996,
+  "rounds": [
+   {
+    "label": "22:00",
+    "main": [
+     2,
+     3,
+     6,
+     7,
+     10,
+     11,
+     14,
+     16,
+     19,
+     20
+    ],
+    "extra": []
+   }
+  ],
+  "session": "night"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 10995,
+  "game": "racha",
+  "game_name": "Racha",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "15:00",
+    "main": [
+     4,
+     5,
+     7,
+     8,
+     12,
+     14,
+     15,
+     16,
+     17,
+     19
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/racha/"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 10994,
+  "game": "racha",
+  "game_name": "Racha",
+  "session": "night",
+  "rounds": [
+   {
+    "label": "22:00",
+    "main": [
+     3,
+     4,
+     7,
+     8,
+     9,
+     13,
+     15,
+     16,
+     19,
+     20
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/racha/"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 10993,
+  "game": "racha",
+  "game_name": "Racha",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "15:00",
+    "main": [
+     1,
+     3,
+     5,
+     6,
+     8,
+     9,
+     11,
+     12,
+     19,
+     20
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/racha/"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 10992,
+  "game": "racha",
+  "game_name": "Racha",
+  "session": "night",
+  "rounds": [
+   {
+    "label": "22:00",
+    "main": [
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     15,
+     17,
+     18,
+     19
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/racha/"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 10991,
+  "game": "racha",
+  "game_name": "Racha",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "15:00",
+    "main": [
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     15,
+     17,
+     19,
+     20
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/racha/"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 10990,
+  "game": "racha",
+  "game_name": "Racha",
+  "session": "night",
+  "rounds": [
+   {
+    "label": "22:00",
+    "main": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     15,
+     17,
+     18,
+     19
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/racha/"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 10989,
+  "game": "racha",
+  "game_name": "Racha",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "15:00",
+    "main": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     12,
+     14,
+     15
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/racha/"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 10988,
+  "game": "racha",
+  "game_name": "Racha",
+  "session": "night",
+  "rounds": [
+   {
+    "label": "22:00",
+    "main": [
+     1,
+     3,
+     4,
+     8,
+     9,
+     12,
+     14,
+     15,
+     16,
+     18
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/racha/"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 10987,
+  "game": "racha",
+  "game_name": "Racha",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "15:00",
+    "main": [
+     1,
+     8,
+     10,
+     11,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/racha/"
+ }
+]

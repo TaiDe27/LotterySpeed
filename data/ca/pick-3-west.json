@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 13392,
+ "game": "pick-3-west",
+ "game_name": "Pick 3 (West)",
+ "rounds": [
+  {
+   "main": [
+    3,
+    0,
+    3
+   ]
+  }
+ ],
+ "source_url": "https://lottospot.ca/draw-games/results",
+ "jackpot": "$500",
+ "prize_breakdown": [
+  {
+   "tier": "Straight (exact order) ",
+   "winners": 80,
+   "prize_per_winner": "$500"
+  },
+  {
+   "tier": "Box: 3-Way Box (any order)",
+   "winners": 61,
+   "prize_per_winner": "$160"
+  },
+  {
+   "tier": "Box: 6-Way Box (any order)",
+   "winners": 0,
+   "prize_per_winner": "$80"
+  },
+  {
+   "tier": "Straight/Box: 6-Way Straight (exact order)",
+   "winners": 0,
+   "prize_per_winner": "$290"
+  },
+  {
+   "tier": "Straight/Box: 6-Way Box (any order) ",
+   "winners": 0,
+   "prize_per_winner": "$40"
+  },
+  {
+   "tier": "Straight/Box: 3-Way Straight (exact order) ",
+   "winners": 102,
+   "prize_per_winner": "$330"
+  },
+  {
+   "tier": "Straight/Box: 3-Way Box (any order) ",
+   "winners": 88,
+   "prize_per_winner": "$80"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-30",
+ "game": "lotto-venezia-5-90",
+ "game_name": "Lotto Venezia",
+ "draw_no": 208,
+ "rounds": [
+  {
+   "label": "Venezia",
+   "main": [
+    17,
+    79,
+    68,
+    5,
+    27
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": null,
+ "source_url": "https://www.lotto-italia.it/lotto/estratti-ruote",
+ "extra_text": "Simbolotto (Venezia): 39 Forbici, 28 Ombrello, 33 Elica, 42 Caffè, 1 Italia",
+ "scraped_at": "2026-12-31T11:49:03+00:00"
+}

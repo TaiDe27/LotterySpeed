@@ -1,0 +1,172 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 3573,
+  "rounds": [
+   {
+    "main": [
+     1,
+     7,
+     29,
+     36,
+     37
+    ]
+   }
+  ],
+  "extra_text": "Cards: Ace of Spades, Seven of Spades, Three of Diamonds, Ten of Diamonds, Jack of Diamonds",
+  "jackpot": "$100,000"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 3572,
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     17,
+     19,
+     51
+    ]
+   }
+  ],
+  "extra_text": "Cards: Two of Spades, Six of Spades, Four of Hearts, Six of Hearts, Queen of Clubs",
+  "jackpot": "$100,000"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 3571,
+  "rounds": [
+   {
+    "main": [
+     13,
+     17,
+     30,
+     46,
+     51
+    ]
+   }
+  ],
+  "extra_text": "Cards: King of Spades, Four of Hearts, Four of Diamonds, Seven of Clubs, Queen of Clubs",
+  "jackpot": "$100,000"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 3570,
+  "rounds": [
+   {
+    "main": [
+     4,
+     13,
+     25,
+     38,
+     52
+    ]
+   }
+  ],
+  "extra_text": "Cards: Four of Spades, King of Spades, Queen of Hearts, Queen of Diamonds, King of Clubs",
+  "jackpot": "$100,000"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 3569,
+  "rounds": [
+   {
+    "main": [
+     14,
+     29,
+     38,
+     47,
+     48
+    ]
+   }
+  ],
+  "extra_text": "Cards: Ace of Hearts, Three of Diamonds, Queen of Diamonds, Eight of Clubs, Nine of Clubs",
+  "jackpot": "$100,000"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": 3568,
+  "rounds": [
+   {
+    "main": [
+     2,
+     12,
+     24,
+     31,
+     33
+    ]
+   }
+  ],
+  "extra_text": "Cards: Two of Spades, Queen of Spades, Jack of Hearts, Five of Diamonds, Seven of Diamonds",
+  "jackpot": "$100,000"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 3567,
+  "rounds": [
+   {
+    "main": [
+     5,
+     21,
+     26,
+     28,
+     38
+    ]
+   }
+  ],
+  "extra_text": "Cards: Five of Spades, Eight of Hearts, King of Hearts, Two of Diamonds, Queen of Diamonds",
+  "jackpot": "$100,000"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 3566,
+  "rounds": [
+   {
+    "main": [
+     16,
+     33,
+     38,
+     39,
+     44
+    ]
+   }
+  ],
+  "extra_text": "Cards: Three of Hearts, Seven of Diamonds, Queen of Diamonds, King of Diamonds, Five of Clubs",
+  "jackpot": "$100,000"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 3565,
+  "rounds": [
+   {
+    "main": [
+     17,
+     38,
+     41,
+     44,
+     46
+    ]
+   }
+  ],
+  "extra_text": "Cards: Four of Hearts, Queen of Diamonds, Two of Clubs, Five of Clubs, Seven of Clubs",
+  "jackpot": "$100,000"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 3564,
+  "rounds": [
+   {
+    "main": [
+     11,
+     12,
+     14,
+     16,
+     38
+    ]
+   }
+  ],
+  "extra_text": "Cards: Jack of Spades, Queen of Spades, Ace of Hearts, Three of Hearts, Queen of Diamonds",
+  "jackpot": "$100,000"
+ }
+]

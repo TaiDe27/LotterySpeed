@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 7928,
+ "game": "extra-west",
+ "game_name": "Extra (West)",
+ "rounds": [
+  {
+   "main": [
+    4,
+    1,
+    8,
+    9,
+    0,
+    2,
+    7
+   ]
+  }
+ ],
+ "source_url": "https://lottospot.ca/draw-games/results",
+ "jackpot": "$250,000",
+ "prize_breakdown": [
+  {
+   "tier": "All 7 digits",
+   "winners": 0,
+   "prize_per_winner": "$250,000"
+  },
+  {
+   "tier": "Last 6 digits",
+   "winners": 0,
+   "prize_per_winner": "$100,000"
+  },
+  {
+   "tier": "Last 5 digits",
+   "winners": 2,
+   "prize_per_winner": "$1,000"
+  },
+  {
+   "tier": "Last 4 digits",
+   "winners": 0,
+   "prize_per_winner": "$100"
+  },
+  {
+   "tier": "Last 3 digits",
+   "winners": 10,
+   "prize_per_winner": "$50"
+  },
+  {
+   "tier": "Last 2 digits",
+   "winners": 174,
+   "prize_per_winner": "$10"
+  },
+  {
+   "tier": "Last digit",
+   "winners": 1585,
+   "prize_per_winner": "$2"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

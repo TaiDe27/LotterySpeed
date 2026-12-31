@@ -1,0 +1,302 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     8,
+     8
+    ]
+   }
+  ],
+  "extra_text": "Evening draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     3,
+     5
+    ]
+   }
+  ],
+  "extra_text": "Midday draw",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     2,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Evening draw",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Midday draw",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     5,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Evening draw",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     9,
+     5
+    ]
+   }
+  ],
+  "extra_text": "Midday draw",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Evening draw",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     0,
+     5,
+     2
+    ]
+   }
+  ],
+  "extra_text": "Midday draw",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     9,
+     0
+    ]
+   }
+  ],
+  "extra_text": "Evening draw",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     4
+    ]
+   }
+  ],
+  "extra_text": "Midday draw",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     1,
+     8
+    ]
+   }
+  ],
+  "extra_text": "Evening draw",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-25",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     7,
+     0
+    ]
+   }
+  ],
+  "extra_text": "Midday draw",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     0
+    ]
+   }
+  ],
+  "extra_text": "Evening draw",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     7,
+     1
+    ]
+   }
+  ],
+  "extra_text": "Midday draw",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     0,
+     0,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Evening draw",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Midday draw",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     3,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Evening draw",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     7,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Midday draw",
+  "session": "midday"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     7,
+     5
+    ]
+   }
+  ],
+  "extra_text": "Evening draw",
+  "session": "evening"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     6,
+     2
+    ]
+   }
+  ],
+  "extra_text": "Midday draw",
+  "session": "midday"
+ }
+]

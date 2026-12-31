@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 10996,
+ "game": "racha",
+ "game_name": "Racha",
+ "session": "night",
+ "rounds": [
+  {
+   "label": "22:00",
+   "main": [
+    2,
+    3,
+    6,
+    7,
+    10,
+    11,
+    14,
+    16,
+    19,
+    20
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://chilenoticias.cl/loteria/racha/",
+ "scraped_at": "2026-12-31T12:01:50+00:00"
+}

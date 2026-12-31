@@ -1,0 +1,554 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 53354,
+  "rounds": [
+   {
+    "label": "Nocturna 21:00",
+    "main": [
+     7182,
+     7692,
+     3101,
+     8429,
+     6730,
+     6546,
+     6448,
+     7055,
+     7941,
+     7678,
+     7374,
+     2862,
+     3657,
+     1693,
+     3304,
+     9624,
+     9127,
+     9099,
+     491,
+     5687
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 7182 · 7692 · 3101 · 8429 · 6730 · 6546 · 6448 · 7055 · 7941 · 7678 · 7374 · 2862 · 3657 · 1693 · 3304 · 9624 · 9127 · 9099 · 0491 · 5687",
+  "session": "night"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 53353,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "sunset",
+  "rounds": [
+   {
+    "label": "Vespertina 18:00",
+    "main": [
+     7971,
+     1183,
+     3123,
+     7282,
+     1293,
+     714,
+     4019,
+     4943,
+     9207,
+     4178,
+     8726,
+     7381,
+     6241,
+     8483,
+     1429,
+     149,
+     3559,
+     5025,
+     2584,
+     9814
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 7971 · 1183 · 3123 · 7282 · 1293 · 0714 · 4019 · 4943 · 9207 · 4178 · 8726 · 7381 · 6241 · 8483 · 1429 · 0149 · 3559 · 5025 · 2584 · 9814",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 53352,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "Matutina 15:00",
+    "main": [
+     117,
+     5463,
+     2242,
+     3988,
+     549,
+     6560,
+     310,
+     7796,
+     4564,
+     2043,
+     5907,
+     6938,
+     9189,
+     7247,
+     3471,
+     6674,
+     9438,
+     7057,
+     6354,
+     345
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 0117 · 5463 · 2242 · 3988 · 0549 · 6560 · 0310 · 7796 · 4564 · 2043 · 5907 · 6938 · 9189 · 7247 · 3471 · 6674 · 9438 · 7057 · 6354 · 0345",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 53351,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "midday",
+  "rounds": [
+   {
+    "label": "Primera 12:00",
+    "main": [
+     6177,
+     7924,
+     2913,
+     6348,
+     2588,
+     5097,
+     7886,
+     2001,
+     7295,
+     6952,
+     5479,
+     8487,
+     167,
+     2693,
+     4509,
+     8599,
+     2598,
+     5048,
+     2929,
+     6009
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 6177 · 7924 · 2913 · 6348 · 2588 · 5097 · 7886 · 2001 · 7295 · 6952 · 5479 · 8487 · 0167 · 2693 · 4509 · 8599 · 2598 · 5048 · 2929 · 6009",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 53350,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "early_bird",
+  "rounds": [
+   {
+    "label": "La Previa 10:15",
+    "main": [
+     9958,
+     145,
+     7742,
+     2313,
+     2705,
+     5172,
+     7820,
+     156,
+     8723,
+     4101,
+     2899,
+     1126,
+     8502,
+     855,
+     7127,
+     8052,
+     5091,
+     728,
+     8956,
+     8944
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 9958 · 0145 · 7742 · 2313 · 2705 · 5172 · 7820 · 0156 · 8723 · 4101 · 2899 · 1126 · 8502 · 0855 · 7127 · 8052 · 5091 · 0728 · 8956 · 8944",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 53349,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "night",
+  "rounds": [
+   {
+    "label": "Nocturna 21:00",
+    "main": [
+     2691,
+     3716,
+     33,
+     8554,
+     1988,
+     5635,
+     7356,
+     1852,
+     7431,
+     615,
+     854,
+     7240,
+     8402,
+     876,
+     8207,
+     1527,
+     4522,
+     608,
+     6280,
+     2301
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 2691 · 3716 · 0033 · 8554 · 1988 · 5635 · 7356 · 1852 · 7431 · 0615 · 0854 · 7240 · 8402 · 0876 · 8207 · 1527 · 4522 · 0608 · 6280 · 2301",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 53348,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "sunset",
+  "rounds": [
+   {
+    "label": "Vespertina 18:00",
+    "main": [
+     8371,
+     3422,
+     4157,
+     5660,
+     5658,
+     8567,
+     4126,
+     4950,
+     5355,
+     8910,
+     9654,
+     5401,
+     9756,
+     9244,
+     5199,
+     7243,
+     7331,
+     4259,
+     2251,
+     109
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 8371 · 3422 · 4157 · 5660 · 5658 · 8567 · 4126 · 4950 · 5355 · 8910 · 9654 · 5401 · 9756 · 9244 · 5199 · 7243 · 7331 · 4259 · 2251 · 0109",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 53347,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "Matutina 15:00",
+    "main": [
+     5813,
+     5202,
+     7975,
+     7409,
+     881,
+     8660,
+     1909,
+     3112,
+     1289,
+     4178,
+     8373,
+     6459,
+     2508,
+     8050,
+     1397,
+     7910,
+     2801,
+     1283,
+     8016,
+     9350
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 5813 · 5202 · 7975 · 7409 · 0881 · 8660 · 1909 · 3112 · 1289 · 4178 · 8373 · 6459 · 2508 · 8050 · 1397 · 7910 · 2801 · 1283 · 8016 · 9350",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 53346,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "midday",
+  "rounds": [
+   {
+    "label": "Primera 12:00",
+    "main": [
+     1279,
+     3539,
+     9711,
+     8808,
+     4891,
+     6394,
+     9785,
+     3924,
+     2219,
+     6134,
+     9758,
+     1716,
+     8377,
+     7827,
+     5616,
+     2668,
+     5809,
+     3951,
+     2209,
+     2249
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 1279 · 3539 · 9711 · 8808 · 4891 · 6394 · 9785 · 3924 · 2219 · 6134 · 9758 · 1716 · 8377 · 7827 · 5616 · 2668 · 5809 · 3951 · 2209 · 2249",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 53345,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "early_bird",
+  "rounds": [
+   {
+    "label": "La Previa 10:15",
+    "main": [
+     7191,
+     2703,
+     3690,
+     5994,
+     5700,
+     7732,
+     696,
+     381,
+     8808,
+     1248,
+     3102,
+     3714,
+     1583,
+     8114,
+     9342,
+     6503,
+     1924,
+     8024,
+     2710,
+     1007
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 7191 · 2703 · 3690 · 5994 · 5700 · 7732 · 0696 · 0381 · 8808 · 1248 · 3102 · 3714 · 1583 · 8114 · 9342 · 6503 · 1924 · 8024 · 2710 · 1007",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 53344,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "night",
+  "rounds": [
+   {
+    "label": "Nocturna 21:00",
+    "main": [
+     7930,
+     9820,
+     944,
+     1465,
+     3149,
+     2748,
+     1488,
+     7914,
+     9449,
+     3795,
+     3748,
+     6058,
+     5441,
+     1662,
+     6537,
+     1262,
+     8489,
+     3311,
+     1740,
+     8635
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 7930 · 9820 · 0944 · 1465 · 3149 · 2748 · 1488 · 7914 · 9449 · 3795 · 3748 · 6058 · 5441 · 1662 · 6537 · 1262 · 8489 · 3311 · 1740 · 8635",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 53343,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "sunset",
+  "rounds": [
+   {
+    "label": "Vespertina 18:00",
+    "main": [
+     3894,
+     207,
+     4890,
+     1747,
+     571,
+     4465,
+     7579,
+     2848,
+     9707,
+     840,
+     3789,
+     8497,
+     935,
+     1068,
+     9644,
+     3290,
+     2135,
+     1392,
+     5880,
+     7367
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 3894 · 0207 · 4890 · 1747 · 0571 · 4465 · 7579 · 2848 · 9707 · 0840 · 3789 · 8497 · 0935 · 1068 · 9644 · 3290 · 2135 · 1392 · 5880 · 7367",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 53342,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "Matutina 15:00",
+    "main": [
+     9730,
+     1238,
+     8637,
+     1081,
+     8078,
+     2299,
+     9567,
+     203,
+     3846,
+     79,
+     2130,
+     4418,
+     7828,
+     7578,
+     9933,
+     501,
+     8237,
+     650,
+     4934,
+     7017
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 9730 · 1238 · 8637 · 1081 · 8078 · 2299 · 9567 · 0203 · 3846 · 0079 · 2130 · 4418 · 7828 · 7578 · 9933 · 0501 · 8237 · 0650 · 4934 · 7017",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 53341,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "midday",
+  "rounds": [
+   {
+    "label": "Primera 12:00",
+    "main": [
+     7297,
+     8612,
+     3219,
+     4481,
+     1099,
+     4010,
+     8699,
+     2813,
+     9003,
+     7619,
+     2819,
+     669,
+     7662,
+     9116,
+     7367,
+     9294,
+     172,
+     3806,
+     6196,
+     518
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 7297 · 8612 · 3219 · 4481 · 1099 · 4010 · 8699 · 2813 · 9003 · 7619 · 2819 · 0669 · 7662 · 9116 · 7367 · 9294 · 0172 · 3806 · 6196 · 0518",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 53340,
+  "game": "quiniela-mendoza",
+  "game_name": "Quiniela de Mendoza",
+  "session": "early_bird",
+  "rounds": [
+   {
+    "label": "La Previa 10:15",
+    "main": [
+     6315,
+     6071,
+     7439,
+     6918,
+     5263,
+     5956,
+     3691,
+     3333,
+     6354,
+     8075,
+     6313,
+     1383,
+     8870,
+     4826,
+     2019,
+     1377,
+     8043,
+     4410,
+     1670,
+     2728
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 6315 · 6071 · 7439 · 6918 · 5263 · 5956 · 3691 · 3333 · 6354 · 8075 · 6313 · 1383 · 8870 · 4826 · 2019 · 1377 · 8043 · 4410 · 1670 · 2728",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ }
+]

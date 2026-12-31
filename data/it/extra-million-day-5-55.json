@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-30",
+ "game": "extra-million-day-5-55",
+ "game_name": "Extra MillionDay",
+ "draw_no": 728,
+ "rounds": [
+  {
+   "label": "Extra",
+   "main": [
+    7,
+    10,
+    34,
+    48,
+    54
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": "100.000,00 €",
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": "100.000,00 €",
+ "source_url": "https://www.lotto-italia.it/millionday/come-giocare/extra-millionday",
+ "extra_text": "Estrazione delle 20:30 · Numeri MillionDay: 15 21 38 46 55",
+ "scraped_at": "2026-12-31T11:49:03+00:00"
+}

@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-30",
+ "game": "power-toto",
+ "game_name": "Power Toto 6/55",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "Winning numbers",
+   "main": [
+    1,
+    7,
+    8,
+    41,
+    43,
+    46
+   ],
+   "extra": [],
+   "extra_labels": []
+  }
+ ],
+ "extra_text": "Draw 6233/26",
+ "prize_breakdown": [],
+ "jackpot": "RM 5,217,102.06",
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.sportstoto.com.my/results_past.asp",
+ "scraped_at": "2026-12-31T11:51:52+00:00"
+}

@@ -1,0 +1,209 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": 5523,
+  "rounds": [
+   {
+    "label": "Loto Desquite",
+    "main": [
+     10,
+     12,
+     21,
+     26,
+     36,
+     38
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 5522,
+  "game": "loto-desquite",
+  "game_name": "Loto Desquite",
+  "rounds": [
+   {
+    "label": "Loto Desquite",
+    "main": [
+     7,
+     8,
+     10,
+     12,
+     22,
+     39
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 5521,
+  "game": "loto-desquite",
+  "game_name": "Loto Desquite",
+  "rounds": [
+   {
+    "label": "Loto Desquite",
+    "main": [
+     3,
+     8,
+     17,
+     23,
+     32,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 5520,
+  "game": "loto-desquite",
+  "game_name": "Loto Desquite",
+  "rounds": [
+   {
+    "label": "Loto Desquite",
+    "main": [
+     2,
+     4,
+     10,
+     21,
+     23,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 5519,
+  "game": "loto-desquite",
+  "game_name": "Loto Desquite",
+  "rounds": [
+   {
+    "label": "Loto Desquite",
+    "main": [
+     2,
+     16,
+     19,
+     24,
+     30,
+     35
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 5518,
+  "game": "loto-desquite",
+  "game_name": "Loto Desquite",
+  "rounds": [
+   {
+    "label": "Loto Desquite",
+    "main": [
+     2,
+     8,
+     12,
+     21,
+     31,
+     35
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 5517,
+  "game": "loto-desquite",
+  "game_name": "Loto Desquite",
+  "rounds": [
+   {
+    "label": "Loto Desquite",
+    "main": [
+     12,
+     15,
+     16,
+     28,
+     33,
+     36
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 5516,
+  "game": "loto-desquite",
+  "game_name": "Loto Desquite",
+  "rounds": [
+   {
+    "label": "Loto Desquite",
+    "main": [
+     9,
+     14,
+     16,
+     18,
+     33,
+     39
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 5515,
+  "game": "loto-desquite",
+  "game_name": "Loto Desquite",
+  "rounds": [
+   {
+    "label": "Loto Desquite",
+    "main": [
+     2,
+     3,
+     29,
+     33,
+     34,
+     38
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 5514,
+  "game": "loto-desquite",
+  "game_name": "Loto Desquite",
+  "rounds": [
+   {
+    "label": "Loto Desquite",
+    "main": [
+     7,
+     9,
+     10,
+     18,
+     29,
+     32
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ }
+]

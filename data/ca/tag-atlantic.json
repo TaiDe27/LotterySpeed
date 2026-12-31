@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "game": "tag-atlantic",
+ "game_name": "Tag (Atlantic)",
+ "rounds": [
+  {
+   "main": [
+    4,
+    1,
+    7,
+    6,
+    9,
+    6
+   ]
+  }
+ ],
+ "source_url": "https://www.alc.ca/content/alc/en/winning-numbers.html",
+ "jackpot": "$100,000",
+ "prize_breakdown": [
+  {
+   "tier": "AG All6",
+   "winners": 1,
+   "prize_per_winner": "$100,000"
+  },
+  {
+   "tier": "AG Last5",
+   "winners": 0,
+   "prize_per_winner": "$1,000"
+  },
+  {
+   "tier": "AG Last4",
+   "winners": 22,
+   "prize_per_winner": "$100"
+  },
+  {
+   "tier": "AG Last3",
+   "winners": 173,
+   "prize_per_winner": "$20"
+  },
+  {
+   "tier": "AG Last2",
+   "winners": 1824,
+   "prize_per_winner": "$10"
+  },
+  {
+   "tier": "AG Last1",
+   "winners": 18269,
+   "prize_per_winner": "$2"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

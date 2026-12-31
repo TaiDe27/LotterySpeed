@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-30",
+ "draw_time": "17:55",
+ "draw_name": null,
+ "winning": [
+  4,
+  5,
+  15,
+  20,
+  31
+ ],
+ "machine": [],
+ "extra": [],
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    4,
+    5,
+    15,
+    20,
+    31
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://www.magayo.com/lotto/nigeria/afrimillions-555-lottery-results/",
+ "draw_no": "26AM555302",
+ "game": "555-lottery",
+ "game_name": "555 Lottery",
+ "operator": "AfriMillions (Afri-Millions Limited)",
+ "source_name": "magayo.com (cross-checked vs worldlotterystats.com history; operator afrimillions.com results not machine-readable)",
+ "scraped_at": "2026-12-31-gapbuild-manual-dualcheck",
+ "jackpot": "NGN 55,500,000"
+}

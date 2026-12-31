@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 3948,
+ "game": "loto-plus-desquite",
+ "game_name": "Loto Plus Desquite",
+ "rounds": [
+  {
+   "label": "Desquite",
+   "main": [
+    0,
+    8,
+    20,
+    38,
+    40,
+    45
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://loto.loteriadelaciudad.gob.ar/",
+ "extra_text": "Número Plus: 5",
+ "prize_breakdown": [
+  {
+   "tier": "6 Aciertos",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:03:14+00:00"
+}

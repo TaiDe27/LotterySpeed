@@ -1,0 +1,259 @@
+[
+ {
+  "date": "2026-12-29",
+  "draw_no": 5523,
+  "rounds": [
+   {
+    "label": "Loto",
+    "main": [
+     4,
+     11,
+     22,
+     29,
+     34,
+     38
+    ],
+    "extra": [
+     16
+    ],
+    "extra_labels": [
+     "Comodín"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": 5522,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "label": "Loto",
+    "main": [
+     1,
+     14,
+     18,
+     22,
+     24,
+     29
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Comodín"
+    ]
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 5521,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "label": "Loto",
+    "main": [
+     2,
+     10,
+     13,
+     16,
+     22,
+     30
+    ],
+    "extra": [
+     15
+    ],
+    "extra_labels": [
+     "Comodín"
+    ]
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 5520,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "label": "Loto",
+    "main": [
+     9,
+     18,
+     20,
+     32,
+     33,
+     39
+    ],
+    "extra": [
+     34
+    ],
+    "extra_labels": [
+     "Comodín"
+    ]
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-20",
+  "draw_no": 5519,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "label": "Loto",
+    "main": [
+     5,
+     10,
+     15,
+     19,
+     23,
+     36
+    ],
+    "extra": [
+     31
+    ],
+    "extra_labels": [
+     "Comodín"
+    ]
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 5518,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "label": "Loto",
+    "main": [
+     6,
+     26,
+     27,
+     28,
+     33,
+     39
+    ],
+    "extra": [
+     25
+    ],
+    "extra_labels": [
+     "Comodín"
+    ]
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 5517,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "label": "Loto",
+    "main": [
+     4,
+     23,
+     28,
+     32,
+     35,
+     41
+    ],
+    "extra": [
+     30
+    ],
+    "extra_labels": [
+     "Comodín"
+    ]
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 5516,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "label": "Loto",
+    "main": [
+     9,
+     11,
+     14,
+     29,
+     38,
+     40
+    ],
+    "extra": [
+     20
+    ],
+    "extra_labels": [
+     "Comodín"
+    ]
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 5515,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "label": "Loto",
+    "main": [
+     7,
+     9,
+     14,
+     23,
+     27,
+     36
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Comodín"
+    ]
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 5514,
+  "game": "loto",
+  "game_name": "Loto",
+  "rounds": [
+   {
+    "label": "Loto",
+    "main": [
+     7,
+     8,
+     15,
+     17,
+     28,
+     41
+    ],
+    "extra": [
+     38
+    ],
+    "extra_labels": [
+     "Comodín"
+    ]
+   }
+  ],
+  "source_url": "https://chilenoticias.cl/loteria/loto/"
+ }
+]

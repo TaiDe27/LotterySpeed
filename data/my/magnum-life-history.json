@@ -1,0 +1,142 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     2,
+     3,
+     6,
+     11,
+     13,
+     17,
+     29,
+     35
+    ],
+    "extra": [
+     18,
+     31
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw 470/26"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     7,
+     16,
+     20,
+     22,
+     28,
+     30,
+     31,
+     34
+    ],
+    "extra": [
+     15,
+     26
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw 469/26"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     6,
+     12,
+     16,
+     21,
+     23,
+     25,
+     28,
+     33
+    ],
+    "extra": [
+     20,
+     31
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw 468/26"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     4,
+     7,
+     9,
+     21,
+     26,
+     27,
+     28,
+     35
+    ],
+    "extra": [
+     1,
+     19
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw 467/26"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     1,
+     13,
+     18,
+     29,
+     30,
+     31,
+     32,
+     36
+    ],
+    "extra": [
+     4,
+     6
+    ],
+    "extra_labels": [
+     "Bonus",
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw 466/26"
+ }
+]

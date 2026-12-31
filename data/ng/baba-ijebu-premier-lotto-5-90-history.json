@@ -1,0 +1,122 @@
+[
+ {
+  "date": "2026-12-31",
+  "draw_time": "09:45",
+  "draw_name": "Peoples",
+  "winning": [
+   81,
+   70,
+   10,
+   49,
+   76
+  ],
+  "machine": [
+   42,
+   38,
+   18,
+   79,
+   52
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Peoples",
+    "main": [
+     81,
+     70,
+     10,
+     49,
+     76
+    ],
+    "extra": [
+     42,
+     38,
+     18,
+     79,
+     52
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_time": "22:45",
+  "draw_name": "Lucky",
+  "winning": [
+   61,
+   18,
+   67,
+   62,
+   75
+  ],
+  "machine": [
+   68,
+   14,
+   79,
+   30,
+   2
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Lucky",
+    "main": [
+     61,
+     18,
+     67,
+     62,
+     75
+    ],
+    "extra": [
+     68,
+     14,
+     79,
+     30,
+     2
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_time": "20:15",
+  "draw_name": "Enugu",
+  "winning": [
+   13,
+   83,
+   3,
+   43,
+   79
+  ],
+  "machine": [
+   81,
+   58,
+   67,
+   20,
+   22
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Enugu",
+    "main": [
+     13,
+     83,
+     3,
+     43,
+     79
+    ],
+    "extra": [
+     81,
+     58,
+     67,
+     20,
+     22
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live"
+ }
+]

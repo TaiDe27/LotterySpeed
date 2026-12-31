@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "rounds": [
+  {
+   "main": [
+    7,
+    8,
+    8
+   ]
+  }
+ ],
+ "extra_text": "Evening draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+ "session": "evening",
+ "game": "pick-3-ontario",
+ "game_name": "Pick 3 (Ontario)",
+ "source_url": "https://lottevo.com/lotteries/ontario-pick-3",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

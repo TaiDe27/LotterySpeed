@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-26",
+ "draw_no": null,
+ "game": "lottario",
+ "game_name": "Lottario",
+ "rounds": [
+  {
+   "main": [
+    11,
+    18,
+    19,
+    22,
+    34,
+    38
+   ],
+   "extra": [
+    10
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "source_url": "https://lottevo.com/lotteries/ontario-lottario-6-45",
+ "extra_text": "Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

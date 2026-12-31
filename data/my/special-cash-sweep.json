@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-30",
+ "game": "special-cash-sweep",
+ "game_name": "Special Cash Sweep 1+3D",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "1st Prize",
+   "main": [
+    5,
+    5,
+    2,
+    8
+   ],
+   "extra": []
+  },
+  {
+   "label": "2nd Prize",
+   "main": [
+    8,
+    9,
+    5,
+    9
+   ],
+   "extra": []
+  },
+  {
+   "label": "3rd Prize",
+   "main": [
+    0,
+    0,
+    8,
+    6
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Draw 5392/26 · Special: 1029 5543 6533 3428 7961 3667 6261 8078 2863 8151 · Consolation: 0234 9535 2533 1957 1971 7544 1105 7683 8171 6787",
+ "prize_breakdown": [],
+ "jackpot": "RM 2,506,886.63",
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.cashsweep.com.my/results",
+ "scraped_at": "2026-12-31T11:51:52+00:00"
+}

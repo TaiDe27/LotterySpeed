@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-30",
+ "game": "loto-5-35",
+ "game_name": "Loto 5/35",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    4,
+    6,
+    22,
+    33,
+    34
+   ],
+   "extra": [],
+   "extra_labels": []
+  }
+ ],
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": "2026-12-31",
+ "next_jackpot": null,
+ "source_url": "https://www.pmug.ga/draw-games/results",
+ "scraped_at": "2026-12-31T11:53:42+00:00"
+}

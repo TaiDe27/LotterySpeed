@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-31",
+ "draw_time": "09:15",
+ "draw_name": "Vogue",
+ "winning": [
+  53,
+  41,
+  14,
+  77,
+  83
+ ],
+ "machine": [
+  17,
+  61,
+  39,
+  49,
+  79
+ ],
+ "extra": [],
+ "rounds": [
+  {
+   "label": "Vogue",
+   "main": [
+    53,
+    41,
+    14,
+    77,
+    83
+   ],
+   "extra": [
+    17,
+    61,
+    39,
+    49,
+    79
+   ]
+  }
+ ],
+ "source_url": "https://lottoresult.com.ng/golden-chance",
+ "game": "golden-chance-lotto-5-90",
+ "game_name": "Golden Chance Lotto",
+ "operator": "Winners Golden Chance Venture Limited",
+ "source_name": "lottoresult.com.ng + globelotto.com + awajis.com (exact agreement; operator goldenchancelotto.com bot-walled)",
+ "scraped_at": "2026-12-31-gapbuild-manual-dualcheck",
+ "draw_no": null
+}

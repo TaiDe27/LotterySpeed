@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-30",
+ "game": "sabah-3d",
+ "game_name": "Sabah 88 3D",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "1st Prize",
+   "main": [
+    3,
+    8,
+    6
+   ],
+   "extra": []
+  },
+  {
+   "label": "2nd Prize",
+   "main": [
+    8,
+    0,
+    2
+   ],
+   "extra": []
+  },
+  {
+   "label": "3rd Prize",
+   "main": [
+    2,
+    5,
+    9
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Draw 4299/26",
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.diriwan88.com/",
+ "scraped_at": "2026-12-31T11:51:52+00:00"
+}

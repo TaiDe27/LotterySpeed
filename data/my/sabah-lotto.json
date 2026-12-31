@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-30",
+ "game": "sabah-lotto",
+ "game_name": "Sabah Lotto 6/45",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "Winning numbers",
+   "main": [
+    7,
+    14,
+    22,
+    37,
+    38,
+    44
+   ],
+   "extra": [
+    15
+   ],
+   "extra_labels": [
+    "Bonus"
+   ]
+  }
+ ],
+ "extra_text": "Draw 4299/26",
+ "prize_breakdown": [],
+ "jackpot": "RM 503,206.83",
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.diriwan88.com/",
+ "scraped_at": "2026-12-31T11:51:52+00:00"
+}

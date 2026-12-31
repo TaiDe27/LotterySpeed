@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 8364,
+ "game": "multiplica-tus-lucas-3",
+ "game_name": "Multiplica tus Lucas (3 números)",
+ "session": "night",
+ "rounds": [
+  {
+   "label": "21:00",
+   "main": [
+    2,
+    6,
+    1
+   ],
+   "extra": [],
+   "digits": "261"
+  }
+ ],
+ "prize_breakdown": [
+  {
+   "tier": "EXACTA",
+   "winners": 0,
+   "prize_per_winner": "-"
+  },
+  {
+   "tier": "3 AZAR",
+   "winners": 0,
+   "prize_per_winner": "-"
+  },
+  {
+   "tier": "PAR: Inicial o Final",
+   "winners": 1,
+   "prize_per_winner": "-"
+  },
+  {
+   "tier": "TERMINACIÓN",
+   "winners": 0,
+   "prize_per_winner": "-"
+  }
+ ],
+ "source_url": "https://www.loteria.cl/",
+ "scraped_at": "2026-12-31T12:01:50+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-30",
+ "game": "toto-6d",
+ "game_name": "Toto 6D",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "1st Prize",
+   "main": [
+    8,
+    5,
+    0,
+    3,
+    4,
+    9
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "Draw 6233/26",
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
+ "next_draw_date": null,
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "source_url": "https://www.sportstoto.com.my/results_past.asp",
+ "scraped_at": "2026-12-31T11:51:52+00:00"
+}

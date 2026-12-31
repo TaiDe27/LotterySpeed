@@ -1,0 +1,441 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_no": 9809,
+  "rounds": [
+   {
+    "label": "Quiniela Poceada de la Ciudad",
+    "main": [
+     3,
+     7,
+     12,
+     20,
+     25,
+     28,
+     32,
+     36,
+     37,
+     40,
+     59,
+     61,
+     71,
+     75,
+     76,
+     77,
+     84,
+     92,
+     94,
+     99
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "$334.600.000"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 9808,
+  "game": "quiniela-poceada",
+  "game_name": "Quiniela Poceada de la Ciudad",
+  "rounds": [
+   {
+    "label": "Quiniela Poceada de la Ciudad",
+    "main": [
+     1,
+     2,
+     14,
+     16,
+     17,
+     19,
+     20,
+     22,
+     25,
+     27,
+     31,
+     35,
+     37,
+     43,
+     53,
+     54,
+     61,
+     85,
+     95,
+     99
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://poceada.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 8 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 7 Aciertos",
+    "winners": 2,
+    "prize_per_winner": "$8.016.084,00"
+   },
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 38,
+    "prize_per_winner": "$43.181,53"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 308,
+    "prize_per_winner": "$4.185,96"
+   }
+  ],
+  "jackpot": "$319.700.000"
+ },
+ {
+  "date": "2026-12-28",
+  "draw_no": 9807,
+  "game": "quiniela-poceada",
+  "game_name": "Quiniela Poceada de la Ciudad",
+  "rounds": [
+   {
+    "label": "Quiniela Poceada de la Ciudad",
+    "main": [
+     2,
+     4,
+     12,
+     14,
+     20,
+     23,
+     26,
+     29,
+     34,
+     37,
+     41,
+     43,
+     47,
+     60,
+     63,
+     73,
+     76,
+     77,
+     83,
+     84
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://poceada.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 8 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 22,
+    "prize_per_winner": "$71.436,27"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 193,
+    "prize_per_winner": "$6.398,07"
+   }
+  ],
+  "jackpot": "$319.500.000"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": 9806,
+  "game": "quiniela-poceada",
+  "game_name": "Quiniela Poceada de la Ciudad",
+  "rounds": [
+   {
+    "label": "Quiniela Poceada de la Ciudad",
+    "main": [
+     0,
+     1,
+     5,
+     15,
+     17,
+     21,
+     33,
+     36,
+     37,
+     51,
+     59,
+     63,
+     65,
+     68,
+     85,
+     88,
+     89,
+     90,
+     97,
+     98
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://poceada.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 8 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 16,
+    "prize_per_winner": "$115.053,75"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 159,
+    "prize_per_winner": "$9.096,79"
+   }
+  ],
+  "jackpot": "$307.900.000"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 9805,
+  "game": "quiniela-poceada",
+  "game_name": "Quiniela Poceada de la Ciudad",
+  "rounds": [
+   {
+    "label": "Quiniela Poceada de la Ciudad",
+    "main": [
+     7,
+     16,
+     17,
+     18,
+     23,
+     24,
+     27,
+     29,
+     31,
+     34,
+     40,
+     41,
+     43,
+     44,
+     46,
+     74,
+     81,
+     84,
+     94,
+     96
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://poceada.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 8 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 12,
+    "prize_per_winner": "$101.298,75"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 136,
+    "prize_per_winner": "$7.022,81"
+   }
+  ],
+  "jackpot": "$283.000.000"
+ },
+ {
+  "date": "2026-12-23",
+  "draw_no": 9804,
+  "game": "quiniela-poceada",
+  "game_name": "Quiniela Poceada de la Ciudad",
+  "rounds": [
+   {
+    "label": "Quiniela Poceada de la Ciudad",
+    "main": [
+     8,
+     16,
+     22,
+     24,
+     31,
+     40,
+     41,
+     46,
+     47,
+     51,
+     56,
+     62,
+     69,
+     80,
+     85,
+     86,
+     90,
+     93,
+     94,
+     97
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://poceada.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 8 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 4,
+    "prize_per_winner": "$419.690,25"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 121,
+    "prize_per_winner": "$10.901,05"
+   }
+  ],
+  "jackpot": "$277.100.000"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 9803,
+  "game": "quiniela-poceada",
+  "game_name": "Quiniela Poceada de la Ciudad",
+  "rounds": [
+   {
+    "label": "Quiniela Poceada de la Ciudad",
+    "main": [
+     10,
+     14,
+     20,
+     24,
+     29,
+     38,
+     46,
+     47,
+     49,
+     53,
+     59,
+     61,
+     65,
+     73,
+     77,
+     84,
+     86,
+     89,
+     93,
+     97
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://poceada.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 8 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 7 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 9,
+    "prize_per_winner": "$156.044,00"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 91,
+    "prize_per_winner": "$12.125,87"
+   }
+  ],
+  "jackpot": "$258.000.000"
+ },
+ {
+  "date": "2026-12-21",
+  "draw_no": 9802,
+  "game": "quiniela-poceada",
+  "game_name": "Quiniela Poceada de la Ciudad",
+  "rounds": [
+   {
+    "label": "Quiniela Poceada de la Ciudad",
+    "main": [
+     5,
+     14,
+     18,
+     19,
+     21,
+     26,
+     30,
+     44,
+     48,
+     50,
+     52,
+     55,
+     57,
+     67,
+     71,
+     75,
+     76,
+     82,
+     91,
+     92
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://poceada.loteriadelaciudad.gob.ar/",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 8 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 7 Aciertos",
+    "winners": 1,
+    "prize_per_winner": "$2.355.048,00"
+   },
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 19,
+    "prize_per_winner": "$72.304,11"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 160,
+    "prize_per_winner": "$6.746,23"
+   }
+  ],
+  "jackpot": "$244.300.000"
+ }
+]

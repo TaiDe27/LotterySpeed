@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-30",
+ "draw_no": null,
+ "game": "hit-or-miss",
+ "game_name": "Hit or Miss",
+ "rounds": [
+  {
+   "main": [
+    4,
+    5,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    19,
+    20,
+    23,
+    24
+   ]
+  }
+ ],
+ "source_url": "https://www.alc.ca/content/alc/en/winning-numbers.html",
+ "jackpot": "$250,000",
+ "next_jackpot": "$250,000",
+ "prize_breakdown": [
+  {
+   "tier": "itorMiss12/12",
+   "winners": 0,
+   "prize_per_winner": "$250,000"
+  },
+  {
+   "tier": "itorMiss11/12",
+   "winners": 0,
+   "prize_per_winner": "$1,000"
+  },
+  {
+   "tier": "itorMiss10/12",
+   "winners": 4,
+   "prize_per_winner": "$25"
+  },
+  {
+   "tier": "itorMiss9/12",
+   "winners": 41,
+   "prize_per_winner": "$5"
+  },
+  {
+   "tier": "itorMiss3/12",
+   "winners": 43,
+   "prize_per_winner": "$5"
+  },
+  {
+   "tier": "itorMiss2/12",
+   "winners": 3,
+   "prize_per_winner": "$25"
+  },
+  {
+   "tier": "itorMiss1/12",
+   "winners": 0,
+   "prize_per_winner": "$1,000"
+  },
+  {
+   "tier": "itorMiss0/12",
+   "winners": 0,
+   "prize_per_winner": "$250,000"
+  },
+  {
+   "tier": "itorMissInstant12/12",
+   "winners": 0,
+   "prize_per_winner": "$25,000"
+  },
+  {
+   "tier": "itorMissInstant11/12",
+   "winners": 1,
+   "prize_per_winner": "$1,000"
+  },
+  {
+   "tier": "itorMissInstant10/12",
+   "winners": 5,
+   "prize_per_winner": "$25"
+  },
+  {
+   "tier": "itorMissInstant9/12",
+   "winners": 42,
+   "prize_per_winner": "$5"
+  },
+  {
+   "tier": "itorMissInstant8/12",
+   "winners": 216,
+   "prize_per_winner": "$2"
+  },
+  {
+   "tier": "itorMissInstant4/12",
+   "winners": 202,
+   "prize_per_winner": "$2"
+  },
+  {
+   "tier": "itorMissInstant3/12",
+   "winners": 37,
+   "prize_per_winner": "$5"
+  },
+  {
+   "tier": "itorMissInstant2/12",
+   "winners": 4,
+   "prize_per_winner": "$25"
+  },
+  {
+   "tier": "itorMissInstant1/12",
+   "winners": 0,
+   "prize_per_winner": "$1,000"
+  },
+  {
+   "tier": "itorMissInstant0/12",
+   "winners": 0,
+   "prize_per_winner": "$25,000"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:02:45+00:00"
+}

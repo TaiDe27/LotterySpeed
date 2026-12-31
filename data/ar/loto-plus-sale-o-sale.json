@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 3948,
+ "game": "loto-plus-sale-o-sale",
+ "game_name": "Loto Plus Sale o Sale",
+ "rounds": [
+  {
+   "label": "Sale o Sale",
+   "main": [
+    15,
+    19,
+    21,
+    23,
+    24,
+    27
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://loto.loteriadelaciudad.gob.ar/",
+ "extra_text": "Número Plus: 5",
+ "prize_breakdown": [
+  {
+   "tier": "5 Aciertos",
+   "winners": 14,
+   "prize_per_winner": "$3.675.366,00"
+  }
+ ],
+ "scraped_at": "2026-12-31T12:03:14+00:00"
+}
