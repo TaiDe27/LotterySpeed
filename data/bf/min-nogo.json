@@ -1,19 +1,19 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "min-nogo",
  "game_name": "Faso Loto Min-Nögö",
  "rounds": [
   {
    "main": [
-    18,
-    43,
-    47,
-    65,
-    72
+    33,
+    57,
+    66,
+    79,
+    86
    ]
   }
  ],
  "source_url": "https://www.fasoloto.bf/resultats",
- "scraped_at": "2026-12-29T05:52:24+00:00"
+ "scraped_at": "2026-12-31T15:40:22+00:00"
 }
