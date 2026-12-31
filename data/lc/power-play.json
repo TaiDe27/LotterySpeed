@@ -1,26 +1,26 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "rounds": [
   {
    "main": [
-    5,
-    15,
-    20,
-    30
+    2,
+    6,
+    10,
+    12
    ],
    "extra": [
-    1
+    5
    ],
    "extra_labels": [
     "PowerPick"
    ]
   }
  ],
- "extra_text": "Free-ticket letter: H",
+ "extra_text": "Free-ticket letter: A",
  "jackpot": "EC$4,000",
  "game": "power-play",
  "game_name": "Power Play",
  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=7",
- "scraped_at": "2026-12-30T01:10:45+00:00"
+ "scraped_at": "2026-12-31T01:40:44+00:00"
 }
