@@ -1,22 +1,22 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "5-de-oro-revancha",
  "game_name": "5 de Oro Revancha",
  "rounds": [
   {
    "main": [
-    8,
-    27,
+    2,
+    7,
+    12,
     32,
-    34,
-    48
+    41
    ],
    "extra": []
   }
  ],
- "extra_text": "Pozo Revancha: 21.557.019,00",
- "source_url": "https://www.loteria.gub.uy/extractosweb/20261228o.pdf",
- "next_draw_date": "2026-12-31",
- "scraped_at": "2026-12-31T06:43:42+00:00"
+ "extra_text": "Pozo Revancha: 7.351.311,00",
+ "source_url": "https://www.loteria.gub.uy/extractosweb/20261231o.pdf",
+ "next_draw_date": "2027-01-04",
+ "scraped_at": "2026-12-31T23:57:18+00:00"
 }
