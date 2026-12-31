@@ -1,17 +1,17 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-31",
  "game": "fortune-thursday",
  "game_name": "Fortune Thursday",
- "draw_no": 1003,
+ "draw_no": 1004,
  "rounds": [
   {
    "label": null,
    "main": [
-    47,
-    50,
-    63,
-    68,
-    73
+    10,
+    11,
+    25,
+    64,
+    74
    ],
    "extra": []
   }
@@ -23,5 +23,5 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://nla.com.gh/winning-numbers.html",
- "scraped_at": "2026-12-28T08:23:38+00:00"
+ "scraped_at": "2026-12-31T20:30:34+00:00"
 }
