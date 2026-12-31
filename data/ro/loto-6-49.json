@@ -30,13 +30,33 @@
   }
  ],
  "extra_text": "Noroc: 6883534",
- "prize_breakdown": [],
- "jackpot": null,
- "devretti": null,
+ "prize_breakdown": [
+  {
+   "tier": "I (6/6)",
+   "winners": 0,
+   "prize_per_winner": "-"
+  },
+  {
+   "tier": "II (5/6)",
+   "winners": 30,
+   "prize_per_winner": "28.518,20 lei"
+  },
+  {
+   "tier": "III (4/6)",
+   "winners": 1098,
+   "prize_per_winner": "779,18 lei"
+  },
+  {
+   "tier": "IV (3/6)",
+   "winners": 24152,
+   "prize_per_winner": "50,00 lei"
+  }
+ ],
+ "jackpot": "10.454.412,00 lei",
+ "devretti": true,
  "next_draw_date": "2027-01-03",
- "next_jackpot": null,
+ "next_jackpot": "10.454.412,00 lei",
  "next_draw_promo": null,
  "source_url": "https://www.loto.ro/loto-new/newLotoSiteNexioFinalVersion/web/app2.php/jocuri/649_si_noroc/rezultate_extragere.html",
- "scraped_at": "2026-12-31T16:29:54+00:00",
- "provisional": false
+ "scraped_at": "2026-12-31T23:13:48+00:00"
 }

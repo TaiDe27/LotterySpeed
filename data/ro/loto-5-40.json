@@ -30,13 +30,28 @@
   }
  ],
  "extra_text": "Super Noroc: 745607",
- "prize_breakdown": [],
- "jackpot": null,
- "devretti": null,
+ "prize_breakdown": [
+  {
+   "tier": "I (5/6*)",
+   "winners": 0,
+   "prize_per_winner": "-"
+  },
+  {
+   "tier": "II (5/6)",
+   "winners": 1,
+   "prize_per_winner": "290.314,80 lei"
+  },
+  {
+   "tier": "III (4/6)",
+   "winners": 119,
+   "prize_per_winner": "909,74 lei"
+  }
+ ],
+ "jackpot": "407.638,60 lei",
+ "devretti": true,
  "next_draw_date": "2027-01-03",
- "next_jackpot": null,
+ "next_jackpot": "407.638,60 lei",
  "next_draw_promo": null,
  "source_url": "https://www.loto.ro/loto-new/newLotoSiteNexioFinalVersion/web/app2.php/jocuri/540_si_super_noroc/rezultate_extrageri.html",
- "scraped_at": "2026-12-31T16:29:54+00:00",
- "provisional": false
+ "scraped_at": "2026-12-31T23:13:48+00:00"
 }

@@ -38,13 +38,53 @@
   }
  ],
  "extra_text": "Noroc Plus: 331151",
- "prize_breakdown": [],
- "jackpot": null,
- "devretti": null,
+ "prize_breakdown": [
+  {
+   "tier": "I (5/5+J)",
+   "winners": 0,
+   "prize_per_winner": "-"
+  },
+  {
+   "tier": "II (5/5)",
+   "winners": 0,
+   "prize_per_winner": "-"
+  },
+  {
+   "tier": "III (4/5+J)",
+   "winners": 0,
+   "prize_per_winner": "-"
+  },
+  {
+   "tier": "IV (4/5)",
+   "winners": 25,
+   "prize_per_winner": "1.809,83 lei"
+  },
+  {
+   "tier": "V (3/5+J)",
+   "winners": 66,
+   "prize_per_winner": "856,92 lei"
+  },
+  {
+   "tier": "VI (3/5)",
+   "winners": 1589,
+   "prize_per_winner": "92,54 lei"
+  },
+  {
+   "tier": "VII (2/5+J)",
+   "winners": 937,
+   "prize_per_winner": "72,43 lei"
+  },
+  {
+   "tier": "VIII (1/5+J)",
+   "winners": 5141,
+   "prize_per_winner": "41,80 lei"
+  }
+ ],
+ "jackpot": "2.305.161,24 lei",
+ "devretti": true,
  "next_draw_date": "2027-01-03",
- "next_jackpot": null,
+ "next_jackpot": "2.305.161,24 lei",
  "next_draw_promo": null,
  "source_url": "https://www.loto.ro/loto-new/newLotoSiteNexioFinalVersion/web/app2.php/jocuri/joker_si_noroc_plus/rezultate_extrageri.html",
- "scraped_at": "2026-12-31T16:29:54+00:00",
- "provisional": false
+ "scraped_at": "2026-12-31T23:13:48+00:00"
 }

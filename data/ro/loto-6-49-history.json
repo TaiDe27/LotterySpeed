@@ -28,7 +28,9 @@
     "extra": []
    }
   ],
-  "extra_text": "Noroc: 6883534"
+  "extra_text": "Noroc: 6883534",
+  "jackpot": "10.454.412,00 lei",
+  "devretti": true
  },
  {
   "date": "2026-12-24",
@@ -47,6 +49,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Noroc: 6235503",
   "jackpot": "7.887.773,28 lei",
   "devretti": true
  },
@@ -67,6 +70,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Noroc: 3550120",
   "jackpot": "6.191.286,32 lei",
   "devretti": true
  },
@@ -87,6 +91,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Noroc: 1942358",
   "jackpot": "5.099.128,88 lei",
   "devretti": true
  },
@@ -107,6 +112,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Noroc: 4401959",
   "jackpot": "4.319.135,12 lei",
   "devretti": true
  },
@@ -127,6 +133,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Noroc: 5777016",
   "jackpot": "3.238.655,84 lei",
   "devretti": true
  },
@@ -147,6 +154,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Noroc: 4369756",
   "jackpot": "2.557.884,56 lei",
   "devretti": true
  },
@@ -167,6 +175,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Noroc: 3316558",
   "jackpot": "1.346.463,04 lei",
   "devretti": true
  }

@@ -28,7 +28,9 @@
     "extra": []
    }
   ],
-  "extra_text": "Super Noroc: 745607"
+  "extra_text": "Super Noroc: 745607",
+  "jackpot": "407.638,60 lei",
+  "devretti": true
  },
  {
   "date": "2026-12-24",
@@ -47,6 +49,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Super Noroc: 956711",
   "jackpot": "191.119,60 lei",
   "devretti": true
  },
@@ -67,6 +70,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Super Noroc: 261808",
   "jackpot": "98.995,50 lei",
   "devretti": true
  },
@@ -87,6 +91,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Super Noroc: 785683",
   "jackpot": "192.802,00 lei",
   "devretti": true
  },
@@ -107,6 +112,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Super Noroc: 718336",
   "jackpot": "108.108,00 lei",
   "devretti": true
  },
@@ -127,6 +133,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Super Noroc: 098421",
   "jackpot": "70.629,00 lei",
   "devretti": true
  },
@@ -147,6 +154,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Super Noroc: 492012",
   "jackpot": "1.515.951,20 lei",
   "devretti": true
  },
@@ -167,6 +175,7 @@
     "extra": []
    }
   ],
+  "extra_text": "Super Noroc: 038772",
   "jackpot": "1.269.604,00 lei",
   "devretti": true
  }
