@@ -1,20 +1,20 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "fezada",
  "game_name": "Loto 5/90 Fezada",
  "rounds": [
   {
    "main": [
-    9,
-    33,
-    60,
-    70,
-    84
+    1,
+    10,
+    16,
+    53,
+    88
    ],
    "extra": []
   }
  ],
  "source_url": "https://www.lotarianacional.co.ao/",
- "scraped_at": "2026-12-30T19:05:38+00:00"
+ "scraped_at": "2026-12-31T19:05:36+00:00"
 }
