@@ -1,20 +1,20 @@
 {
- "date": "2026-12-23",
- "draw_no": 1763,
+ "date": "2026-12-30",
+ "draw_no": 1764,
  "game": "vikinglotto",
  "game_name": "Vikinglotto",
  "rounds": [
   {
    "main": [
-    6,
-    15,
-    31,
-    39,
-    44,
-    48
+    4,
+    21,
+    29,
+    32,
+    37,
+    43
    ],
    "extra": [
-    2
+    1
    ],
    "extra_labels": [
     "Vikingo skaičius"
@@ -26,46 +26,46 @@
   {
    "tier": "6+1",
    "winners": 0,
-   "prize_per_winner": "20 888 232,50 €"
+   "prize_per_winner": "22 826 402,00 €"
   },
   {
    "tier": "6",
-   "winners": 1,
-   "prize_per_winner": "148 973,50 €"
+   "winners": 0,
+   "prize_per_winner": "145 686,50 €"
   },
   {
    "tier": "5+1",
-   "winners": 4,
-   "prize_per_winner": "5 145,00 €"
+   "winners": 2,
+   "prize_per_winner": "9 327,50 €"
   },
   {
    "tier": "5",
-   "winners": 9,
-   "prize_per_winner": "743,00 €"
+   "winners": 14,
+   "prize_per_winner": "433,00 €"
   },
   {
    "tier": "4+1",
-   "winners": 143,
-   "prize_per_winner": "64,50 €"
+   "winners": 110,
+   "prize_per_winner": "76,00 €"
   },
   {
    "tier": "4",
-   "winners": 532,
-   "prize_per_winner": "9,50 €"
+   "winners": 461,
+   "prize_per_winner": "10,00 €"
   },
   {
    "tier": "3+1",
-   "winners": 2339,
+   "winners": 2046,
    "prize_per_winner": "5,00 €"
   },
   {
    "tier": "3",
-   "winners": 9045,
+   "winners": 8543,
    "prize_per_winner": "4,00 €"
   },
   {
    "tier": "2+1",
-   "winners": 17121,
+   "winners": 15265,
    "prize_per_winner": "3,00 €"
   }
  ]
