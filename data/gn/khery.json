@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "khery",
  "game_name": "Loto Fortune Khery",
@@ -7,15 +7,15 @@
   {
    "label": null,
    "main": [
+    23,
+    16,
+    87,
     48,
-    46,
-    6,
-    78,
-    77
+    89
    ],
    "extra": [
-    27,
-    32
+    60,
+    35
    ],
    "extra_labels": [
     "Bonus",
@@ -23,7 +23,7 @@
    ]
   }
  ],
- "extra_text": "Double Chance : 4 – 43 – 89 – 37 – 8 + bonus 42 – 45",
+ "extra_text": "Double Chance : 77 – 14 – 58 – 50 – 30 + bonus 11 – 3",
  "source_url": "https://lotolonagui.com/resultats-loto/",
- "scraped_at": "2026-12-31T04:41:18+00:00"
+ "scraped_at": "2026-12-31T21:41:01+00:00"
 }
