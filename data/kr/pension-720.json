@@ -1,23 +1,23 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-31",
  "game": "pension-720",
  "game_name": "연금복권720+ Pension Lottery 720+",
- "draw_no": 347,
+ "draw_no": 348,
  "rounds": [
   {
-   "label": "5조",
+   "label": "4조",
    "main": [
-    3,
-    2,
     9,
-    7,
-    8,
-    6
+    1,
+    9,
+    2,
+    2,
+    3
    ],
    "extra": []
   }
  ],
- "extra_text": "5조 329786 · 보너스 080077",
+ "extra_text": "4조 919223 · 보너스 649555",
  "prize_breakdown": [],
  "jackpot": null,
  "devretti": null,
@@ -25,5 +25,6 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.dhlottery.co.kr/pt720/result",
- "scraped_at": "2026-12-28T12:04:52+00:00"
+ "scraped_at": "2026-12-31T10:14:23+00:00",
+ "provisional": true
 }
