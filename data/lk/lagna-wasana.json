@@ -1,16 +1,16 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "game": "lagna-wasana",
  "game_name": "Lagna Wasana",
- "draw_no": 5103,
+ "draw_no": 5104,
  "rounds": [
   {
    "label": null,
    "main": [
-    1,
-    18,
-    59,
-    60
+    9,
+    11,
+    47,
+    49
    ],
    "extra": []
   }
@@ -22,5 +22,5 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
- "scraped_at": "2026-12-30T22:10:45+00:00"
+ "scraped_at": "2026-12-31T16:05:35+00:00"
 }

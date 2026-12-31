@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 92,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     48,
+     59,
+     8
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Letter L"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 91,
   "rounds": [
