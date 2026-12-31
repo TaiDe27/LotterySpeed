@@ -1,19 +1,27 @@
 {
- "date": "2026-12-30",
- "draw_no": 2075,
+ "date": "2026-12-31",
+ "draw_no": 1775,
  "rounds": [
   {
    "label": "Midday",
    "main": [
     7,
-    1,
-    8
+    3,
+    7
+   ]
+  },
+  {
+   "label": "Evening",
+   "main": [
+    9,
+    4,
+    4
    ]
   }
  ],
- "extra_text": "Midday Multi-X: X2",
+ "extra_text": "Midday Multi-X: X5 · Evening Multi-X: X3",
  "game": "lucky-3",
  "game_name": "Lucky 3",
  "source_url": "https://www.lottoaruba.com/?results=12",
- "scraped_at": "2026-12-30T18:42:21+00:00"
+ "scraped_at": "2026-12-31T23:37:19+00:00"
 }
