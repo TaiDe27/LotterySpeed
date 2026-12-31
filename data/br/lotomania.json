@@ -1,78 +1,44 @@
 {
-  "date": "2026-12-28",
-  "game": "lotomania",
-  "game_name": "Lotomania",
-  "draw_no": 3016,
-  "rounds": [
-    {
-      "label": null,
-      "main": [
-        0,
-        11,
-        12,
-        14,
-        18,
-        35,
-        36,
-        37,
-        39,
-        49,
-        53,
-        58,
-        63,
-        72,
-        76,
-        91,
-        93,
-        94,
-        95,
-        97
-      ],
-      "extra": []
-    }
-  ],
-  "prize_breakdown": [
-    {
-      "tier": "20 acertos",
-      "winners": 0,
-      "prize_per_winner": "—"
-    },
-    {
-      "tier": "19 acertos",
-      "winners": 8,
-      "prize_per_winner": "R$ 46.565,25"
-    },
-    {
-      "tier": "18 acertos",
-      "winners": 770,
-      "prize_per_winner": "R$ 431,95"
-    },
-    {
-      "tier": "17 acertos",
-      "winners": 1021,
-      "prize_per_winner": "R$ 228,03"
-    },
-    {
-      "tier": "16 acertos",
-      "winners": 5366,
-      "prize_per_winner": "R$ 43,38"
-    },
-    {
-      "tier": "15 acertos",
-      "winners": 22355,
-      "prize_per_winner": "R$ 10,41"
-    },
-    {
-      "tier": "Nenhum acerto",
-      "winners": 0,
-      "prize_per_winner": "—"
-    }
-  ],
-  "next_draw_date": "2026-12-30",
-  "next_jackpot": "R$ 9.200.000,00",
-  "next_draw_promo": null,
-  "acumulado": true,
-  "jackpot": "R$ 8.000.000,00",
-  "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1832616798043969/",
-  "scraped_at": "third-party-dual-source-reconciled-2026-12-28-uol+independent (resultadohoje not yet updated for 28/12)"
+ "date": "2026-12-30",
+ "game": "lotomania",
+ "game_name": "Lotomania",
+ "draw_no": 3017,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    4,
+    6,
+    9,
+    16,
+    19,
+    23,
+    24,
+    29,
+    31,
+    36,
+    41,
+    42,
+    43,
+    54,
+    62,
+    63,
+    70,
+    92,
+    97,
+    99
+   ],
+   "extra": []
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2027-01-04",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": "R$ 9.200.000,00",
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=WvlQVrDVZTQ",
+ "scraped_at": "2026-12-31T01:05:17+00:00"
 }

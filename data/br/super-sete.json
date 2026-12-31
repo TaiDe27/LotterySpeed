@@ -1,56 +1,32 @@
 {
-  "date": "2026-12-28",
-  "game": "super-sete",
-  "game_name": "Super Sete",
-  "draw_no": 939,
-  "rounds": [
-    {
-      "label": null,
-      "main": [
-        8,
-        5,
-        2,
-        1,
-        9,
-        5,
-        2
-      ],
-      "extra": [],
-      "digits": "8521952"
-    }
-  ],
-  "prize_breakdown": [
-    {
-      "tier": "7 acertos",
-      "winners": 0,
-      "prize_per_winner": "—"
-    },
-    {
-      "tier": "6 acertos",
-      "winners": 1,
-      "prize_per_winner": "R$ 35.486,78"
-    },
-    {
-      "tier": "5 acertos",
-      "winners": 48,
-      "prize_per_winner": "R$ 1.056,15"
-    },
-    {
-      "tier": "4 acertos",
-      "winners": 870,
-      "prize_per_winner": "R$ 58,27"
-    },
-    {
-      "tier": "3 acertos",
-      "winners": 7299,
-      "prize_per_winner": "R$ 6,00"
-    }
-  ],
-  "next_draw_date": "2026-12-30",
-  "next_jackpot": "R$ 2.100.000,00",
-  "next_draw_promo": null,
-  "acumulado": true,
-  "jackpot": "R$ 2.000.000,00",
-  "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1832616798043969/",
-  "scraped_at": "third-party-dual-source-reconciled-2026-12-28-uol+independent (resultadohoje not yet updated for 28/12)"
+ "date": "2026-12-30",
+ "game": "super-sete",
+ "game_name": "Super Sete",
+ "draw_no": 940,
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    1,
+    6,
+    5,
+    0,
+    6,
+    0,
+    1
+   ],
+   "extra": [],
+   "digits": "1650601"
+  }
+ ],
+ "prize_breakdown": [],
+ "next_draw_date": "2027-01-04",
+ "next_jackpot": null,
+ "next_draw_promo": null,
+ "acumulado": false,
+ "jackpot": "R$ 2.100.000,00",
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=WvlQVrDVZTQ",
+ "scraped_at": "2026-12-31T01:05:17+00:00"
 }

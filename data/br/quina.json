@@ -1,48 +1,29 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "game": "quina",
  "game_name": "Quina",
- "draw_no": 7198,
+ "draw_no": 7199,
  "rounds": [
   {
    "label": null,
    "main": [
-    14,
-    21,
-    24,
-    66,
-    74
+    10,
+    41,
+    58,
+    67,
+    68
    ],
    "extra": []
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "5 acertos",
-   "winners": 0,
-   "prize_per_winner": "—"
-  },
-  {
-   "tier": "4 acertos",
-   "winners": 47,
-   "prize_per_winner": "R$ 10.218,88"
-  },
-  {
-   "tier": "3 acertos",
-   "winners": 3736,
-   "prize_per_winner": "R$ 122,43"
-  },
-  {
-   "tier": "2 acertos",
-   "winners": 100412,
-   "prize_per_winner": "R$ 4,55"
-  }
- ],
- "next_draw_date": "2026-12-30",
- "next_jackpot": "R$ 9.800.000,00",
+ "prize_breakdown": [],
+ "next_draw_date": "2027-01-04",
+ "next_jackpot": null,
  "next_draw_promo": null,
- "acumulado": true,
- "jackpot": "R$ 8.600.000,00",
- "source_url": "https://www.facebook.com/LoteriasCAIXAOficial/videos/1763684905176937/",
- "scraped_at": "third-party-dual-source-reconciled-2026-12-29-uol+resultadohoje (dia-de-sorte: resultadohoje+independent)"
+ "acumulado": false,
+ "jackpot": "R$ 9.800.000,00",
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=WvlQVrDVZTQ",
+ "scraped_at": "2026-12-31T01:05:17+00:00"
 }
