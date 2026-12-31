@@ -63,13 +63,13 @@
   },
   {
    "tier": "Tradicional — 5 Aciertos",
-   "winners": 0,
-   "prize_per_winner": "Vacante"
+   "winners": 6,
+   "prize_per_winner": "$3.329.449,20"
   },
   {
    "tier": "Tradicional — 4 Aciertos",
-   "winners": 0,
-   "prize_per_winner": "Vacante"
+   "winners": 375,
+   "prize_per_winner": "$10.654,24"
   },
   {
    "tier": "Match — 6 Aciertos",
@@ -78,13 +78,13 @@
   },
   {
    "tier": "Match — 5 Aciertos",
-   "winners": 0,
-   "prize_per_winner": "Vacante"
+   "winners": 3,
+   "prize_per_winner": "$6.658.898,40"
   },
   {
    "tier": "Match — 4 Aciertos",
-   "winners": 0,
-   "prize_per_winner": "Vacante"
+   "winners": 192,
+   "prize_per_winner": "$20.809,06"
   },
   {
    "tier": "Desquite — 6 Aciertos",
@@ -92,9 +92,9 @@
    "prize_per_winner": "Vacante"
   },
   {
-   "tier": "Sale o Sale — 0 Aciertos",
-   "winners": 0,
-   "prize_per_winner": "Vacante"
+   "tier": "Sale o Sale — 5 Aciertos",
+   "winners": 14,
+   "prize_per_winner": "$3.675.366,00"
   },
   {
    "tier": "Número Plus — Con Bolilla Plus",
@@ -103,5 +103,5 @@
   }
  ],
  "source_url": "https://loto.loteriadelaciudad.gob.ar/",
- "scraped_at": "2026-12-31T01:21:12+00:00"
+ "scraped_at": "2026-12-31T01:55:31+00:00"
 }
