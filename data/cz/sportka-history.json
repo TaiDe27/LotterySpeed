@@ -1,5 +1,46 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 2026534,
+  "rounds": [
+   {
+    "label": "1. tah",
+    "main": [
+     8,
+     21,
+     26,
+     33,
+     42,
+     48
+    ],
+    "extra": [
+     49
+    ],
+    "extra_labels": [
+     "Dodatkové číslo"
+    ]
+   },
+   {
+    "label": "2. tah",
+    "main": [
+     4,
+     20,
+     24,
+     31,
+     45,
+     49
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Dodatkové číslo"
+    ]
+   }
+  ],
+  "extra_text": "Šance: 7 7 0 8 7 8"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 2026533,
   "rounds": [
