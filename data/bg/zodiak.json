@@ -5,6 +5,7 @@
  "game_name": "Тото 2 – Зодиак",
  "prize_breakdown": [],
  "source_url": "https://info.toto.bg/check/6x49",
+ "jackpot": "1 500 000.00 €",
  "rounds": [
   {
    "main": [
@@ -22,7 +23,5 @@
    ]
   }
  ],
- "provisional": true,
- "source": "live",
- "scraped_at": "2026-12-31T17:07:54.498716+00:00"
+ "scraped_at": "2026-12-31T17:25:15+00:00"
 }
