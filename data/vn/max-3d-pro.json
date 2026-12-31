@@ -1,8 +1,8 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-31",
  "game": "max-3d-pro",
  "game_name": "Max 3D Pro",
- "draw_no": 824,
+ "draw_no": 825,
  "draw_time": "18:00",
  "rounds": [
   {
@@ -10,8 +10,8 @@
    "main": [],
    "extra": [],
    "sets": [
-    "824",
-    "940"
+    "332",
+    "895"
    ]
   },
   {
@@ -19,10 +19,10 @@
    "main": [],
    "extra": [],
    "sets": [
-    "925",
-    "931",
-    "850",
-    "283"
+    "443",
+    "394",
+    "573",
+    "285"
    ]
   },
   {
@@ -30,12 +30,12 @@
    "main": [],
    "extra": [],
    "sets": [
-    "447",
-    "171",
-    "556",
-    "608",
-    "267",
-    "188"
+    "577",
+    "108",
+    "221",
+    "649",
+    "744",
+    "956"
    ]
   },
   {
@@ -43,14 +43,14 @@
    "main": [],
    "extra": [],
    "sets": [
-    "243",
-    "272",
-    "639",
-    "037",
-    "218",
-    "489",
-    "304",
-    "807"
+    "748",
+    "348",
+    "740",
+    "838",
+    "267",
+    "962",
+    "336",
+    "119"
    ]
   }
  ],
@@ -81,12 +81,14 @@
    "prize_per_winner": "4.000.000 đồng"
   }
  ],
- "next_draw_date": "2026-12-31",
+ "next_draw_date": "2027-01-02",
  "next_draw_time": "18:00",
  "next_jackpot": null,
  "next_draw_promo": null,
  "jackpot": null,
  "jackpot_ty": null,
  "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/max-3d-pro",
- "scraped_at": "official-2026-12-29-vietlott-facebook-verified-page"
+ "scraped_at": "live-2026-12-31-vietlott-facebook-verified-page",
+ "provisional": true,
+ "provisional_at": "2026-12-31T11:30:07+00:00"
 }
