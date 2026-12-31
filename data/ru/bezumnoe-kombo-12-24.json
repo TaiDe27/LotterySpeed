@@ -1,28 +1,28 @@
 {
  "date": "2026-12-31",
- "draw_no": 28246,
+ "draw_no": 28249,
  "game": "bezumnoe-kombo-12-24",
  "game_name": "Безумное комбо",
  "source_url": "https://www.stoloto.ru/crazycombo/game",
  "rounds": [
   {
    "main": [
-    1,
-    2,
+    3,
+    4,
     5,
-    6,
-    7,
-    9,
-    10,
+    8,
+    11,
     12,
+    14,
     15,
+    17,
+    18,
     20,
-    22,
     24
    ]
   }
  ],
- "extra_text": "Время тиража: 16:45 (московское время)",
- "next_jackpot": "430 057 ₽",
- "scraped_at": "2026-12-31T14:07:45+00:00"
+ "extra_text": "Время тиража: 18:45 (московское время)",
+ "next_jackpot": "448 795 ₽",
+ "scraped_at": "2026-12-31T16:07:42+00:00"
 }
