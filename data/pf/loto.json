@@ -1,114 +1,82 @@
 {
- "date": "2026-12-30",
- "draw_no": 26156,
+ "date": "2026-12-31",
+ "draw_no": 26006,
  "game": "loto",
  "game_name": "Loto",
  "rounds": [
   {
-   "label": "1er tirage",
+   "label": null,
    "main": [
-    9,
+    14,
+    21,
     22,
-    34,
-    35,
-    45
+    43,
+    44
    ],
    "extra": [
-    7
+    2
    ],
    "extra_labels": [
     "Numéro Chance"
    ]
-  },
-  {
-   "label": "2e tirage",
-   "main": [
-    3,
-    9,
-    17,
-    24,
-    47
-   ],
-   "extra": [],
-   "extra_labels": []
   }
  ],
- "extra_text": "10 codes gagnants à 20 000 €",
+ "extra_text": "Super Loto · 50 codes gagnants à 20 000 €",
  "prize_breakdown": [
   {
    "tier": "5 + Chance",
    "winners": 0,
-   "prize_per_winner": "4 000 000 €"
+   "prize_per_winner": "13 000 000 €"
   },
   {
    "tier": "5",
-   "winners": 1,
-   "prize_per_winner": "144 148,70 €"
+   "winners": 4,
+   "prize_per_winner": "141 516,90 €"
   },
   {
    "tier": "4 + Chance",
-   "winners": 35,
-   "prize_per_winner": "1 005,20 €"
+   "winners": 73,
+   "prize_per_winner": "2 528 €"
   },
   {
    "tier": "4",
-   "winners": 280,
-   "prize_per_winner": "453,20 €"
+   "winners": 653,
+   "prize_per_winner": "1 271,70 €"
   },
   {
    "tier": "3 + Chance",
-   "winners": 1907,
-   "prize_per_winner": "39,70 €"
+   "winners": 3239,
+   "prize_per_winner": "122,40 €"
   },
   {
    "tier": "3",
-   "winners": 12406,
-   "prize_per_winner": "21,90 €"
+   "winners": 30894,
+   "prize_per_winner": "57,70 €"
   },
   {
    "tier": "2 + Chance",
-   "winners": 30173,
-   "prize_per_winner": "7 €"
+   "winners": 49951,
+   "prize_per_winner": "22,20 €"
   },
   {
    "tier": "2",
-   "winners": 191555,
-   "prize_per_winner": "4,30 €"
+   "winners": 473474,
+   "prize_per_winner": "8,40 €"
   },
   {
    "tier": "0/1 + Chance",
-   "winners": 468447,
-   "prize_per_winner": "2,20 €"
+   "winners": 683019,
+   "prize_per_winner": "3 €"
   },
   {
    "tier": "Codes gagnants",
-   "winners": 10,
+   "winners": 50,
    "prize_per_winner": "20 000 €"
-  },
-  {
-   "tier": "2e tirage — 5",
-   "winners": 3,
-   "prize_per_winner": "41 688 €"
-  },
-  {
-   "tier": "2e tirage — 4",
-   "winners": 357,
-   "prize_per_winner": "299,70 €"
-  },
-  {
-   "tier": "2e tirage — 3",
-   "winners": 14353,
-   "prize_per_winner": "19,10 €"
-  },
-  {
-   "tier": "2e tirage — 2",
-   "winners": 177790,
-   "prize_per_winner": "3 €"
   }
  ],
- "jackpot": "4 000 000 €",
+ "jackpot": "13 000 000 €",
  "next_draw_date": null,
  "next_jackpot": null,
  "source_url": "https://www.fdj.fr/jeux-de-tirage/loto/resultats",
- "scraped_at": "2026-12-30T20:50:46+00:00"
+ "scraped_at": "2026-12-31T20:50:46+00:00"
 }
