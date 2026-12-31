@@ -1,7 +1,26 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     26,
+     48,
+     56,
+     67,
+     69
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Ongera"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
   "rounds": [
    {
     "main": [
