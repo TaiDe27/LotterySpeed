@@ -29,14 +29,53 @@
    "extra": []
   }
  ],
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "tier": "6 acertos (1º sorteio)",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "5 acertos (1º sorteio)",
+   "winners": 6,
+   "prize_per_winner": "R$ 8.385,27"
+  },
+  {
+   "tier": "4 acertos (1º sorteio)",
+   "winners": 556,
+   "prize_per_winner": "R$ 103,41"
+  },
+  {
+   "tier": "3 acertos (1º sorteio)",
+   "winners": 9934,
+   "prize_per_winner": "R$ 2,89"
+  },
+  {
+   "tier": "6 acertos (2º sorteio)",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "5 acertos (2º sorteio)",
+   "winners": 9,
+   "prize_per_winner": "R$ 5.031,16"
+  },
+  {
+   "tier": "4 acertos (2º sorteio)",
+   "winners": 565,
+   "prize_per_winner": "R$ 101,76"
+  },
+  {
+   "tier": "3 acertos (2º sorteio)",
+   "winners": 10340,
+   "prize_per_winner": "R$ 2,78"
+  }
+ ],
  "next_draw_date": "2027-01-04",
- "next_jackpot": null,
+ "next_jackpot": "R$ 1.500.000,00",
  "next_draw_promo": null,
- "acumulado": false,
+ "acumulado": true,
  "jackpot": "R$ 1.300.000,00",
- "provisional": true,
- "source": "live",
  "source_url": "https://www.youtube.com/watch?v=WvlQVrDVZTQ",
- "scraped_at": "2026-12-31T01:05:17+00:00"
+ "scraped_at": "third-party-dual-source-reconciled-2026-12-30-acessogeek+resultadohoje/independent"
 }

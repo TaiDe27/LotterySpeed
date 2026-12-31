@@ -31,14 +31,48 @@
    "extra": []
   }
  ],
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "tier": "20 acertos",
+   "winners": 1,
+   "prize_per_winner": "R$ 9.040.345,74"
+  },
+  {
+   "tier": "19 acertos",
+   "winners": 13,
+   "prize_per_winner": "R$ 26.706,31"
+  },
+  {
+   "tier": "18 acertos",
+   "winners": 160,
+   "prize_per_winner": "R$ 1.937,39"
+  },
+  {
+   "tier": "17 acertos",
+   "winners": 1327,
+   "prize_per_winner": "R$ 163,51"
+  },
+  {
+   "tier": "16 acertos",
+   "winners": 7276,
+   "prize_per_winner": "R$ 29,82"
+  },
+  {
+   "tier": "15 acertos",
+   "winners": 24733,
+   "prize_per_winner": "R$ 8,77"
+  },
+  {
+   "tier": "0 acertos",
+   "winners": 0,
+   "prize_per_winner": "—"
+  }
+ ],
  "next_draw_date": "2027-01-04",
- "next_jackpot": null,
+ "next_jackpot": "R$ 700.000,00",
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": "R$ 9.200.000,00",
- "provisional": true,
- "source": "live",
  "source_url": "https://www.youtube.com/watch?v=WvlQVrDVZTQ",
- "scraped_at": "2026-12-31T01:05:17+00:00"
+ "scraped_at": "third-party-dual-source-reconciled-2026-12-30-acessogeek+resultadohoje/independent"
 }
