@@ -1,32 +1,32 @@
 {
- "date": "2026-12-30",
- "draw_no": 202612301945,
+ "date": "2026-12-31",
+ "draw_no": 202612311345,
  "game": "astro-leo",
  "game_name": "Astro Leo",
- "draw_time": "19:45",
- "session": "19:45",
+ "draw_time": "13:45",
+ "session": "13:45",
  "rounds": [
   {
    "main": [
-    4,
-    7,
+    1,
+    2,
     9,
+    12,
     13,
-    14,
     16,
-    18,
-    21,
-    22,
+    25,
     26,
     27,
-    28
+    28,
+    29,
+    32
    ],
    "extra": []
   }
  ],
- "extra_text": "19:45 Africa/Casablanca · via Lottevo",
+ "extra_text": "13:45 Africa/Casablanca · via Lottevo",
  "next_draw_date": "2026-12-31",
- "next_draw_time": "13:45",
+ "next_draw_time": "16:45",
  "source_url": "https://lottevo.com/lotteries/morocco-astro-leo-12-36",
- "scraped_at": "2026-12-31T12:19:05+00:00"
+ "scraped_at": "2026-12-31T14:28:07+00:00"
 }

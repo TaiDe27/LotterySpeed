@@ -1,7 +1,36 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 202612311345,
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     6,
+     11,
+     15,
+     17,
+     18,
+     21,
+     23,
+     24,
+     28,
+     29
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "13:45 Africa/Casablanca · via Lottevo",
+  "session": "13:45"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 202612301945,
+  "game": "astro-capricorn",
+  "game_name": "Astro Capricorn",
+  "draw_time": "19:45",
+  "session": "19:45",
   "rounds": [
    {
     "main": [
@@ -22,7 +51,9 @@
    }
   ],
   "extra_text": "19:45 Africa/Casablanca · via Lottevo",
-  "session": "19:45"
+  "next_draw_date": "2026-12-31",
+  "next_draw_time": "13:45",
+  "source_url": "https://lottevo.com/lotteries/morocco-astro-capricorn-12-36"
  },
  {
   "date": "2026-12-30",

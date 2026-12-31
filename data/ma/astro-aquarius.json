@@ -1,32 +1,32 @@
 {
- "date": "2026-12-30",
- "draw_no": 202612301945,
+ "date": "2026-12-31",
+ "draw_no": 202612311345,
  "game": "astro-aquarius",
  "game_name": "Astro Aquarius",
- "draw_time": "19:45",
- "session": "19:45",
+ "draw_time": "13:45",
+ "session": "13:45",
  "rounds": [
   {
    "main": [
     2,
-    5,
-    6,
-    9,
+    3,
+    4,
+    10,
+    11,
+    12,
     16,
-    18,
+    20,
     22,
-    30,
-    32,
-    33,
-    34,
-    36
+    29,
+    31,
+    32
    ],
    "extra": []
   }
  ],
- "extra_text": "19:45 Africa/Casablanca · via Lottevo",
+ "extra_text": "13:45 Africa/Casablanca · via Lottevo",
  "next_draw_date": "2026-12-31",
- "next_draw_time": "13:45",
+ "next_draw_time": "16:45",
  "source_url": "https://lottevo.com/lotteries/morocco-astro-aquarius-12-36",
- "scraped_at": "2026-12-31T12:19:05+00:00"
+ "scraped_at": "2026-12-31T14:28:07+00:00"
 }
