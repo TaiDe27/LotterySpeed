@@ -439,5 +439,42 @@
   "game": "big-4",
   "game_name": "Big 4",
   "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=11"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     6,
+     8,
+     8,
+     1
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     9,
+     3,
+     7,
+     9
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     7,
+     4,
+     1,
+     0
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: 2X · Mid-day Multi-X: 2X · Evening Multi-X: 2X",
+  "game": "big-4",
+  "game_name": "Big 4",
+  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=11"
  }
 ]

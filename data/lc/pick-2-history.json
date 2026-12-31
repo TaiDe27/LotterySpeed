@@ -367,5 +367,36 @@
   "game": "pick-2",
   "game_name": "Pick 2",
   "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=13"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Morning",
+    "main": [
+     7,
+     6
+    ]
+   },
+   {
+    "label": "Mid-day",
+    "main": [
+     7,
+     0
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     8,
+     8
+    ]
+   }
+  ],
+  "extra_text": "Morning Multi-X: 2X · Mid-day Multi-X: FP · Evening Multi-X: 2X",
+  "game": "pick-2",
+  "game_name": "Pick 2",
+  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=13"
  }
 ]

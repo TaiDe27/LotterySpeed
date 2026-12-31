@@ -21,10 +21,10 @@
   }
  ],
  "prize_breakdown": [],
- "jackpot": null,
- "winners": null,
+ "jackpot": "₱1,822,502.04",
+ "winners": 0,
  "next_draw_date": null,
  "next_jackpot": null,
  "source_url": "https://www.pcso.gov.ph/searchlottoresult.aspx",
- "scraped_at": "2026-12-29T13:31:25+00:00"
+ "scraped_at": "2026-12-30T13:28:08+00:00"
 }

@@ -295,5 +295,30 @@
   "game": "1-off",
   "game_name": "1-Off",
   "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=12"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Mid-day",
+    "main": [
+     6,
+     2,
+     6
+    ]
+   },
+   {
+    "label": "Evening",
+    "main": [
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "game": "1-off",
+  "game_name": "1-Off",
+  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=12"
  }
 ]

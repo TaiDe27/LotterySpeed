@@ -295,5 +295,30 @@
   "game": "power-play",
   "game_name": "Power Play",
   "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=7"
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     18,
+     24
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "PowerPick"
+    ]
+   }
+  ],
+  "extra_text": "Free-ticket letter: G",
+  "jackpot": "EC$102,600",
+  "game": "power-play",
+  "game_name": "Power Play",
+  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=7"
  }
 ]
