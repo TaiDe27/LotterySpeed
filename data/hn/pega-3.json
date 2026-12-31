@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "pega-3",
  "game_name": "Pegá 3",
@@ -7,28 +7,12 @@
   {
    "label": "11:00",
    "main": [
-    37,
-    64,
-    76
-   ]
-  },
-  {
-   "label": "15:00",
-   "main": [
-    63,
-    84,
-    99
-   ]
-  },
-  {
-   "label": "21:00",
-   "main": [
-    42,
-    78,
-    24
+    85,
+    97,
+    57
    ]
   }
  ],
- "source_url": "https://loteriard.com/loteria/honduras",
- "provisional": true
+ "source_url": "https://loteriadehonduras.com/resultados-loto-honduras-2026-12-31/",
+ "provisional": false
 }

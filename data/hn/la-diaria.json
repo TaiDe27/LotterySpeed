@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "la-diaria",
  "game_name": "La Diaria",
@@ -7,23 +7,10 @@
   {
    "label": "11:00",
    "main": [
-    60
-   ]
-  },
-  {
-   "label": "15:00",
-   "main": [
-    30
-   ]
-  },
-  {
-   "label": "21:00",
-   "main": [
-    50
+    94
    ]
   }
  ],
- "source_url": "https://loteriard.com/loteria/honduras",
- "provisional": true,
- "extra_text": "Más 1 — 21:00: +2"
+ "source_url": "https://loteriadehonduras.com/resultados-loto-honduras-2026-12-31/",
+ "provisional": false
 }

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "premia-2",
  "game_name": "Premia 2",
@@ -7,25 +7,11 @@
   {
    "label": "11:00",
    "main": [
-    83,
-    16
-   ]
-  },
-  {
-   "label": "15:00",
-   "main": [
-    37,
-    61
-   ]
-  },
-  {
-   "label": "21:00",
-   "main": [
-    45,
-    26
+    19,
+    24
    ]
   }
  ],
- "source_url": "https://loteriard.com/loteria/honduras",
- "provisional": true
+ "source_url": "https://loteriadehonduras.com/resultados-loto-honduras-2026-12-31/",
+ "provisional": false
 }
