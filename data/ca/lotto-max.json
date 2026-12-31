@@ -22,60 +22,55 @@
    ]
   }
  ],
- "jackpot": "$2,000,000.00",
+ "jackpot": "$90,000,000.00",
  "prize_breakdown": [
   {
    "tier": "7/7",
-   "winners": 0,
-   "prize_per_winner": "$2,000,000.00"
+   "winners": 1,
+   "prize_per_winner": "$90,000,000.00"
   },
   {
    "tier": "6/7+B",
-   "winners": 0,
-   "prize_per_winner": "$200,000.00"
+   "winners": 2,
+   "prize_per_winner": "$260,903.00"
   },
   {
    "tier": "6/7",
-   "winners": 4,
-   "prize_per_winner": "$4,000.00"
+   "winners": 126,
+   "prize_per_winner": "$4,219.70"
   },
   {
    "tier": "5/7+B",
-   "winners": 16,
-   "prize_per_winner": "$850.00"
+   "winners": 323,
+   "prize_per_winner": "$1,069.70"
   },
   {
    "tier": "5/7",
-   "winners": 436,
-   "prize_per_winner": "$125.00"
+   "winners": 7231,
+   "prize_per_winner": "$107.30"
   },
   {
    "tier": "4/7+B",
-   "winners": 752,
-   "prize_per_winner": "$50.00"
+   "winners": 12087,
+   "prize_per_winner": "$53.40"
   },
   {
    "tier": "4/7",
-   "winners": 10760,
-   "prize_per_winner": "$15.00"
+   "winners": 169315,
+   "prize_per_winner": "$20.00"
   },
   {
    "tier": "3/7+B",
-   "winners": 10734,
-   "prize_per_winner": "$15.00"
+   "winners": 168773,
+   "prize_per_winner": "$20.00"
   },
   {
    "tier": "3/7",
-   "winners": 111462,
-   "prize_per_winner": "Free Play"
-  },
-  {
-   "tier": "2/7+B",
-   "winners": 66360,
+   "winners": 1750920,
    "prize_per_winner": "Free Play"
   }
  ],
  "extra_text": "Maxplus: 90 prizes of $100,000 (see official Loto-Québec results for the Maxplus selections)",
  "source_url": "https://loteries.lotoquebec.com/en/lotteries/lotto-max-resultats",
- "scraped_at": "2026-12-30T04:58:33+00:00"
+ "scraped_at": "2026-12-30T10:10:56+00:00"
 }

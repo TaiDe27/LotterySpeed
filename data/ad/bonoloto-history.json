@@ -1,9 +1,41 @@
 [
  {
-  "date": "2026-12-29",
-  "draw_no": 2026363,
+  "anyo": 2026,
+  "date": "2026-12-30",
+  "draw_no": 2026364,
+  "numero": 364,
   "rounds": [
    {
+    "extra": [
+     16,
+     0
+    ],
+    "main": [
+     2,
+     8,
+     15,
+     20,
+     28,
+     48
+    ],
+    "extra_labels": [
+     "Complementario",
+     "Reintegro"
+    ]
+   }
+  ]
+ },
+ {
+  "anyo": 2026,
+  "date": "2026-12-29",
+  "draw_no": 2026363,
+  "numero": 363,
+  "rounds": [
+   {
+    "extra": [
+     43,
+     7
+    ],
     "main": [
      5,
      20,
@@ -12,27 +44,24 @@
      39,
      40
     ],
-    "extra": [
-     43,
-     7
-    ],
     "extra_labels": [
      "Complementario",
      "Reintegro"
     ]
    }
-  ],
-  "jackpot": "1.000.000 €",
-  "numero": 363,
-  "anyo": 2026
+  ]
  },
  {
+  "anyo": 2026,
   "date": "2026-12-28",
   "draw_no": 2026362,
   "numero": 362,
-  "anyo": 2026,
   "rounds": [
    {
+    "extra": [
+     2,
+     2
+    ],
     "main": [
      21,
      31,
@@ -41,10 +70,6 @@
      40,
      48
     ],
-    "extra": [
-     2,
-     2
-    ],
     "extra_labels": [
      "Complementario",
      "Reintegro"
@@ -53,12 +78,16 @@
   ]
  },
  {
+  "anyo": 2026,
   "date": "2026-12-27",
   "draw_no": 2026361,
   "numero": 361,
-  "anyo": 2026,
   "rounds": [
    {
+    "extra": [
+     12,
+     8
+    ],
     "main": [
      8,
      11,
@@ -67,10 +96,6 @@
      34,
      37
     ],
-    "extra": [
-     12,
-     8
-    ],
     "extra_labels": [
      "Complementario",
      "Reintegro"
@@ -79,12 +104,16 @@
   ]
  },
  {
+  "anyo": 2026,
   "date": "2026-12-26",
   "draw_no": 2026360,
   "numero": 360,
-  "anyo": 2026,
   "rounds": [
    {
+    "extra": [
+     5,
+     9
+    ],
     "main": [
      8,
      14,
@@ -93,10 +122,6 @@
      39,
      43
     ],
-    "extra": [
-     5,
-     9
-    ],
     "extra_labels": [
      "Complementario",
      "Reintegro"
@@ -105,12 +130,16 @@
   ]
  },
  {
+  "anyo": 2026,
   "date": "2026-12-25",
   "draw_no": 2026359,
   "numero": 359,
-  "anyo": 2026,
   "rounds": [
    {
+    "extra": [
+     25,
+     5
+    ],
     "main": [
      9,
      10,
@@ -119,10 +148,6 @@
      21,
      39
     ],
-    "extra": [
-     25,
-     5
-    ],
     "extra_labels": [
      "Complementario",
      "Reintegro"
@@ -131,12 +156,16 @@
   ]
  },
  {
+  "anyo": 2026,
   "date": "2026-12-24",
   "draw_no": 2026358,
   "numero": 358,
-  "anyo": 2026,
   "rounds": [
    {
+    "extra": [
+     18,
+     2
+    ],
     "main": [
      3,
      11,
@@ -145,10 +174,6 @@
      27,
      36
     ],
-    "extra": [
-     18,
-     2
-    ],
     "extra_labels": [
      "Complementario",
      "Reintegro"
@@ -157,12 +182,16 @@
   ]
  },
  {
+  "anyo": 2026,
   "date": "2026-12-23",
   "draw_no": 2026357,
   "numero": 357,
-  "anyo": 2026,
   "rounds": [
    {
+    "extra": [
+     43,
+     4
+    ],
     "main": [
      2,
      7,
@@ -171,10 +200,6 @@
      33,
      35
     ],
-    "extra": [
-     43,
-     4
-    ],
     "extra_labels": [
      "Complementario",
      "Reintegro"
@@ -183,12 +208,16 @@
   ]
  },
  {
+  "anyo": 2026,
   "date": "2026-12-22",
   "draw_no": 2026356,
   "numero": 356,
-  "anyo": 2026,
   "rounds": [
    {
+    "extra": [
+     19,
+     2
+    ],
     "main": [
      4,
      18,
@@ -197,10 +226,6 @@
      42,
      45
     ],
-    "extra": [
-     19,
-     2
-    ],
     "extra_labels": [
      "Complementario",
      "Reintegro"
@@ -209,12 +234,16 @@
   ]
  },
  {
+  "anyo": 2026,
   "date": "2026-12-21",
   "draw_no": 2026355,
   "numero": 355,
-  "anyo": 2026,
   "rounds": [
    {
+    "extra": [
+     30,
+     9
+    ],
     "main": [
      4,
      6,
@@ -223,10 +252,6 @@
      25,
      40
     ],
-    "extra": [
-     30,
-     9
-    ],
     "extra_labels": [
      "Complementario",
      "Reintegro"
@@ -235,12 +260,16 @@
   ]
  },
  {
+  "anyo": 2026,
   "date": "2026-12-20",
   "draw_no": 2026354,
   "numero": 354,
-  "anyo": 2026,
   "rounds": [
    {
+    "extra": [
+     10,
+     3
+    ],
     "main": [
      5,
      8,
@@ -248,10 +277,6 @@
      27,
      38,
      41
-    ],
-    "extra": [
-     10,
-     3
     ],
     "extra_labels": [
      "Complementario",
