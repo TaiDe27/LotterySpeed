@@ -6,9 +6,22 @@
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
- "source_url": "https://www.youtube.com/live/1TSt0KLBayQ",
+ "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
  "draw_no": 12466,
  "rounds": [
+  {
+   "label": "De las Tres",
+   "time": "15:00",
+   "draw_no": 12465,
+   "main": [
+    1,
+    10,
+    12,
+    17,
+    21
+   ],
+   "extra": []
+  },
   {
    "label": "Clásico",
    "time": "21:00",
@@ -25,7 +38,5 @@
  ],
  "extra_label": null,
  "jackpot": null,
- "scraped_at": "2026-12-31T03:51:03+00:00",
- "provisional": true,
- "source": "live"
+ "scraped_at": "2026-12-31T03:56:59+00:00"
 }

@@ -6,9 +6,65 @@
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
- "source_url": "https://www.youtube.com/live/1TSt0KLBayQ",
+ "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
  "draw_no": 37172,
  "rounds": [
+  {
+   "label": "Medio día",
+   "time": "13:00",
+   "draw_no": 37168,
+   "main": [
+    2,
+    7,
+    2,
+    4,
+    6
+   ],
+   "extra": [],
+   "digits": "27246"
+  },
+  {
+   "label": "De las 3",
+   "time": "15:00",
+   "draw_no": 37169,
+   "main": [
+    6,
+    1,
+    1,
+    6,
+    8
+   ],
+   "extra": [],
+   "digits": "61168"
+  },
+  {
+   "label": "Extra",
+   "time": "17:00",
+   "draw_no": 37170,
+   "main": [
+    5,
+    9,
+    6,
+    8,
+    2
+   ],
+   "extra": [],
+   "digits": "59682"
+  },
+  {
+   "label": "De las 7",
+   "time": "19:00",
+   "draw_no": 37171,
+   "main": [
+    7,
+    6,
+    1,
+    6,
+    6
+   ],
+   "extra": [],
+   "digits": "76166"
+  },
   {
    "label": "Clásico",
    "time": "21:00",
@@ -26,7 +82,5 @@
  ],
  "extra_label": null,
  "jackpot": null,
- "scraped_at": "2026-12-31T03:51:03+00:00",
- "provisional": true,
- "source": "live"
+ "scraped_at": "2026-12-31T03:56:59+00:00"
 }
