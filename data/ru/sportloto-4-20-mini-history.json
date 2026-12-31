@@ -1,7 +1,64 @@
 [
  {
   "date": "2026-12-31",
+  "draw_no": 7831,
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     6,
+     10,
+     19,
+     20
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     6,
+     12,
+     18,
+     19
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 23:50 (московское время)"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 7830,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     1,
+     6,
+     10,
+     14
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     2,
+     7,
+     13,
+     20
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 23:20 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
+ },
+ {
+  "date": "2026-12-31",
   "draw_no": 7829,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
   "rounds": [
    {
     "label": "Первое поле",
@@ -22,7 +79,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 22:50 (московское время)"
+  "extra_text": "Время тиража: 22:50 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
  },
  {
   "date": "2026-12-31",

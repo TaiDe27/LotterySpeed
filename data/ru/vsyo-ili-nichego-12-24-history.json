@@ -1,7 +1,114 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 195262,
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     4,
+     7,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     20,
+     24
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 00:01 (московское время)"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 195261,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18,
+     20,
+     22,
+     23
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 23:46 (московское время)",
+  "next_jackpot": "31 345 374 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 195260,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     5,
+     6,
+     11,
+     13,
+     14,
+     16,
+     18,
+     19,
+     22,
+     23
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 23:31 (московское время)",
+  "next_jackpot": "31 336 734 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 195259,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     7,
+     9,
+     11,
+     12,
+     13,
+     15,
+     16,
+     17,
+     23,
+     24
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 23:16 (московское время)",
+  "next_jackpot": "31 274 054 ₽"
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 195258,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
   "rounds": [
    {
     "main": [
@@ -20,7 +127,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 23:01 (московское время)"
+  "extra_text": "Время тиража: 23:01 (московское время)",
+  "next_jackpot": "31 231 574 ₽"
  },
  {
   "date": "2026-12-31",

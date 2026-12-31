@@ -1,7 +1,64 @@
 [
  {
   "date": "2026-12-31",
+  "draw_no": 29745,
+  "rounds": [
+   {
+    "main": [
+     2,
+     3,
+     8,
+     12,
+     14,
+     16,
+     17,
+     20
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 23:40 (московское время)"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 29744,
+  "game": "rapido-drive-8-20",
+  "game_name": "Рапидо Драйв",
+  "source_url": "https://www.stoloto.ru/rapidodrive/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     12,
+     13,
+     14,
+     15,
+     17,
+     19,
+     20
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 23:10 (московское время)",
+  "next_jackpot": "1 218 680 ₽"
+ },
+ {
+  "date": "2026-12-31",
   "draw_no": 29743,
+  "game": "rapido-drive-8-20",
+  "game_name": "Рапидо Драйв",
+  "source_url": "https://www.stoloto.ru/rapidodrive/archive",
   "rounds": [
    {
     "main": [
@@ -22,7 +79,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 22:40 (московское время)"
+  "extra_text": "Время тиража: 22:40 (московское время)",
+  "next_jackpot": "1 209 650 ₽"
  },
  {
   "date": "2026-12-31",
