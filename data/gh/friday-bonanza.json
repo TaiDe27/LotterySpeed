@@ -1,17 +1,17 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-31",
  "game": "friday-bonanza",
  "game_name": "Friday Bonanza",
- "draw_no": 967,
+ "draw_no": 968,
  "rounds": [
   {
    "label": null,
    "main": [
-    13,
-    26,
-    50,
-    77,
-    85
+    5,
+    14,
+    30,
+    41,
+    47
    ],
    "extra": []
   }
@@ -23,5 +23,5 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://nla.com.gh/winning-numbers.html",
- "scraped_at": "2026-12-28T08:23:38+00:00"
+ "scraped_at": "2026-12-31T20:35:26+00:00"
 }
