@@ -1,7 +1,65 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 3948,
+  "rounds": [
+   {
+    "label": "Tradicional",
+    "main": [
+     2,
+     6,
+     15,
+     31,
+     35,
+     42
+    ],
+    "extra": []
+   },
+   {
+    "label": "Match",
+    "main": [
+     11,
+     25,
+     27,
+     29,
+     39,
+     43
+    ],
+    "extra": []
+   },
+   {
+    "label": "Desquite",
+    "main": [
+     0,
+     8,
+     20,
+     38,
+     40,
+     45
+    ],
+    "extra": []
+   },
+   {
+    "label": "Sale o Sale",
+    "main": [
+     15,
+     19,
+     21,
+     23,
+     24,
+     27
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Número Plus: 5",
+  "jackpot": "$25.860.000.000"
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 3947,
+  "game": "loto-plus",
+  "game_name": "Loto Plus",
   "rounds": [
    {
     "label": "Tradicional",
@@ -53,7 +111,55 @@
    }
   ],
   "extra_text": "Número Plus: 4",
-  "jackpot": "$25.321.000.000"
+  "jackpot": "$25.321.000.000",
+  "prize_breakdown": [
+   {
+    "tier": "Tradicional — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Tradicional — 5 Aciertos",
+    "winners": 1,
+    "prize_per_winner": "$19.734.521,40"
+   },
+   {
+    "tier": "Tradicional — 4 Aciertos",
+    "winners": 343,
+    "prize_per_winner": "$11.507,01"
+   },
+   {
+    "tier": "Match — 6 Aciertos",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   },
+   {
+    "tier": "Match — 5 Aciertos",
+    "winners": 2,
+    "prize_per_winner": "$9.867.260,70"
+   },
+   {
+    "tier": "Match — 4 Aciertos",
+    "winners": 126,
+    "prize_per_winner": "$31.324,64"
+   },
+   {
+    "tier": "Desquite — 6 Aciertos",
+    "winners": 1,
+    "prize_per_winner": "$430.702.084,80"
+   },
+   {
+    "tier": "Sale o Sale — 5 Aciertos",
+    "winners": 24,
+    "prize_per_winner": "$2.117.972,62"
+   },
+   {
+    "tier": "Número Plus — Con Bolilla Plus",
+    "winners": 0,
+    "prize_per_winner": "Vacante"
+   }
+  ],
+  "source_url": "https://loto.loteriadelaciudad.gob.ar/"
  },
  {
   "date": "2026-12-23",

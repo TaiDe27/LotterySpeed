@@ -54,9 +54,54 @@
   }
  ],
  "extra_text": "Número Plus: 5",
- "prize_breakdown": [],
- "provisional": true,
- "source": "live",
- "source_url": "https://www.youtube.com/watch?v=ly73sz9rjkY",
- "scraped_at": "2026-12-31T01:18:00+00:00"
+ "jackpot": "$25.860.000.000",
+ "prize_breakdown": [
+  {
+   "tier": "Tradicional — 6 Aciertos",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Tradicional — 5 Aciertos",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Tradicional — 4 Aciertos",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Match — 6 Aciertos",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Match — 5 Aciertos",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Match — 4 Aciertos",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Desquite — 6 Aciertos",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Sale o Sale — 0 Aciertos",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  },
+  {
+   "tier": "Número Plus — Con Bolilla Plus",
+   "winners": 0,
+   "prize_per_winner": "Vacante"
+  }
+ ],
+ "source_url": "https://loto.loteriadelaciudad.gob.ar/",
+ "scraped_at": "2026-12-31T01:21:12+00:00"
 }
