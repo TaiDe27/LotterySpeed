@@ -1,7 +1,46 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 18713,
+  "rounds": [
+   {
+    "main": [
+     10,
+     12,
+     17,
+     18,
+     24,
+     25,
+     28,
+     31,
+     34,
+     38,
+     40,
+     41,
+     48,
+     50,
+     53,
+     55,
+     56,
+     60,
+     62,
+     63
+    ],
+    "extra": [
+     56
+    ],
+    "extra_labels": [
+     "Kerroinnumero"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 18712,
+  "game": "keno",
+  "game_name": "Keno",
+  "source_url": "https://www.veikkaus.fi/fi/tulokset",
   "rounds": [
    {
     "main": [
