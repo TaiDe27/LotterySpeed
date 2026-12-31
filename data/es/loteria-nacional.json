@@ -1,86 +1,86 @@
 {
- "date": "2026-12-24",
- "draw_time": "19:00",
- "draw_no": 2026103,
- "numero": 103,
  "anyo": 2026,
+ "date": "2026-12-31",
+ "draw_name": "Sorteo del jueves",
+ "draw_no": 2026105,
+ "draw_time": "19:00",
+ "extra_label": null,
+ "extra_labels": [],
+ "game": "loteria-nacional",
+ "game_name": "Lotería Nacional",
  "id_sorteo": null,
+ "jackpot": "30.000 €",
  "nacional": {
-  "primer": "38986",
-  "segundo": "05500",
-  "terceros": [],
   "cuartos": [],
-  "quintos": [],
-  "extracciones_4": [
-   "1442",
-   "1863",
-   "4970",
-   "8754"
+  "extracciones_2": [
+   "34",
+   "45",
+   "70",
+   "72",
+   "72",
+   "75",
+   "84",
+   "92",
+   "99"
   ],
   "extracciones_3": [
-   "233",
-   "269",
-   "309",
-   "672",
-   "674",
-   "698",
-   "866"
+   "025",
+   "144",
+   "420",
+   "472",
+   "575",
+   "592",
+   "867"
   ],
-  "extracciones_2": [
-   "15",
-   "35",
-   "59",
-   "60",
-   "73",
-   "73",
-   "74",
-   "76",
-   "80"
+  "extracciones_4": [
+   "3706",
+   "6701",
+   "7864",
+   "9362"
   ],
+  "precio_decimo": 3.0,
+  "primer": "98683",
+  "quintos": [],
   "reintegros": [
-   "6",
+   "3",
    "7",
    "8"
   ],
-  "precio_decimo": 3.0
+  "segundo": "56194",
+  "terceros": []
  },
- "rounds": [
-  {
-   "main": [
-    38986
-   ],
-   "extra": []
-  }
- ],
- "draw_name": "Sorteo del jueves",
- "jackpot": "30.000 €",
- "game": "loteria-nacional",
- "game_name": "Lotería Nacional",
- "extra_label": null,
- "extra_labels": [],
+ "next_draw_date": "2027-01-07",
+ "next_draw_promo": null,
+ "next_jackpot": null,
+ "numero": 105,
  "prize_breakdown": [
   {
-   "tier": "1er Premio",
-   "winners": 1,
    "prize_per_winner": "30.000 €",
-   "resultado": "38986"
+   "resultado": "98683",
+   "tier": "1er Premio",
+   "winners": 1
   },
   {
-   "tier": "2º Premio",
-   "winners": 1,
    "prize_per_winner": "6.000 €",
-   "resultado": "05500"
+   "resultado": "56194",
+   "tier": "2º Premio",
+   "winners": 1
   },
   {
-   "tier": "Reintegro",
-   "winners": 1,
    "prize_per_winner": "3 €",
-   "resultado": "00006"
+   "resultado": "00003",
+   "tier": "Reintegro",
+   "winners": 1
   }
  ],
- "next_draw_date": null,
- "next_jackpot": null,
- "next_draw_promo": null,
- "source_url": "https://www.loteriasyapuestas.es/es/loteria-nacional/resultados",
- "scraped_at": "2026-12-26T11:04:00+00:00"
+ "rounds": [
+  {
+   "extra": [],
+   "main": [
+    98683
+   ]
+  }
+ ],
+ "scraped_at": "2026-12-31T20:22:13+00:00",
+ "source_url": "https://www.loteriasyapuestas.es/es/loteria-nacional/resultados"
 }

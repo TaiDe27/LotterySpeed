@@ -1,7 +1,7 @@
 {
  "anyo": 2026,
- "date": "2026-12-30",
- "draw_no": 2026364,
+ "date": "2026-12-31",
+ "draw_no": 2026365,
  "draw_time": "21:32",
  "extra_label": "Complementario",
  "extra_labels": [
@@ -11,57 +11,59 @@
  "game": "bonoloto",
  "game_name": "Bonoloto",
  "id_sorteo": null,
- "jackpot": "1.500.000 €",
- "next_draw_date": "2026-12-31",
- "numero": 364,
+ "jackpot": null,
+ "next_draw_date": "2027-01-01",
+ "next_draw_promo": null,
+ "next_jackpot": null,
+ "numero": 365,
  "prize_breakdown": [
   {
-   "prize_per_winner": "842.597,92 €",
+   "prize_per_winner": "351.254,81 €",
    "tier": "1ª (6 Aciertos)",
-   "winners": 2
+   "winners": 1
   },
   {
-   "prize_per_winner": "92.188,85 €",
+   "prize_per_winner": "42.576,34 €",
    "tier": "2ª (5 Aciertos + C)",
-   "winners": 2
+   "winners": 3
   },
   {
-   "prize_per_winner": "743,46 €",
+   "prize_per_winner": "645,10 €",
    "tier": "3ª (5 Aciertos)",
-   "winners": 124
+   "winners": 99
   },
   {
-   "prize_per_winner": "21,21 €",
+   "prize_per_winner": "17,29 €",
    "tier": "4ª (4 Aciertos)",
-   "winners": 6520
+   "winners": 5541
   },
   {
    "prize_per_winner": "4,00 €",
    "tier": "5ª (3 Aciertos)",
-   "winners": 111357
+   "winners": 90507
   },
   {
    "prize_per_winner": "0,50 €",
    "tier": "Reintegro",
-   "winners": 606162
+   "winners": 444093
   }
  ],
  "rounds": [
   {
    "extra": [
-    16,
-    0
+    17,
+    4
    ],
    "main": [
     2,
+    5,
     8,
-    15,
-    20,
-    28,
-    48
+    16,
+    24,
+    33
    ]
   }
  ],
- "scraped_at": "2026-12-31T02:44:29+00:00",
+ "scraped_at": "2026-12-31T20:22:13+00:00",
  "source_url": "https://www.loteriasyapuestas.es/es/resultados/bonoloto"
 }

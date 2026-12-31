@@ -1,75 +1,75 @@
 {
- "date": "2026-12-28",
- "draw_time": "21:40",
- "draw_no": 2026156,
- "numero": 156,
  "anyo": 2026,
- "id_sorteo": null,
- "rounds": [
-  {
-   "main": [
-    4,
-    11,
-    18,
-    19,
-    33,
-    34
-   ],
-   "extra": [
-    17,
-    5
-   ]
-  }
- ],
- "jackpot": "25.500.000 €",
- "joker": "2714853",
- "game": "la-primitiva",
- "game_name": "La Primitiva",
+ "date": "2026-12-31",
+ "draw_no": 2026157,
+ "draw_time": "21:40",
  "extra_label": "Complementario",
  "extra_labels": [
   "Complementario",
   "Reintegro"
  ],
+ "game": "la-primitiva",
+ "game_name": "La Primitiva",
+ "id_sorteo": null,
+ "jackpot": "27.500.000 €",
+ "joker": "2875117",
+ "next_draw_date": "2027-01-02",
+ "next_draw_promo": null,
+ "next_jackpot": null,
+ "numero": 157,
  "prize_breakdown": [
   {
+   "prize_per_winner": "0,00 €",
    "tier": "Especial (6 Aciertos + R)",
-   "winners": 0,
-   "prize_per_winner": "0 €"
+   "winners": 0
   },
   {
+   "prize_per_winner": "0,00 €",
    "tier": "1ª (6 Aciertos)",
-   "winners": 0,
-   "prize_per_winner": "0 €"
+   "winners": 0
   },
   {
+   "prize_per_winner": "36.479,01 €",
    "tier": "2ª (5 Aciertos + C)",
-   "winners": 2,
-   "prize_per_winner": "64.109,13 €"
+   "winners": 6
   },
   {
+   "prize_per_winner": "1.586,04 €",
    "tier": "3ª (5 Aciertos)",
-   "winners": 87,
-   "prize_per_winner": "2.701,92 €"
+   "winners": 253
   },
   {
+   "prize_per_winner": "50,33 €",
    "tier": "4ª (4 Aciertos)",
-   "winners": 6257,
-   "prize_per_winner": "54,65 €"
+   "winners": 11596
   },
   {
+   "prize_per_winner": "8,00 €",
    "tier": "5ª (3 Aciertos)",
-   "winners": 119972,
-   "prize_per_winner": "8 €"
+   "winners": 208331
   },
   {
+   "prize_per_winner": "1,00 €",
    "tier": "Reintegro",
-   "winners": 781185,
-   "prize_per_winner": "1 €"
+   "winners": 1147503
   }
  ],
- "next_draw_date": "2026-12-31",
- "next_jackpot": "27.500.000 €",
- "next_draw_promo": "2026-12-31 · Bote 27.500.000 €",
- "source_url": "https://www.loteriasyapuestas.es/es/resultados/primitiva",
- "scraped_at": "2026-12-28T21:05:04+00:00"
+ "rounds": [
+  {
+   "extra": [
+    45,
+    2
+   ],
+   "main": [
+    4,
+    17,
+    24,
+    35,
+    38,
+    49
+   ]
+  }
+ ],
+ "scraped_at": "2026-12-31T20:22:13+00:00",
+ "source_url": "https://www.loteriasyapuestas.es/es/resultados/primitiva"
 }

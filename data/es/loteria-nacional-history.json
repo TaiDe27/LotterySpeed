@@ -1,98 +1,122 @@
 [
  {
-  "date": "2026-12-24",
-  "draw_no": 2026103,
-  "numero": 103,
   "anyo": 2026,
+  "date": "2026-12-31",
+  "draw_name": "Sorteo del jueves",
+  "draw_no": 2026105,
+  "nacional": {
+   "primer": "98683",
+   "reintegros": [
+    "3",
+    "7",
+    "8"
+   ],
+   "segundo": "56194"
+  },
+  "numero": 105,
   "rounds": [
    {
+    "extra": [],
     "main": [
-     38986
-    ],
-    "extra": []
+     98683
+    ]
    }
-  ],
+  ]
+ },
+ {
+  "anyo": 2026,
+  "date": "2026-12-24",
   "draw_name": "Sorteo del jueves",
+  "draw_no": 2026103,
   "nacional": {
    "primer": "38986",
-   "segundo": "05500",
    "reintegros": [
     "6",
     "7",
     "8"
-   ]
-  }
- },
- {
-  "date": "2026-12-22",
-  "draw_no": 2026102,
-  "numero": 102,
-  "anyo": 2026,
+   ],
+   "segundo": "05500"
+  },
+  "numero": 103,
   "rounds": [
    {
+    "extra": [],
     "main": [
-     4074
-    ],
-    "extra": []
+     38986
+    ]
    }
-  ],
+  ]
+ },
+ {
+  "anyo": 2026,
+  "date": "2026-12-22",
   "draw_name": "Sorteo extraordinario de navidad",
+  "draw_no": 2026102,
   "nacional": {
    "primer": "04074",
-   "segundo": "78454",
    "reintegros": [
     "4",
     "7",
     "9"
-   ]
-  }
- },
- {
-  "date": "2026-12-17",
-  "draw_no": 2026101,
-  "numero": 101,
-  "anyo": 2026,
+   ],
+   "segundo": "78454"
+  },
+  "numero": 102,
   "rounds": [
    {
+    "extra": [],
     "main": [
-     12714
-    ],
-    "extra": []
+     4074
+    ]
    }
-  ],
+  ]
+ },
+ {
+  "anyo": 2026,
+  "date": "2026-12-17",
   "draw_name": "Sorteo del jueves",
+  "draw_no": 2026101,
   "nacional": {
    "primer": "12714",
-   "segundo": "05444",
    "reintegros": [
     "0",
     "4",
     "9"
-   ]
-  }
- },
- {
-  "date": "2026-12-12",
-  "draw_no": 2026100,
-  "numero": 100,
-  "anyo": 2026,
+   ],
+   "segundo": "05444"
+  },
+  "numero": 101,
   "rounds": [
    {
+    "extra": [],
     "main": [
-     79584
-    ],
-    "extra": []
+     12714
+    ]
    }
-  ],
+  ]
+ },
+ {
+  "anyo": 2026,
+  "date": "2026-12-12",
   "draw_name": "Sorteo de lotería nacional",
+  "draw_no": 2026100,
   "nacional": {
    "primer": "79584",
-   "segundo": "75841",
    "reintegros": [
     "2",
     "4",
     "9"
-   ]
-  }
+   ],
+   "segundo": "75841"
+  },
+  "numero": 100,
+  "rounds": [
+   {
+    "extra": [],
+    "main": [
+     79584
+    ]
+   }
+  ]
  }
 ]
