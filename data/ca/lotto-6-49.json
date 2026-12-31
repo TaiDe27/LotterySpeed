@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "lotto-6-49",
  "game_name": "Lotto 6/49",
@@ -7,15 +7,15 @@
   {
    "label": "Classic Draw",
    "main": [
-    8,
-    12,
-    18,
-    20,
-    43,
-    48
+    6,
+    10,
+    15,
+    26,
+    29,
+    45
    ],
    "extra": [
-    46
+    2
    ],
    "extra_labels": [
     "Bonus"
@@ -23,7 +23,7 @@
   }
  ],
  "jackpot": "$5,000,000.00",
- "next_jackpot": "Classic $5,000,000 · Gold Ball $18,000,000",
+ "next_jackpot": "Classic $5,000,000 · Gold Ball $20,000,000",
  "prize_breakdown": [
   {
    "tier": "6/6",
@@ -32,36 +32,36 @@
   },
   {
    "tier": "5/6+B",
-   "winners": 1,
-   "prize_per_winner": "$198,200.00"
+   "winners": 5,
+   "prize_per_winner": "$36,007.00"
   },
   {
    "tier": "5/6",
-   "winners": 90,
-   "prize_per_winner": "$924.70"
+   "winners": 98,
+   "prize_per_winner": "$771.40"
   },
   {
    "tier": "4/6",
-   "winners": 4023,
-   "prize_per_winner": "$83.30"
+   "winners": 4860,
+   "prize_per_winner": "$62.60"
   },
   {
    "tier": "3/6",
-   "winners": 74596,
+   "winners": 86787,
    "prize_per_winner": "$10.00"
   },
   {
    "tier": "2/6+B",
-   "winners": 45995,
+   "winners": 63753,
    "prize_per_winner": "$5.00"
   },
   {
    "tier": "2/6",
-   "winners": 516341,
+   "winners": 561529,
    "prize_per_winner": "Free Play"
   }
  ],
- "extra_text": "Gold Ball: 10639308-01 (prize $1,000,000)",
+ "extra_text": "Gold Ball: 57227648-01 (prize $1,000,000)",
  "source_url": "https://loteries.lotoquebec.com/en/lotteries/lotto-6-49-resultats",
- "scraped_at": "2026-12-30T10:10:56+00:00"
+ "scraped_at": "2026-12-31T10:10:57+00:00"
 }

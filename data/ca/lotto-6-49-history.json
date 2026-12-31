@@ -1,5 +1,30 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Classic Draw",
+    "main": [
+     6,
+     10,
+     15,
+     26,
+     29,
+     45
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Gold Ball: 57227648-01 (prize $1,000,000)",
+  "jackpot": "$5,000,000.00"
+ },
+ {
   "date": "2026-12-26",
   "draw_no": null,
   "rounds": [
