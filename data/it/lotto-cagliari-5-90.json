@@ -1,27 +1,27 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "game": "lotto-cagliari-5-90",
  "game_name": "Lotto Cagliari",
- "draw_no": 208,
+ "draw_no": 209,
  "rounds": [
   {
    "label": "Cagliari",
    "main": [
-    11,
-    38,
+    47,
+    1,
+    88,
     68,
-    6,
-    4
+    39
    ],
    "extra": []
   }
  ],
  "prize_breakdown": [],
- "next_draw_date": "2026-12-31",
+ "next_draw_date": "2027-01-02",
  "next_jackpot": null,
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": null,
  "source_url": "https://www.lotto-italia.it/lotto/estratti-ruote",
- "scraped_at": "2026-12-31T11:49:03+00:00"
+ "scraped_at": "2026-12-31T19:00:00+00:00"
 }

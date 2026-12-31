@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 729,
+  "rounds": [
+   {
+    "label": "Extra",
+    "main": [
+     26,
+     31,
+     35,
+     41,
+     42
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "100.000,00 €",
+  "extra_text": "Estrazione delle 13:00 · Numeri MillionDay: 07 13 25 46 54"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 728,
   "rounds": [

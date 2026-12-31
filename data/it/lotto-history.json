@@ -1,5 +1,134 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 209,
+  "rounds": [
+   {
+    "label": "Bari",
+    "main": [
+     36,
+     48,
+     7,
+     52,
+     18
+    ],
+    "extra": []
+   },
+   {
+    "label": "Cagliari",
+    "main": [
+     47,
+     1,
+     88,
+     68,
+     39
+    ],
+    "extra": []
+   },
+   {
+    "label": "Firenze",
+    "main": [
+     31,
+     47,
+     17,
+     40,
+     16
+    ],
+    "extra": []
+   },
+   {
+    "label": "Genova",
+    "main": [
+     11,
+     85,
+     67,
+     43,
+     73
+    ],
+    "extra": []
+   },
+   {
+    "label": "Milano",
+    "main": [
+     32,
+     81,
+     75,
+     48,
+     74
+    ],
+    "extra": []
+   },
+   {
+    "label": "Napoli",
+    "main": [
+     43,
+     36,
+     49,
+     81,
+     21
+    ],
+    "extra": []
+   },
+   {
+    "label": "Palermo",
+    "main": [
+     8,
+     21,
+     11,
+     54,
+     83
+    ],
+    "extra": []
+   },
+   {
+    "label": "Roma",
+    "main": [
+     47,
+     87,
+     63,
+     39,
+     11
+    ],
+    "extra": []
+   },
+   {
+    "label": "Torino",
+    "main": [
+     68,
+     55,
+     88,
+     83,
+     18
+    ],
+    "extra": []
+   },
+   {
+    "label": "Venezia",
+    "main": [
+     78,
+     71,
+     52,
+     70,
+     74
+    ],
+    "extra": []
+   },
+   {
+    "label": "Nazionale",
+    "main": [
+     1,
+     38,
+     33,
+     30,
+     53
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "extra_text": "Simbolotto (Venezia): 1 Italia, 11 Topi, 4 Maiale, 36 Nacchere, 7 Vaso"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 208,
   "rounds": [

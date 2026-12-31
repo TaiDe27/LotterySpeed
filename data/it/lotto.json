@@ -1,138 +1,138 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "game": "lotto",
  "game_name": "Lotto",
- "draw_no": 208,
+ "draw_no": 209,
  "rounds": [
   {
    "label": "Bari",
    "main": [
-    79,
-    58,
-    34,
-    68,
-    43
+    36,
+    48,
+    7,
+    52,
+    18
    ],
    "extra": []
   },
   {
    "label": "Cagliari",
    "main": [
-    11,
-    38,
+    47,
+    1,
+    88,
     68,
-    6,
-    4
+    39
    ],
    "extra": []
   },
   {
    "label": "Firenze",
    "main": [
-    25,
-    20,
-    87,
-    76,
-    72
+    31,
+    47,
+    17,
+    40,
+    16
    ],
    "extra": []
   },
   {
    "label": "Genova",
    "main": [
-    63,
-    88,
-    34,
-    6,
-    7
+    11,
+    85,
+    67,
+    43,
+    73
    ],
    "extra": []
   },
   {
    "label": "Milano",
    "main": [
-    85,
-    77,
-    51,
-    49,
-    17
+    32,
+    81,
+    75,
+    48,
+    74
    ],
    "extra": []
   },
   {
    "label": "Napoli",
    "main": [
-    2,
-    23,
-    29,
-    59,
-    48
+    43,
+    36,
+    49,
+    81,
+    21
    ],
    "extra": []
   },
   {
    "label": "Palermo",
    "main": [
-    6,
-    42,
-    16,
-    43,
-    4
+    8,
+    21,
+    11,
+    54,
+    83
    ],
    "extra": []
   },
   {
    "label": "Roma",
    "main": [
-    61,
-    53,
-    58,
-    84,
-    7
+    47,
+    87,
+    63,
+    39,
+    11
    ],
    "extra": []
   },
   {
    "label": "Torino",
    "main": [
-    89,
-    85,
-    24,
-    86,
-    75
+    68,
+    55,
+    88,
+    83,
+    18
    ],
    "extra": []
   },
   {
    "label": "Venezia",
    "main": [
-    17,
-    79,
-    68,
-    5,
-    27
+    78,
+    71,
+    52,
+    70,
+    74
    ],
    "extra": []
   },
   {
    "label": "Nazionale",
    "main": [
-    5,
-    4,
-    89,
-    83,
-    26
+    1,
+    38,
+    33,
+    30,
+    53
    ],
    "extra": []
   }
  ],
  "prize_breakdown": [],
- "next_draw_date": "2026-12-31",
+ "next_draw_date": "2027-01-02",
  "next_jackpot": null,
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": null,
  "source_url": "https://www.lotto-italia.it/lotto/estratti-ruote",
- "extra_text": "Simbolotto (Venezia): 39 Forbici, 28 Ombrello, 33 Elica, 42 Caffè, 1 Italia",
- "scraped_at": "2026-12-30T19:26:00+00:00"
+ "extra_text": "Simbolotto (Venezia): 1 Italia, 11 Topi, 4 Maiale, 36 Nacchere, 7 Vaso",
+ "scraped_at": "2026-12-31T19:00:00+00:00"
 }

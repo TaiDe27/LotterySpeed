@@ -1,36 +1,36 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "game": "10elotto",
  "game_name": "10eLotto",
- "draw_no": 208,
+ "draw_no": 209,
  "rounds": [
   {
    "label": "Estrazione serale",
    "main": [
-    2,
-    6,
+    1,
+    7,
+    8,
     11,
     17,
-    20,
-    23,
-    25,
-    34,
-    38,
-    42,
-    53,
-    58,
-    61,
-    63,
+    21,
+    31,
+    32,
+    36,
+    43,
+    47,
+    48,
+    55,
     68,
-    77,
-    79,
+    71,
+    78,
+    81,
     85,
-    88,
-    89
+    87,
+    88
    ],
    "extra": [
-    79,
-    58
+    36,
+    48
    ],
    "extra_labels": [
     "Numero Oro",
@@ -40,31 +40,31 @@
   {
    "label": "Numeri Extra",
    "main": [
-    4,
-    5,
-    7,
     16,
-    24,
-    29,
-    43,
+    18,
+    38,
+    39,
+    40,
     49,
-    51,
-    59,
-    72,
-    76,
-    84,
-    86,
-    87
+    52,
+    54,
+    63,
+    67,
+    70,
+    73,
+    74,
+    75,
+    83
    ],
    "extra": []
   }
  ],
  "prize_breakdown": [],
- "next_draw_date": "2026-12-31",
+ "next_draw_date": "2027-01-02",
  "next_jackpot": null,
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": null,
  "source_url": "https://www.lotto-italia.it/10-e-lotto/estratti",
- "scraped_at": "2026-12-30T19:26:00+00:00"
+ "scraped_at": "2026-12-31T19:00:00+00:00"
 }

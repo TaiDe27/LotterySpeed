@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 209,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     20,
+     39,
+     44,
+     76,
+     84,
+     86
+    ],
+    "extra": [
+     43,
+     23
+    ],
+    "extra_labels": [
+     "Jolly",
+     "SuperStar"
+    ]
+   }
+  ],
+  "jackpot": "75.900.000,00 €",
+  "extra_text": "Montepremi totale: 79.098.704,27 € · Nessun vincitore con 6 o 5+1"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 208,
   "rounds": [
