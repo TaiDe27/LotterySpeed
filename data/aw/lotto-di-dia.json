@@ -1,20 +1,20 @@
 {
- "date": "2026-12-29",
- "draw_no": 7406,
+ "date": "2026-12-30",
+ "draw_no": 7407,
  "rounds": [
   {
    "main": [
-    2,
-    5,
-    25,
-    29,
-    30
+    7,
+    10,
+    13,
+    19,
+    20
    ]
   }
  ],
  "game": "lotto-di-dia",
  "game_name": "Lotto di Dia",
  "source_url": "https://www.lottoaruba.com/?results=3",
- "next_jackpot": "Afl. 51.000,-",
- "scraped_at": "2026-12-30T00:37:20+00:00"
+ "next_jackpot": "Afl. 52.000,-",
+ "scraped_at": "2026-12-31T00:37:19+00:00"
 }
