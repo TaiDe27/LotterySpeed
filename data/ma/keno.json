@@ -1,40 +1,40 @@
 {
  "date": "2026-12-31",
- "draw_no": 202612311628,
+ "draw_no": 202612311638,
  "game": "keno",
  "game_name": "Keno",
- "draw_time": "16:28",
- "session": "16:28",
+ "draw_time": "16:38",
+ "session": "16:38",
  "rounds": [
   {
    "main": [
-    9,
-    11,
-    12,
+    1,
+    14,
     15,
     17,
-    22,
-    26,
-    27,
-    33,
-    34,
-    35,
-    37,
+    25,
+    29,
+    30,
+    32,
+    39,
+    42,
     44,
-    52,
-    56,
-    57,
+    45,
+    46,
+    47,
+    48,
+    55,
     62,
-    69,
-    72,
-    75
+    71,
+    74,
+    77
    ],
    "extra": []
   }
  ],
- "extra_text": "16:28 Africa/Casablanca · via Lottevo",
+ "extra_text": "16:38 Africa/Casablanca · via Lottevo",
  "next_draw_date": "2026-12-31",
- "next_draw_time": "16:33",
+ "next_draw_time": "16:43",
  "source_url": "https://lottevo.com/lotteries/morocco-keno-20-80",
- "scraped_at": "2026-12-31T16:43:07+00:00"
+ "scraped_at": "2026-12-31T16:58:06+00:00"
 }
