@@ -1,7 +1,37 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     19,
+     20,
+     30,
+     60,
+     80
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     8,
+     18,
+     27,
+     31,
+     66
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "draw_no": null,
+  "game": "monni",
+  "game_name": "Loto Bonheur Monni",
   "rounds": [
    {
     "label": "Gagnants",
@@ -25,7 +55,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
  },
  {
   "date": "2026-12-17",

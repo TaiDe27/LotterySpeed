@@ -1,7 +1,37 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     3,
+     54,
+     57,
+     74,
+     87
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     10,
+     28,
+     37,
+     40,
+     68
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
+  "game": "soleil",
+  "game_name": "Loto Bonheur Soleil",
   "rounds": [
    {
     "label": "Gagnants",
@@ -25,7 +55,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
  },
  {
   "date": "2026-12-29",

@@ -1,7 +1,37 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     3,
+     35,
+     40,
+     60,
+     75
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     4,
+     20,
+     39,
+     73,
+     74
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
+  "game": "afterwork",
+  "game_name": "Loto Bonheur Afterwork",
   "rounds": [
    {
     "label": "Gagnants",
@@ -25,7 +55,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
  },
  {
   "date": "2026-12-29",

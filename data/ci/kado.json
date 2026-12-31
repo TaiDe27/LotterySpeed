@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "kado",
  "game_name": "Loto Bonheur Kado",
@@ -7,26 +7,26 @@
   {
    "label": "Gagnants",
    "main": [
-    23,
-    31,
-    36,
-    53,
-    71
+    13,
+    25,
+    30,
+    63,
+    90
    ],
    "extra": []
   },
   {
    "label": "Machine",
    "main": [
-    9,
-    14,
-    16,
-    17,
-    34
+    19,
+    24,
+    45,
+    56,
+    77
    ],
    "extra": []
   }
  ],
  "source_url": "https://lotobonheur.ci/resultats",
- "scraped_at": "2026-12-28T14:33:16+00:00"
+ "scraped_at": "2026-12-31T20:07:58+00:00"
 }
