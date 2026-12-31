@@ -1,35 +1,35 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "rounds": [
   {
    "label": "Morning",
    "main": [
-    4,
     8,
-    1
+    8,
+    3
    ]
   },
   {
    "label": "Mid-day",
    "main": [
-    1,
-    1,
-    7
+    9,
+    7,
+    5
    ]
   },
   {
    "label": "Evening",
    "main": [
+    7,
     5,
-    0,
-    1
+    6
    ]
   }
  ],
- "extra_text": "Morning Multi-X: 2X · Mid-day Multi-X: FP · Evening Multi-X: 3X",
+ "extra_text": "Morning Multi-X: 2X · Mid-day Multi-X: 2X · Evening Multi-X: 2X",
  "game": "daily-3",
  "game_name": "Daily 3",
  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=2",
- "scraped_at": "2026-12-30T01:10:41+00:00"
+ "scraped_at": "2026-12-31T01:10:40+00:00"
 }

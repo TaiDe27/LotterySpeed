@@ -1,32 +1,32 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "rounds": [
   {
    "label": "Morning",
    "main": [
-    5,
-    6
+    6,
+    7
    ]
   },
   {
    "label": "Mid-day",
    "main": [
-    8,
-    1
+    0,
+    4
    ]
   },
   {
    "label": "Evening",
    "main": [
     0,
-    2
+    1
    ]
   }
  ],
- "extra_text": "Morning Multi-X: 2X · Mid-day Multi-X: 3X · Evening Multi-X: FP",
+ "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: FP · Evening Multi-X: 2X",
  "game": "pick-2",
  "game_name": "Pick 2",
  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=13",
- "scraped_at": "2026-12-30T01:10:41+00:00"
+ "scraped_at": "2026-12-31T01:10:40+00:00"
 }
