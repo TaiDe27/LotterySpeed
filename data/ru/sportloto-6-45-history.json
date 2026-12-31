@@ -1,7 +1,69 @@
 [
  {
   "date": "2026-12-31",
+  "draw_no": 19940,
+  "rounds": [
+   {
+    "main": [
+     1,
+     27,
+     36,
+     37,
+     40,
+     44
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:55 (московское время)"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 19939,
+  "game": "sportloto-6-45",
+  "game_name": "Спортлото «6 из 45»",
+  "source_url": "https://www.stoloto.ru/6x45/archive",
+  "rounds": [
+   {
+    "main": [
+     12,
+     16,
+     18,
+     22,
+     40,
+     43
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:40 (московское время)",
+  "next_jackpot": "22 762 146 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 19938,
+  "game": "sportloto-6-45",
+  "game_name": "Спортлото «6 из 45»",
+  "source_url": "https://www.stoloto.ru/6x45/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     8,
+     20,
+     27,
+     30,
+     34
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:25 (московское время)",
+  "next_jackpot": "22 662 144 ₽"
+ },
+ {
+  "date": "2026-12-31",
   "draw_no": 19937,
+  "game": "sportloto-6-45",
+  "game_name": "Спортлото «6 из 45»",
+  "source_url": "https://www.stoloto.ru/6x45/archive",
   "rounds": [
    {
     "main": [
@@ -14,7 +76,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 17:30 (московское время)"
+  "extra_text": "Время тиража: 17:30 (московское время)",
+  "next_jackpot": "23 523 834 ₽"
  },
  {
   "date": "2026-12-31",

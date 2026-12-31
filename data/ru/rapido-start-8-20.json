@@ -1,30 +1,30 @@
 {
  "date": "2026-12-31",
- "draw_no": 191066,
+ "draw_no": 191068,
  "game": "rapido-start-8-20",
  "game_name": "Рапидо Старт",
  "source_url": "https://www.stoloto.ru/rapido2/archive",
  "rounds": [
   {
    "main": [
-    7,
+    2,
+    5,
     8,
-    9,
-    10,
     12,
-    14,
-    16,
-    17
+    13,
+    17,
+    18,
+    20
    ],
    "extra": [
-    2
+    4
    ],
    "extra_labels": [
     "Бонус"
    ]
   }
  ],
- "extra_text": "Время тиража: 19:05 (московское время)",
- "next_jackpot": "1 356 405 ₽",
- "scraped_at": "2026-12-31T16:07:42+00:00"
+ "extra_text": "Время тиража: 20:05 (московское время)",
+ "next_jackpot": "1 365 110 ₽",
+ "scraped_at": "2026-12-31T17:07:47+00:00"
 }
