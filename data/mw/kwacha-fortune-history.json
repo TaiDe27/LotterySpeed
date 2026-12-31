@@ -1,33 +1,18 @@
 [
  {
   "date": "2026-12-31",
-  "draw_no": 5831,
+  "draw_no": 5832,
   "rounds": [
    {
     "label": null,
     "main": [
-     30
+     26
     ],
     "extra": [],
     "extra_labels": []
    }
   ],
-  "session": "19:00"
- },
- {
-  "date": "2026-12-31",
-  "draw_no": 5826,
-  "rounds": [
-   {
-    "label": null,
-    "main": [
-     31
-    ],
-    "extra": [],
-    "extra_labels": []
-   }
-  ],
-  "session": "14:00"
+  "session": "20:00"
  },
  {
   "date": "2026-12-31",

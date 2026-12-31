@@ -2,12 +2,12 @@
  "date": "2026-12-31",
  "game": "kwacha-fortune",
  "game_name": "Kwacha Fortune",
- "draw_no": 5831,
+ "draw_no": 5832,
  "rounds": [
   {
    "label": null,
    "main": [
-    30
+    26
    ],
    "extra": [],
    "extra_labels": []
@@ -19,6 +19,6 @@
  "next_draw_date": "2027-01-01",
  "next_jackpot": null,
  "source_url": "https://www.zonselotto.co.mw/",
- "session": "19:00",
- "scraped_at": "2026-12-31T18:00:49+00:00"
+ "session": "20:00",
+ "scraped_at": "2026-12-31T18:25:32+00:00"
 }
