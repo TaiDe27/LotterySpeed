@@ -178,5 +178,20 @@
    }
   ],
   "session": "day"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     3,
+     4,
+     3
+    ]
+   }
+  ],
+  "session": "evening"
  }
 ]

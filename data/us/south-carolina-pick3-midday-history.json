@@ -238,5 +238,25 @@
    }
   ],
   "session": "midday"
+ },
+ {
+  "date": "2026-11-13",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8,
+     8,
+     9
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ],
+  "session": "midday"
  }
 ]

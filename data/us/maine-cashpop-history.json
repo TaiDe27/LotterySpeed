@@ -142,5 +142,17 @@
    }
   ],
   "session": "matinee"
+ },
+ {
+  "date": "2026-12-26",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     12
+    ]
+   }
+  ],
+  "session": "early_bird"
  }
 ]

@@ -226,5 +226,24 @@
    }
   ],
   "session": "night"
+ },
+ {
+  "date": "2026-12-22",
+  "draw_no": 4147,
+  "rounds": [
+   {
+    "main": [
+     4,
+     9
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "session": "day"
  }
 ]

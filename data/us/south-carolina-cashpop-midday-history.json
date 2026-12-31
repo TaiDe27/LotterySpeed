@@ -142,5 +142,17 @@
    }
   ],
   "session": "midday"
+ },
+ {
+  "date": "2026-11-13",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2
+    ]
+   }
+  ],
+  "session": "midday"
  }
 ]

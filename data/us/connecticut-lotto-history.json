@@ -202,5 +202,22 @@
    }
   ],
   "jackpot": "$4.8 Million"
+ },
+ {
+  "date": "2026-11-17",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     20,
+     21,
+     26,
+     31,
+     40,
+     41
+    ]
+   }
+  ],
+  "jackpot": "$4.7 Million"
  }
 ]

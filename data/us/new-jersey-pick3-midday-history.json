@@ -226,5 +226,24 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     5,
+     7
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Fireball"
+    ]
+   }
+  ]
  }
 ]

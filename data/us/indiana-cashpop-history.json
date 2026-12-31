@@ -142,5 +142,17 @@
    }
   ],
   "session": "morning"
+ },
+ {
+  "date": "2026-12-27",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7
+    ]
+   }
+  ],
+  "session": "latenight"
  }
 ]

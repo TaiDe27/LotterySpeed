@@ -178,5 +178,20 @@
    }
   ],
   "session": "evening"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": 21837,
+  "rounds": [
+   {
+    "main": [
+     2,
+     3,
+     5,
+     7
+    ]
+   }
+  ],
+  "session": "midday"
  }
 ]

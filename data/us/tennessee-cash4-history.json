@@ -250,5 +250,26 @@
    }
   ],
   "session": "evening"
+ },
+ {
+  "date": "2026-12-24",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5,
+     8,
+     9,
+     0
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "session": "evening"
  }
 ]
