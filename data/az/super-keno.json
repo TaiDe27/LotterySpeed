@@ -37,9 +37,6 @@
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
- "source_url": "https://www.azerlotereya.com/lotereya-neticeleri",
- "scraped_at": "2026-12-31T16:01:53.095829+00:00",
- "provisional": true,
- "source": "live",
- "provisional_at": "2026-12-31T16:01:53.095829+00:00"
+ "source_url": "https://azerlotereya.com/lotereya/results_info/",
+ "scraped_at": "2026-12-31T22:31:05+00:00"
 }
