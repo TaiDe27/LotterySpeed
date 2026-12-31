@@ -1,21 +1,21 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "game": "win-for-life-classico-10-20",
  "game_name": "Win for Life Classico",
- "draw_no": 6188,
+ "draw_no": 6202,
  "rounds": [
   {
    "label": null,
    "main": [
     1,
-    2,
-    5,
     6,
-    7,
     9,
-    14,
-    17,
+    11,
+    12,
+    13,
+    15,
     18,
+    19,
     20
    ],
    "extra": [
@@ -26,89 +26,13 @@
    ]
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "10+ il Numerone",
-   "winners": 0,
-   "prize_per_winner": "0,00 €"
-  },
-  {
-   "tier": "10",
-   "winners": 0,
-   "prize_per_winner": "0,00 €"
-  },
-  {
-   "tier": "9+ il Numerone",
-   "winners": 0,
-   "prize_per_winner": "0,00 €"
-  },
-  {
-   "tier": "9",
-   "winners": 1,
-   "prize_per_winner": "32,26 €"
-  },
-  {
-   "tier": "8+ il Numerone",
-   "winners": 0,
-   "prize_per_winner": "0,00 €"
-  },
-  {
-   "tier": "7+ il Numerone",
-   "winners": 1,
-   "prize_per_winner": "10,67 €"
-  },
-  {
-   "tier": "8",
-   "winners": 6,
-   "prize_per_winner": "10,67 €"
-  },
-  {
-   "tier": "7",
-   "winners": 31,
-   "prize_per_winner": "2,00 €"
-  },
-  {
-   "tier": "0+ il Numerone",
-   "winners": 0,
-   "prize_per_winner": "0,00 €"
-  },
-  {
-   "tier": "0",
-   "winners": 0,
-   "prize_per_winner": "0,00 €"
-  },
-  {
-   "tier": "1+ il Numerone",
-   "winners": 0,
-   "prize_per_winner": "0,00 €"
-  },
-  {
-   "tier": "1",
-   "winners": 0,
-   "prize_per_winner": "0,00 €"
-  },
-  {
-   "tier": "2+ il Numerone",
-   "winners": 1,
-   "prize_per_winner": "10,67 €"
-  },
-  {
-   "tier": "3+ il Numerone",
-   "winners": 2,
-   "prize_per_winner": "10,67 €"
-  },
-  {
-   "tier": "2",
-   "winners": 1,
-   "prize_per_winner": "10,67 €"
-  }
- ],
+ "prize_breakdown": [],
  "next_draw_date": "2026-12-31",
  "next_jackpot": null,
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": null,
  "source_url": "https://www.winforlife.it/archivio-estrazioni-classico",
- "extra_text": "Concorso delle ore 23:00",
- "scraped_at": "2026-12-31T11:49:03+00:00"
+ "extra_text": "Concorso delle ore 20:00",
+ "scraped_at": "2026-12-31T19:47:00+00:00"
 }
