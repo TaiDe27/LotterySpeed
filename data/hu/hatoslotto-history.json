@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     10,
+     13,
+     17,
+     26,
+     28,
+     44
+    ],
+    "extra": []
+   }
+  ],
+  "devretti": true
+ },
+ {
   "date": "2026-12-27",
   "draw_no": null,
   "rounds": [
