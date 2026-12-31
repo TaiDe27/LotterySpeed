@@ -1,27 +1,27 @@
 {
- "date": "2026-12-28",
- "draw_no": 3412,
+ "date": "2026-12-30",
+ "draw_no": 3413,
  "game": "loto-cash",
  "game_name": "Loto Cash",
  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
  "rounds": [
   {
    "main": [
-    5,
-    7,
-    13,
-    28,
-    33
+    8,
+    20,
+    21,
+    23,
+    31
    ],
    "extra": [
-    9
+    4
    ],
    "extra_labels": [
     "Bolo"
    ]
   }
  ],
- "extra_text": "Multiplicador: 5X",
- "next_jackpot": "$500,000",
- "scraped_at": "2026-12-29T05:53:11+00:00"
+ "extra_text": "Multiplicador: 3X",
+ "next_jackpot": "$510,000",
+ "scraped_at": "2026-12-31T02:10:50+00:00"
 }
