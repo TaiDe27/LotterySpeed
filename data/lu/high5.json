@@ -1,17 +1,17 @@
 {
- "date": "2026-12-30",
- "draw_no": 3265,
+ "date": "2026-12-31",
+ "draw_no": 3266,
  "game": "high5",
  "game_name": "High 5",
  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/high5.html",
  "rounds": [
   {
    "main": [
+    10,
     12,
-    20,
-    24,
-    30,
-    32
+    17,
+    26,
+    29
    ]
   }
  ],
@@ -23,20 +23,20 @@
   },
   {
    "tier": "4/5",
-   "winners": 5,
+   "winners": 1,
    "prize_per_winner": "250,00 €"
   },
   {
    "tier": "3/5",
-   "winners": 96,
+   "winners": 108,
    "prize_per_winner": "5,00 €"
   },
   {
    "tier": "2/5",
-   "winners": 777,
+   "winners": 724,
    "prize_per_winner": "1,00 €"
   }
  ],
- "next_draw_date": "2026-12-31",
- "scraped_at": "2026-12-31T17:05:33+00:00"
+ "next_draw_date": "2027-01-01",
+ "scraped_at": "2026-12-31T20:15:33+00:00"
 }
