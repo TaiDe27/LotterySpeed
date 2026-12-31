@@ -1,0 +1,88 @@
+[
+ {
+  "date": "2026-12-31",
+  "draw_no": 273210,
+  "rounds": [
+   {
+    "main": [
+     6,
+     0,
+     6
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 14:25 (московское время) · Тур 1 (номер билета): 224836389"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 273209,
+  "game": "top-3",
+  "game_name": "Топ-3",
+  "source_url": "https://www.stoloto.ru/top3/archive",
+  "rounds": [
+   {
+    "main": [
+     6,
+     3,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 13:55 (московское время) · Тур 1 (номер билета): 237543974",
+  "next_jackpot": "10 000 000 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 273208,
+  "game": "top-3",
+  "game_name": "Топ-3",
+  "source_url": "https://www.stoloto.ru/top3/archive",
+  "rounds": [
+   {
+    "main": [
+     8,
+     3,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 13:25 (московское время) · Тур 1 (номер билета): 289256598",
+  "next_jackpot": "10 000 000 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 273207,
+  "game": "top-3",
+  "game_name": "Топ-3",
+  "source_url": "https://www.stoloto.ru/top3/archive",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 12:55 (московское время) · Тур 1 (номер билета): 517383833",
+  "next_jackpot": "10 000 000 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 273206,
+  "game": "top-3",
+  "game_name": "Топ-3",
+  "source_url": "https://www.stoloto.ru/top3/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     1,
+     4
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 12:25 (московское время) · Тур 1 (номер билета): 607296883",
+  "next_jackpot": "10 000 000 ₽"
+ }
+]

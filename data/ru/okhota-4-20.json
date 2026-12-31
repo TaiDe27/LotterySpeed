@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-31",
+ "draw_no": 51126,
+ "game": "okhota-4-20",
+ "game_name": "Охота",
+ "source_url": "https://www.stoloto.ru/oxota/archive",
+ "rounds": [
+  {
+   "label": "Первое поле",
+   "main": [
+    2,
+    3,
+    13,
+    14
+   ]
+  },
+  {
+   "label": "Второе поле",
+   "main": [
+    7,
+    10,
+    13,
+    19
+   ]
+  }
+ ],
+ "extra_text": "Время тиража: 14:10 (московское время)",
+ "next_jackpot": "50 000 000 ₽",
+ "scraped_at": "2026-12-31T11:52:53+00:00"
+}

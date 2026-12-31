@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-31",
+ "draw_no": 3601,
+ "game": "bolshoe-sportloto-5-50",
+ "game_name": "Большое Спортлото",
+ "source_url": "https://www.stoloto.ru/5x2/archive",
+ "rounds": [
+  {
+   "main": [
+    3,
+    14,
+    17,
+    37,
+    40
+   ],
+   "extra": [
+    2,
+    6
+   ],
+   "extra_labels": [
+    "Второе поле",
+    "Второе поле"
+   ]
+  }
+ ],
+ "extra_text": "Время тиража: 09:30 (московское время)",
+ "next_jackpot": "36 637 550 ₽",
+ "scraped_at": "2026-12-31T11:52:53+00:00"
+}

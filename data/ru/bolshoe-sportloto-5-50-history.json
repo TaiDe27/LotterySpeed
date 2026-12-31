@@ -1,0 +1,138 @@
+[
+ {
+  "date": "2026-12-31",
+  "draw_no": 3601,
+  "rounds": [
+   {
+    "main": [
+     3,
+     14,
+     17,
+     37,
+     40
+    ],
+    "extra": [
+     2,
+     6
+    ],
+    "extra_labels": [
+     "Второе поле",
+     "Второе поле"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 09:30 (московское время)"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 3600,
+  "game": "bolshoe-sportloto-5-50",
+  "game_name": "Большое Спортлото",
+  "source_url": "https://www.stoloto.ru/5x2/archive",
+  "rounds": [
+   {
+    "main": [
+     10,
+     27,
+     33,
+     34,
+     49
+    ],
+    "extra": [
+     3,
+     4
+    ],
+    "extra_labels": [
+     "Второе поле",
+     "Второе поле"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 20:00 (московское время)",
+  "next_jackpot": "36 834 560 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 3599,
+  "game": "bolshoe-sportloto-5-50",
+  "game_name": "Большое Спортлото",
+  "source_url": "https://www.stoloto.ru/5x2/archive",
+  "rounds": [
+   {
+    "main": [
+     19,
+     32,
+     37,
+     38,
+     41
+    ],
+    "extra": [
+     7,
+     9
+    ],
+    "extra_labels": [
+     "Второе поле",
+     "Второе поле"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 15:00 (московское время)",
+  "next_jackpot": "36 963 500 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 3598,
+  "game": "bolshoe-sportloto-5-50",
+  "game_name": "Большое Спортлото",
+  "source_url": "https://www.stoloto.ru/5x2/archive",
+  "rounds": [
+   {
+    "main": [
+     17,
+     37,
+     41,
+     42,
+     48
+    ],
+    "extra": [
+     6,
+     10
+    ],
+    "extra_labels": [
+     "Второе поле",
+     "Второе поле"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 09:30 (московское время)",
+  "next_jackpot": "36 966 146 ₽"
+ },
+ {
+  "date": "2026-12-29",
+  "draw_no": 3597,
+  "game": "bolshoe-sportloto-5-50",
+  "game_name": "Большое Спортлото",
+  "source_url": "https://www.stoloto.ru/5x2/archive",
+  "rounds": [
+   {
+    "main": [
+     5,
+     8,
+     10,
+     37,
+     41
+    ],
+    "extra": [
+     2,
+     9
+    ],
+    "extra_labels": [
+     "Второе поле",
+     "Второе поле"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 20:00 (московское время)",
+  "next_jackpot": "37 090 610 ₽"
+ }
+]

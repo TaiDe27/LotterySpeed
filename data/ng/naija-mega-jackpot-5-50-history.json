@@ -1,0 +1,142 @@
+[
+ {
+  "date": "2026-12-30",
+  "draw_time": "20:00",
+  "draw_name": null,
+  "winning": [
+   24,
+   34,
+   39,
+   40,
+   45
+  ],
+  "machine": [],
+  "extra": [
+   3,
+   6
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     24,
+     34,
+     39,
+     40,
+     45
+    ],
+    "extra": [
+     3,
+     6
+    ]
+   }
+  ],
+  "source_url": "https://www.businesslist.com.ng/nationallottery/result/naija-mega-jackpot",
+  "draw_no": 1499
+ },
+ {
+  "date": "2026-12-26",
+  "draw_time": "20:00",
+  "draw_name": null,
+  "winning": [
+   2,
+   19,
+   31,
+   39,
+   42
+  ],
+  "machine": [],
+  "extra": [
+   4,
+   7
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     2,
+     19,
+     31,
+     39,
+     42
+    ],
+    "extra": [
+     4,
+     7
+    ]
+   }
+  ],
+  "source_url": "https://www.nationallotterynigeria.com/naijajackpot",
+  "draw_no": 1492
+ },
+ {
+  "date": "2026-12-23",
+  "draw_time": "20:00",
+  "draw_name": null,
+  "winning": [
+   27,
+   32,
+   34,
+   44,
+   49
+  ],
+  "machine": [],
+  "extra": [
+   1,
+   2
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     27,
+     32,
+     34,
+     44,
+     49
+    ],
+    "extra": [
+     1,
+     2
+    ]
+   }
+  ],
+  "source_url": "https://www.businesslist.com.ng/nationallottery/result/naija-mega-jackpot",
+  "draw_no": 1491
+ },
+ {
+  "date": "2026-12-19",
+  "draw_time": "20:00",
+  "draw_name": null,
+  "winning": [
+   19,
+   31,
+   43,
+   46,
+   48
+  ],
+  "machine": [],
+  "extra": [
+   1,
+   5
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     19,
+     31,
+     43,
+     46,
+     48
+    ],
+    "extra": [
+     1,
+     5
+    ]
+   }
+  ],
+  "source_url": "https://www.businesslist.com.ng/nationallottery/result/naija-mega-jackpot",
+  "draw_no": 1490
+ }
+]

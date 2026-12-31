@@ -1,0 +1,242 @@
+[
+ {
+  "date": "2026-12-31",
+  "draw_time": "09:50",
+  "draw_name": "R&S Special",
+  "winning": [
+   85,
+   43,
+   46,
+   31,
+   25
+  ],
+  "machine": [
+   27,
+   35,
+   12,
+   90,
+   56
+  ],
+  "extra": [
+   63,
+   48
+  ],
+  "rounds": [
+   {
+    "label": "R&S Special",
+    "main": [
+     85,
+     43,
+     46,
+     31,
+     25
+    ],
+    "extra": [
+     63,
+     48
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_time": "22:00",
+  "draw_name": "Good Night",
+  "winning": [
+   72,
+   33,
+   7,
+   32,
+   9
+  ],
+  "machine": [
+   62,
+   83,
+   25,
+   80,
+   70
+  ],
+  "extra": [
+   12,
+   14
+  ],
+  "rounds": [
+   {
+    "label": "Good Night",
+    "main": [
+     72,
+     33,
+     7,
+     32,
+     9
+    ],
+    "extra": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_time": "16:30",
+  "draw_name": "Rivers Special",
+  "winning": [
+   28,
+   52,
+   11,
+   34,
+   57
+  ],
+  "machine": [
+   53,
+   65,
+   87,
+   15,
+   31
+  ],
+  "extra": [
+   2,
+   19
+  ],
+  "rounds": [
+   {
+    "label": "Rivers Special",
+    "main": [
+     28,
+     52,
+     11,
+     34,
+     57
+    ],
+    "extra": [
+     2,
+     19
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_time": "14:30",
+  "draw_name": "Anambra Special",
+  "winning": [
+   58,
+   77,
+   52,
+   62,
+   21
+  ],
+  "machine": [
+   47,
+   11,
+   22,
+   89,
+   40
+  ],
+  "extra": [
+   81,
+   20
+  ],
+  "rounds": [
+   {
+    "label": "Anambra Special",
+    "main": [
+     58,
+     77,
+     52,
+     62,
+     21
+    ],
+    "extra": [
+     81,
+     20
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_time": "12:30",
+  "draw_name": "People's",
+  "winning": [
+   46,
+   45,
+   66,
+   6,
+   49
+  ],
+  "machine": [
+   55,
+   78,
+   44,
+   21,
+   15
+  ],
+  "extra": [
+   88,
+   80
+  ],
+  "rounds": [
+   {
+    "label": "People's",
+    "main": [
+     46,
+     45,
+     66,
+     6,
+     49
+    ],
+    "extra": [
+     88,
+     80
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_time": "09:50",
+  "draw_name": "Enugu Special",
+  "winning": [
+   88,
+   20,
+   89,
+   41,
+   74
+  ],
+  "machine": [
+   87,
+   22,
+   26,
+   14,
+   31
+  ],
+  "extra": [
+   57,
+   9
+  ],
+  "rounds": [
+   {
+    "label": "Enugu Special",
+    "main": [
+     88,
+     20,
+     89,
+     41,
+     74
+    ],
+    "extra": [
+     57,
+     9
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ }
+]

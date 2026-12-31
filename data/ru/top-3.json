@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-31",
+ "draw_no": 273210,
+ "game": "top-3",
+ "game_name": "Топ-3",
+ "source_url": "https://www.stoloto.ru/top3/archive",
+ "rounds": [
+  {
+   "main": [
+    6,
+    0,
+    6
+   ]
+  }
+ ],
+ "extra_text": "Время тиража: 14:25 (московское время) · Тур 1 (номер билета): 224836389",
+ "next_jackpot": "10 000 000 ₽",
+ "scraped_at": "2026-12-31T11:52:53+00:00"
+}

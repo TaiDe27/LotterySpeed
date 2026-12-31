@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-31",
+ "draw_time": "11:30",
+ "draw_name": "Naija Star (5/99)",
+ "winning": [
+  61,
+  32,
+  30,
+  23,
+  22
+ ],
+ "machine": [
+  9,
+  19,
+  95,
+  63,
+  65
+ ],
+ "extra": [
+  60,
+  68
+ ],
+ "rounds": [
+  {
+   "label": "Naija Star (5/99)",
+   "main": [
+    61,
+    32,
+    30,
+    23,
+    22
+   ],
+   "extra": [
+    60,
+    68
+   ]
+  }
+ ],
+ "source_url": "https://rslotto.com/results",
+ "game": "rs-lotto-5-99",
+ "game_name": "R&S Lotto 5/99",
+ "operator": "R & S Lotto Limited",
+ "source_name": "rslotto.com (operator) + businesslist.com.ng",
+ "scraped_at": "2026-12-31-gapbuild-manual-dualcheck",
+ "draw_no": null
+}

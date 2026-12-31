@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-31",
+ "draw_no": 48995,
+ "game": "rapido-ultra-8-20",
+ "game_name": "Рапидо Ультра",
+ "source_url": "https://www.stoloto.ru/rapidoultra/archive",
+ "rounds": [
+  {
+   "main": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    12,
+    16,
+    17
+   ],
+   "extra": [
+    2
+   ],
+   "extra_labels": [
+    "Бонус"
+   ]
+  }
+ ],
+ "extra_text": "Время тиража: 14:48 (московское время)",
+ "next_jackpot": "33 139 877 ₽",
+ "scraped_at": "2026-12-31T11:52:53+00:00"
+}

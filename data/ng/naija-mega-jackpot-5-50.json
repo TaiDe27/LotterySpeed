@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-30",
+ "draw_time": "20:00",
+ "draw_name": null,
+ "winning": [
+  24,
+  34,
+  39,
+  40,
+  45
+ ],
+ "machine": [],
+ "extra": [
+  3,
+  6
+ ],
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    24,
+    34,
+    39,
+    40,
+    45
+   ],
+   "extra": [
+    3,
+    6
+   ]
+  }
+ ],
+ "source_url": "https://www.businesslist.com.ng/nationallottery/result/naija-mega-jackpot",
+ "draw_no": 1499,
+ "game": "naija-mega-jackpot-5-50",
+ "game_name": "Naija Mega Jackpot",
+ "operator": "National Lottery Nigeria (Systems and Gaming Network Limited)",
+ "source_name": "nationallotterynigeria.com (operator) + businesslist.com.ng + lotteryguru.com",
+ "scraped_at": "2026-12-31-gapbuild-manual-dualcheck",
+ "jackpot": "NGN 50,000,000"
+}

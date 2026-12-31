@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-31",
+ "draw_no": 195225,
+ "game": "vsyo-ili-nichego-12-24",
+ "game_name": "Всё или ничего",
+ "source_url": "https://www.stoloto.ru/1224/archive",
+ "rounds": [
+  {
+   "main": [
+    3,
+    4,
+    5,
+    8,
+    10,
+    13,
+    14,
+    15,
+    17,
+    19,
+    20,
+    21
+   ]
+  }
+ ],
+ "extra_text": "Время тиража: 14:46 (московское время)",
+ "next_jackpot": "29 218 534 ₽",
+ "scraped_at": "2026-12-31T11:52:53+00:00"
+}

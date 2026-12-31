@@ -1,0 +1,202 @@
+[
+ {
+  "date": "2026-12-31",
+  "draw_time": "11:30",
+  "draw_name": "Naija Star (5/99)",
+  "winning": [
+   61,
+   32,
+   30,
+   23,
+   22
+  ],
+  "machine": [
+   9,
+   19,
+   95,
+   63,
+   65
+  ],
+  "extra": [
+   60,
+   68
+  ],
+  "rounds": [
+   {
+    "label": "Naija Star (5/99)",
+    "main": [
+     61,
+     32,
+     30,
+     23,
+     22
+    ],
+    "extra": [
+     60,
+     68
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "09:30",
+  "draw_name": "Warmth (5/99)",
+  "winning": [
+   71,
+   39,
+   95,
+   18,
+   87
+  ],
+  "machine": [
+   64,
+   29,
+   59,
+   72,
+   24
+  ],
+  "extra": [
+   40,
+   76
+  ],
+  "rounds": [
+   {
+    "label": "Warmth (5/99)",
+    "main": [
+     71,
+     39,
+     95,
+     18,
+     87
+    ],
+    "extra": [
+     40,
+     76
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_time": "15:30",
+  "draw_name": "Super Win (5/99)",
+  "winning": [
+   83,
+   91,
+   37,
+   66,
+   82
+  ],
+  "machine": [
+   81,
+   48,
+   52,
+   57,
+   26
+  ],
+  "extra": [
+   78,
+   73
+  ],
+  "rounds": [
+   {
+    "label": "Super Win (5/99)",
+    "main": [
+     83,
+     91,
+     37,
+     66,
+     82
+    ],
+    "extra": [
+     78,
+     73
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_time": "11:30",
+  "draw_name": "Royal Win (5/99)",
+  "winning": [
+   93,
+   41,
+   66,
+   13,
+   80
+  ],
+  "machine": [
+   32,
+   17,
+   76,
+   3,
+   94
+  ],
+  "extra": [
+   59,
+   61
+  ],
+  "rounds": [
+   {
+    "label": "Royal Win (5/99)",
+    "main": [
+     93,
+     41,
+     66,
+     13,
+     80
+    ],
+    "extra": [
+     59,
+     61
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_time": "08:00",
+  "draw_name": "Sunlight (5/99)",
+  "winning": [
+   92,
+   58,
+   12,
+   25,
+   6
+  ],
+  "machine": [
+   47,
+   5,
+   82,
+   45,
+   35
+  ],
+  "extra": [
+   65,
+   73
+  ],
+  "rounds": [
+   {
+    "label": "Sunlight (5/99)",
+    "main": [
+     92,
+     58,
+     12,
+     25,
+     6
+    ],
+    "extra": [
+     65,
+     73
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ }
+]

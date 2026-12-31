@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-31",
+ "draw_time": "09:50",
+ "draw_name": "R&S Special",
+ "winning": [
+  85,
+  43,
+  46,
+  31,
+  25
+ ],
+ "machine": [
+  27,
+  35,
+  12,
+  90,
+  56
+ ],
+ "extra": [
+  63,
+  48
+ ],
+ "rounds": [
+  {
+   "label": "R&S Special",
+   "main": [
+    85,
+    43,
+    46,
+    31,
+    25
+   ],
+   "extra": [
+    63,
+    48
+   ]
+  }
+ ],
+ "source_url": "https://rslotto.com/results",
+ "game": "rs-lotto-5-90",
+ "game_name": "R&S Lotto 5/90",
+ "operator": "R & S Lotto Limited",
+ "source_name": "rslotto.com (operator) + businesslist.com.ng",
+ "scraped_at": "2026-12-31-gapbuild-manual-dualcheck",
+ "draw_no": null
+}

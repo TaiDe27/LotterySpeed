@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-31",
+ "draw_no": 7813,
+ "game": "sportloto-4-20-mini",
+ "game_name": "Мини «4 из 20»",
+ "source_url": "https://www.stoloto.ru/4x20mini/archive",
+ "rounds": [
+  {
+   "label": "Первое поле",
+   "main": [
+    2,
+    13,
+    18,
+    19
+   ]
+  },
+  {
+   "label": "Второе поле",
+   "main": [
+    6,
+    11,
+    15,
+    20
+   ]
+  }
+ ],
+ "extra_text": "Время тиража: 14:50 (московское время)",
+ "next_jackpot": "20 000 000 ₽",
+ "scraped_at": "2026-12-31T11:52:53+00:00"
+}

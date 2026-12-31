@@ -1,0 +1,143 @@
+[
+ {
+  "date": "2026-12-31",
+  "draw_no": 191057,
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     5,
+     10,
+     12,
+     15,
+     17,
+     19
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 14:35 (московское время)"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 191056,
+  "game": "rapido-start-8-20",
+  "game_name": "Рапидо Старт",
+  "source_url": "https://www.stoloto.ru/rapido2/archive",
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     12,
+     15,
+     19
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 14:05 (московское время)",
+  "next_jackpot": "1 321 205 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 191055,
+  "game": "rapido-start-8-20",
+  "game_name": "Рапидо Старт",
+  "source_url": "https://www.stoloto.ru/rapido2/archive",
+  "rounds": [
+   {
+    "main": [
+     7,
+     11,
+     12,
+     14,
+     15,
+     17,
+     18,
+     20
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 13:35 (московское время)",
+  "next_jackpot": "1 306 810 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 191054,
+  "game": "rapido-start-8-20",
+  "game_name": "Рапидо Старт",
+  "source_url": "https://www.stoloto.ru/rapido2/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     5,
+     9,
+     10,
+     11,
+     17,
+     19,
+     20
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 13:05 (московское время)",
+  "next_jackpot": "1 305 830 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 191053,
+  "game": "rapido-start-8-20",
+  "game_name": "Рапидо Старт",
+  "source_url": "https://www.stoloto.ru/rapido2/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     3,
+     5,
+     8,
+     11,
+     12,
+     14,
+     16
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 12:35 (московское время)",
+  "next_jackpot": "1 300 675 ₽"
+ }
+]

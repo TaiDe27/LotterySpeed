@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-30",
+ "draw_time": "17:00",
+ "draw_name": null,
+ "winning": [
+  9,
+  12,
+  34,
+  44,
+  45,
+  48
+ ],
+ "machine": [],
+ "extra": [],
+ "rounds": [
+  {
+   "label": null,
+   "main": [
+    9,
+    12,
+    34,
+    44,
+    45,
+    48
+   ],
+   "extra": []
+  }
+ ],
+ "source_url": "https://www.nationallotterynigeria.com",
+ "draw_no": 1502,
+ "game": "lotto-6-49",
+ "game_name": "Lotto 6/49",
+ "operator": "National Lottery Nigeria (Systems and Gaming Network Limited)",
+ "source_name": "nationallotterynigeria.com (operator) + businesslist.com.ng",
+ "scraped_at": "2026-12-31-gapbuild-manual-dualcheck"
+}

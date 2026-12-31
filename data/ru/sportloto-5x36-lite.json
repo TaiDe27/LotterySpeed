@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-31",
+ "draw_no": 58,
+ "game": "sportloto-5x36-lite",
+ "game_name": "«5x36»",
+ "source_url": "https://www.stoloto.ru/5x36lite/archive",
+ "rounds": [
+  {
+   "main": [
+    8,
+    10,
+    16,
+    18,
+    31
+   ]
+  }
+ ],
+ "extra_text": "Время тиража: 10:00 (московское время)",
+ "next_jackpot": "8 124 800 ₽",
+ "scraped_at": "2026-12-31T11:52:53+00:00"
+}

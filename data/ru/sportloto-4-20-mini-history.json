@@ -1,0 +1,143 @@
+[
+ {
+  "date": "2026-12-31",
+  "draw_no": 7813,
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     2,
+     13,
+     18,
+     19
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     6,
+     11,
+     15,
+     20
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 14:50 (московское время)"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 7812,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     4,
+     5,
+     8,
+     18
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     5,
+     6,
+     13,
+     20
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 14:20 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 7811,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     1,
+     5,
+     12,
+     13
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     4,
+     9,
+     10,
+     12
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 13:50 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 7810,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     3,
+     8,
+     11,
+     17
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     5,
+     9,
+     18,
+     19
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 13:20 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 7809,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     2,
+     4,
+     8,
+     10
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     2,
+     3,
+     4,
+     15
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 12:50 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
+ }
+]
