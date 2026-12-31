@@ -1,5 +1,43 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 3890,
+  "rounds": [
+   {
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Pensja",
+    "main": [
+     1,
+     13,
+     17,
+     18,
+     21
+    ]
+   },
+   {
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Liczba dodatkowa"
+    ],
+    "label": "Ekstra Premia",
+    "main": [
+     12,
+     20,
+     23,
+     24,
+     32
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 3889,
   "rounds": [
