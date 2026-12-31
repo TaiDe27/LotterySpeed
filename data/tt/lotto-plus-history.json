@@ -281,5 +281,2319 @@
   ],
   "extra_text": "Multiplier: 4X",
   "jackpot": "TT$9,600,000.00"
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": 2586,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     7,
+     13,
+     33
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$9,000,000.00"
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": 2585,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     7,
+     20,
+     31
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$8,200,000.00"
+ },
+ {
+  "date": "2026-11-14",
+  "draw_no": 2584,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     4,
+     21,
+     22,
+     23,
+     31
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$7,600,000.00"
+ },
+ {
+  "date": "2026-11-11",
+  "draw_no": 2583,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     4,
+     16,
+     17,
+     23,
+     31
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$7,000,000.00"
+ },
+ {
+  "date": "2026-11-07",
+  "draw_no": 2582,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     6,
+     7,
+     18,
+     30
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$6,500,000.00"
+ },
+ {
+  "date": "2026-11-04",
+  "draw_no": 2581,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     9,
+     11,
+     17,
+     21,
+     27
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$6,000,000.00"
+ },
+ {
+  "date": "2026-10-31",
+  "draw_no": 2580,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     8,
+     11,
+     12,
+     30
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$5,500,000.00"
+ },
+ {
+  "date": "2026-10-28",
+  "draw_no": 2579,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     15,
+     22,
+     26,
+     27
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$5,000,000.00"
+ },
+ {
+  "date": "2026-10-24",
+  "draw_no": 2578,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     12,
+     26,
+     27
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$4,500,000.00"
+ },
+ {
+  "date": "2026-10-21",
+  "draw_no": 2577,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     10,
+     23,
+     26
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$4,000,000.00"
+ },
+ {
+  "date": "2026-10-17",
+  "draw_no": 2576,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     23,
+     24,
+     26,
+     27,
+     35
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$3,500,000.00"
+ },
+ {
+  "date": "2026-10-14",
+  "draw_no": 2575,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     9,
+     14,
+     19,
+     29
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$3,000,000.00"
+ },
+ {
+  "date": "2026-10-10",
+  "draw_no": 2574,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     10,
+     11,
+     22,
+     28,
+     31
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,600,000.00"
+ },
+ {
+  "date": "2026-10-07",
+  "draw_no": 2573,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     13,
+     16,
+     18,
+     23
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,500,000.00"
+ },
+ {
+  "date": "2026-10-03",
+  "draw_no": 2572,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     18,
+     23,
+     29
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,400,000.00"
+ },
+ {
+  "date": "2026-09-30",
+  "draw_no": 2571,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     9,
+     23,
+     32,
+     34
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$2,300,000.00"
+ },
+ {
+  "date": "2026-09-26",
+  "draw_no": 2570,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     12,
+     18,
+     19,
+     34
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,200,000.00"
+ },
+ {
+  "date": "2026-09-23",
+  "draw_no": 2569,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     9,
+     16,
+     22,
+     26
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$2,100,000.00"
+ },
+ {
+  "date": "2026-09-19",
+  "draw_no": 2568,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     12,
+     28,
+     29,
+     31,
+     32
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,000,000.00"
+ },
+ {
+  "date": "2026-09-16",
+  "draw_no": 2567,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     11,
+     18,
+     26,
+     28
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$2,800,000.00"
+ },
+ {
+  "date": "2026-09-12",
+  "draw_no": 2566,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     18,
+     19,
+     21,
+     25,
+     31
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,600,000.00"
+ },
+ {
+  "date": "2026-09-09",
+  "draw_no": 2565,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     19,
+     27,
+     34
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,400,000.00"
+ },
+ {
+  "date": "2026-09-05",
+  "draw_no": 2564,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     12,
+     17,
+     24
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,300,000.00"
+ },
+ {
+  "date": "2026-09-02",
+  "draw_no": 2563,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     10,
+     16,
+     17,
+     20,
+     28
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,200,000.00"
+ },
+ {
+  "date": "2026-08-29",
+  "draw_no": 2562,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     14,
+     16,
+     17,
+     28,
+     31
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$2,100,000.00"
+ },
+ {
+  "date": "2026-08-26",
+  "draw_no": 2561,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     14,
+     28,
+     33
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,000,000.00"
+ },
+ {
+  "date": "2026-08-22",
+  "draw_no": 2560,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     13,
+     28,
+     29
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$24,000,000.00"
+ },
+ {
+  "date": "2026-08-19",
+  "draw_no": 2559,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     5,
+     19,
+     25,
+     26,
+     30
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$21,800,000.00"
+ },
+ {
+  "date": "2026-08-15",
+  "draw_no": 2558,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     13,
+     17,
+     24,
+     30,
+     34
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$20,200,000.00"
+ },
+ {
+  "date": "2026-08-12",
+  "draw_no": 2557,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     5,
+     12,
+     19,
+     24,
+     26
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$18,500,000.00"
+ },
+ {
+  "date": "2026-08-08",
+  "draw_no": 2556,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     8,
+     24,
+     28,
+     29,
+     34
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$17,200,000.00"
+ },
+ {
+  "date": "2026-08-05",
+  "draw_no": 2555,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     6,
+     18,
+     19,
+     25
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$16,000,000.00"
+ },
+ {
+  "date": "2026-08-01",
+  "draw_no": 2554,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     11,
+     12,
+     23
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$15,000,000.00"
+ },
+ {
+  "date": "2026-07-29",
+  "draw_no": 2553,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     4,
+     7,
+     9,
+     16,
+     23
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$14,000,000.00"
+ },
+ {
+  "date": "2026-07-25",
+  "draw_no": 2552,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     13,
+     27,
+     32,
+     33
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$12,800,000.00"
+ },
+ {
+  "date": "2026-07-22",
+  "draw_no": 2551,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     11,
+     14,
+     15,
+     16
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$11,800,000.00"
+ },
+ {
+  "date": "2026-07-18",
+  "draw_no": 2550,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     13,
+     22,
+     27,
+     30
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$11,000,000.00"
+ },
+ {
+  "date": "2026-07-15",
+  "draw_no": 2549,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     16,
+     19,
+     30,
+     32
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$10,200,000.00"
+ },
+ {
+  "date": "2026-07-11",
+  "draw_no": 2548,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     13,
+     19,
+     21,
+     35
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$9,500,000.00"
+ },
+ {
+  "date": "2026-07-08",
+  "draw_no": 2547,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     8,
+     10,
+     16,
+     23,
+     28
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$8,700,000.00"
+ },
+ {
+  "date": "2026-07-04",
+  "draw_no": 2546,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     22,
+     23,
+     28
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$8,000,000.00"
+ },
+ {
+  "date": "2026-07-01",
+  "draw_no": 2545,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     11,
+     18,
+     23,
+     26,
+     34
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$7,300,000.00"
+ },
+ {
+  "date": "2026-06-27",
+  "draw_no": 2544,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     6,
+     17,
+     22,
+     31
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$6,700,000.00"
+ },
+ {
+  "date": "2026-06-24",
+  "draw_no": 2543,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     11,
+     15,
+     18,
+     19
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$6,000,000.00"
+ },
+ {
+  "date": "2026-06-20",
+  "draw_no": 2542,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     11,
+     12,
+     14,
+     20
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$5,500,000.00"
+ },
+ {
+  "date": "2026-06-17",
+  "draw_no": 2541,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     4,
+     6,
+     10,
+     25,
+     32
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$5,000,000.00"
+ },
+ {
+  "date": "2026-06-13",
+  "draw_no": 2540,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     9,
+     14,
+     20,
+     24
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$4,500,000.00"
+ },
+ {
+  "date": "2026-06-10",
+  "draw_no": 2539,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     12,
+     19,
+     31
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$4,000,000.00"
+ },
+ {
+  "date": "2026-06-06",
+  "draw_no": 2538,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     12,
+     14,
+     21,
+     29
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$3,600,000.00"
+ },
+ {
+  "date": "2026-06-03",
+  "draw_no": 2537,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     5,
+     10,
+     16,
+     21,
+     24
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$3,200,000.00"
+ },
+ {
+  "date": "2026-05-30",
+  "draw_no": 2536,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     10,
+     23,
+     29,
+     32,
+     33
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,800,000.00"
+ },
+ {
+  "date": "2026-05-27",
+  "draw_no": 2535,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     19,
+     21,
+     22,
+     24,
+     27
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,600,000.00"
+ },
+ {
+  "date": "2026-05-23",
+  "draw_no": 2534,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     13,
+     17,
+     28,
+     29,
+     34
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,500,000.00"
+ },
+ {
+  "date": "2026-05-20",
+  "draw_no": 2533,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     11,
+     15,
+     28,
+     30,
+     35
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$2,400,000.00"
+ },
+ {
+  "date": "2026-05-16",
+  "draw_no": 2532,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     14,
+     28,
+     35
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,300,000.00"
+ },
+ {
+  "date": "2026-05-13",
+  "draw_no": 2531,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     11,
+     25,
+     27
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$2,200,000.00"
+ },
+ {
+  "date": "2026-05-09",
+  "draw_no": 2530,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     9,
+     14,
+     18,
+     27,
+     28
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,100,000.00"
+ },
+ {
+  "date": "2026-05-06",
+  "draw_no": 2529,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     8,
+     19,
+     23,
+     24,
+     34
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,000,000.00"
+ },
+ {
+  "date": "2026-05-02",
+  "draw_no": 2528,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     8,
+     9,
+     12,
+     23,
+     24
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,400,000.00"
+ },
+ {
+  "date": "2026-04-29",
+  "draw_no": 2527,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     8,
+     15,
+     23,
+     31
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,300,000.00"
+ },
+ {
+  "date": "2026-04-25",
+  "draw_no": 2526,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     8,
+     12,
+     22,
+     25,
+     33
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,200,000.00"
+ },
+ {
+  "date": "2026-04-22",
+  "draw_no": 2525,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     10,
+     17,
+     27,
+     28,
+     30
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$2,100,000.00"
+ },
+ {
+  "date": "2026-04-18",
+  "draw_no": 2524,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     8,
+     19,
+     21,
+     23,
+     29
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$2,000,000.00"
+ },
+ {
+  "date": "2026-04-15",
+  "draw_no": 2523,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     4,
+     12,
+     17,
+     23,
+     29
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$2,600,000.00"
+ },
+ {
+  "date": "2026-04-11",
+  "draw_no": 2522,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     6,
+     11,
+     24,
+     28
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,500,000.00"
+ },
+ {
+  "date": "2026-04-08",
+  "draw_no": 2521,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     10,
+     20,
+     21,
+     27
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,400,000.00"
+ },
+ {
+  "date": "2026-04-04",
+  "draw_no": 2520,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     7,
+     13,
+     21,
+     31,
+     34
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,300,000.00"
+ },
+ {
+  "date": "2026-04-01",
+  "draw_no": 2519,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     9,
+     11,
+     21,
+     23
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,200,000.00"
+ },
+ {
+  "date": "2026-03-28",
+  "draw_no": 2518,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     10,
+     23,
+     25,
+     33
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,100,000.00"
+ },
+ {
+  "date": "2026-03-25",
+  "draw_no": 2517,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     10,
+     14,
+     20,
+     23,
+     24
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,000,000.00"
+ },
+ {
+  "date": "2026-03-18",
+  "draw_no": 2516,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     15,
+     18,
+     21,
+     22,
+     34
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$7,700,000.00"
+ },
+ {
+  "date": "2026-03-14",
+  "draw_no": 2515,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     10,
+     13,
+     14,
+     17,
+     21
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 5X",
+  "jackpot": "TT$7,000,000.00"
+ },
+ {
+  "date": "2026-03-11",
+  "draw_no": 2514,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     15,
+     19,
+     24,
+     33,
+     35
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$6,200,000.00"
+ },
+ {
+  "date": "2026-03-07",
+  "draw_no": 2513,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     7,
+     10,
+     14,
+     25,
+     33
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$5,600,000.00"
+ },
+ {
+  "date": "2026-03-04",
+  "draw_no": 2512,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     14,
+     16,
+     18,
+     27,
+     28
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$5,000,000.00"
+ },
+ {
+  "date": "2026-02-28",
+  "draw_no": 2511,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     2,
+     5,
+     10,
+     11,
+     34
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$4,600,000.00"
+ },
+ {
+  "date": "2026-02-25",
+  "draw_no": 2510,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     11,
+     20,
+     30,
+     31
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$4,200,000.00"
+ },
+ {
+  "date": "2026-02-21",
+  "draw_no": 2509,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     6,
+     28,
+     29,
+     33
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$3,800,000.00"
+ },
+ {
+  "date": "2026-02-18",
+  "draw_no": 2508,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     4,
+     8,
+     17,
+     18,
+     30
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$3,400,000.00"
+ },
+ {
+  "date": "2026-02-14",
+  "draw_no": 2507,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     4,
+     7,
+     12,
+     16,
+     18
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$3,000,000.00"
+ },
+ {
+  "date": "2026-02-11",
+  "draw_no": 2506,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     8,
+     12,
+     15
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$2,600,000.00"
+ },
+ {
+  "date": "2026-02-07",
+  "draw_no": 2505,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     17,
+     32,
+     34,
+     35
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 10X",
+  "jackpot": "TT$2,500,000.00"
+ },
+ {
+  "date": "2026-02-04",
+  "draw_no": 2504,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     8,
+     20,
+     22,
+     29,
+     31
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,400,000.00"
+ },
+ {
+  "date": "2026-01-31",
+  "draw_no": 2503,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     18,
+     26,
+     34
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,300,000.00"
+ },
+ {
+  "date": "2026-01-28",
+  "draw_no": 2502,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     23,
+     28,
+     29,
+     33,
+     34
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,200,000.00"
+ },
+ {
+  "date": "2026-01-24",
+  "draw_no": 2501,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     8,
+     19,
+     22,
+     24,
+     28
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 3X",
+  "jackpot": "TT$2,100,000.00"
+ },
+ {
+  "date": "2026-01-21",
+  "draw_no": 2500,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     3,
+     6,
+     8,
+     17,
+     23
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,000,000.00"
+ },
+ {
+  "date": "2026-01-17",
+  "draw_no": 2499,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     10,
+     13,
+     16,
+     20,
+     25
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 20X",
+  "jackpot": "TT$2,400,000.00"
+ },
+ {
+  "date": "2026-01-14",
+  "draw_no": 2498,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
+  "rounds": [
+   {
+    "main": [
+     6,
+     7,
+     8,
+     17,
+     21
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$2,300,000.00"
  }
 ]
