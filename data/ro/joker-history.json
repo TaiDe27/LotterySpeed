@@ -1,5 +1,44 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Extragerea principală",
+    "main": [
+     5,
+     31,
+     32,
+     36,
+     43
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   },
+   {
+    "label": "Extragerea suplimentară",
+    "main": [
+     7,
+     11,
+     14,
+     16,
+     32
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Joker"
+    ]
+   }
+  ],
+  "extra_text": "Noroc Plus: 331151"
+ },
+ {
   "date": "2026-12-24",
   "draw_no": null,
   "rounds": [

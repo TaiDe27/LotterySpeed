@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Extragerea principală",
+    "main": [
+     22,
+     24,
+     25,
+     26,
+     32,
+     39
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extragerea suplimentară",
+    "main": [
+     5,
+     13,
+     23,
+     31,
+     43,
+     46
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Noroc: 6883534"
+ },
+ {
   "date": "2026-12-24",
   "draw_no": null,
   "rounds": [

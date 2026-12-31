@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Extragerea principală",
+    "main": [
+     2,
+     20,
+     25,
+     27,
+     30,
+     37
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extragerea suplimentară",
+    "main": [
+     19,
+     21,
+     24,
+     35,
+     36,
+     38
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Super Noroc: 745607"
+ },
+ {
   "date": "2026-12-24",
   "draw_no": null,
   "rounds": [
