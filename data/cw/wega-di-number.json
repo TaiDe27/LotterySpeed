@@ -1,38 +1,38 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "rounds": [
   {
    "label": "1st Prize",
    "main": [
+    4,
     7,
-    9,
     0,
-    9
+    8
    ]
   },
   {
    "label": "2nd Prize",
    "main": [
-    2,
-    7,
-    7,
-    7
+    5,
+    5,
+    4,
+    8
    ]
   },
   {
    "label": "3rd Prize",
    "main": [
+    2,
     8,
-    8,
-    1,
-    1
+    7,
+    7
    ]
   }
  ],
- "extra_text": "Colour / Koló: Lila",
+ "extra_text": "Colour / Koló: Plata",
  "game": "wega-di-number",
  "game_name": "Wega di Number Kòrsou",
  "source_url": "https://fwnk.cw/wega-di-number-korsou/archivo-wega-di-number/",
- "scraped_at": "2026-12-30T01:10:06+00:00"
+ "scraped_at": "2026-12-31T01:10:06+00:00"
 }

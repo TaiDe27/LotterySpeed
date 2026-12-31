@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     4,
+     7,
+     0,
+     8
+    ]
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     5,
+     5,
+     4,
+     8
+    ]
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     2,
+     8,
+     7,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Colour / Koló: Plata"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
   "rounds": [
@@ -31,7 +65,10 @@
     ]
    }
   ],
-  "extra_text": "Colour / Koló: Lila"
+  "extra_text": "Colour / Koló: Lila",
+  "game": "wega-di-number",
+  "game_name": "Wega di Number Kòrsou",
+  "source_url": "https://fwnk.cw/wega-di-number-korsou/archivo-wega-di-number/"
  },
  {
   "date": "2026-12-28",
@@ -399,43 +436,6 @@
    }
   ],
   "extra_text": "Colour / Koló: Berde",
-  "game": "wega-di-number",
-  "game_name": "Wega di Number Kòrsou",
-  "source_url": "https://fwnk.cw/wega-di-number-korsou/archivo-wega-di-number/"
- },
- {
-  "date": "2026-12-15",
-  "draw_no": null,
-  "rounds": [
-   {
-    "label": "1st Prize",
-    "main": [
-     7,
-     4,
-     3,
-     4
-    ]
-   },
-   {
-    "label": "2nd Prize",
-    "main": [
-     7,
-     3,
-     7,
-     5
-    ]
-   },
-   {
-    "label": "3rd Prize",
-    "main": [
-     7,
-     6,
-     5,
-     9
-    ]
-   }
-  ],
-  "extra_text": "Colour / Koló: Hel",
   "game": "wega-di-number",
   "game_name": "Wega di Number Kòrsou",
   "source_url": "https://fwnk.cw/wega-di-number-korsou/archivo-wega-di-number/"
