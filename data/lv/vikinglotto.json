@@ -1,20 +1,20 @@
 {
- "date": "2026-12-23",
- "draw_no": 305,
+ "date": "2026-12-30",
+ "draw_no": 306,
  "game": "vikinglotto",
  "game_name": "Vikinglotto",
  "rounds": [
   {
    "main": [
-    6,
-    15,
-    31,
-    39,
-    44,
-    48
+    4,
+    21,
+    29,
+    32,
+    37,
+    43
    ],
    "extra": [
-    2
+    1
    ],
    "extra_labels": [
     "Vikingskaitlis"
