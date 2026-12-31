@@ -1,5 +1,402 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 46717,
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     25,
+     28,
+     29,
+     39
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46716,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     10,
+     18,
+     20,
+     29,
+     31,
+     37
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46715,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     8,
+     12,
+     15,
+     18,
+     26,
+     27
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46714,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     1,
+     9,
+     10,
+     25,
+     31,
+     39
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46713,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     1,
+     8,
+     11,
+     21,
+     35,
+     38
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46712,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     10,
+     16,
+     22,
+     39
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46711,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     9,
+     10,
+     15,
+     18,
+     33,
+     38
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46710,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     15,
+     24,
+     27,
+     28
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46709,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     1,
+     7,
+     9,
+     23,
+     28,
+     31
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46708,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     0,
+     14,
+     15,
+     18,
+     23,
+     34
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46707,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     4,
+     11,
+     21,
+     29,
+     31,
+     32
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46706,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     10,
+     12,
+     13,
+     21,
+     25,
+     28
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46705,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     0,
+     1,
+     8,
+     14,
+     30,
+     39
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46704,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     21,
+     22,
+     23,
+     32,
+     33,
+     38
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46703,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     16,
+     18,
+     25,
+     34
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46702,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     5,
+     9,
+     14,
+     23,
+     27,
+     35
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46701,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     4,
+     14,
+     25,
+     26,
+     32,
+     36
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46700,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     6,
+     8,
+     14,
+     18,
+     20,
+     38
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46699,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     1,
+     20,
+     24,
+     25,
+     26,
+     32
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 46698,
+  "game": "daily-draw",
+  "game_name": "Daily Draw",
+  "rounds": [
+   {
+    "main": [
+     3,
+     9,
+     15,
+     19,
+     32,
+     35
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://mylottokenya.co.ke/results"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 46696,
   "rounds": [
