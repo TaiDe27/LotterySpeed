@@ -1,21 +1,21 @@
 {
- "date": "2026-12-24",
- "draw_no": 1597,
+ "date": "2026-12-31",
+ "draw_no": 1598,
  "game": "powerball",
  "game_name": "Powerball",
  "rounds": [
   {
    "main": [
-    4,
-    7,
-    8,
-    9,
-    12,
-    18,
-    28
+    2,
+    10,
+    14,
+    21,
+    26,
+    31,
+    32
    ],
    "extra": [
-    12
+    11
    ],
    "extra_labels": [
     "Powerball"
@@ -25,53 +25,53 @@
  "prize_breakdown": [
   {
    "tier": "Division 1 — 7 Winning Numbers + the Powerball",
-   "winners": 0,
-   "prize_per_winner": "No winner"
+   "winners": 2,
+   "prize_per_winner": "A$22,029,233.47"
   },
   {
    "tier": "Division 2 — 7 Winning Numbers",
-   "winners": 3,
-   "prize_per_winner": "A$255,698.20"
+   "winners": 2,
+   "prize_per_winner": "A$440,415.50"
   },
   {
    "tier": "Division 3 — 6 Winning Numbers + the Powerball",
-   "winners": 99,
-   "prize_per_winner": "A$9,583.60"
+   "winners": 87,
+   "prize_per_winner": "A$12,522.40"
   },
   {
    "tier": "Division 4 — 6 Winning Numbers",
-   "winners": 1699,
-   "prize_per_winner": "A$487.15"
+   "winners": 1506,
+   "prize_per_winner": "A$631.05"
   },
   {
    "tier": "Division 5 — 5 Winning Numbers + the Powerball",
-   "winners": 3717,
-   "prize_per_winner": "A$168.35"
+   "winners": 3170,
+   "prize_per_winner": "A$226.70"
   },
   {
    "tier": "Division 6 — 4 Winning Numbers + the Powerball",
-   "winners": 50321,
-   "prize_per_winner": "A$77.40"
+   "winners": 47646,
+   "prize_per_winner": "A$93.90"
   },
   {
    "tier": "Division 7 — 5 Winning Numbers",
-   "winners": 67061,
-   "prize_per_winner": "A$45.15"
+   "winners": 59548,
+   "prize_per_winner": "A$58.40"
   },
   {
    "tier": "Division 8 — 3 Winning Numbers + the Powerball",
-   "winners": 292444,
-   "prize_per_winner": "A$22.10"
+   "winners": 306431,
+   "prize_per_winner": "A$24.20"
   },
   {
    "tier": "Division 9 — 2 Winning Numbers + the Powerball",
-   "winners": 798794,
-   "prize_per_winner": "A$13.90"
+   "winners": 904960,
+   "prize_per_winner": "A$14.10"
   }
  ],
  "extra_text": "Australian draw — tickets sold in Nauru through Pacific Lottery Network outlets",
  "source_url": "https://www.lotterywest.wa.gov.au/results",
- "next_jackpot": "$40 million",
- "next_draw_date": "2026-12-31",
- "scraped_at": "2026-12-29T11:04:51+00:00"
+ "next_jackpot": "To be advised",
+ "next_draw_date": "2027-01-07",
+ "scraped_at": "2026-12-31T10:45:10+00:00"
 }
