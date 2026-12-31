@@ -1,28 +1,67 @@
 {
  "date": "2026-12-31",
  "draw_no": 814,
- "extra_label": "Life Ball",
- "game": "set-for-life",
- "game_name": "Set For Life",
- "jackpot": "£10,000 every month for 30 years",
- "next_draw_promo": "",
- "prize_breakdown": [],
- "provisional": true,
  "rounds": [
   {
-   "extra": [
-    1
-   ],
    "main": [
     1,
     6,
     21,
     34,
     44
+   ],
+   "extra": [
+    1
    ]
   }
  ],
- "scraped_at": "2026-12-31T20:05:31+00:00",
- "source": "live",
- "source_url": "https://www.youtube.com/watch?v=zdpfbJu75hU"
+ "game": "set-for-life",
+ "game_name": "Set For Life",
+ "extra_label": "Life Ball",
+ "jackpot": "£10,000 every month for 30 years",
+ "prize_breakdown": [
+  {
+   "tier": "Match 5 + Life Ball",
+   "winners": 0,
+   "prize_per_winner": "£0"
+  },
+  {
+   "tier": "Match 5",
+   "winners": 0,
+   "prize_per_winner": "£0"
+  },
+  {
+   "tier": "Match 4 + Life Ball",
+   "winners": 28,
+   "prize_per_winner": "£250"
+  },
+  {
+   "tier": "Match 4",
+   "winners": 302,
+   "prize_per_winner": "£50"
+  },
+  {
+   "tier": "Match 3 + Life Ball",
+   "winners": 1194,
+   "prize_per_winner": "£30"
+  },
+  {
+   "tier": "Match 3",
+   "winners": 12810,
+   "prize_per_winner": "£20"
+  },
+  {
+   "tier": "Match 2 + Life Ball",
+   "winners": 17077,
+   "prize_per_winner": "£10"
+  },
+  {
+   "tier": "Match 2",
+   "winners": 179956,
+   "prize_per_winner": "£5"
+  }
+ ],
+ "next_draw_promo": null,
+ "source_url": "https://www.national-lottery.co.uk/results/set-for-life/draw-details?drawNo=814",
+ "scraped_at": "2026-12-31T20:21:14+00:00"
 }
