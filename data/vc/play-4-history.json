@@ -1,6 +1,21 @@
 [
  {
   "date": "2026-12-31",
+  "draw_no": 6805,
+  "rounds": [
+   {
+    "label": "Afternoon",
+    "main": [
+     1,
+     4,
+     7,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
   "draw_no": 6804,
   "rounds": [
    {

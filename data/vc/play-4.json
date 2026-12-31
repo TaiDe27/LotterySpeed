@@ -1,19 +1,19 @@
 {
  "date": "2026-12-31",
- "draw_no": 6804,
+ "draw_no": 6805,
  "game": "play-4",
  "game_name": "Play 4",
  "provisional": true,
  "rounds": [
   {
-   "label": "Morning",
+   "label": "Afternoon",
    "main": [
     1,
-    5,
-    3,
-    2
+    4,
+    7,
+    6
    ]
   }
  ],
- "source_url": "https://www.youtube.com/watch?v=Dd9_qD_gzS8"
+ "source_url": "https://www.youtube.com/watch?v=1Eqllvy-es8"
 }
