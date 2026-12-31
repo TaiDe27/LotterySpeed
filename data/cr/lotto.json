@@ -15,8 +15,7 @@
    "extra": []
   }
  ],
- "provisional": true,
- "source": "live",
- "source_url": "https://jps.go.cr/transmision-en-vivo",
- "scraped_at": "2026-12-31T01:46:08+00:00"
+ "next_jackpot": "₡127.500.000",
+ "source_url": "https://jps.go.cr/",
+ "scraped_at": "2026-12-31T01:51:01+00:00"
 }

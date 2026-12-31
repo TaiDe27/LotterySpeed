@@ -18,6 +18,8 @@
  {
   "date": "2026-12-28",
   "draw_no": 2955,
+  "game": "lotto-revancha",
+  "game_name": "Lotto Revancha",
   "rounds": [
    {
     "main": [
@@ -29,7 +31,9 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "next_jackpot": "₡137.700.000",
+  "source_url": "https://jps.go.cr/"
  },
  {
   "date": "2026-12-26",
@@ -229,26 +233,6 @@
    }
   ],
   "next_jackpot": "₡93.000.000",
-  "source_url": "https://jps.go.cr/"
- },
- {
-  "date": "2026-12-02",
-  "draw_no": 2944,
-  "game": "lotto-revancha",
-  "game_name": "Lotto Revancha",
-  "rounds": [
-   {
-    "main": [
-     6,
-     11,
-     18,
-     21,
-     35
-    ],
-    "extra": []
-   }
-  ],
-  "next_jackpot": "₡87.400.000",
   "source_url": "https://jps.go.cr/"
  }
 ]
