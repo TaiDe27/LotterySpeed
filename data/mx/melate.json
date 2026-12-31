@@ -6,7 +6,7 @@
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
- "source_url": "https://www.youtube.com/live/1TSt0KLBayQ",
+ "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
  "draw_no": 4311,
  "rounds": [
   {
@@ -21,7 +21,8 @@
    ],
    "extra": [
     35
-   ]
+   ],
+   "bolsa_millones": 64.6
   },
   {
    "label": "Revancha",
@@ -33,7 +34,8 @@
     38,
     49
    ],
-   "extra": []
+   "extra": [],
+   "bolsa_millones": 50.6
   },
   {
    "label": "Revanchita",
@@ -45,12 +47,11 @@
     36,
     43
    ],
-   "extra": []
+   "extra": [],
+   "bolsa_millones": 10.3
   }
  ],
  "extra_label": "Adicional",
- "jackpot": null,
- "scraped_at": "2026-12-31T03:51:03+00:00",
- "provisional": true,
- "source": "live"
+ "jackpot": "$125.5 millones",
+ "scraped_at": "2026-12-31T09:41:22+00:00"
 }
