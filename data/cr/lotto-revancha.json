@@ -1,21 +1,22 @@
 {
- "date": "2026-12-28",
- "draw_no": 2955,
+ "date": "2026-12-30",
+ "draw_no": 2956,
  "game": "lotto-revancha",
  "game_name": "Lotto Revancha",
  "rounds": [
   {
    "main": [
-    14,
-    20,
-    23,
-    25,
-    34
+    1,
+    2,
+    9,
+    26,
+    35
    ],
    "extra": []
   }
  ],
- "next_jackpot": "₡137.700.000",
- "source_url": "https://jps.go.cr/",
- "scraped_at": "2026-12-29T01:51:31+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://jps.go.cr/transmision-en-vivo",
+ "scraped_at": "2026-12-31T01:46:08+00:00"
 }

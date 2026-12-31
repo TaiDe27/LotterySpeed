@@ -1,21 +1,22 @@
 {
- "date": "2026-12-28",
- "draw_no": 2955,
+ "date": "2026-12-30",
+ "draw_no": 2956,
  "game": "lotto",
  "game_name": "Lotto",
  "rounds": [
   {
    "main": [
-    0,
-    2,
-    8,
-    22,
-    26
+    1,
+    5,
+    9,
+    11,
+    14
    ],
    "extra": []
   }
  ],
- "next_jackpot": "₡118.200.000",
- "source_url": "https://jps.go.cr/",
- "scraped_at": "2026-12-29T01:51:31+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://jps.go.cr/transmision-en-vivo",
+ "scraped_at": "2026-12-31T01:46:08+00:00"
 }
