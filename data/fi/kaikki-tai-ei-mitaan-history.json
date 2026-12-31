@@ -1,7 +1,33 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 3640,
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     13,
+     14,
+     15,
+     18,
+     19,
+     21,
+     22
+    ]
+   }
+  ],
+  "extra_text": "Kerroin: ×2"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 3639,
+  "game": "kaikki-tai-ei-mitaan",
+  "game_name": "Kaikki tai ei mitään",
+  "source_url": "https://www.veikkaus.fi/fi/tulokset",
   "rounds": [
    {
     "main": [
