@@ -1,34 +1,34 @@
 {
- "date": "2026-12-30",
- "draw_no": 15723,
+ "date": "2026-12-31",
+ "draw_no": 15724,
  "game": "3d",
  "game_name": "3D",
- "provisional": false,
+ "provisional": true,
  "rounds": [
   {
-   "label": "Night — Big D",
+   "label": "Morning — Big D",
    "main": [
-    8,
-    2,
+    3,
+    5,
     1
    ]
   },
   {
-   "label": "Night — Mid D",
+   "label": "Morning — Mid D",
    "main": [
-    2,
-    0,
-    1
-   ]
-  },
-  {
-   "label": "Night — Little D",
-   "main": [
-    0,
     7,
+    9,
     3
+   ]
+  },
+  {
+   "label": "Morning — Little D",
+   "main": [
+    7,
+    8,
+    7
    ]
   }
  ],
- "source_url": "https://www.youtube.com/watch?v=eds53LE6qNM"
+ "source_url": "https://www.youtube.com/watch?v=Dd9_qD_gzS8"
 }
