@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "super-premio",
  "game_name": "Súper Premio",
@@ -7,15 +7,16 @@
   {
    "label": "21:00",
    "main": [
-    6,
     8,
-    9,
-    27,
-    32,
-    33
+    10,
+    22,
+    29,
+    31,
+    32
    ]
   }
  ],
- "next_draw_date": "2026-12-30",
- "source_url": "https://loteriard.com/loteria/honduras"
+ "source_url": "https://loteriard.com/loteria/honduras",
+ "provisional": true,
+ "next_draw_date": "2027-01-02"
 }

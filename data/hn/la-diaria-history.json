@@ -1,5 +1,30 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "11:00",
+    "main": [
+     60
+    ]
+   },
+   {
+    "label": "15:00",
+    "main": [
+     30
+    ]
+   },
+   {
+    "label": "21:00",
+    "main": [
+     50
+    ]
+   }
+  ],
+  "extra_text": "Más 1 — 21:00: +2"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
   "rounds": [
