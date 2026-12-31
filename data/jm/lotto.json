@@ -1,20 +1,20 @@
 {
- "date": "2026-12-26",
- "draw_no": 2367,
+ "date": "2026-12-30",
+ "draw_no": 2368,
  "game": "lotto",
  "game_name": "Lotto",
  "rounds": [
   {
    "main": [
-    8,
-    13,
-    14,
-    23,
-    30,
-    36
+    4,
+    5,
+    6,
+    11,
+    17,
+    26
    ],
    "extra": [
-    20
+    22
    ],
    "extra_labels": [
     "Bonus"
@@ -35,25 +35,25 @@
   },
   {
    "tier": "Match 5",
-   "winners": 17,
-   "prize_per_winner": "J$4,439"
+   "winners": 14,
+   "prize_per_winner": "J$7,738"
   },
   {
    "tier": "Match 4 + Bonus",
-   "winners": 17,
-   "prize_per_winner": "J$568"
+   "winners": 49,
+   "prize_per_winner": "J$283"
   },
   {
    "tier": "Match 4",
-   "winners": 331,
-   "prize_per_winner": "J$213"
+   "winners": 455,
+   "prize_per_winner": "J$222"
   },
   {
    "tier": "Match 3",
-   "winners": 4274,
+   "winners": 6882,
    "prize_per_winner": "J$100"
   }
  ],
- "next_jackpot": "J$157,000,000",
- "scraped_at": "2026-12-29T05:56:13+00:00"
+ "next_jackpot": "J$160,000,000",
+ "scraped_at": "2026-12-31T04:12:11+00:00"
 }

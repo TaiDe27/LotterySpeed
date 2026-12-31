@@ -1,16 +1,16 @@
 {
- "date": "2026-12-29",
- "draw_no": 8539,
+ "date": "2026-12-30",
+ "draw_no": 8540,
  "game": "lucky-5",
  "game_name": "Lucky 5",
  "rounds": [
   {
    "main": [
     2,
-    10,
-    11,
+    6,
     15,
-    22
+    17,
+    18
    ]
   }
  ],
@@ -23,15 +23,15 @@
   },
   {
    "tier": "Match 4",
-   "winners": 34,
+   "winners": 26,
    "prize_per_winner": "J$500"
   },
   {
    "tier": "Match 3",
-   "winners": 665,
+   "winners": 642,
    "prize_per_winner": "J$50"
   }
  ],
  "jackpot": "J$1,000,000",
- "scraped_at": "2026-12-30T04:09:36+00:00"
+ "scraped_at": "2026-12-31T04:12:11+00:00"
 }
