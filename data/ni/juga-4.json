@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "draw_no": 589,
+ "date": "2026-12-30",
+ "draw_no": 592,
  "game": "juga-4",
  "game_name": "Jugá 4",
  "source_url": "https://loto.com.ni/",
@@ -8,12 +8,12 @@
   {
    "main": [
     6,
-    4,
-    7,
-    1
+    3,
+    9,
+    0
    ],
    "extra": []
   }
  ],
- "scraped_at": "2026-12-30T03:20:27+00:00"
+ "scraped_at": "2026-12-31T03:21:15+00:00"
 }

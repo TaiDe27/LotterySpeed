@@ -1,17 +1,17 @@
 {
- "date": "2026-12-29",
- "draw_no": 13571,
+ "date": "2026-12-30",
+ "draw_no": 13574,
  "game": "la-diaria",
  "game_name": "La Diaria",
  "source_url": "https://loto.com.ni/",
  "rounds": [
   {
    "main": [
-    28
+    73
    ],
    "extra": []
   }
  ],
- "extra_text": "Multi-X: JG · Más 1: 5",
- "scraped_at": "2026-12-30T03:20:27+00:00"
+ "extra_text": "Multi-X: 5x · Más 1: 5",
+ "scraped_at": "2026-12-31T03:21:15+00:00"
 }

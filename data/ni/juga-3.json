@@ -1,18 +1,18 @@
 {
- "date": "2026-12-29",
- "draw_no": 10242,
+ "date": "2026-12-30",
+ "draw_no": 10245,
  "game": "juga-3",
  "game_name": "Jugá 3",
  "source_url": "https://loto.com.ni/",
  "rounds": [
   {
    "main": [
-    9,
-    8,
-    5
+    7,
+    3,
+    3
    ],
    "extra": []
   }
  ],
- "scraped_at": "2026-12-30T03:20:27+00:00"
+ "scraped_at": "2026-12-31T03:21:15+00:00"
 }
