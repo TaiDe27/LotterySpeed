@@ -1,20 +1,20 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "eurodreams",
  "game_name": "EuroDreams",
  "rounds": [
   {
    "main": [
-    14,
-    19,
-    21,
-    31,
-    32,
-    35
+    6,
+    11,
+    12,
+    24,
+    33,
+    34
    ],
    "extra": [
-    4
+    3
    ],
    "extra_labels": [
     "Dream Number"
@@ -23,5 +23,5 @@
  ],
  "prize_breakdown": [],
  "source_url": "https://www.lottery.ie/results",
- "scraped_at": "2026-12-28T20:15:17+00:00"
+ "scraped_at": "2026-12-31T20:15:15+00:00"
 }
