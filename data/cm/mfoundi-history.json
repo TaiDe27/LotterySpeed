@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "5 premiers",
+    "main": [
+     16,
+     8,
+     62,
+     74,
+     44
+    ],
+    "extra": [
+     59,
+     37,
+     55,
+     54,
+     24
+    ]
+   }
+  ],
+  "extra_text": "5 derniers après les 5 premiers"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
   "rounds": [
@@ -21,7 +45,7 @@
     ]
    }
   ],
-  "extra_text": "Xtras : 33 – 59 · 5 derniers après les 5 premiers"
+  "extra_text": "5 derniers après les 5 premiers"
  },
  {
   "date": "2026-12-28",
@@ -258,30 +282,6 @@
      53,
      73,
      42
-    ]
-   }
-  ],
-  "extra_text": "5 derniers après les 5 premiers"
- },
- {
-  "date": "2026-12-17",
-  "draw_no": null,
-  "rounds": [
-   {
-    "label": "5 premiers",
-    "main": [
-     14,
-     63,
-     41,
-     7,
-     47
-    ],
-    "extra": [
-     6,
-     21,
-     17,
-     37,
-     73
     ]
    }
   ],

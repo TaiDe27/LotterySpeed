@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "sanaga",
  "game_name": "Premier Loto Sanaga",
@@ -7,22 +7,23 @@
   {
    "label": "5 premiers",
    "main": [
-    31,
-    22,
-    51,
-    30,
-    86
+    88,
+    1,
+    59,
+    74,
+    78
    ],
    "extra": [
-    28,
-    49,
-    82,
-    23,
-    26
+    22,
+    68,
+    43,
+    42,
+    27
    ]
   }
  ],
- "source_url": "https://www.lattaquant.com/loto-premier-bet-5-90-resultats-du-mardi-29-decembre-2026/",
- "extra_text": "Xtras : 69 – 38 · 5 derniers après les 5 premiers",
- "scraped_at": "2026-12-30T03:41:12+00:00"
+ "source_url": "https://best-win.org/winning",
+ "extra_text": "5 derniers après les 5 premiers",
+ "provisional": true,
+ "scraped_at": "2026-12-31T03:41:13+00:00"
 }
