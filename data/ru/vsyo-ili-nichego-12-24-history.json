@@ -1,6 +1,137 @@
 [
  {
   "date": "2026-12-31",
+  "draw_no": 195254,
+  "rounds": [
+   {
+    "main": [
+     2,
+     3,
+     7,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     19,
+     22
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 22:01 (московское время)"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 195253,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     7,
+     8,
+     9,
+     11,
+     12,
+     14,
+     16,
+     17,
+     18,
+     22
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 21:46 (московское время)",
+  "next_jackpot": "31 018 574 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 195252,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
+  "rounds": [
+   {
+    "main": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     14,
+     16,
+     17,
+     19,
+     21
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 21:31 (московское время)",
+  "next_jackpot": "30 956 054 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 195251,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     4,
+     5,
+     8,
+     10,
+     12,
+     14,
+     16,
+     19,
+     21,
+     23
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 21:16 (московское время)",
+  "next_jackpot": "30 950 414 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 195250,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     8,
+     9,
+     10,
+     13,
+     14,
+     16,
+     17,
+     19,
+     21,
+     23
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 21:01 (московское время)",
+  "next_jackpot": "30 864 174 ₽"
+ },
+ {
+  "date": "2026-12-31",
   "draw_no": 195246,
   "rounds": [
    {
