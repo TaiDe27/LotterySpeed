@@ -1,25 +1,26 @@
 {
- "date": "2026-12-30",
- "draw_no": 617,
+ "date": "2026-12-31",
+ "draw_no": 618,
  "game": "lotto",
  "game_name": "LOTTO",
+ "provisional": true,
  "rounds": [
   {
    "extra": [
-    23
+    40
    ],
    "extra_labels": [
     "Mpira wa Bonasi"
    ],
    "main": [
-    6,
-    15,
-    22,
-    32,
+    17,
+    26,
+    31,
     39,
-    47
+    42,
+    49
    ]
   }
  ],
- "source_url": "https://www.instagram.com/nationallottery_tz/p/DhlPDqKGvfo/"
+ "source_url": "https://www.instagram.com/p/DhnzWN3j217/"
 }

@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 618,
+  "rounds": [
+   {
+    "extra": [
+     24
+    ],
+    "extra_labels": [
+     "Mpira wa Bonasi"
+    ],
+    "main": [
+     12,
+     28,
+     29,
+     32,
+     37,
+     41
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 617,
   "rounds": [
