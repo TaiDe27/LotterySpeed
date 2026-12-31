@@ -1,43 +1,43 @@
 {
- "date": "2026-12-28",
- "draw_time": "12:45",
+ "date": "2026-12-31",
+ "draw_time": "09:45",
  "game": "peoples",
  "game_name": "Peoples",
  "draw_no": null,
  "winning": [
-  27,
-  67,
-  3,
-  89,
-  48
+  81,
+  70,
+  10,
+  49,
+  76
  ],
  "machine": [
-  59,
-  30,
-  21,
-  53,
-  7
+  42,
+  38,
+  18,
+  79,
+  52
  ],
  "rounds": [
   {
    "label": null,
    "main": [
-    27,
-    67,
-    3,
-    89,
-    48
+    81,
+    70,
+    10,
+    49,
+    76
    ],
    "extra": [
-    59,
-    30,
-    21,
-    53,
-    7
+    42,
+    38,
+    18,
+    79,
+    52
    ]
   }
  ],
  "source_url": "https://babaijebu.live/peoples-lotto",
  "source_name": "babaijebu.live",
- "scraped_at": "2026-12-28-babaijebu-live"
+ "scraped_at": "2026-12-31T17:43:36+00:00"
 }

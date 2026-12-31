@@ -1,5 +1,43 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_time": "15:45",
+  "winning": [
+   44,
+   25,
+   66,
+   14,
+   74
+  ],
+  "machine": [
+   60,
+   16,
+   15,
+   35,
+   49
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     44,
+     25,
+     66,
+     14,
+     74
+    ],
+    "extra": [
+     60,
+     16,
+     15,
+     35,
+     49
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/diamond-lotto"
+ },
+ {
   "date": "2026-12-28",
   "draw_time": "09:45",
   "winning": [
@@ -416,5 +454,119 @@
    }
   ],
   "source_url": "https://blog.babaijebu.ng/2026/11/diamond-draw-results-1175/"
+ },
+ {
+  "date": "2026-11-19",
+  "draw_time": "15:45",
+  "winning": [
+   60,
+   41,
+   6,
+   26,
+   84
+  ],
+  "machine": [
+   74,
+   28,
+   29,
+   76,
+   77
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     60,
+     41,
+     6,
+     26,
+     84
+    ],
+    "extra": [
+     74,
+     28,
+     29,
+     76,
+     77
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/diamond-lotto"
+ },
+ {
+  "date": "2026-11-16",
+  "draw_time": "09:45",
+  "winning": [
+   32,
+   7,
+   65,
+   62,
+   38
+  ],
+  "machine": [
+   60,
+   67,
+   31,
+   84,
+   46
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     32,
+     7,
+     65,
+     62,
+     38
+    ],
+    "extra": [
+     60,
+     67,
+     31,
+     84,
+     46
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/diamond-lotto"
+ },
+ {
+  "date": "2026-11-12",
+  "draw_time": "15:45",
+  "winning": [
+   32,
+   43,
+   29,
+   48,
+   88
+  ],
+  "machine": [
+   39,
+   90,
+   67,
+   69,
+   26
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     32,
+     43,
+     29,
+     48,
+     88
+    ],
+    "extra": [
+     39,
+     90,
+     67,
+     69,
+     26
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/diamond-lotto"
  }
 ]

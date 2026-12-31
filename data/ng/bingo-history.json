@@ -416,5 +416,119 @@
    }
   ],
   "source_url": "https://blog.babaijebu.ng/2026/11/bingo-draw-results-1176/"
+ },
+ {
+  "date": "2026-11-19",
+  "draw_time": "22:45",
+  "winning": [
+   76,
+   4,
+   61,
+   41,
+   58
+  ],
+  "machine": [
+   8,
+   21,
+   40,
+   90,
+   78
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     76,
+     4,
+     61,
+     41,
+     58
+    ],
+    "extra": [
+     8,
+     21,
+     40,
+     90,
+     78
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
+ },
+ {
+  "date": "2026-11-16",
+  "draw_time": "15:45",
+  "winning": [
+   88,
+   40,
+   48,
+   12,
+   69
+  ],
+  "machine": [
+   23,
+   75,
+   60,
+   30,
+   55
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     88,
+     40,
+     48,
+     12,
+     69
+    ],
+    "extra": [
+     23,
+     75,
+     60,
+     30,
+     55
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
+ },
+ {
+  "date": "2026-11-12",
+  "draw_time": "22:45",
+  "winning": [
+   20,
+   63,
+   41,
+   19,
+   59
+  ],
+  "machine": [
+   75,
+   10,
+   67,
+   30,
+   57
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     20,
+     63,
+     41,
+     19,
+     59
+    ],
+    "extra": [
+     75,
+     10,
+     67,
+     30,
+     57
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/bingo-lotto"
  }
 ]

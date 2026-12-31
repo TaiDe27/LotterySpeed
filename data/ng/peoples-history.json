@@ -1,5 +1,43 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_time": "09:45",
+  "winning": [
+   81,
+   70,
+   10,
+   49,
+   76
+  ],
+  "machine": [
+   42,
+   38,
+   18,
+   79,
+   52
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     81,
+     70,
+     10,
+     49,
+     76
+    ],
+    "extra": [
+     42,
+     38,
+     18,
+     79,
+     52
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/peoples-lotto"
+ },
+ {
   "date": "2026-12-28",
   "draw_time": "12:45",
   "winning": [
@@ -416,5 +454,119 @@
    }
   ],
   "source_url": "https://blog.babaijebu.ng/2026/11/peoples-draw-results-1184/"
+ },
+ {
+  "date": "2026-11-19",
+  "draw_time": "09:45",
+  "winning": [
+   42,
+   8,
+   77,
+   66,
+   21
+  ],
+  "machine": [
+   18,
+   6,
+   73,
+   12,
+   53
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     42,
+     8,
+     77,
+     66,
+     21
+    ],
+    "extra": [
+     18,
+     6,
+     73,
+     12,
+     53
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/peoples-lotto"
+ },
+ {
+  "date": "2026-11-16",
+  "draw_time": "12:45",
+  "winning": [
+   35,
+   44,
+   21,
+   36,
+   66
+  ],
+  "machine": [
+   57,
+   48,
+   28,
+   27,
+   90
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     35,
+     44,
+     21,
+     36,
+     66
+    ],
+    "extra": [
+     57,
+     48,
+     28,
+     27,
+     90
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/peoples-lotto"
+ },
+ {
+  "date": "2026-11-12",
+  "draw_time": "09:45",
+  "winning": [
+   31,
+   69,
+   27,
+   16,
+   14
+  ],
+  "machine": [
+   37,
+   3,
+   12,
+   47,
+   76
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     31,
+     69,
+     27,
+     16,
+     14
+    ],
+    "extra": [
+     37,
+     3,
+     12,
+     47,
+     76
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/peoples-lotto"
  }
 ]

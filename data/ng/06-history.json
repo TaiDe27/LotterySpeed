@@ -454,5 +454,81 @@
    }
   ],
   "source_url": "https://blog.babaijebu.ng/2026/11/06-draw-results-1168/"
+ },
+ {
+  "date": "2026-11-17",
+  "draw_time": "12:45",
+  "winning": [
+   31,
+   19,
+   22,
+   44,
+   58
+  ],
+  "machine": [
+   71,
+   45,
+   25,
+   3,
+   6
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     31,
+     19,
+     22,
+     44,
+     58
+    ],
+    "extra": [
+     71,
+     45,
+     25,
+     3,
+     6
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
+ },
+ {
+  "date": "2026-11-14",
+  "draw_time": "20:15",
+  "winning": [
+   24,
+   40,
+   85,
+   25,
+   68
+  ],
+  "machine": [
+   60,
+   11,
+   74,
+   56,
+   77
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     24,
+     40,
+     85,
+     25,
+     68
+    ],
+    "extra": [
+     60,
+     11,
+     74,
+     56,
+     77
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/06-lotto"
  }
 ]

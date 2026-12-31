@@ -454,5 +454,81 @@
    }
   ],
   "source_url": "https://blog.babaijebu.ng/2026/11/gold-draw-results-1184/"
+ },
+ {
+  "date": "2026-11-17",
+  "draw_time": "09:45",
+  "winning": [
+   3,
+   5,
+   24,
+   35,
+   56
+  ],
+  "machine": [
+   57,
+   25,
+   50,
+   77,
+   1
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     5,
+     24,
+     35,
+     56
+    ],
+    "extra": [
+     57,
+     25,
+     50,
+     77,
+     1
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/gold-lotto"
+ },
+ {
+  "date": "2026-11-13",
+  "draw_time": "15:45",
+  "winning": [
+   22,
+   89,
+   24,
+   35,
+   74
+  ],
+  "machine": [
+   58,
+   9,
+   10,
+   25,
+   56
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     22,
+     89,
+     24,
+     35,
+     74
+    ],
+    "extra": [
+     58,
+     9,
+     10,
+     25,
+     56
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/gold-lotto"
  }
 ]
