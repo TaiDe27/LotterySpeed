@@ -21,8 +21,10 @@
    ]
   }
  ],
- "provisional": true,
- "source": "live",
+ "source": "live+lottevo",
  "source_url": "https://www.youtube.com/watch?v=axSLih_G-gA",
- "scraped_at": "2026-12-30T17:08:36+00:00"
+ "scraped_at": "2026-12-30T17:08:36+00:00",
+ "confirmed_by": "lottevo+live-read per TD rule 2026-12-30",
+ "confirmed_source_url": "https://lottevo.com/lotteries/kazakhstan-loto-6-49",
+ "confirmed_at": "2026-12-31T05:57:18+00:00"
 }
