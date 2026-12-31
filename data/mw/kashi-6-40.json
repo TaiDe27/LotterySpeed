@@ -1,18 +1,18 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "game": "kashi-6-40",
  "game_name": "6/40 Kashi",
- "draw_no": 645,
+ "draw_no": 646,
  "rounds": [
   {
    "label": null,
    "main": [
-    40,
-    18,
-    7,
-    33,
+    29,
+    28,
     38,
-    22
+    5,
+    23,
+    4
    ],
    "extra": [],
    "extra_labels": []
@@ -21,8 +21,8 @@
  "prize_breakdown": [],
  "jackpot": null,
  "devretti": null,
- "next_draw_date": "2026-12-31",
+ "next_draw_date": "2027-01-01",
  "next_jackpot": null,
  "source_url": "https://www.zonselotto.co.mw/",
- "scraped_at": "2026-12-31T11:53:22+00:00"
+ "scraped_at": "2026-12-31T18:00:49+00:00"
 }
