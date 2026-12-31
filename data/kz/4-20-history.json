@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 1742,
+  "rounds": [
+   {
+    "main": [
+     2,
+     3,
+     5,
+     10
+    ],
+    "extra": [
+     4,
+     5,
+     16,
+     18
+    ],
+    "extra_labels": [
+     "Field 2",
+     "Field 2",
+     "Field 2",
+     "Field 2"
+    ]
+   }
+  ],
+  "provisional": true
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 1741,
   "rounds": [
@@ -275,32 +302,6 @@
      10,
      15,
      20
-    ],
-    "extra_labels": [
-     "Field 2",
-     "Field 2",
-     "Field 2",
-     "Field 2"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-18",
-  "draw_no": null,
-  "rounds": [
-   {
-    "main": [
-     5,
-     9,
-     14,
-     15
-    ],
-    "extra": [
-     2,
-     9,
-     13,
-     17
     ],
     "extra_labels": [
      "Field 2",

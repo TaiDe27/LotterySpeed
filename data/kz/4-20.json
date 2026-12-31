@@ -1,21 +1,21 @@
 {
- "date": "2026-12-30",
- "draw_no": 1741,
+ "date": "2026-12-31",
+ "draw_no": 1742,
  "game": "4-20",
  "game_name": "4/20",
  "rounds": [
   {
    "main": [
-    4,
-    11,
-    13,
-    17
-   ],
-   "extra": [
+    2,
     3,
     5,
-    7,
-    14
+    10
+   ],
+   "extra": [
+    4,
+    5,
+    16,
+    18
    ],
    "extra_labels": [
     "Field 2",
@@ -25,10 +25,8 @@
    ]
   }
  ],
- "source": "live+lottevo",
- "source_url": "https://www.youtube.com/watch?v=dYb0mIjBS5k",
- "scraped_at": "2026-12-30T17:08:36+00:00",
- "confirmed_by": "lottevo+live-read per TD rule 2026-12-30",
- "confirmed_source_url": "https://lottevo.com/lotteries/kazakhstan-4-20",
- "confirmed_at": "2026-12-31T05:57:18+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=UlXmkwXPN6w",
+ "scraped_at": "2026-12-31T17:15:49+00:00"
 }
