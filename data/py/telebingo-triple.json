@@ -1,49 +1,49 @@
 {
- "date": "2026-12-24",
- "draw_no": 2114,
+ "date": "2026-12-31",
+ "draw_no": 2115,
  "game": "telebingo-triple",
  "game_name": "Telebingo Triple",
  "rounds": [
   {
-   "label": "Primera Cantada · Gs. 250 Millones",
+   "label": "Primera Cantada · Gs. 400 Millones",
    "main": [
-    1,
     2,
+    3,
     4,
-    5,
     6,
-    9,
-    10,
+    11,
+    12,
     14,
-    15,
-    18,
-    23,
+    16,
+    20,
+    21,
+    22,
     24
    ],
    "extra": []
   },
   {
-   "label": "Segunda Cantada · Gs. 250 Millones",
+   "label": "Segunda Cantada · Gs. 400 Millones",
    "main": [
     1,
+    2,
     3,
-    4,
-    6,
     7,
     8,
-    9,
-    10,
+    11,
     12,
-    14,
+    16,
     17,
-    20,
+    18,
     21,
     22,
-    23
+    23,
+    24,
+    25
    ],
    "extra": []
   }
  ],
  "source_url": "https://www.talisman.com.py/resultados",
- "scraped_at": "2026-12-28T12:07:15+00:00"
+ "scraped_at": "2026-12-31T23:05:55+00:00"
 }
