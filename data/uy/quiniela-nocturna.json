@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "quiniela-nocturna",
  "game_name": "Quiniela Nocturna",
@@ -7,37 +7,39 @@
   {
    "label": "Premios 1–10",
    "main": [
-    2,
-    905,
-    905,
-    115,
-    561,
-    987,
-    390,
-    811,
-    81,
-    488
+    597,
+    762,
+    820,
+    696,
+    591,
+    43,
+    333,
+    654,
+    525,
+    577
    ],
    "extra": []
   },
   {
    "label": "Premios 11–20",
    "main": [
-    374,
-    917,
-    81,
-    876,
-    493,
-    768,
-    314,
-    511,
-    353,
-    428
+    385,
+    982,
+    714,
+    695,
+    660,
+    590,
+    106,
+    693,
+    896,
+    785
    ],
    "extra": []
   }
  ],
- "source_url": "https://www.loteria.gub.uy/extractosweb/20261229n.pdf",
- "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T00:44:13+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=R8MvdUqGbGs",
+ "next_draw_date": "2026-12-31",
+ "scraped_at": "2026-12-31T00:35:41+00:00"
 }

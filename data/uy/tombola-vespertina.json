@@ -1,36 +1,36 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "tombola-vespertina",
  "game_name": "Tómbola Vespertina",
  "rounds": [
   {
    "main": [
-    17,
+    4,
+    9,
+    11,
+    14,
+    25,
+    26,
     29,
-    33,
-    37,
-    40,
-    42,
-    44,
-    46,
-    54,
-    58,
-    60,
-    71,
-    76,
-    77,
+    34,
+    35,
+    53,
+    55,
+    70,
+    72,
+    73,
     81,
-    84,
-    89,
-    95,
-    96,
-    98
+    83,
+    87,
+    91,
+    92,
+    99
    ],
    "extra": []
   }
  ],
- "source_url": "https://www.loteria.gub.uy/extractosweb/20261229v.pdf",
- "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T00:44:13+00:00"
+ "source_url": "https://www.loteria.gub.uy/extractosweb/20261230v.pdf",
+ "next_draw_date": "2026-12-31",
+ "scraped_at": "2026-12-31T00:35:41+00:00"
 }

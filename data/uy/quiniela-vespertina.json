@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "quiniela-vespertina",
  "game_name": "Quiniela Vespertina",
@@ -7,37 +7,37 @@
   {
    "label": "Premios 1–10",
    "main": [
-    496,
-    776,
-    958,
-    871,
-    154,
-    877,
-    254,
-    84,
-    98,
-    333
+    687,
+    770,
+    891,
+    35,
+    611,
+    99,
+    792,
+    955,
+    829,
+    104
    ],
    "extra": []
   },
   {
    "label": "Premios 11–20",
    "main": [
-    344,
-    796,
-    781,
-    133,
-    129,
-    696,
-    240,
-    446,
-    237,
-    17
+    834,
+    9,
+    681,
+    725,
+    814,
+    853,
+    83,
+    255,
+    34,
+    172
    ],
    "extra": []
   }
  ],
- "source_url": "https://www.loteria.gub.uy/extractosweb/20261229v.pdf",
- "next_draw_date": "2026-12-30",
- "scraped_at": "2026-12-30T00:44:13+00:00"
+ "source_url": "https://www.loteria.gub.uy/extractosweb/20261230v.pdf",
+ "next_draw_date": "2026-12-31",
+ "scraped_at": "2026-12-31T00:35:41+00:00"
 }
