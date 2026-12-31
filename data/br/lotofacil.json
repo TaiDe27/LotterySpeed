@@ -26,14 +26,38 @@
    "extra": []
   }
  ],
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "tier": "15 acertos",
+   "winners": 2,
+   "prize_per_winner": "R$ 777.989,96"
+  },
+  {
+   "tier": "14 acertos",
+   "winners": 280,
+   "prize_per_winner": "R$ 1.664,56"
+  },
+  {
+   "tier": "13 acertos",
+   "winners": 9500,
+   "prize_per_winner": "R$ 35,00"
+  },
+  {
+   "tier": "12 acertos",
+   "winners": 111780,
+   "prize_per_winner": "R$ 14,00"
+  },
+  {
+   "tier": "11 acertos",
+   "winners": 625538,
+   "prize_per_winner": "R$ 7,00"
+  }
+ ],
  "next_draw_date": "2027-01-04",
- "next_jackpot": null,
+ "next_jackpot": "R$ 2.000.000,00",
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": "R$ 2.000.000,00",
- "provisional": true,
- "source": "live",
  "source_url": "https://www.youtube.com/watch?v=WvlQVrDVZTQ",
- "scraped_at": "2026-12-31T01:05:17+00:00"
+ "scraped_at": "third-party-dual-source-reconciled-2026-12-30-uol+resultadohoje/independent"
 }
