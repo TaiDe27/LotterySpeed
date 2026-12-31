@@ -1,16 +1,16 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "game": "4-star",
  "game_name": "4星彩 4-Star",
- "draw_no": 115000315,
+ "draw_no": 115000316,
  "rounds": [
   {
    "label": null,
    "main": [
-    6,
-    1,
     7,
-    9
+    8,
+    1,
+    7
    ],
    "extra": []
   }
@@ -22,5 +22,8 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://lotto.ctbcbank.com/result_all.htm",
- "scraped_at": "2026-12-30T19:11:27+00:00"
+ "scraped_at": "2026-12-31T13:06:00.257472+00:00",
+ "provisional": true,
+ "source": "live",
+ "provisional_at": "2026-12-31T13:06:00.257472+00:00"
 }
