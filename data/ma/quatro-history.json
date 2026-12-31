@@ -1,0 +1,456 @@
+[
+ {
+  "date": "2026-12-31",
+  "draw_no": 202612311200,
+  "rounds": [
+   {
+    "main": [
+     4,
+     1,
+     2,
+     9
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "12:00 Africa/Casablanca · via Lottevo",
+  "session": "12:00"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 202612311100,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "11:00",
+  "session": "11:00",
+  "rounds": [
+   {
+    "main": [
+     6,
+     1,
+     2,
+     6
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "11:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-31",
+  "next_draw_time": "12:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 202612311000,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "10:00",
+  "session": "10:00",
+  "rounds": [
+   {
+    "main": [
+     8,
+     4,
+     2,
+     6
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "10:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-31",
+  "next_draw_time": "11:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 202612310900,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "09:00",
+  "session": "09:00",
+  "rounds": [
+   {
+    "main": [
+     9,
+     2,
+     2,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "09:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-31",
+  "next_draw_time": "10:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 202612310000,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "00:00",
+  "session": "00:00",
+  "rounds": [
+   {
+    "main": [
+     8,
+     2,
+     4,
+     3
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "00:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-31",
+  "next_draw_time": "09:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612302300,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "23:00",
+  "session": "23:00",
+  "rounds": [
+   {
+    "main": [
+     3,
+     2,
+     4,
+     5
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "23:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-31",
+  "next_draw_time": "00:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612302200,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "22:00",
+  "session": "22:00",
+  "rounds": [
+   {
+    "main": [
+     8,
+     3,
+     4,
+     5
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "22:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "23:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612302100,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "21:00",
+  "session": "21:00",
+  "rounds": [
+   {
+    "main": [
+     7,
+     7,
+     5,
+     1
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "21:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "22:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612302000,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "20:00",
+  "session": "20:00",
+  "rounds": [
+   {
+    "main": [
+     4,
+     8,
+     7,
+     7
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "20:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "21:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612301900,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "19:00",
+  "session": "19:00",
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     8,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "19:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "20:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612301800,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "18:00",
+  "session": "18:00",
+  "rounds": [
+   {
+    "main": [
+     4,
+     8,
+     2,
+     6
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "18:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "19:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612301700,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "17:00",
+  "session": "17:00",
+  "rounds": [
+   {
+    "main": [
+     5,
+     2,
+     2,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "17:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "18:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612301600,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "16:00",
+  "session": "16:00",
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     0,
+     3
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "16:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "17:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612301500,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "15:00",
+  "session": "15:00",
+  "rounds": [
+   {
+    "main": [
+     6,
+     5,
+     9,
+     2
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "15:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "16:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612301400,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "14:00",
+  "session": "14:00",
+  "rounds": [
+   {
+    "main": [
+     4,
+     3,
+     4,
+     2
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "14:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "15:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612301300,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "13:00",
+  "session": "13:00",
+  "rounds": [
+   {
+    "main": [
+     7,
+     6,
+     9,
+     8
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "13:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "14:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612301200,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "12:00",
+  "session": "12:00",
+  "rounds": [
+   {
+    "main": [
+     0,
+     1,
+     1,
+     6
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "12:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "13:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612301100,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "11:00",
+  "session": "11:00",
+  "rounds": [
+   {
+    "main": [
+     8,
+     6,
+     4,
+     2
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "11:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "12:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612301000,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "10:00",
+  "session": "10:00",
+  "rounds": [
+   {
+    "main": [
+     6,
+     2,
+     1,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "10:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "11:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 202612300900,
+  "game": "quatro",
+  "game_name": "Quatro",
+  "draw_time": "09:00",
+  "session": "09:00",
+  "rounds": [
+   {
+    "main": [
+     2,
+     1,
+     5,
+     9
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "09:00 Africa/Casablanca · via Lottevo",
+  "next_draw_date": "2026-12-30",
+  "next_draw_time": "10:00",
+  "source_url": "https://lottevo.com/lotteries/morocco-quatro-4-10"
+ }
+]

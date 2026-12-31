@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 202612301945,
+ "game": "astro-pisces",
+ "game_name": "Astro Pisces",
+ "draw_time": "19:45",
+ "session": "19:45",
+ "rounds": [
+  {
+   "main": [
+    1,
+    4,
+    9,
+    11,
+    18,
+    20,
+    24,
+    25,
+    26,
+    30,
+    35,
+    36
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "19:45 Africa/Casablanca · via Lottevo",
+ "next_draw_date": "2026-12-31",
+ "next_draw_time": "13:45",
+ "source_url": "https://lottevo.com/lotteries/morocco-astro-pisces-12-36",
+ "scraped_at": "2026-12-31T12:19:05+00:00"
+}

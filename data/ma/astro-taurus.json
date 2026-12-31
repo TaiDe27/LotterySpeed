@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-30",
+ "draw_no": 202612301945,
+ "game": "astro-taurus",
+ "game_name": "Astro Taurus",
+ "draw_time": "19:45",
+ "session": "19:45",
+ "rounds": [
+  {
+   "main": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    14,
+    18,
+    21,
+    23,
+    31,
+    35
+   ],
+   "extra": []
+  }
+ ],
+ "extra_text": "19:45 Africa/Casablanca · via Lottevo",
+ "next_draw_date": "2026-12-31",
+ "next_draw_time": "13:45",
+ "source_url": "https://lottevo.com/lotteries/morocco-astro-taurus-12-36",
+ "scraped_at": "2026-12-31T12:19:05+00:00"
+}
