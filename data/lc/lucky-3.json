@@ -1,35 +1,35 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "draw_no": null,
  "rounds": [
   {
    "label": "Morning",
    "main": [
     0,
-    2,
-    3
+    7,
+    8
    ]
   },
   {
    "label": "Mid-day",
    "main": [
-    4,
-    4,
-    6
+    0,
+    7,
+    4
    ]
   },
   {
    "label": "Evening",
    "main": [
-    8,
-    8,
-    5
+    1,
+    0,
+    1
    ]
   }
  ],
- "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: 2X · Evening Multi-X: 2X",
+ "extra_text": "Morning Multi-X: 2X · Mid-day Multi-X: 2X · Evening Multi-X: 2X",
  "game": "lucky-3",
  "game_name": "Lucky 3",
  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=2",
- "scraped_at": "2026-12-30T01:10:45+00:00"
+ "scraped_at": "2026-12-31T01:15:45+00:00"
 }
