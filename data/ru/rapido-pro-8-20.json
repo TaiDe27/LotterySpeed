@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "draw_no": 380946,
+ "draw_no": 380951,
  "game": "rapido-pro-8-20",
  "game_name": "Рапидо Про",
  "source_url": "https://www.stoloto.ru/rapidopro/archive",
@@ -8,23 +8,23 @@
   {
    "main": [
     4,
-    9,
+    6,
+    8,
     11,
     13,
-    14,
     15,
-    17,
-    19
+    18,
+    20
    ],
    "extra": [
-    1
+    2
    ],
    "extra_labels": [
     "Бонус"
    ]
   }
  ],
- "extra_text": "Время тиража: 14:38 (московское время)",
- "next_jackpot": "18 883 637 ₽",
- "scraped_at": "2026-12-31T11:52:53+00:00"
+ "extra_text": "Время тиража: 15:53 (московское время)",
+ "next_jackpot": "19 167 889 ₽",
+ "scraped_at": "2026-12-31T13:07:40+00:00"
 }
