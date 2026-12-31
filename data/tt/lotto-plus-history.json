@@ -1,7 +1,33 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 2597,
+  "rounds": [
+   {
+    "main": [
+     18,
+     25,
+     27,
+     30,
+     32
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Power Ball"
+    ]
+   }
+  ],
+  "extra_text": "Multiplier: 4X",
+  "jackpot": "TT$2,000,000.00"
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 2596,
+  "game": "lotto-plus",
+  "game_name": "Lotto Plus",
+  "source_url": "https://www.nlcbgames.com/",
   "rounds": [
    {
     "main": [
