@@ -1,7 +1,37 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     37,
+     58,
+     64,
+     67,
+     88
+    ],
+    "extra": []
+   },
+   {
+    "label": "Machine",
+    "main": [
+     3,
+     22,
+     39,
+     72,
+     84
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
+  "game": "digital-23h",
+  "game_name": "Loto Bonheur Digital 23h",
   "rounds": [
    {
     "label": "Gagnants",
@@ -25,7 +55,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://lotobonheur.ci/resultats"
  },
  {
   "date": "2026-12-29",
