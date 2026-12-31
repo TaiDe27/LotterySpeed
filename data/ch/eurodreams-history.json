@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     11,
+     12,
+     24,
+     33,
+     34
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Traumzahl"
+    ]
+   }
+  ],
+  "devretti": true
+ },
+ {
   "date": "2026-12-28",
   "draw_no": null,
   "rounds": [
