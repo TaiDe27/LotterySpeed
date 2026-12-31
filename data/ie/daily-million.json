@@ -1,20 +1,20 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "daily-million",
  "game_name": "Daily Million",
  "rounds": [
   {
    "main": [
-    10,
-    13,
-    14,
-    19,
-    23,
-    33
+    16,
+    18,
+    21,
+    26,
+    29,
+    35
    ],
    "extra": [
-    9
+    38
    ],
    "extra_labels": [
     "Bonus"
@@ -23,15 +23,15 @@
   },
   {
    "main": [
-    1,
+    4,
     12,
-    17,
     20,
-    22,
-    28
+    23,
+    24,
+    33
    ],
    "extra": [
-    15
+    34
    ],
    "extra_labels": [
     "Bonus"
@@ -42,5 +42,5 @@
  "prize_breakdown": [],
  "source_url": "https://www.lottery.ie/results",
  "jackpot": "€1,000,000",
- "scraped_at": "2026-12-30T20:05:16+00:00"
+ "scraped_at": "2026-12-31T20:05:17+00:00"
 }
