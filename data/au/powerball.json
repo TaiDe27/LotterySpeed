@@ -22,8 +22,55 @@
    ]
   }
  ],
- "source_url": "https://www.youtube.com/watch?v=oEyHf6SAm9U",
- "provisional": true,
- "source": "live",
- "scraped_at": "2026-12-31T10:40:33+00:00"
+ "prize_breakdown": [
+  {
+   "tier": "Division 1 — 7 Winning Numbers + the Powerball",
+   "winners": 2,
+   "prize_per_winner": "$22,029,233.47"
+  },
+  {
+   "tier": "Division 2 — 7 Winning Numbers",
+   "winners": 2,
+   "prize_per_winner": "$440,415.50"
+  },
+  {
+   "tier": "Division 3 — 6 Winning Numbers + the Powerball",
+   "winners": 87,
+   "prize_per_winner": "$12,522.40"
+  },
+  {
+   "tier": "Division 4 — 6 Winning Numbers",
+   "winners": 1506,
+   "prize_per_winner": "$631.05"
+  },
+  {
+   "tier": "Division 5 — 5 Winning Numbers + the Powerball",
+   "winners": 3170,
+   "prize_per_winner": "$226.70"
+  },
+  {
+   "tier": "Division 6 — 4 Winning Numbers + the Powerball",
+   "winners": 47646,
+   "prize_per_winner": "$93.90"
+  },
+  {
+   "tier": "Division 7 — 5 Winning Numbers",
+   "winners": 59548,
+   "prize_per_winner": "$58.40"
+  },
+  {
+   "tier": "Division 8 — 3 Winning Numbers + the Powerball",
+   "winners": 306431,
+   "prize_per_winner": "$24.20"
+  },
+  {
+   "tier": "Division 9 — 2 Winning Numbers + the Powerball",
+   "winners": 904960,
+   "prize_per_winner": "$14.10"
+  }
+ ],
+ "source_url": "https://www.lotterywest.wa.gov.au/results",
+ "next_jackpot": "To be advised",
+ "next_draw_date": "2027-01-07",
+ "scraped_at": "2026-12-31T10:45:46+00:00"
 }
