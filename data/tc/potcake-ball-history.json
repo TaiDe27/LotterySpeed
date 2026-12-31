@@ -1,6 +1,43 @@
 [
  {
   "date": "2026-12-30",
+  "draw_no": 202612302135,
+  "rounds": [
+   {
+    "label": "1 Ball",
+    "main": [
+     9
+    ]
+   },
+   {
+    "label": "2 Balls",
+    "main": [
+     4,
+     2
+    ]
+   },
+   {
+    "label": "3 Balls",
+    "main": [
+     0,
+     4,
+     0
+    ]
+   },
+   {
+    "label": "4 Balls",
+    "main": [
+     7,
+     3,
+     9,
+     8
+    ]
+   }
+  ],
+  "extra_text": "Draw #62 · 21:35 Turks and Caicos time · every 15 minutes"
+ },
+ {
+  "date": "2026-12-30",
   "draw_no": 202612302120,
   "rounds": [
    {
