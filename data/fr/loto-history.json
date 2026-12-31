@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 26006,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     14,
+     21,
+     22,
+     43,
+     44
+    ],
+    "extra": [
+     2
+    ]
+   }
+  ],
+  "jackpot": "13 000 000 €",
+  "extra_text": "50 codes gagnants à 20 000 €",
+  "fdj_game_name": "superloto"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 26156,
   "rounds": [
