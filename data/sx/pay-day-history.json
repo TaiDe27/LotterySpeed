@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 288,
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     7,
+     27
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Cash Ball"
+    ]
+   }
+  ],
+  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 287,
   "rounds": [
@@ -18,6 +39,9 @@
     ]
    }
   ],
+  "game": "pay-day",
+  "game_name": "Pay Day",
+  "source_url": "https://www.thecaribbeanlottery.com/check-history/pay-day",
   "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua"
  },
  {

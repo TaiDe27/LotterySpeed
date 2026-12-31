@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-30",
+  "draw_no": 4656,
+  "rounds": [
+   {
+    "label": "Lucky Pick",
+    "main": [
+     2,
+     3,
+     5,
+     7,
+     22
+    ]
+   },
+   {
+    "label": "Double Play",
+    "main": [
+     4,
+     11,
+     17,
+     20,
+     25
+    ]
+   }
+  ],
+  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua",
+  "jackpot": "USD $70,600"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 4655,
   "rounds": [
@@ -24,6 +52,9 @@
     ]
    }
   ],
+  "game": "lucky-pick",
+  "game_name": "Lucky Pick",
+  "source_url": "https://www.thecaribbeanlottery.com/check-history/lucky-pick",
   "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua",
   "jackpot": "USD $70,000"
  },
