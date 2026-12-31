@@ -1,24 +1,24 @@
 {
- "date": "2026-12-30",
- "draw_no": 8364,
+ "date": "2026-12-31",
+ "draw_no": 8366,
  "game": "multiplica-tus-lucas-2",
  "game_name": "Multiplica tus Lucas (2 números)",
- "session": "night",
+ "session": "sunset",
  "rounds": [
   {
-   "label": "21:00",
+   "label": "18:00",
    "main": [
-    5,
-    5
+    3,
+    6
    ],
    "extra": [],
-   "digits": "55"
+   "digits": "36"
   }
  ],
  "prize_breakdown": [
   {
    "tier": "EXACTA",
-   "winners": 1,
+   "winners": 0,
    "prize_per_winner": "-"
   },
   {
@@ -28,10 +28,10 @@
   },
   {
    "tier": "TERMINACIÓN",
-   "winners": 2,
+   "winners": 4,
    "prize_per_winner": "-"
   }
  ],
  "source_url": "https://www.loteria.cl/",
- "scraped_at": "2026-12-31T12:01:50+00:00"
+ "scraped_at": "2026-12-31T23:05:49+00:00"
 }

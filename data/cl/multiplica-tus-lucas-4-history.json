@@ -1,7 +1,76 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 8366,
+  "rounds": [
+   {
+    "label": "18:00",
+    "main": [
+     1,
+     2,
+     6,
+     3
+    ],
+    "extra": [],
+    "digits": "1263"
+   }
+  ],
+  "session": "sunset"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 8365,
+  "game": "multiplica-tus-lucas-4",
+  "game_name": "Multiplica tus Lucas (4 números)",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "14:00",
+    "main": [
+     8,
+     5,
+     4,
+     0
+    ],
+    "extra": [],
+    "digits": "8540"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "4 AZAR",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TRIO: Inicial o Final",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 5,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 6,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 8364,
+  "game": "multiplica-tus-lucas-4",
+  "game_name": "Multiplica tus Lucas (4 números)",
+  "session": "night",
   "rounds": [
    {
     "label": "21:00",
@@ -15,7 +84,34 @@
     "digits": "0720"
    }
   ],
-  "session": "night"
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "4 AZAR",
+    "winners": 4,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TRIO: Inicial o Final",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 3,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 3,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
  },
  {
   "date": "2026-12-30",
