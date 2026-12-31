@@ -1,58 +1,7 @@
 [
  {
   "date": "2026-12-31",
-  "draw_no": 172618,
-  "rounds": [
-   {
-    "main": [
-     8,
-     16,
-     19,
-     20,
-     34
-    ],
-    "extra": [
-     2
-    ],
-    "extra_labels": [
-     "Бонус"
-    ]
-   }
-  ],
-  "extra_text": "Время тиража: 13:00 (московское время)"
- },
- {
-  "date": "2026-12-31",
-  "draw_no": 172617,
-  "game": "sportloto-5-36",
-  "game_name": "Спортлото «5 из 36»",
-  "source_url": "https://www.stoloto.ru/5x36plus/archive",
-  "rounds": [
-   {
-    "main": [
-     5,
-     14,
-     32,
-     33,
-     34
-    ],
-    "extra": [
-     3
-    ],
-    "extra_labels": [
-     "Бонус"
-    ]
-   }
-  ],
-  "extra_text": "Время тиража: 12:30 (московское время)",
-  "next_jackpot": "3 000 000 ₽"
- },
- {
-  "date": "2026-12-31",
   "draw_no": 172616,
-  "game": "sportloto-5-36",
-  "game_name": "Спортлото «5 из 36»",
-  "source_url": "https://www.stoloto.ru/5x36plus/archive",
   "rounds": [
    {
     "main": [
@@ -70,8 +19,7 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 12:00 (московское время)",
-  "next_jackpot": "3 000 000 ₽"
+  "extra_text": "Время тиража: 12:00 (московское время)"
  },
  {
   "date": "2026-12-31",
@@ -305,6 +253,366 @@
    }
   ],
   "extra_text": "Время тиража: 08:00 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 172606,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     14,
+     15,
+     21,
+     24,
+     30
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 07:45 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 172605,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     9,
+     10,
+     17,
+     29,
+     32
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 07:30 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172557,
+  "rounds": [
+   {
+    "main": [
+     20,
+     28,
+     31,
+     33,
+     36
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 11:00 (московское время)"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172556,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     12,
+     34,
+     35
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 10:30 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172555,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     16,
+     26,
+     28,
+     33,
+     34
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 09:45 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172554,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     4,
+     7,
+     8,
+     13,
+     14
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 09:30 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172553,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     7,
+     9,
+     11,
+     25,
+     26
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 09:00 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172552,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     5,
+     6,
+     8,
+     18,
+     21
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 08:30 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172551,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     5,
+     8,
+     22,
+     33
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 08:00 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172550,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     3,
+     22,
+     23,
+     26,
+     33
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 07:45 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172549,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     9,
+     11,
+     14,
+     15,
+     26
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 07:30 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172548,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     1,
+     6,
+     28,
+     31,
+     32
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 07:00 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172547,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     7,
+     12,
+     18,
+     26,
+     32
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 06:30 (московское время)",
+  "next_jackpot": "3 000 000 ₽"
+ },
+ {
+  "date": "2026-12-30",
+  "draw_no": 172546,
+  "game": "sportloto-5-36",
+  "game_name": "Спортлото «5 из 36»",
+  "source_url": "https://www.stoloto.ru/5x36plus/archive",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     8,
+     12,
+     16
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 06:00 (московское время)",
   "next_jackpot": "3 000 000 ₽"
  }
 ]
