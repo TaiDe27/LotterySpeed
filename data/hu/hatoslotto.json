@@ -17,15 +17,33 @@
    "extra": []
   }
  ],
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "tier": "6 találat",
+   "winners": 0,
+   "prize_per_winner": "0 Ft"
+  },
+  {
+   "tier": "5 találat",
+   "winners": 22,
+   "prize_per_winner": "676 130 Ft"
+  },
+  {
+   "tier": "4 találat",
+   "winners": 1392,
+   "prize_per_winner": "10 685 Ft"
+  },
+  {
+   "tier": "3 találat",
+   "winners": 21342,
+   "prize_per_winner": "3 225 Ft"
+  }
+ ],
  "jackpot": null,
  "devretti": true,
  "next_draw_date": null,
  "next_jackpot": "700 millió Ft",
  "next_draw_promo": null,
  "source_url": "https://bet.szerencsejatek.hu/jatekok/hatoslotto/sorsolasok",
- "scraped_at": "2026-12-31T19:17:44.564834+00:00",
- "provisional": true,
- "source": "live",
- "provisional_at": "2026-12-31T19:17:44.564834+00:00"
+ "scraped_at": "2026-12-31T20:12:03+00:00"
 }
