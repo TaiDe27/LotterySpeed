@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     22
+    ],
+    "extra": []
+   }
+  ],
+  "provisional": true,
+  "extra_text": "Multi-X: JG · Más 1: 9"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 13574,
   "rounds": [
