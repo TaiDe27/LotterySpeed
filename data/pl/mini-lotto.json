@@ -3,7 +3,6 @@
  "draw_no": 7551,
  "game": "mini-lotto",
  "game_name": "Mini Lotto",
- "provisional": true,
  "rounds": [
   {
    "main": [
@@ -15,6 +14,5 @@
    ]
   }
  ],
- "source": "live",
  "source_url": "https://www.lotto.pl/mini-lotto/wyniki-i-wygrane"
 }

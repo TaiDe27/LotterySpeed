@@ -3,7 +3,6 @@
  "draw_no": 17243,
  "game": "multi-multi",
  "game_name": "Multi Multi",
- "provisional": true,
  "rounds": [
   {
    "extra": [
@@ -15,7 +14,7 @@
    "label": "Multi Multi 22:00",
    "main": [
     2,
-    9,
+    6,
     14,
     16,
     22,
@@ -37,6 +36,5 @@
    ]
   }
  ],
- "source": "live",
  "source_url": "https://www.lotto.pl/multi-multi/wyniki-i-wygrane"
 }
