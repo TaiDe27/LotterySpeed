@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "draw_no": 3509,
+ "date": "2026-12-31",
+ "draw_no": 3510,
  "game": "lotto",
  "game_name": "Lotto",
  "source_url": "https://www.loteria.com.ec/",
@@ -8,126 +8,126 @@
   {
    "label": "Primera suerte",
    "main": [
-    3,
     9,
-    2,
     0,
+    3,
+    1,
     4,
-    5
+    0
    ],
    "extra": []
   },
   {
    "label": "Segunda Suerte",
    "main": [
-    5,
-    5,
+    0,
     2,
-    3,
-    1,
-    2
+    9,
+    9,
+    7,
+    7
    ],
    "extra": []
   },
   {
    "label": "Tercera Suerte",
    "main": [
-    3,
+    9,
     5,
-    8,
-    7,
-    2,
-    5
+    4,
+    6,
+    5,
+    6
    ],
    "extra": []
   },
   {
    "label": "Cuarta Suerte",
    "main": [
-    3,
-    6,
-    3,
     2,
     5,
-    0
+    4,
+    6,
+    1,
+    8
    ],
    "extra": []
   },
   {
    "label": "Quinta Suerte",
    "main": [
-    5,
     8,
-    9,
-    9,
+    6,
     2,
-    8
+    3,
+    0,
+    1
    ],
    "extra": []
   },
   {
    "label": "Sexta Suerte",
    "main": [
-    2,
+    8,
     0,
-    4,
-    5,
+    8,
+    9,
     7,
-    1
+    3
    ],
    "extra": []
   },
   {
    "label": "Septima Suerte",
    "main": [
-    7,
-    7,
-    6,
-    0,
     1,
-    9
+    5,
+    0,
+    4,
+    6,
+    6
    ],
    "extra": []
   },
   {
    "label": "Octava Suerte",
    "main": [
-    9,
     4,
-    0,
-    0,
+    8,
+    4,
     1,
-    5
+    5,
+    6
    ],
    "extra": []
   },
   {
    "label": "Novena Suerte",
    "main": [
-    4,
-    2,
-    6,
+    8,
     0,
-    6,
-    7
+    2,
+    2,
+    3,
+    5
    ],
    "extra": []
   },
   {
    "label": "Decima Suerte",
    "main": [
-    8,
-    0,
-    1,
-    2,
-    0,
-    2
+    9,
+    4,
+    5,
+    9,
+    4,
+    5
    ],
    "extra": []
   }
  ],
- "jackpot": "$200.000,00",
- "next_draw_date": "2026-12-31",
+ "jackpot": "$500.000,00",
+ "next_draw_date": "2027-01-02",
  "next_jackpot": "$500.000,00",
- "scraped_at": "2026-12-30T03:05:54+00:00"
+ "scraped_at": "2027-01-01T03:05:54+00:00"
 }

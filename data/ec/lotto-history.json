@@ -1,5 +1,132 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 3510,
+  "rounds": [
+   {
+    "label": "Primera suerte",
+    "main": [
+     9,
+     0,
+     3,
+     1,
+     4,
+     0
+    ],
+    "extra": []
+   },
+   {
+    "label": "Segunda Suerte",
+    "main": [
+     0,
+     2,
+     9,
+     9,
+     7,
+     7
+    ],
+    "extra": []
+   },
+   {
+    "label": "Tercera Suerte",
+    "main": [
+     9,
+     5,
+     4,
+     6,
+     5,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Cuarta Suerte",
+    "main": [
+     2,
+     5,
+     4,
+     6,
+     1,
+     8
+    ],
+    "extra": []
+   },
+   {
+    "label": "Quinta Suerte",
+    "main": [
+     8,
+     6,
+     2,
+     3,
+     0,
+     1
+    ],
+    "extra": []
+   },
+   {
+    "label": "Sexta Suerte",
+    "main": [
+     8,
+     0,
+     8,
+     9,
+     7,
+     3
+    ],
+    "extra": []
+   },
+   {
+    "label": "Septima Suerte",
+    "main": [
+     1,
+     5,
+     0,
+     4,
+     6,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Octava Suerte",
+    "main": [
+     4,
+     8,
+     4,
+     1,
+     5,
+     6
+    ],
+    "extra": []
+   },
+   {
+    "label": "Novena Suerte",
+    "main": [
+     8,
+     0,
+     2,
+     2,
+     3,
+     5
+    ],
+    "extra": []
+   },
+   {
+    "label": "Decima Suerte",
+    "main": [
+     9,
+     4,
+     5,
+     9,
+     4,
+     5
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "$500.000,00"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 3509,
   "rounds": [
