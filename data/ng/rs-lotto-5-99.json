@@ -1,38 +1,38 @@
 {
- "date": "2026-12-31",
- "draw_time": "15:30",
- "draw_name": "Dream Naija (5/99)",
+ "date": "2027-01-01",
+ "draw_time": "08:00",
+ "draw_name": "Sunlight (5/99)",
  "winning": [
+  49,
+  83,
+  93,
   18,
-  53,
-  5,
-  74,
-  15
+  74
  ],
  "machine": [
-  48,
-  78,
-  68,
-  9,
-  51
+  38,
+  73,
+  42,
+  54,
+  95
  ],
  "extra": [
-  38,
-  81
+  96,
+  76
  ],
  "rounds": [
   {
-   "label": "Dream Naija (5/99)",
+   "label": "Sunlight (5/99)",
    "main": [
+    49,
+    83,
+    93,
     18,
-    53,
-    5,
-    74,
-    15
+    74
    ],
    "extra": [
-    38,
-    81
+    96,
+    76
    ]
   }
  ],
@@ -40,7 +40,7 @@
  "game": "rs-lotto-5-99",
  "game_name": "R&S Lotto 5/99",
  "operator": "R & S Lotto Limited",
- "source_name": "rslotto.com (operator) + lottevo.com + effi-lotto.com",
- "scraped_at": "2026-12-31-gap-daily-dualcheck",
+ "source_name": "rslotto.com (operator) + lottevo.com + lotteryfool.com (exact agreement)",
+ "scraped_at": "2027-01-01-gap-daily-dualcheck",
  "draw_no": null
 }

@@ -1,14 +1,14 @@
 {
- "date": "2026-12-31",
- "draw_time": "17:00",
+ "date": "2027-01-01",
+ "draw_time": "20:00",
  "draw_name": null,
  "winning": [
-  5,
-  11,
-  13,
-  20,
-  21,
-  40
+  6,
+  23,
+  27,
+  34,
+  39,
+  46
  ],
  "machine": [],
  "extra": [],
@@ -16,21 +16,21 @@
   {
    "label": null,
    "main": [
-    5,
-    11,
-    13,
-    20,
-    21,
-    40
+    6,
+    23,
+    27,
+    34,
+    39,
+    46
    ],
    "extra": []
   }
  ],
- "source_url": "https://www.businesslist.com.ng/nationallottery/result/lotto649",
- "draw_no": 1503,
+ "source_url": "https://www.nationallotterynigeria.com/lotto649?page=drawresults",
+ "draw_no": 1504,
  "game": "lotto-6-49",
  "game_name": "Lotto 6/49",
  "operator": "National Lottery Nigeria (Systems and Gaming Network Limited)",
- "source_name": "businesslist.com.ng + magayo.com (exact agreement; operator nationallotterynigeria.com page lagging)",
- "scraped_at": "2026-12-31-gap-daily-dualcheck"
+ "source_name": "nationallotterynigeria.com (operator) + businesslist.com.ng (exact agreement)",
+ "scraped_at": "2027-01-01-gap-daily-dualcheck"
 }

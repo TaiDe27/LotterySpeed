@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_time": "20:56",
+  "draw_name": "Night",
+  "winning": [
+   10,
+   23,
+   27,
+   56,
+   57
+  ],
+  "machine": [],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Night",
+    "main": [
+     10,
+     23,
+     27,
+     56,
+     57
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.magayo.com/lotto/nigeria/afrimillions-856-lottery-night-results/"
+ },
+ {
   "date": "2026-12-30",
   "draw_time": "20:56",
   "draw_name": "Night",

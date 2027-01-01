@@ -1,38 +1,38 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_time": "20:15",
- "draw_name": "International",
+ "draw_name": "Jackpot",
  "winning": [
-  81,
-  13,
-  29,
-  55,
-  19
+  69,
+  54,
+  23,
+  62,
+  24
  ],
  "machine": [
-  8,
-  18,
-  78,
-  31,
-  44
+  29,
+  43,
+  4,
+  65,
+  84
  ],
  "extra": [],
  "rounds": [
   {
-   "label": "International",
+   "label": "Jackpot",
    "main": [
-    81,
-    13,
-    29,
-    55,
-    19
+    69,
+    54,
+    23,
+    62,
+    24
    ],
    "extra": [
-    8,
-    18,
-    78,
-    31,
-    44
+    29,
+    43,
+    4,
+    65,
+    84
    ]
   }
  ],
@@ -41,6 +41,6 @@
  "game_name": "Baba Ijebu Premier Lotto",
  "operator": "Premier Lotto Limited (Baba Ijebu)",
  "source_name": "babaijebu.live",
- "scraped_at": "2026-12-31-gap-daily-dualcheck",
+ "scraped_at": "2027-01-01-gap-daily-dualcheck",
  "draw_no": null
 }

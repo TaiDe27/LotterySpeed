@@ -1,5 +1,36 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_time": "20:00",
+  "draw_name": null,
+  "winning": [
+   6,
+   23,
+   27,
+   34,
+   39,
+   46
+  ],
+  "machine": [],
+  "extra": [],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     23,
+     27,
+     34,
+     39,
+     46
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://www.nationallotterynigeria.com/lotto649?page=drawresults",
+  "draw_no": 1504
+ },
+ {
   "date": "2026-12-31",
   "draw_time": "17:00",
   "draw_name": null,

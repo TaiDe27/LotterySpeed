@@ -1,5 +1,245 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_time": "19:55",
+  "draw_name": "New Dawn",
+  "winning": [
+   13,
+   42,
+   73,
+   43,
+   88
+  ],
+  "machine": [
+   41,
+   46,
+   23,
+   48,
+   75
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "New Dawn",
+    "main": [
+     13,
+     42,
+     73,
+     43,
+     88
+    ],
+    "extra": [
+     41,
+     46,
+     23,
+     48,
+     75
+    ]
+   }
+  ],
+  "source_url": "https://lottoresult.com.ng/golden-chance"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_time": "17:15",
+  "draw_name": "Royale",
+  "winning": [
+   28,
+   37,
+   1,
+   19,
+   34
+  ],
+  "machine": [
+   86,
+   47,
+   46,
+   90,
+   54
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Royale",
+    "main": [
+     28,
+     37,
+     1,
+     19,
+     34
+    ],
+    "extra": [
+     86,
+     47,
+     46,
+     90,
+     54
+    ]
+   }
+  ],
+  "source_url": "https://lottoresult.com.ng/golden-chance"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_time": "15:15",
+  "draw_name": "Albarka",
+  "winning": [
+   31,
+   26,
+   57,
+   53,
+   75
+  ],
+  "machine": [
+   89,
+   82,
+   56,
+   30,
+   60
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Albarka",
+    "main": [
+     31,
+     26,
+     57,
+     53,
+     75
+    ],
+    "extra": [
+     89,
+     82,
+     56,
+     30,
+     60
+    ]
+   }
+  ],
+  "source_url": "https://lottoresult.com.ng/golden-chance"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_time": "12:15",
+  "draw_name": "Champion",
+  "winning": [
+   21,
+   73,
+   33,
+   25,
+   31
+  ],
+  "machine": [
+   62,
+   26,
+   67,
+   37,
+   48
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Champion",
+    "main": [
+     21,
+     73,
+     33,
+     25,
+     31
+    ],
+    "extra": [
+     62,
+     26,
+     67,
+     37,
+     48
+    ]
+   }
+  ],
+  "source_url": "https://lottoresult.com.ng/golden-chance"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_time": "09:15",
+  "draw_name": "Vogue",
+  "winning": [
+   67,
+   21,
+   2,
+   80,
+   39
+  ],
+  "machine": [
+   71,
+   87,
+   74,
+   10,
+   20
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Vogue",
+    "main": [
+     67,
+     21,
+     2,
+     80,
+     39
+    ],
+    "extra": [
+     71,
+     87,
+     74,
+     10,
+     20
+    ]
+   }
+  ],
+  "source_url": "https://lottoresult.com.ng/golden-chance"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "22:15",
+  "draw_name": "Tango",
+  "winning": [
+   73,
+   48,
+   3,
+   17,
+   43
+  ],
+  "machine": [
+   33,
+   63,
+   29,
+   56,
+   65
+  ],
+  "extra": [],
+  "rounds": [
+   {
+    "label": "Tango",
+    "main": [
+     73,
+     48,
+     3,
+     17,
+     43
+    ],
+    "extra": [
+     33,
+     63,
+     29,
+     56,
+     65
+    ]
+   }
+  ],
+  "source_url": "https://lottoresult.com.ng/golden-chance"
+ },
+ {
   "date": "2026-12-31",
   "draw_time": "19:55",
   "draw_name": "Igwe",

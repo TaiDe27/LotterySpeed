@@ -1,5 +1,125 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_time": "09:50",
+  "draw_name": "Enugu Special",
+  "winning": [
+   74,
+   6,
+   59,
+   23,
+   16
+  ],
+  "machine": [
+   25,
+   21,
+   55,
+   40,
+   20
+  ],
+  "extra": [
+   72,
+   19
+  ],
+  "rounds": [
+   {
+    "label": "Enugu Special",
+    "main": [
+     74,
+     6,
+     59,
+     23,
+     16
+    ],
+    "extra": [
+     72,
+     19
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "22:00",
+  "draw_name": "Dream Night",
+  "winning": [
+   4,
+   52,
+   10,
+   75,
+   17
+  ],
+  "machine": [
+   73,
+   86,
+   26,
+   40,
+   64
+  ],
+  "extra": [
+   85,
+   59
+  ],
+  "rounds": [
+   {
+    "label": "Dream Night",
+    "main": [
+     4,
+     52,
+     10,
+     75,
+     17
+    ],
+    "extra": [
+     85,
+     59
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "20:30",
+  "draw_name": "Fortune East",
+  "winning": [
+   35,
+   24,
+   28,
+   52,
+   31
+  ],
+  "machine": [
+   3,
+   63,
+   76,
+   89,
+   18
+  ],
+  "extra": [
+   86,
+   85
+  ],
+  "rounds": [
+   {
+    "label": "Fortune East",
+    "main": [
+     35,
+     24,
+     28,
+     52,
+     31
+    ],
+    "extra": [
+     86,
+     85
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
   "date": "2026-12-31",
   "draw_time": "16:30",
   "draw_name": "Abia Special",

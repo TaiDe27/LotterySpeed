@@ -1,5 +1,85 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_time": "08:00",
+  "draw_name": "Sunlight (5/99)",
+  "winning": [
+   49,
+   83,
+   93,
+   18,
+   74
+  ],
+  "machine": [
+   38,
+   73,
+   42,
+   54,
+   95
+  ],
+  "extra": [
+   96,
+   76
+  ],
+  "rounds": [
+   {
+    "label": "Sunlight (5/99)",
+    "main": [
+     49,
+     83,
+     93,
+     18,
+     74
+    ],
+    "extra": [
+     96,
+     76
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "18:30",
+  "draw_name": "Treasure (5/99)",
+  "winning": [
+   91,
+   53,
+   96,
+   70,
+   7
+  ],
+  "machine": [
+   63,
+   2,
+   17,
+   3,
+   16
+  ],
+  "extra": [
+   46,
+   37
+  ],
+  "rounds": [
+   {
+    "label": "Treasure (5/99)",
+    "main": [
+     91,
+     53,
+     96,
+     70,
+     7
+    ],
+    "extra": [
+     46,
+     37
+    ]
+   }
+  ],
+  "source_url": "https://rslotto.com/results"
+ },
+ {
   "date": "2026-12-31",
   "draw_time": "15:30",
   "draw_name": "Dream Naija (5/99)",

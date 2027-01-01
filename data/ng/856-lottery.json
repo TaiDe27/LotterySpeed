@@ -1,13 +1,13 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_time": "20:56",
  "draw_name": "Night",
  "winning": [
-  9,
+  10,
   23,
-  47,
-  48,
-  51
+  27,
+  56,
+  57
  ],
  "machine": [],
  "extra": [],
@@ -15,11 +15,11 @@
   {
    "label": "Night",
    "main": [
-    9,
+    10,
     23,
-    47,
-    48,
-    51
+    27,
+    56,
+    57
    ],
    "extra": []
   }
@@ -28,8 +28,8 @@
  "game": "856-lottery",
  "game_name": "856 Lottery",
  "operator": "AfriMillions (Afri-Millions Limited)",
- "source_name": "magayo.com (cross-checked vs worldlotterystats.com history; operator afrimillions.com results not machine-readable)",
- "scraped_at": "2026-12-31-gapbuild-manual-dualcheck",
  "jackpot": "NGN 85,600,000",
+ "source_name": "magayo.com + lottevo.com (exact agreement; operator afrimillions.com results not machine-readable)",
+ "scraped_at": "2027-01-01-gap-daily-dualcheck",
  "draw_no": null
 }
