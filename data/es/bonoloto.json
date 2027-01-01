@@ -1,7 +1,7 @@
 {
- "anyo": 2026,
- "date": "2026-12-31",
- "draw_no": 2026365,
+ "anyo": 2027,
+ "date": "2027-01-01",
+ "draw_no": 2027001,
  "draw_time": "21:32",
  "extra_label": "Complementario",
  "extra_labels": [
@@ -12,58 +12,25 @@
  "game_name": "Bonoloto",
  "id_sorteo": null,
  "jackpot": null,
- "next_draw_date": "2027-01-01",
- "next_draw_promo": null,
- "next_jackpot": null,
- "numero": 365,
- "prize_breakdown": [
-  {
-   "prize_per_winner": "351.254,81 €",
-   "tier": "1ª (6 Aciertos)",
-   "winners": 1
-  },
-  {
-   "prize_per_winner": "42.576,34 €",
-   "tier": "2ª (5 Aciertos + C)",
-   "winners": 3
-  },
-  {
-   "prize_per_winner": "645,10 €",
-   "tier": "3ª (5 Aciertos)",
-   "winners": 99
-  },
-  {
-   "prize_per_winner": "17,29 €",
-   "tier": "4ª (4 Aciertos)",
-   "winners": 5541
-  },
-  {
-   "prize_per_winner": "4,00 €",
-   "tier": "5ª (3 Aciertos)",
-   "winners": 90507
-  },
-  {
-   "prize_per_winner": "0,50 €",
-   "tier": "Reintegro",
-   "winners": 444093
-  }
- ],
+ "next_draw_date": "2027-01-02",
+ "numero": 1,
+ "prize_breakdown": [],
  "rounds": [
   {
-   "extra": [
-    17,
-    4
-   ],
    "main": [
-    2,
     5,
     8,
-    16,
-    24,
-    33
+    13,
+    36,
+    44,
+    48
+   ],
+   "extra": [
+    42,
+    1
    ]
   }
  ],
- "scraped_at": "2026-12-31T20:22:13+00:00",
+ "scraped_at": "2027-01-01T20:48:19+00:00",
  "source_url": "https://www.loteriasyapuestas.es/es/resultados/bonoloto"
 }
