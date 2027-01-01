@@ -1,6 +1,6 @@
 {
- "date": "2026-12-28",
- "draw_no": 1284,
+ "date": "2026-12-31",
+ "draw_no": 1285,
  "game": "pozo-millonario",
  "game_name": "Pozo Millonario",
  "source_url": "https://www.loteria.com.ec/",
@@ -8,21 +8,21 @@
   {
    "main": [
     1,
-    2,
     4,
-    5,
-    7,
-    8,
-    14,
-    17,
-    18,
-    19,
-    20
+    6,
+    9,
+    11,
+    12,
+    15,
+    16,
+    21,
+    23,
+    24
    ],
    "extra": []
   }
  ],
- "extra_text": "Mascota: 02",
- "jackpot": "$1.340.000,00",
- "scraped_at": "2026-12-29T03:20:56+00:00"
+ "extra_text": "Mascota: 10",
+ "jackpot": "$1.360.000,00",
+ "scraped_at": "2027-01-01T03:20:53+00:00"
 }
