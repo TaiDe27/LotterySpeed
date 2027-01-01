@@ -1,43 +1,43 @@
 {
- "date": "2026-12-28",
- "draw_time": "15:45",
+ "date": "2026-12-31",
+ "draw_time": "22:45",
  "game": "bingo",
  "game_name": "Bingo",
  "draw_no": null,
  "winning": [
-  75,
-  8,
-  63,
-  14,
-  2
+  84,
+  85,
+  26,
+  89,
+  7
  ],
  "machine": [
-  86,
-  90,
-  38,
-  83,
-  32
+  31,
+  67,
+  33,
+  25,
+  80
  ],
  "rounds": [
   {
    "label": null,
    "main": [
-    75,
-    8,
-    63,
-    14,
-    2
+    84,
+    85,
+    26,
+    89,
+    7
    ],
    "extra": [
-    86,
-    90,
-    38,
-    83,
-    32
+    31,
+    67,
+    33,
+    25,
+    80
    ]
   }
  ],
  "source_url": "https://babaijebu.live/bingo-lotto",
  "source_name": "babaijebu.live",
- "scraped_at": "2026-12-31T17:43:36+00:00"
+ "scraped_at": "2027-01-01T04:25:18+00:00"
 }
