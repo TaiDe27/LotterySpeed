@@ -1,7 +1,118 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 53357,
+  "rounds": [
+   {
+    "label": "Nocturna 21:00",
+    "main": [
+     6765,
+     2684,
+     2858,
+     1507,
+     5531,
+     811,
+     9566,
+     416,
+     2995,
+     8460,
+     7488,
+     992,
+     6670,
+     3746,
+     3629,
+     4591,
+     6253,
+     6817,
+     5159,
+     7916
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 6765 · 2684 · 2858 · 1507 · 5531 · 0811 · 9566 · 0416 · 2995 · 8460 · 7488 · 0992 · 6670 · 3746 · 3629 · 4591 · 6253 · 6817 · 5159 · 7916",
+  "session": "night"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 53356,
+  "game": "quiniela-cordoba",
+  "game_name": "Quiniela de Córdoba",
+  "session": "midday",
+  "rounds": [
+   {
+    "label": "Primera 12:00",
+    "main": [
+     690,
+     7521,
+     5481,
+     8016,
+     6890,
+     8006,
+     1371,
+     1709,
+     2814,
+     8857,
+     4313,
+     9573,
+     4680,
+     258,
+     1609,
+     3350,
+     1985,
+     6330,
+     9952,
+     4202
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 0690 · 7521 · 5481 · 8016 · 6890 · 8006 · 1371 · 1709 · 2814 · 8857 · 4313 · 9573 · 4680 · 0258 · 1609 · 3350 · 1985 · 6330 · 9952 · 4202",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 53355,
+  "game": "quiniela-cordoba",
+  "game_name": "Quiniela de Córdoba",
+  "session": "early_bird",
+  "rounds": [
+   {
+    "label": "La Previa 10:15",
+    "main": [
+     3511,
+     5511,
+     8083,
+     2724,
+     9728,
+     3670,
+     3302,
+     695,
+     9816,
+     4275,
+     2302,
+     5210,
+     2795,
+     3112,
+     5669,
+     5269,
+     9404,
+     5255,
+     987,
+     149
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 3511 · 5511 · 8083 · 2724 · 9728 · 3670 · 3302 · 0695 · 9816 · 4275 · 2302 · 5210 · 2795 · 3112 · 5669 · 5269 · 9404 · 5255 · 0987 · 0149",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 53354,
+  "game": "quiniela-cordoba",
+  "game_name": "Quiniela de Córdoba",
+  "session": "night",
   "rounds": [
    {
     "label": "Nocturna 21:00",
@@ -31,7 +142,7 @@
    }
   ],
   "extra_text": "Extracto (1° a 20°): 3559 · 2347 · 5872 · 6531 · 9152 · 5136 · 3064 · 4102 · 4194 · 4626 · 7478 · 6895 · 0488 · 9973 · 2984 · 7927 · 3690 · 8686 · 5973 · 7177",
-  "session": "night"
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
  },
  {
   "date": "2026-12-30",

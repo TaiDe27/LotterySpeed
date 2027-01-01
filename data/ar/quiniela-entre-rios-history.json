@@ -1,7 +1,118 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 53357,
+  "rounds": [
+   {
+    "label": "Nocturna 21:00",
+    "main": [
+     7407,
+     5778,
+     5943,
+     4176,
+     5900,
+     7093,
+     3321,
+     1150,
+     6844,
+     7453,
+     5838,
+     6648,
+     6944,
+     6682,
+     7562,
+     8600,
+     4098,
+     1951,
+     5870,
+     348
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 7407 · 5778 · 5943 · 4176 · 5900 · 7093 · 3321 · 1150 · 6844 · 7453 · 5838 · 6648 · 6944 · 6682 · 7562 · 8600 · 4098 · 1951 · 5870 · 0348",
+  "session": "night"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 53356,
+  "game": "quiniela-entre-rios",
+  "game_name": "Quiniela de Entre Ríos",
+  "session": "midday",
+  "rounds": [
+   {
+    "label": "Primera 12:00",
+    "main": [
+     2892,
+     7161,
+     6437,
+     2136,
+     3044,
+     9459,
+     6110,
+     5804,
+     52,
+     2677,
+     7696,
+     5545,
+     9661,
+     8269,
+     9624,
+     2306,
+     5882,
+     345,
+     228,
+     3643
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 2892 · 7161 · 6437 · 2136 · 3044 · 9459 · 6110 · 5804 · 0052 · 2677 · 7696 · 5545 · 9661 · 8269 · 9624 · 2306 · 5882 · 0345 · 0228 · 3643",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 53355,
+  "game": "quiniela-entre-rios",
+  "game_name": "Quiniela de Entre Ríos",
+  "session": "early_bird",
+  "rounds": [
+   {
+    "label": "La Previa 10:15",
+    "main": [
+     3669,
+     155,
+     6327,
+     6732,
+     8617,
+     9576,
+     7634,
+     8614,
+     6967,
+     8420,
+     2765,
+     5334,
+     4730,
+     1916,
+     2833,
+     7376,
+     1778,
+     7303,
+     9962,
+     3399
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 3669 · 0155 · 6327 · 6732 · 8617 · 9576 · 7634 · 8614 · 6967 · 8420 · 2765 · 5334 · 4730 · 1916 · 2833 · 7376 · 1778 · 7303 · 9962 · 3399",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 53354,
+  "game": "quiniela-entre-rios",
+  "game_name": "Quiniela de Entre Ríos",
+  "session": "night",
   "rounds": [
    {
     "label": "Nocturna 21:00",
@@ -31,7 +142,7 @@
    }
   ],
   "extra_text": "Extracto (1° a 20°): 5088 · 9709 · 8769 · 1761 · 4651 · 9309 · 7572 · 0448 · 3215 · 7672 · 7149 · 8753 · 4214 · 2685 · 6742 · 1324 · 6335 · 4299 · 1667 · 4568",
-  "session": "night"
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
  },
  {
   "date": "2026-12-30",

@@ -1,7 +1,118 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 53357,
+  "rounds": [
+   {
+    "label": "Nocturna 21:00",
+    "main": [
+     3895,
+     3472,
+     3471,
+     9968,
+     197,
+     3105,
+     9075,
+     7999,
+     5415,
+     3248,
+     314,
+     7979,
+     5118,
+     9630,
+     7026,
+     1559,
+     5727,
+     9995,
+     9563,
+     9231
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 3895 · 3472 · 3471 · 9968 · 0197 · 3105 · 9075 · 7999 · 5415 · 3248 · 0314 · 7979 · 5118 · 9630 · 7026 · 1559 · 5727 · 9995 · 9563 · 9231",
+  "session": "night"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 53356,
+  "game": "quiniela-ciudad",
+  "game_name": "Quiniela de la Ciudad",
+  "session": "midday",
+  "rounds": [
+   {
+    "label": "Primera 12:00",
+    "main": [
+     4556,
+     2281,
+     8409,
+     6925,
+     5332,
+     3705,
+     7248,
+     8548,
+     1207,
+     7444,
+     2091,
+     1631,
+     8255,
+     1194,
+     6096,
+     1965,
+     4843,
+     9136,
+     9212,
+     2715
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 4556 · 2281 · 8409 · 6925 · 5332 · 3705 · 7248 · 8548 · 1207 · 7444 · 2091 · 1631 · 8255 · 1194 · 6096 · 1965 · 4843 · 9136 · 9212 · 2715",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 53355,
+  "game": "quiniela-ciudad",
+  "game_name": "Quiniela de la Ciudad",
+  "session": "early_bird",
+  "rounds": [
+   {
+    "label": "La Previa 10:15",
+    "main": [
+     1160,
+     4958,
+     7035,
+     3085,
+     7803,
+     90,
+     1792,
+     3856,
+     3035,
+     6688,
+     5002,
+     6913,
+     7007,
+     2315,
+     2790,
+     6509,
+     2206,
+     3186,
+     7255,
+     7277
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Extracto (1° a 20°): 1160 · 4958 · 7035 · 3085 · 7803 · 0090 · 1792 · 3856 · 3035 · 6688 · 5002 · 6913 · 7007 · 2315 · 2790 · 6509 · 2206 · 3186 · 7255 · 7277",
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 53354,
+  "game": "quiniela-ciudad",
+  "game_name": "Quiniela de la Ciudad",
+  "session": "night",
   "rounds": [
    {
     "label": "Nocturna 21:00",
@@ -31,7 +142,7 @@
    }
   ],
   "extra_text": "Extracto (1° a 20°): 3825 · 5399 · 3728 · 9659 · 6412 · 7292 · 8577 · 1437 · 5240 · 3720 · 8732 · 8607 · 2376 · 2803 · 6975 · 9336 · 2771 · 3661 · 4294 · 7184",
-  "session": "night"
+  "source_url": "https://quiniela.loteriadelaciudad.gob.ar/"
  },
  {
   "date": "2026-12-30",

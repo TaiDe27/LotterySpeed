@@ -1,37 +1,37 @@
 {
- "date": "2026-12-30",
- "draw_no": 4828,
+ "date": "2026-12-31",
+ "draw_no": 4829,
  "game": "tombolina",
  "game_name": "Tombolina",
  "rounds": [
   {
    "label": "Tombolina",
    "main": [
+    5,
+    7,
+    9,
+    12,
     15,
-    20,
     25,
-    26,
-    27,
-    34,
+    31,
+    32,
     36,
     43,
-    49,
-    58,
-    59,
+    44,
+    48,
+    55,
+    56,
+    62,
     65,
-    68,
-    69,
-    74,
-    79,
-    84,
-    85,
-    96,
-    98
+    81,
+    91,
+    94,
+    96
    ],
    "extra": []
   }
  ],
  "source_url": "https://tombolina.loteriadelaciudad.gob.ar/",
- "extra_text": "Letras: EEHQ",
- "scraped_at": "2026-12-31T12:03:14+00:00"
+ "extra_text": "Letras: ARTY",
+ "scraped_at": "2027-01-01T00:31:52+00:00"
 }
