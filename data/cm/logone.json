@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "logone",
  "game_name": "Premier Loto Logone",
@@ -7,23 +7,23 @@
   {
    "label": "5 premiers",
    "main": [
-    1,
-    55,
-    22,
+    38,
     28,
-    82
+    29,
+    12,
+    47
    ],
    "extra": [
-    12,
-    19,
-    42,
-    72,
-    37
+    61,
+    33,
+    17,
+    57,
+    50
    ]
   }
  ],
  "source_url": "https://best-win.org/winning",
  "extra_text": "5 derniers après les 5 premiers",
  "provisional": true,
- "scraped_at": "2026-12-31T03:41:13+00:00"
+ "scraped_at": "2027-01-01T03:41:23+00:00"
 }

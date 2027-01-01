@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "wouri",
  "game_name": "Premier Loto Wouri",
@@ -7,23 +7,23 @@
   {
    "label": "5 premiers",
    "main": [
-    57,
-    38,
-    31,
-    65,
-    16
+    61,
+    74,
+    83,
+    89,
+    41
    ],
    "extra": [
-    70,
+    79,
+    45,
+    33,
     30,
-    44,
-    36,
-    86
+    9
    ]
   }
  ],
  "source_url": "https://best-win.org/winning",
  "extra_text": "5 derniers après les 5 premiers",
  "provisional": true,
- "scraped_at": "2026-12-31T03:41:13+00:00"
+ "scraped_at": "2027-01-01T03:41:23+00:00"
 }

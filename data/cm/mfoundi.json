@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "mfoundi",
  "game_name": "Premier Loto Mfoundi",
@@ -7,23 +7,23 @@
   {
    "label": "5 premiers",
    "main": [
-    16,
-    8,
-    62,
-    74,
-    44
+    52,
+    44,
+    47,
+    54,
+    61
    ],
    "extra": [
-    59,
-    37,
-    55,
-    54,
-    24
+    76,
+    86,
+    20,
+    67,
+    55
    ]
   }
  ],
  "source_url": "https://best-win.org/winning",
  "extra_text": "5 derniers après les 5 premiers",
  "provisional": true,
- "scraped_at": "2026-12-31T03:41:13+00:00"
+ "scraped_at": "2027-01-01T03:41:23+00:00"
 }
