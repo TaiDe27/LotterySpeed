@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 3574,
+  "rounds": [
+   {
+    "main": [
+     5,
+     23,
+     30,
+     37,
+     50
+    ]
+   }
+  ],
+  "extra_text": "Cards: Five of Spades, Ten of Hearts, Four of Diamonds, Jack of Diamonds, Jack of Clubs",
+  "jackpot": "$100,000"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 3573,
   "rounds": [

@@ -1,5 +1,22 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 977,
+  "rounds": [
+   {
+    "main": [
+     1,
+     20,
+     29,
+     33,
+     36,
+     43
+    ]
+   }
+  ],
+  "extra_text": "WCLC publishes the 5 winning numbers and the bonus number sorted together; the bonus is not identified separately in the official feed."
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 976,
   "rounds": [

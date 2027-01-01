@@ -1,59 +1,21 @@
 {
- "date": "2026-12-31",
- "draw_no": 976,
+ "date": "2027-01-01",
+ "draw_no": 977,
  "game": "lightning-lotto-west",
  "game_name": "Lightning Lotto (West)",
  "rounds": [
   {
    "main": [
-    24,
+    1,
+    20,
+    29,
+    33,
     36,
-    43,
-    44,
-    45,
-    47
+    43
    ]
   }
  ],
  "source_url": "https://lottospot.ca/draw-games/results",
- "jackpot": "$0",
- "prize_breakdown": [
-  {
-   "tier": "5 of 5",
-   "winners": 0,
-   "prize_per_winner": "$0"
-  },
-  {
-   "tier": "4 of 5 + Bonus",
-   "winners": 0,
-   "prize_per_winner": "$5,000"
-  },
-  {
-   "tier": "4 of 5",
-   "winners": 13,
-   "prize_per_winner": "$200"
-  },
-  {
-   "tier": "3 of 5 + Bonus",
-   "winners": 20,
-   "prize_per_winner": "$50"
-  },
-  {
-   "tier": "3 of 5",
-   "winners": 323,
-   "prize_per_winner": "$10"
-  },
-  {
-   "tier": "2 of 5 + Bonus",
-   "winners": 319,
-   "prize_per_winner": "$10"
-  },
-  {
-   "tier": "2 of 5",
-   "winners": 4282,
-   "prize_per_winner": "$3"
-  }
- ],
  "extra_text": "WCLC publishes the 5 winning numbers and the bonus number sorted together; the bonus is not identified separately in the official feed.",
- "scraped_at": "2027-01-01T04:39:34+00:00"
+ "scraped_at": "2027-01-01T10:12:46+00:00"
 }

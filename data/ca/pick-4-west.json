@@ -1,15 +1,15 @@
 {
- "date": "2026-12-30",
- "draw_no": 3181,
+ "date": "2026-12-31",
+ "draw_no": 3182,
  "game": "pick-4-west",
  "game_name": "Pick 4 (West)",
  "rounds": [
   {
    "main": [
+    5,
+    7,
     4,
-    3,
-    2,
-    6
+    5
    ]
   }
  ],
@@ -33,14 +33,14 @@
   },
   {
    "tier": "12-Way Box (any order) ",
-   "winners": 0,
+   "winners": 4,
    "prize_per_winner": "$400"
   },
   {
    "tier": "24-Way Box (any order) ",
-   "winners": 11,
+   "winners": 0,
    "prize_per_winner": "$200"
   }
  ],
- "scraped_at": "2027-01-01T04:39:34+00:00"
+ "scraped_at": "2027-01-01T10:12:46+00:00"
 }

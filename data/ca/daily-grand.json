@@ -21,7 +21,53 @@
   }
  ],
  "jackpot": "$1,000 a day for life",
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "tier": "5/5+GN",
+   "winners": 0,
+   "prize_per_winner": "$1,000 a day for life*"
+  },
+  {
+   "tier": "5/5",
+   "winners": 0,
+   "prize_per_winner": "$25,000 a year for life*"
+  },
+  {
+   "tier": "4/5+GN",
+   "winners": 12,
+   "prize_per_winner": "$1,000"
+  },
+  {
+   "tier": "4/5",
+   "winners": 66,
+   "prize_per_winner": "$500"
+  },
+  {
+   "tier": "3/5+GN",
+   "winners": 473,
+   "prize_per_winner": "$100"
+  },
+  {
+   "tier": "3/5",
+   "winners": 2712,
+   "prize_per_winner": "$20"
+  },
+  {
+   "tier": "2/5+GN",
+   "winners": 6662,
+   "prize_per_winner": "$10"
+  },
+  {
+   "tier": "1/5+GN",
+   "winners": 34822,
+   "prize_per_winner": "$4"
+  },
+  {
+   "tier": "0/5+GN",
+   "winners": 56302,
+   "prize_per_winner": "Free Play"
+  }
+ ],
  "source_url": "https://loteries.lotoquebec.com/en/lotteries/grande-vie-resultats",
- "scraped_at": "2027-01-01T04:39:34+00:00"
+ "scraped_at": "2027-01-01T10:12:46+00:00"
 }
