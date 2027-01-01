@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "pega-3",
  "game_name": "Pegá 3",
@@ -7,27 +7,11 @@
   {
    "label": "11:00",
    "main": [
-    85,
-    97,
-    57
-   ]
-  },
-  {
-   "label": "15:00",
-   "main": [
-    40,
-    29,
-    20
-   ]
-  },
-  {
-   "label": "21:00",
-   "main": [
-    39,
-    41,
-    6
+    22,
+    58,
+    54
    ]
   }
  ],
- "source_url": "https://loteriadehonduras.com/resultados-loto-honduras-2026-12-31/"
+ "source_url": "https://loteriadehonduras.com/resultados-loto-honduras-2027-01-01/"
 }
