@@ -1,7 +1,33 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 1598,
+  "rounds": [
+   {
+    "main": [
+     2,
+     10,
+     14,
+     21,
+     26,
+     31,
+     32
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Cook Islands through Pacific Lottery Network outlets"
+ },
+ {
   "date": "2026-12-24",
   "draw_no": 1597,
+  "game": "powerball",
+  "game_name": "Powerball",
   "rounds": [
    {
     "main": [
@@ -21,7 +47,55 @@
     ]
    }
   ],
-  "extra_text": "Australian draw — tickets sold in Cook Islands through Pacific Lottery Network outlets"
+  "prize_breakdown": [
+   {
+    "tier": "Division 1 — 7 Winning Numbers + the Powerball",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 2 — 7 Winning Numbers",
+    "winners": 3,
+    "prize_per_winner": "A$255,698.20"
+   },
+   {
+    "tier": "Division 3 — 6 Winning Numbers + the Powerball",
+    "winners": 99,
+    "prize_per_winner": "A$9,583.60"
+   },
+   {
+    "tier": "Division 4 — 6 Winning Numbers",
+    "winners": 1699,
+    "prize_per_winner": "A$487.15"
+   },
+   {
+    "tier": "Division 5 — 5 Winning Numbers + the Powerball",
+    "winners": 3717,
+    "prize_per_winner": "A$168.35"
+   },
+   {
+    "tier": "Division 6 — 4 Winning Numbers + the Powerball",
+    "winners": 50321,
+    "prize_per_winner": "A$77.40"
+   },
+   {
+    "tier": "Division 7 — 5 Winning Numbers",
+    "winners": 67061,
+    "prize_per_winner": "A$45.15"
+   },
+   {
+    "tier": "Division 8 — 3 Winning Numbers + the Powerball",
+    "winners": 292444,
+    "prize_per_winner": "A$22.10"
+   },
+   {
+    "tier": "Division 9 — 2 Winning Numbers + the Powerball",
+    "winners": 798794,
+    "prize_per_winner": "A$13.90"
+   }
+  ],
+  "extra_text": "Australian draw — tickets sold in Cook Islands through Pacific Lottery Network outlets",
+  "source_url": "https://www.lotterywest.wa.gov.au/results"
  },
  {
   "date": "2026-12-17",
