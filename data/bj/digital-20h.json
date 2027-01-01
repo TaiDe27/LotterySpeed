@@ -1,21 +1,21 @@
 {
- "date": "2026-12-31",
- "draw_no": 500,
+ "date": "2027-01-01",
+ "draw_no": 503,
  "game": "digital-20h",
  "game_name": "Loto 5/90 Digital 20H",
  "rounds": [
   {
    "label": "Gagnants",
    "main": [
-    1,
-    4,
-    21,
-    57,
-    70
+    19,
+    44,
+    52,
+    71,
+    83
    ],
    "extra": []
   }
  ],
  "source_url": "https://lnbloto.bj/results",
- "scraped_at": "2026-12-31T19:05:18+00:00"
+ "scraped_at": "2027-01-01T19:05:18+00:00"
 }
