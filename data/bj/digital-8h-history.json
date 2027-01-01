@@ -1,7 +1,26 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 502,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     8,
+     38,
+     40,
+     57,
+     87
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 499,
+  "game": "digital-8h",
+  "game_name": "Loto 5/90 Digital 8H",
   "rounds": [
    {
     "label": "Gagnants",
@@ -14,7 +33,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://lnbloto.bj/results"
  },
  {
   "date": "2026-12-30",
@@ -229,6 +249,186 @@
      24,
      60,
      70,
+     78
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-19",
+  "draw_no": 463,
+  "game": "digital-8h",
+  "game_name": "Loto 5/90 Digital 8H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     31,
+     48,
+     56,
+     64,
+     67
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-18",
+  "draw_no": 460,
+  "game": "digital-8h",
+  "game_name": "Loto 5/90 Digital 8H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     6,
+     11,
+     28,
+     63,
+     73
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-17",
+  "draw_no": 457,
+  "game": "digital-8h",
+  "game_name": "Loto 5/90 Digital 8H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     9,
+     20,
+     51,
+     66,
+     68
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 454,
+  "game": "digital-8h",
+  "game_name": "Loto 5/90 Digital 8H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     2,
+     29,
+     44,
+     76,
+     80
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 451,
+  "game": "digital-8h",
+  "game_name": "Loto 5/90 Digital 8H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     4,
+     24,
+     66,
+     76,
+     81
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 448,
+  "game": "digital-8h",
+  "game_name": "Loto 5/90 Digital 8H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     41,
+     46,
+     59,
+     62,
+     88
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-13",
+  "draw_no": 445,
+  "game": "digital-8h",
+  "game_name": "Loto 5/90 Digital 8H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     4,
+     11,
+     18,
+     37,
+     59
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 442,
+  "game": "digital-8h",
+  "game_name": "Loto 5/90 Digital 8H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     24,
+     31,
+     44,
+     51,
+     78
+    ],
+    "extra": []
+   }
+  ],
+  "source_url": "https://lnbloto.bj/results"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 439,
+  "game": "digital-8h",
+  "game_name": "Loto 5/90 Digital 8H",
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     6,
+     37,
+     48,
+     72,
      78
     ],
     "extra": []
