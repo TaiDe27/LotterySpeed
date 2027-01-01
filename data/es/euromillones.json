@@ -1,36 +1,107 @@
 {
- "date": "2027-01-01",
- "draw_time": "21:30",
- "draw_no": 2027001,
- "numero": 1,
  "anyo": 2027,
+ "date": "2027-01-01",
+ "draw_no": 2027001,
+ "draw_time": "21:30",
+ "extra_label": "Estrellas",
+ "extra_labels": [
+  "Estrellas",
+  "Estrellas"
+ ],
+ "game": "euromillones",
+ "game_name": "Euromillones",
  "id_sorteo": null,
+ "jackpot": "25.000.000 €",
+ "millon": "JPP89035",
+ "next_draw_date": "2027-01-05",
+ "numero": 1,
+ "prize_breakdown": [
+  {
+   "prize_per_winner": "0,00 €",
+   "tier": "1ª 5 + 2",
+   "winners": 0
+  },
+  {
+   "prize_per_winner": "310.634,30 €",
+   "tier": "2ª 5 + 1",
+   "winners": 1
+  },
+  {
+   "prize_per_winner": "72.600,35 €",
+   "tier": "3ª 5 + 0",
+   "winners": 1
+  },
+  {
+   "prize_per_winner": "1.615,23 €",
+   "tier": "4ª 4 + 2",
+   "winners": 5
+  },
+  {
+   "prize_per_winner": "162,72 €",
+   "tier": "5ª 4 + 1",
+   "winners": 82
+  },
+  {
+   "prize_per_winner": "74,39 €",
+   "tier": "6ª 3 + 2",
+   "winners": 218
+  },
+  {
+   "prize_per_winner": "48,96 €",
+   "tier": "7ª 4 + 0",
+   "winners": 196
+  },
+  {
+   "prize_per_winner": "17,13 €",
+   "tier": "8ª 2 + 2",
+   "winners": 3037
+  },
+  {
+   "prize_per_winner": "13,95 €",
+   "tier": "9ª 3 + 1",
+   "winners": 4253
+  },
+  {
+   "prize_per_winner": "10,61 €",
+   "tier": "10ª 3 + 0",
+   "winners": 10347
+  },
+  {
+   "prize_per_winner": "7,67 €",
+   "tier": "11ª 1 + 2",
+   "winners": 16670
+  },
+  {
+   "prize_per_winner": "6,51 €",
+   "tier": "12ª 2 + 1",
+   "winners": 64512
+  },
+  {
+   "prize_per_winner": "4,37 €",
+   "tier": "13ª 2 + 0",
+   "winners": 153993
+  },
+  {
+   "prize_per_winner": "1.000.000,00 €",
+   "tier": "El Millón",
+   "winners": 1
+  }
+ ],
  "rounds": [
   {
+   "extra": [
+    1,
+    8
+   ],
    "main": [
     3,
     33,
     37,
     39,
     45
-   ],
-   "extra": [
-    1,
-    8
    ]
   }
  ],
- "jackpot": null,
- "millon": "JPP89035",
- "game": "euromillones",
- "game_name": "Euromillones",
- "extra_label": "Estrellas",
- "extra_labels": [
-  "Estrellas",
-  "Estrellas"
- ],
- "prize_breakdown": [],
- "next_draw_date": "2027-01-05",
- "source_url": "https://www.loteriasyapuestas.es/es/resultados/euromillones",
- "scraped_at": "2027-01-01T20:48:19+00:00"
+ "scraped_at": "2027-01-01T20:48:19+00:00",
+ "source_url": "https://www.loteriasyapuestas.es/es/resultados/euromillones"
 }

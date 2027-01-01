@@ -14,9 +14,44 @@
  "jackpot": null,
  "next_draw_date": "2027-01-02",
  "numero": 1,
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "prize_per_winner": "0,00 €",
+   "tier": "1ª (6 Aciertos)",
+   "winners": 0
+  },
+  {
+   "prize_per_winner": "92.871,01 €",
+   "tier": "2ª (5 Aciertos + C)",
+   "winners": 1
+  },
+  {
+   "prize_per_winner": "595,33 €",
+   "tier": "3ª (5 Aciertos)",
+   "winners": 78
+  },
+  {
+   "prize_per_winner": "18,62 €",
+   "tier": "4ª (4 Aciertos)",
+   "winners": 3741
+  },
+  {
+   "prize_per_winner": "4,00 €",
+   "tier": "5ª (3 Aciertos)",
+   "winners": 61313
+  },
+  {
+   "prize_per_winner": "0,50 €",
+   "tier": "Reintegro",
+   "winners": 317057
+  }
+ ],
  "rounds": [
   {
+   "extra": [
+    42,
+    1
+   ],
    "main": [
     5,
     8,
@@ -24,10 +59,6 @@
     36,
     44,
     48
-   ],
-   "extra": [
-    42,
-    1
    ]
   }
  ],
