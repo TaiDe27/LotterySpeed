@@ -1,62 +1,35 @@
 {
- "date": "2026-12-29",
- "draw_no": 104,
+ "date": "2026-12-31",
+ "draw_no": 105,
  "game": "loto-7-39",
  "game_name": "Loto 7/39",
  "rounds": [
   {
    "main": [
-    8,
-    9,
-    15,
-    18,
-    23,
-    28,
-    31
+    1,
+    16,
+    26,
+    27,
+    29,
+    32,
+    33
    ],
    "label": "Loto"
   },
   {
    "main": [
-    2,
     10,
-    11,
-    13,
-    15,
+    19,
+    20,
     28,
-    31
+    29,
+    31,
+    37
    ],
    "label": "Loto Plus"
   }
  ],
- "extra_text": "Džoker: 830415",
  "source_url": "https://www.lutrija.rs/",
  "provisional": false,
- "prize_breakdown": [
-  {
-   "tier": "7 pogodaka",
-   "winners": 0,
-   "prize_per_winner": "—"
-  },
-  {
-   "tier": "6 pogodaka",
-   "winners": 6,
-   "prize_per_winner": "582.462,50 RSD"
-  },
-  {
-   "tier": "5 pogodaka",
-   "winners": 313,
-   "prize_per_winner": "11.165,42 RSD"
-  },
-  {
-   "tier": "4 pogotka",
-   "winners": 4980,
-   "prize_per_winner": "1.500 RSD"
-  },
-  {
-   "tier": "3 pogotka",
-   "winners": 33822,
-   "prize_per_winner": "150 RSD"
-  }
- ]
+ "prize_breakdown": []
 }
