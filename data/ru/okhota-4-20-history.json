@@ -1,7 +1,122 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 51193,
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     1,
+     5,
+     12,
+     13
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     2,
+     8,
+     14,
+     16
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 15:55 (московское время)"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 51192,
+  "game": "okhota-4-20",
+  "game_name": "Охота",
+  "source_url": "https://www.stoloto.ru/oxota/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     3,
+     12,
+     16,
+     18
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     1,
+     9,
+     15,
+     19
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 15:40 (московское время)",
+  "next_jackpot": "50 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 51191,
+  "game": "okhota-4-20",
+  "game_name": "Охота",
+  "source_url": "https://www.stoloto.ru/oxota/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     4,
+     8,
+     9,
+     12
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     3,
+     7,
+     14,
+     19
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 15:25 (московское время)",
+  "next_jackpot": "50 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 51190,
+  "game": "okhota-4-20",
+  "game_name": "Охота",
+  "source_url": "https://www.stoloto.ru/oxota/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     4,
+     13,
+     14,
+     19
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     7,
+     13,
+     19,
+     20
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 15:10 (московское время)",
+  "next_jackpot": "50 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 51189,
+  "game": "okhota-4-20",
+  "game_name": "Охота",
+  "source_url": "https://www.stoloto.ru/oxota/archive",
   "rounds": [
    {
     "label": "Первое поле",
@@ -22,7 +137,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 14:10 (московское время)"
+  "extra_text": "Время тиража: 14:10 (московское время)",
+  "next_jackpot": "50 000 000 ₽"
  },
  {
   "date": "2027-01-01",
