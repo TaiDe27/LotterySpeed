@@ -1,20 +1,20 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "eurodreams",
  "game_name": "EuroDreams",
  "rounds": [
   {
    "main": [
-    14,
-    19,
-    21,
-    31,
-    32,
-    35
+    6,
+    11,
+    12,
+    24,
+    33,
+    34
    ],
    "extra": [
-    4
+    3
    ],
    "extra_labels": [
     "Traumzahl"
@@ -25,34 +25,34 @@
   {
    "tier": "Rang 1 · 6+1",
    "winners": 0,
-   "prize_per_winner": "€20,000"
+   "prize_per_winner": "20000 mtl. für 30 Jahre"
   },
   {
    "tier": "Rang 2 · 6+0",
    "winners": 0,
-   "prize_per_winner": "€2,000"
+   "prize_per_winner": "2000 mtl. für 5 Jahre"
   },
   {
    "tier": "Rang 3 · 5+0",
-   "winners": 80,
-   "prize_per_winner": "€697"
+   "winners": 114,
+   "prize_per_winner": "€542,70"
   },
   {
    "tier": "Rang 4 · 4+0",
-   "winners": 3708,
-   "prize_per_winner": "€42,10"
+   "winners": 4927,
+   "prize_per_winner": "€35,20"
   },
   {
    "tier": "Rang 5 · 3+0",
-   "winners": 55390,
-   "prize_per_winner": "€5,90"
+   "winners": 74117,
+   "prize_per_winner": "€4,90"
   },
   {
    "tier": "Rang 6 · 2+0",
-   "winners": 339133,
+   "winners": 438568,
    "prize_per_winner": "€2,50"
   }
  ],
  "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_EURODREAMS_2026.pdf",
- "scraped_at": "2026-12-29T19:08:43+00:00"
+ "scraped_at": "2027-01-01T18:05:55+00:00"
 }
