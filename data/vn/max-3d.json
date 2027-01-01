@@ -1,88 +1,69 @@
 {
- "date": "2026-12-30",
- "game": "max-3d",
- "game_name": "Max 3D",
- "draw_no": 1178,
- "draw_time": "18:00",
- "rounds": [
-  {
-   "label": "Giải Đặc biệt",
-   "main": [],
-   "extra": [],
-   "sets": [
-    "759",
-    "788"
-   ]
-  },
-  {
-   "label": "Giải Nhất",
-   "main": [],
-   "extra": [],
-   "sets": [
-    "412",
-    "441",
-    "824",
-    "685"
-   ]
-  },
-  {
-   "label": "Giải Nhì",
-   "main": [],
-   "extra": [],
-   "sets": [
-    "145",
-    "935",
-    "652",
-    "306",
-    "498",
-    "911"
-   ]
-  },
-  {
-   "label": "Giải Ba",
-   "main": [],
-   "extra": [],
-   "sets": [
-    "068",
-    "928",
-    "742",
-    "824",
-    "742",
-    "222",
-    "220",
-    "073"
-   ]
-  }
- ],
- "prize_breakdown": [
-  {
-   "tier": "Giải Đặc biệt",
-   "winners": null,
-   "prize_per_winner": "1.000.000 đồng"
-  },
-  {
-   "tier": "Giải Nhất",
-   "winners": null,
-   "prize_per_winner": "350.000 đồng"
-  },
-  {
-   "tier": "Giải Nhì",
-   "winners": null,
-   "prize_per_winner": "210.000 đồng"
-  },
-  {
-   "tier": "Giải Ba",
-   "winners": null,
-   "prize_per_winner": "100.000 đồng"
-  }
- ],
- "next_draw_date": "2027-01-01",
- "next_draw_time": "18:00",
- "next_jackpot": null,
- "next_draw_promo": null,
- "jackpot": null,
- "jackpot_ty": null,
- "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/max-3d",
- "scraped_at": "official-2026-12-30-vietlott-facebook-verified-page",
- "live_source_url": "https://www.facebook.com/vietlott.vn/videos/1652331716149111/"
+  "date": "2027-01-01",
+  "game": "max-3d",
+  "game_name": "Max 3D",
+  "draw_no": 1179,
+  "draw_time": "18:00",
+  "rounds": [
+    {
+      "label": "Giải Đặc biệt",
+      "main": [],
+      "extra": [],
+      "sets": [
+        "639",
+        "061"
+      ]
+    },
+    {
+      "label": "Giải Nhất",
+      "main": [],
+      "extra": [],
+      "sets": [
+        "339",
+        "092",
+        "404",
+        "484"
+      ]
+    },
+    {
+      "label": "Giải Nhì",
+      "main": [],
+      "extra": [],
+      "sets": [
+        "540",
+        "813",
+        "284",
+        "592",
+        "382",
+        "432"
+      ]
+    },
+    {
+      "label": "Giải Ba",
+      "main": [],
+      "extra": [],
+      "sets": [
+        "576",
+        "701",
+        "059",
+        "910",
+        "685",
+        "089",
+        "094",
+        "769"
+      ]
+    }
+  ],
+  "prize_breakdown": [],
+  "next_draw_date": "2027-01-04",
+  "next_draw_time": "18:00",
+  "next_jackpot": null,
+  "next_draw_promo": null,
+  "jackpot": null,
+  "jackpot_ty": null,
+  "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/max-3d",
+  "scraped_at": "live-2027-01-01-vietlott-facebook-verified-page",
+  "live_source_url": "https://www.facebook.com/vietlott.vn/live_videos",
+  "provisional": true,
+  "provisional_at": "2027-01-01T11:26:45+00:00"
 }
