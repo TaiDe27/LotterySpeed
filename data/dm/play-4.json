@@ -1,18 +1,18 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "rounds": [
   {
    "main": [
-    3,
-    5,
     7,
-    22
+    15,
+    17,
+    19
    ]
   }
  ],
  "game": "play-4",
  "game_name": "Play 4",
  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=5",
- "scraped_at": "2026-12-31T01:05:41+00:00"
+ "scraped_at": "2027-01-01T01:05:43+00:00"
 }

@@ -1,38 +1,38 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "rounds": [
   {
    "label": "Morning",
    "main": [
-    8,
+    0,
     1,
-    8,
-    9
+    0,
+    3
    ]
   },
   {
    "label": "Mid-day",
    "main": [
-    4,
-    4,
+    9,
     5,
-    0
+    6,
+    5
    ]
   },
   {
    "label": "Evening",
    "main": [
-    9,
-    3,
-    1,
+    2,
+    7,
+    2,
     9
    ]
   }
  ],
- "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: FP · Evening Multi-X: 2X",
+ "extra_text": "Morning Multi-X: 3X · Mid-day Multi-X: 2X · Evening Multi-X: 2X",
  "game": "big-4",
  "game_name": "Big 4",
  "source_url": "https://domlottery.com/dnl/statistics.php?s_GameID=11",
- "scraped_at": "2026-12-31T01:10:40+00:00"
+ "scraped_at": "2027-01-01T01:05:43+00:00"
 }
