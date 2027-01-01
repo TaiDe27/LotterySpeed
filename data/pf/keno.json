@@ -1,28 +1,28 @@
 {
- "date": "2026-12-31",
- "draw_no": 26455,
+ "date": "2027-01-01",
+ "draw_no": 27001,
  "game": "keno",
  "game_name": "Keno",
  "rounds": [
   {
    "label": null,
    "main": [
-    4,
-    5,
     6,
-    11,
-    12,
-    15,
+    13,
+    14,
     16,
-    19,
-    22,
-    24,
     25,
-    35,
+    26,
+    31,
+    32,
+    37,
     38,
+    41,
+    46,
+    47,
     49,
-    50,
-    52
+    55,
+    56
    ],
    "extra": [],
    "extra_labels": []
@@ -31,8 +31,8 @@
  "extra_text": "Multiplicateur x2",
  "prize_breakdown": [],
  "jackpot": null,
- "next_draw_date": "2027-01-01",
+ "next_draw_date": "2027-01-02",
  "next_jackpot": "Jusqu'à 2 000 000 €",
  "source_url": "https://www.pdj.pf/resultats/resultats-keno/",
- "scraped_at": "2026-12-31T20:50:46+00:00"
+ "scraped_at": "2027-01-01T20:50:46+00:00"
 }
