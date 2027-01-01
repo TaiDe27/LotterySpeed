@@ -1,7 +1,31 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 918,
+  "rounds": [
+   {
+    "main": [
+     1,
+     7,
+     16,
+     18,
+     20,
+     27
+    ],
+    "extra": [
+     17
+    ],
+    "extra_labels": [
+     "ბონუსი"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 917,
+  "game": "lotto-6-42",
+  "game_name": "ლოტო 6/42",
   "rounds": [
    {
     "main": [
@@ -19,7 +43,9 @@
      "ბონუსი"
     ]
    }
-  ]
+  ],
+  "prize_breakdown": [],
+  "source_url": "https://lotto.ge/"
  },
  {
   "date": "2026-12-25",
