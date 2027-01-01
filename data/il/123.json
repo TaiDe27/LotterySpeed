@@ -1,16 +1,16 @@
 {
- "date": "2026-12-31",
- "draw_no": 8516,
+ "date": "2027-01-01",
+ "draw_no": 8517,
  "game": "123",
  "game_name": "123",
  "rounds": [
   {
    "main": [
+    1,
     5,
-    0,
-    9
+    5
    ],
-   "label": "18:00"
+   "label": "13:00"
   }
  ],
  "source_url": "https://pais.co.il/info/live.aspx"

@@ -1,14 +1,14 @@
 {
- "date": "2026-12-31",
- "draw_no": 54183,
+ "date": "2027-01-01",
+ "draw_no": 54187,
  "game": "chance",
  "game_name": "Chance",
  "rounds": [
   {
    "main": [],
-   "label": "19:00"
+   "label": "14:00"
   }
  ],
  "source_url": "https://pais.co.il/info/live.aspx",
- "extra_text": "9♠ · 7♥ · 8♦ · A♣"
+ "extra_text": "10♠ · Q♥ · 9♦ · J♣"
 }
