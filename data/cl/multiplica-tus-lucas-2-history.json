@@ -1,7 +1,62 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 8369,
+  "rounds": [
+   {
+    "label": "18:00",
+    "main": [
+     2,
+     7
+    ],
+    "extra": [],
+    "digits": "27"
+   }
+  ],
+  "session": "sunset"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 8368,
+  "game": "multiplica-tus-lucas-2",
+  "game_name": "Multiplica tus Lucas (2 números)",
+  "session": "afternoon",
+  "rounds": [
+   {
+    "label": "14:00",
+    "main": [
+     4,
+     9
+    ],
+    "extra": [],
+    "digits": "49"
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "2 AZAR",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 1,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 8367,
+  "game": "multiplica-tus-lucas-2",
+  "game_name": "Multiplica tus Lucas (2 números)",
+  "session": "night",
   "rounds": [
    {
     "label": "21:00",
@@ -13,7 +68,24 @@
     "digits": "50"
    }
   ],
-  "session": "night"
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "2 AZAR",
+    "winners": 1,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 4,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
  },
  {
   "date": "2026-12-31",
