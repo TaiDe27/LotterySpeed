@@ -1,30 +1,30 @@
 {
  "date": "2027-01-01",
- "draw_no": 381039,
+ "draw_no": 381043,
  "game": "rapido-pro-8-20",
  "game_name": "Рапидо Про",
  "source_url": "https://www.stoloto.ru/rapidopro/archive",
  "rounds": [
   {
    "main": [
-    2,
-    4,
-    6,
+    5,
+    9,
+    10,
     11,
-    14,
+    13,
+    15,
     16,
-    17,
-    18
+    19
    ],
    "extra": [
-    3
+    2
    ],
    "extra_labels": [
     "Бонус"
    ]
   }
  ],
- "extra_text": "Время тиража: 13:53 (московское время)",
- "next_jackpot": "22 065 420 ₽",
- "scraped_at": "2027-01-01T11:07:31+00:00"
+ "extra_text": "Время тиража: 14:53 (московское время)",
+ "next_jackpot": "22 409 621 ₽",
+ "scraped_at": "2027-01-01T12:07:36+00:00"
 }

@@ -1,20 +1,20 @@
 {
  "date": "2027-01-01",
- "draw_no": 191101,
+ "draw_no": 191103,
  "game": "rapido-start-8-20",
  "game_name": "Рапидо Старт",
  "source_url": "https://www.stoloto.ru/rapido2/archive",
  "rounds": [
   {
    "main": [
-    2,
     3,
-    5,
-    7,
-    10,
+    4,
+    6,
+    9,
     11,
     14,
-    15
+    16,
+    17
    ],
    "extra": [
     4
@@ -24,7 +24,7 @@
    ]
   }
  ],
- "extra_text": "Время тиража: 14:05 (московское время)",
- "next_jackpot": "1 506 325 ₽",
- "scraped_at": "2027-01-01T11:07:31+00:00"
+ "extra_text": "Время тиража: 15:05 (московское время)",
+ "next_jackpot": "1 527 255 ₽",
+ "scraped_at": "2027-01-01T12:07:36+00:00"
 }
