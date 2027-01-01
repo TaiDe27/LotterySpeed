@@ -1,5 +1,45 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1. tah",
+    "main": [
+     10,
+     22,
+     23,
+     29,
+     31,
+     43
+    ],
+    "extra": [
+     47
+    ],
+    "extra_labels": [
+     "Dodatkové číslo"
+    ]
+   },
+   {
+    "label": "2. tah",
+    "main": [
+     11,
+     12,
+     19,
+     25,
+     45,
+     46
+    ],
+    "extra": [
+     49
+    ],
+    "extra_labels": [
+     "Dodatkové číslo"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 2026534,
   "rounds": [

@@ -1,21 +1,21 @@
 {
- "date": "2026-12-29",
+ "date": "2027-01-01",
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
- "draw_no": 2026532,
+ "draw_no": null,
  "rounds": [
   {
    "label": null,
    "main": [
-    6,
-    7,
-    21,
-    35,
-    47
+    11,
+    20,
+    24,
+    40,
+    49
    ],
    "extra": [
-    4,
-    12
+    2,
+    10
    ],
    "extra_labels": [
     "Euročíslo",
@@ -23,74 +23,14 @@
    ]
   }
  ],
- "extra_text": "Extra 6: 2 6 1 9 6 6",
- "prize_breakdown": [
-  {
-   "tier": "1. pořadí (5+2)",
-   "winners": 0,
-   "prize_per_winner": "0 Kč"
-  },
-  {
-   "tier": "2. pořadí (5+1)",
-   "winners": 0,
-   "prize_per_winner": "27 412 187 Kč"
-  },
-  {
-   "tier": "3. pořadí (5+0)",
-   "winners": 0,
-   "prize_per_winner": "4 416 912 Kč"
-  },
-  {
-   "tier": "4. pořadí (4+2)",
-   "winners": 2,
-   "prize_per_winner": "159 373 Kč"
-  },
-  {
-   "tier": "5. pořadí (4+1)",
-   "winners": 25,
-   "prize_per_winner": "7 176 Kč"
-  },
-  {
-   "tier": "6. pořadí (3+2)",
-   "winners": 49,
-   "prize_per_winner": "4 418 Kč"
-  },
-  {
-   "tier": "7. pořadí (4+0)",
-   "winners": 68,
-   "prize_per_winner": "2 449 Kč"
-  },
-  {
-   "tier": "8. pořadí (2+2)",
-   "winners": 664,
-   "prize_per_winner": "724 Kč"
-  },
-  {
-   "tier": "9. pořadí (3+1)",
-   "winners": 1053,
-   "prize_per_winner": "500 Kč"
-  },
-  {
-   "tier": "10. pořadí (3+0)",
-   "winners": 2372,
-   "prize_per_winner": "380 Kč"
-  },
-  {
-   "tier": "11. pořadí (1+2)",
-   "winners": 3392,
-   "prize_per_winner": "368 Kč"
-  },
-  {
-   "tier": "12. pořadí (2+1)",
-   "winners": 14432,
-   "prize_per_winner": "247 Kč"
-  }
- ],
+ "extra_text": null,
+ "prize_breakdown": [],
  "jackpot": null,
  "devretti": null,
- "next_draw_date": "2027-01-01",
+ "next_draw_date": "2027-01-05",
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.allwyn.cz/loterie/sportka/kontrola-a-vysledky",
- "scraped_at": "2026-12-31T19:04:46+00:00"
+ "scraped_at": "2027-01-01T19:18:51+00:00",
+ "provisional": true
 }
