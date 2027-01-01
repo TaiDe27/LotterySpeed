@@ -1,5 +1,30 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     11,
+     20,
+     24,
+     40,
+     49
+    ],
+    "extra": [
+     2,
+     10
+    ],
+    "extra_labels": [
+     "Euro-szám",
+     "Euro-szám"
+    ]
+   }
+  ],
+  "devretti": true
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
   "rounds": [
