@@ -1,5 +1,28 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     33,
+     37,
+     39,
+     45
+    ],
+    "extra": [
+     1,
+     8
+    ],
+    "extra_labels": [
+     "Lucky Star",
+     "Lucky Star"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
   "rounds": [
