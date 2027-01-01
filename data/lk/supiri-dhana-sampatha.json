@@ -1,18 +1,18 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "game": "supiri-dhana-sampatha",
  "game_name": "Supiri Dhana Sampatha",
- "draw_no": 1126,
+ "draw_no": 1127,
  "rounds": [
   {
    "label": null,
    "main": [
-    1,
-    3,
-    1,
+    8,
+    8,
     2,
-    2,
-    5
+    7,
+    5,
+    9
    ],
    "extra": []
   }
@@ -24,6 +24,6 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
- "extra_text": "Letter W",
- "scraped_at": "2026-12-31T16:09:39+00:00"
+ "extra_text": "Letter J",
+ "scraped_at": "2027-01-01T16:05:36+00:00"
 }

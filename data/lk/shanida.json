@@ -1,16 +1,16 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "game": "shanida",
  "game_name": "Shanida",
- "draw_no": 5553,
+ "draw_no": 5554,
  "rounds": [
   {
    "label": null,
    "main": [
-    6,
-    16,
-    60,
-    62
+    18,
+    24,
+    33,
+    46
    ],
    "extra": []
   }
@@ -22,6 +22,6 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
- "extra_text": "Letter G",
- "scraped_at": "2026-12-31T16:09:39+00:00"
+ "extra_text": "Letter D",
+ "scraped_at": "2027-01-01T16:05:36+00:00"
 }

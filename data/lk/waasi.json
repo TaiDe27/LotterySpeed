@@ -1,15 +1,15 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "game": "waasi",
  "game_name": "Waasi",
- "draw_no": 92,
+ "draw_no": 93,
  "rounds": [
   {
    "label": null,
    "main": [
-    48,
-    59,
-    8
+    28,
+    47,
+    7
    ],
    "extra": []
   }
@@ -21,6 +21,6 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
- "extra_text": "Letter L",
- "scraped_at": "2026-12-31T16:09:39+00:00"
+ "extra_text": "Letter R",
+ "scraped_at": "2027-01-01T16:05:36+00:00"
 }
