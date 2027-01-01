@@ -1,7 +1,114 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 195306,
+  "rounds": [
+   {
+    "main": [
+     2,
+     6,
+     9,
+     11,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     21,
+     23
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 11:01 (московское время)"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 195305,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
+  "rounds": [
+   {
+    "main": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     11,
+     12,
+     14,
+     16,
+     17,
+     23,
+     24
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 10:46 (московское время)",
+  "next_jackpot": "32 974 534 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 195304,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     6,
+     8,
+     9,
+     12,
+     13,
+     14,
+     16,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 10:31 (московское время)",
+  "next_jackpot": "32 892 294 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 195303,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
+  "rounds": [
+   {
+    "main": [
+     3,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     16,
+     17,
+     20,
+     22,
+     23
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 10:16 (московское время)",
+  "next_jackpot": "32 820 414 ₽"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 195302,
+  "game": "vsyo-ili-nichego-12-24",
+  "game_name": "Всё или ничего",
+  "source_url": "https://www.stoloto.ru/1224/archive",
   "rounds": [
    {
     "main": [
@@ -20,7 +127,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 10:01 (московское время)"
+  "extra_text": "Время тиража: 10:01 (московское время)",
+  "next_jackpot": "32 730 814 ₽"
  },
  {
   "date": "2027-01-01",

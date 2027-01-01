@@ -1,7 +1,106 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 348580,
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     7,
+     13
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     19,
+     23
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 10:57 (московское время)"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 348579,
+  "game": "proshche-chem-dvazhdy-dva-2-26",
+  "game_name": "Проще, чем дважды два",
+  "source_url": "https://www.stoloto.ru/dvazhdydva/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     6,
+     18
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     13,
+     25
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 10:42 (московское время)",
+  "next_jackpot": "100 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 348578,
+  "game": "proshche-chem-dvazhdy-dva-2-26",
+  "game_name": "Проще, чем дважды два",
+  "source_url": "https://www.stoloto.ru/dvazhdydva/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     20,
+     24
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     2,
+     13
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 10:27 (московское время)",
+  "next_jackpot": "100 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 348577,
+  "game": "proshche-chem-dvazhdy-dva-2-26",
+  "game_name": "Проще, чем дважды два",
+  "source_url": "https://www.stoloto.ru/dvazhdydva/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     21,
+     24
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 10:12 (московское время)",
+  "next_jackpot": "100 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 348576,
+  "game": "proshche-chem-dvazhdy-dva-2-26",
+  "game_name": "Проще, чем дважды два",
+  "source_url": "https://www.stoloto.ru/dvazhdydva/archive",
   "rounds": [
    {
     "label": "Первое поле",
@@ -18,7 +117,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 09:57 (московское время)"
+  "extra_text": "Время тиража: 09:57 (московское время)",
+  "next_jackpot": "100 000 ₽"
  },
  {
   "date": "2027-01-01",
