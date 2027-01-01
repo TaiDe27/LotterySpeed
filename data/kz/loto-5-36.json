@@ -14,8 +14,10 @@
    ]
   }
  ],
- "provisional": true,
- "source": "live",
+ "source": "live+lottevo",
  "source_url": "https://www.youtube.com/watch?v=1d9swKNXlgk",
- "scraped_at": "2027-01-01T17:07:11+00:00"
+ "scraped_at": "2027-01-01T17:07:11+00:00",
+ "confirmed_by": "lottevo+live-read per TD rule 2026-12-30",
+ "confirmed_source_url": "https://lottevo.com/lotteries/kazakhstan-loto-5-36",
+ "confirmed_at": "2027-01-01T23:41:20+00:00"
 }
