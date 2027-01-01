@@ -1,67 +1,31 @@
 {
- "date": "2026-12-26",
+ "date": "2027-01-01",
  "game": "lotto-5-35",
  "game_name": "Lotto 5/35",
- "draw_no": 1091,
- "draw_time": "13:00",
+ "draw_no": 1104,
+ "draw_time": "21:00",
  "rounds": [
   {
    "label": null,
    "main": [
-    7,
-    11,
-    17,
-    25,
-    33
+    6,
+    9,
+    14,
+    16,
+    35
    ],
    "extra": [
-    10
+    8
    ]
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "Giải Độc đắc (5 số + số đặc biệt)",
-   "winners": 0,
-   "prize_per_winner": "6.638.257.500 đồng"
-  },
-  {
-   "tier": "Giải Nhất (5 số)",
-   "winners": 0,
-   "prize_per_winner": "10.000.000 đồng"
-  },
-  {
-   "tier": "Giải Nhì (4 số + số đặc biệt)",
-   "winners": 4,
-   "prize_per_winner": "5.000.000 đồng"
-  },
-  {
-   "tier": "Giải Ba (4 số)",
-   "winners": 74,
-   "prize_per_winner": "500.000 đồng"
-  },
-  {
-   "tier": "Giải Tư (3 số + số đặc biệt)",
-   "winners": 176,
-   "prize_per_winner": "100.000 đồng"
-  },
-  {
-   "tier": "Giải Năm (3 số)",
-   "winners": 1806,
-   "prize_per_winner": "30.000 đồng"
-  },
-  {
-   "tier": "Giải Khuyến khích",
-   "winners": 12309,
-   "prize_per_winner": "10.000 đồng"
-  }
- ],
- "next_draw_date": "2026-12-26",
- "next_draw_time": "21:00",
+ "prize_breakdown": [],
+ "next_draw_date": "2027-01-02",
+ "next_draw_time": "13:00",
  "next_jackpot": null,
  "next_draw_promo": null,
- "jackpot": "6.638.257.500 đồng",
- "jackpot_ty": "≈6,6 tỷ đồng",
+ "jackpot": "22.264.071.500 đồng",
+ "jackpot_ty": "≈22,3 tỷ đồng",
  "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/535",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+ "scraped_at": "official-2027-01-01-vietlott-facebook-verified-page"
 }
