@@ -4,14 +4,14 @@
  "rounds": [
   {
    "main": [
-    15
+    3
    ]
   }
  ],
- "extra_text": "Prime Time 19:30 ET draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
- "session": "prime_time",
+ "extra_text": "Night Owl 23:30 ET draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+ "session": "night_owl",
  "game": "cash-pop-ontario",
  "game_name": "Cash Pop (Ontario)",
  "source_url": "https://lottevo.com/lotteries/ontario-cash-pop-1-15",
- "scraped_at": "2027-01-01T04:39:34+00:00"
+ "scraped_at": "2027-01-01T04:46:46+00:00"
 }

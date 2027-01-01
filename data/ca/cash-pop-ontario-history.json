@@ -5,11 +5,24 @@
   "rounds": [
    {
     "main": [
+     3
+    ]
+   }
+  ],
+  "extra_text": "Night Owl 23:30 ET draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+  "session": "night_owl"
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
      15
     ]
    }
   ],
-  "extra_text": "Prime Time 19:30 ET draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+  "extra_text": "Prime Time 19:30 ET draw",
   "session": "prime_time"
  },
  {
