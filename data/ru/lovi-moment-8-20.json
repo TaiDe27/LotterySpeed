@@ -1,23 +1,23 @@
 {
- "date": "2026-12-31",
- "draw_no": 232,
+ "date": "2027-01-01",
+ "draw_no": 233,
  "game": "lovi-moment-8-20",
  "game_name": "Лови момент",
  "source_url": "https://www.stoloto.ru/lovi_moment/archive",
  "rounds": [
   {
    "main": [
+    1,
     2,
-    8,
-    11,
-    12,
-    13,
-    15,
+    3,
+    4,
+    10,
+    14,
     16,
-    19
+    17
    ],
    "extra": [
-    4
+    1
    ],
    "extra_labels": [
     "Бонус"
@@ -26,5 +26,5 @@
  ],
  "extra_text": "Время тиража: 23:45 (московское время)",
  "next_jackpot": "150 000 ₽",
- "scraped_at": "2026-12-31T21:07:39+00:00"
+ "scraped_at": "2027-01-01T22:07:32+00:00"
 }
