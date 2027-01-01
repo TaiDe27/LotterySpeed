@@ -1,26 +1,26 @@
 {
- "date": "2026-12-31",
- "draw_no": 202612311930,
+ "date": "2027-01-01",
+ "draw_no": 202701011930,
  "game": "quick-10",
  "game_name": "Quick 10",
  "rounds": [
   {
    "main": [
     1,
-    5,
+    2,
+    3,
     6,
+    7,
     10,
-    13,
-    14,
+    12,
     15,
-    16,
-    19,
-    20
+    18,
+    19
    ],
    "extra": []
   }
  ],
  "extra_text": "Draw time: 19:30 CAT",
  "source_url": "https://www.africalotto.co.zw/en/result?controller=result_bonus",
- "scraped_at": "2026-12-31T18:05:16+00:00"
+ "scraped_at": "2027-01-01T18:05:15+00:00"
 }
