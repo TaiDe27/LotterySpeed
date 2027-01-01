@@ -1,7 +1,60 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 28270,
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     6,
+     7,
+     10,
+     11,
+     13,
+     16,
+     18,
+     19,
+     23,
+     24
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 08:45 (московское время)"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 28269,
+  "game": "bezumnoe-kombo-12-24",
+  "game_name": "Безумное комбо",
+  "source_url": "https://www.stoloto.ru/crazycombo/game",
+  "rounds": [
+   {
+    "main": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     13,
+     16,
+     17,
+     18,
+     20,
+     23,
+     24
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 08:15 (московское время)",
+  "next_jackpot": "300 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 28268,
+  "game": "bezumnoe-kombo-12-24",
+  "game_name": "Безумное комбо",
+  "source_url": "https://www.stoloto.ru/crazycombo/game",
   "rounds": [
    {
     "main": [
@@ -20,7 +73,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 07:15 (московское время)"
+  "extra_text": "Время тиража: 07:15 (московское время)",
+  "next_jackpot": "300 000 ₽"
  },
  {
   "date": "2027-01-01",
