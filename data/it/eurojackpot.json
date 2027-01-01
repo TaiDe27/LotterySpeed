@@ -1,21 +1,21 @@
 {
- "date": "2026-12-29",
+ "date": "2027-01-01",
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
- "draw_no": 105,
+ "draw_no": 1,
  "rounds": [
   {
    "label": null,
    "main": [
-    6,
-    7,
-    21,
-    35,
-    47
+    11,
+    20,
+    24,
+    40,
+    49
    ],
    "extra": [
-    4,
-    12
+    2,
+    10
    ],
    "extra_labels": [
     "EuroNumeri",
@@ -24,11 +24,11 @@
   }
  ],
  "prize_breakdown": [],
- "next_draw_date": "2027-01-01",
+ "next_draw_date": "2027-01-05",
  "next_jackpot": null,
  "next_draw_promo": null,
- "acumulado": false,
+ "acumulado": true,
  "jackpot": null,
  "source_url": "https://www.sisal.it/eurojackpot/estrazioni",
- "scraped_at": "2026-12-29T20:00:00+00:00"
+ "scraped_at": "2027-01-01T19:59:38+00:00"
 }

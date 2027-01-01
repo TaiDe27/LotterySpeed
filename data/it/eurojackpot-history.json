@@ -1,5 +1,30 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 1,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     11,
+     20,
+     24,
+     40,
+     49
+    ],
+    "extra": [
+     2,
+     10
+    ],
+    "extra_labels": [
+     "EuroNumeri",
+     "EuroNumeri"
+    ]
+   }
+  ],
+  "jackpot": null
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 105,
   "rounds": [
