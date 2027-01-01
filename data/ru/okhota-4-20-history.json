@@ -1,7 +1,93 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 51170,
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     3,
+     7,
+     10,
+     20
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     1,
+     5,
+     10,
+     20
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 06:55 (московское время)"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 51169,
+  "game": "okhota-4-20",
+  "game_name": "Охота",
+  "source_url": "https://www.stoloto.ru/oxota/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     2,
+     4,
+     16,
+     18
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     1,
+     4,
+     12,
+     19
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 06:25 (московское время)",
+  "next_jackpot": "50 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 51168,
+  "game": "okhota-4-20",
+  "game_name": "Охота",
+  "source_url": "https://www.stoloto.ru/oxota/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     1,
+     4,
+     12,
+     18
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     6,
+     8,
+     14,
+     20
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 06:10 (московское время)",
+  "next_jackpot": "50 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 51167,
+  "game": "okhota-4-20",
+  "game_name": "Охота",
+  "source_url": "https://www.stoloto.ru/oxota/archive",
   "rounds": [
    {
     "label": "Первое поле",
@@ -22,7 +108,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 05:55 (московское время)"
+  "extra_text": "Время тиража: 05:55 (московское время)",
+  "next_jackpot": "50 000 000 ₽"
  },
  {
   "date": "2027-01-01",
