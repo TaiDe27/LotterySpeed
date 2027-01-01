@@ -1,5 +1,28 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     11,
+     20,
+     24,
+     40,
+     49
+    ],
+    "extra": [
+     2,
+     10
+    ],
+    "extra_labels": [
+     "Bónustala",
+     "Bónustala"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
   "rounds": [

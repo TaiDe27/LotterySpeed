@@ -1,20 +1,20 @@
 {
- "date": "2026-12-29",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "eurojackpot",
  "game_name": "EuroJackpot",
  "rounds": [
   {
    "main": [
-    6,
-    7,
-    21,
-    35,
-    47
+    11,
+    20,
+    24,
+    40,
+    49
    ],
    "extra": [
-    4,
-    12
+    2,
+    10
    ],
    "extra_labels": [
     "Bónustala",
@@ -24,6 +24,5 @@
  ],
  "prize_breakdown": [],
  "source_url": "https://www.lotto.is/",
- "devretti": true,
- "scraped_at": "2026-12-30T19:40:00+00:00"
+ "scraped_at": "2027-01-01T19:44:20+00:00"
 }
