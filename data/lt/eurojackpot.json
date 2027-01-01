@@ -1,20 +1,20 @@
 {
- "date": "2026-12-29",
- "draw_no": 975,
+ "date": "2027-01-01",
+ "draw_no": 976,
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
  "rounds": [
   {
    "main": [
-    6,
-    7,
-    21,
-    35,
-    47
+    11,
+    20,
+    24,
+    40,
+    49
    ],
    "extra": [
-    4,
-    12
+    2,
+    10
    ],
    "extra_labels": [
     "Euronumeris",
@@ -23,68 +23,5 @@
   }
  ],
  "source_url": "https://www.lotteryextreme.com/eurojackpot/results",
- "extra_text": "Džokeris: 15447",
- "prize_breakdown": [
-  {
-   "tier": "5 + 2",
-   "winners": 0,
-   "prize_per_winner": "81 100 929,52 €"
-  },
-  {
-   "tier": "5 + 1",
-   "winners": 0,
-   "prize_per_winner": "1 116 813,50 €"
-  },
-  {
-   "tier": "5",
-   "winners": 0,
-   "prize_per_winner": "179 951,60 €"
-  },
-  {
-   "tier": "4 + 2",
-   "winners": 0,
-   "prize_per_winner": "6 493,10 €"
-  },
-  {
-   "tier": "4 + 1",
-   "winners": 5,
-   "prize_per_winner": "292,40 €"
-  },
-  {
-   "tier": "3 + 2",
-   "winners": 10,
-   "prize_per_winner": "180,00 €"
-  },
-  {
-   "tier": "4",
-   "winners": 6,
-   "prize_per_winner": "99,80 €"
-  },
-  {
-   "tier": "2 + 2",
-   "winners": 92,
-   "prize_per_winner": "29,50 €"
-  },
-  {
-   "tier": "3 + 1",
-   "winners": 162,
-   "prize_per_winner": "20,40 €"
-  },
-  {
-   "tier": "3",
-   "winners": 377,
-   "prize_per_winner": "15,50 €"
-  },
-  {
-   "tier": "1 + 2",
-   "winners": 544,
-   "prize_per_winner": "15,00 €"
-  },
-  {
-   "tier": "2 + 1",
-   "winners": 2223,
-   "prize_per_winner": "10,10 €"
-  }
- ],
- "scraped_at": "2027-01-01T03:10:41+00:00"
+ "scraped_at": "2027-01-01T20:51:59+00:00"
 }

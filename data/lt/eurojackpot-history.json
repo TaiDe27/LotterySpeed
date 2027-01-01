@@ -1,5 +1,28 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 976,
+  "rounds": [
+   {
+    "main": [
+     11,
+     20,
+     24,
+     40,
+     49
+    ],
+    "extra": [
+     2,
+     10
+    ],
+    "extra_labels": [
+     "Euronumeris",
+     "Euronumeris"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 975,
   "rounds": [
