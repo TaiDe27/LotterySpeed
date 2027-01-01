@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "salsa-bingo",
  "game_name": "Salsa Bingo",
@@ -7,44 +7,44 @@
   {
    "main": [
     1,
-    6,
-    7,
-    9,
-    11,
-    13,
+    4,
+    5,
     14,
-    20,
-    22,
+    18,
+    21,
     23,
-    24,
     27,
     29,
-    30,
+    31,
+    32,
+    33,
     34,
     37,
     40,
-    44,
+    41,
+    43,
     46,
+    47,
+    51,
     52,
-    53,
-    55,
     56,
-    58,
-    59,
-    67,
-    70,
+    60,
+    63,
+    64,
+    66,
+    69,
     74
    ]
   }
  ],
  "source_url": "https://www.alc.ca/content/alc/en/winning-numbers.html",
- "jackpot": "$38,000",
- "next_jackpot": "$40,000",
+ "jackpot": "$40,000",
+ "next_jackpot": "$42,000",
  "prize_breakdown": [
   {
    "tier": "alsaBingo BigXPlus2orMore",
    "winners": 0,
-   "prize_per_winner": "$38,000"
+   "prize_per_winner": "$40,000"
   },
   {
    "tier": "alsaBingo 4Lines",
@@ -53,7 +53,7 @@
   },
   {
    "tier": "alsaBingo BigXPlus1Line",
-   "winners": 1,
+   "winners": 0,
    "prize_per_winner": "$1,000"
   },
   {
@@ -63,20 +63,20 @@
   },
   {
    "tier": "alsaBingo 3Lines",
-   "winners": 4,
+   "winners": 3,
    "prize_per_winner": "$250"
   },
   {
    "tier": "alsaBingo 2Lines",
-   "winners": 93,
+   "winners": 111,
    "prize_per_winner": "$10"
   },
   {
    "tier": "alsaBingo 1Line",
-   "winners": 1448,
+   "winners": 1759,
    "prize_per_winner": "$0"
   }
  ],
- "extra_text": "Balls in draw order: N44 O74 G52 O70 N37 G56 I27 B14 B01 N40 I24 I22 G59 B09 O67 B06 I20 B11 G53 I23 G55 B07 N34 B13 I30 G58 G46 I29",
- "scraped_at": "2027-01-01T03:52:20+00:00"
+ "extra_text": "Balls in draw order: N41 N32 O63 G47 N43 N37 O64 G51 I18 N34 B05 N40 N33 I27 B04 B14 G60 I21 O69 G46 O66 O74 I23 B01 G56 N31 I29 G52",
+ "scraped_at": "2027-01-01T04:12:44+00:00"
 }

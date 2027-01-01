@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     15,
+     17,
+     28,
+     29,
+     34
+    ]
+   }
+  ],
+  "extra_text": "Cards: Two of Hearts, Four of Hearts, Two of Diamonds, Three of Diamonds, Eight of Diamonds",
+  "jackpot": "$100,000"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
   "rounds": [

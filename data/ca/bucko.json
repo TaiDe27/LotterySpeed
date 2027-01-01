@@ -1,16 +1,16 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "bucko",
  "game_name": "Bucko",
  "rounds": [
   {
    "main": [
-    9,
-    17,
-    19,
-    28,
-    40
+    7,
+    16,
+    29,
+    31,
+    33
    ]
   }
  ],
@@ -25,17 +25,17 @@
   },
   {
    "tier": "ucko Prize 2",
-   "winners": 1,
+   "winners": 3,
    "prize_per_winner": "$100"
   },
   {
    "tier": "ucko Prize 3",
-   "winners": 113,
+   "winners": 144,
    "prize_per_winner": "$3"
   },
   {
    "tier": "ucko Prize 4",
-   "winners": 0,
+   "winners": 1,
    "prize_per_winner": "$1,000"
   },
   {
@@ -45,24 +45,24 @@
   },
   {
    "tier": "ucko Prize 6",
-   "winners": 16,
+   "winners": 9,
    "prize_per_winner": "$20"
   },
   {
    "tier": "ucko Prize 7",
-   "winners": 84,
+   "winners": 92,
    "prize_per_winner": "$5"
   },
   {
    "tier": "ucko Prize 8",
-   "winners": 387,
+   "winners": 425,
    "prize_per_winner": "$1"
   },
   {
    "tier": "ucko Prize 9",
-   "winners": 693,
+   "winners": 755,
    "prize_per_winner": "$0"
   }
  ],
- "scraped_at": "2027-01-01T03:52:20+00:00"
+ "scraped_at": "2027-01-01T04:12:44+00:00"
 }
