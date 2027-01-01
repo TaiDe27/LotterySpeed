@@ -1,27 +1,27 @@
 {
  "date": "2027-01-02",
- "draw_no": 172705,
+ "draw_no": 172708,
  "game": "sportloto-5-36",
  "game_name": "Спортлото «5 из 36»",
  "source_url": "https://www.stoloto.ru/5x36plus/archive",
  "rounds": [
   {
    "main": [
-    2,
-    12,
-    13,
+    6,
     19,
-    20
+    21,
+    25,
+    26
    ],
    "extra": [
-    4
+    2
    ],
    "extra_labels": [
     "Бонус"
    ]
   }
  ],
- "extra_text": "Время тиража: 01:00 (московское время)",
+ "extra_text": "Время тиража: 02:00 (московское время)",
  "next_jackpot": "3 000 000 ₽",
- "scraped_at": "2027-01-01T22:07:34+00:00"
+ "scraped_at": "2027-01-01T23:07:51+00:00"
 }
