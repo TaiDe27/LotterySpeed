@@ -1,21 +1,21 @@
 {
- "date": "2026-12-31",
- "draw_no": 337,
+ "date": "2027-01-01",
+ "draw_no": 340,
  "game": "fortune-11h",
  "game_name": "Loto 5/90 Fortune 11H",
  "rounds": [
   {
    "label": "Gagnants",
    "main": [
-    21,
-    33,
-    62,
-    81,
-    88
+    18,
+    19,
+    26,
+    50,
+    64
    ],
    "extra": []
   }
  ],
  "source_url": "https://lnbloto.bj/results",
- "scraped_at": "2026-12-31T10:48:38+00:00"
+ "scraped_at": "2027-01-01T10:35:17+00:00"
 }
