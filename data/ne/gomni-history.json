@@ -1,7 +1,26 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 4745,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     12,
+     25,
+     49,
+     52,
+     53
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "draw_no": 4744,
+  "game": "gomni",
+  "game_name": "Loto Balsa Gomni",
   "rounds": [
    {
     "label": "Gagnants",
@@ -14,7 +33,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
  },
  {
   "date": "2026-12-17",
