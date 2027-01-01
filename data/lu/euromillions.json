@@ -1,21 +1,21 @@
 {
- "date": "2026-12-29",
- "draw_no": 1977,
+ "date": "2027-01-01",
+ "draw_no": 1978,
  "game": "euromillions",
  "game_name": "EuroMillions",
  "source_url": "https://jeux.loterie.lu/fr-lu/winning-numbers/euromillions.html",
  "rounds": [
   {
    "main": [
-    13,
-    26,
-    35,
-    36,
-    37
+    3,
+    33,
+    37,
+    39,
+    45
    ],
    "extra": [
-    6,
-    10
+    1,
+    8
    ],
    "extra_labels": [
     "Étoile",
@@ -25,15 +25,15 @@
   {
    "label": "Extralux",
    "main": [
-    5,
-    23,
-    35,
-    37,
-    42
+    6,
+    10,
+    14,
+    24,
+    45
    ]
   }
  ],
- "extra_text": "Joker: 039025",
+ "extra_text": "Joker: 877672",
  "prize_breakdown": [
   {
    "tier": "5+2",
@@ -43,65 +43,65 @@
   {
    "tier": "5+1",
    "winners": 2,
-   "prize_per_winner": "266 405,90 €"
+   "prize_per_winner": "310 634,30 €"
   },
   {
    "tier": "5+0",
    "winners": 2,
-   "prize_per_winner": "62 263,40 €"
+   "prize_per_winner": "72 600,30 €"
   },
   {
    "tier": "4+2",
-   "winners": 22,
-   "prize_per_winner": "1 763,00 €"
+   "winners": 28,
+   "prize_per_winner": "1 615,20 €"
   },
   {
    "tier": "4+1",
-   "winners": 472,
-   "prize_per_winner": "151,30 €"
+   "winners": 512,
+   "prize_per_winner": "162,70 €"
   },
   {
    "tier": "3+2",
-   "winners": 1089,
-   "prize_per_winner": "69,30 €"
+   "winners": 1184,
+   "prize_per_winner": "74,30 €"
   },
   {
    "tier": "4+0",
-   "winners": 1095,
-   "prize_per_winner": "48,40 €"
+   "winners": 1264,
+   "prize_per_winner": "48,90 €"
   },
   {
    "tier": "2+2",
-   "winners": 16286,
-   "prize_per_winner": "16,20 €"
+   "winners": 18068,
+   "prize_per_winner": "17,10 €"
   },
   {
    "tier": "3+1",
-   "winners": 22066,
-   "prize_per_winner": "13,40 €"
+   "winners": 24749,
+   "prize_per_winner": "13,90 €"
   },
   {
    "tier": "3+0",
-   "winners": 51358,
-   "prize_per_winner": "10,70 €"
+   "winners": 60549,
+   "prize_per_winner": "10,60 €"
   },
   {
    "tier": "1+2",
-   "winners": 89580,
-   "prize_per_winner": "7,40 €"
+   "winners": 101435,
+   "prize_per_winner": "7,60 €"
   },
   {
    "tier": "2+1",
-   "winners": 334913,
-   "prize_per_winner": "6,20 €"
+   "winners": 376793,
+   "prize_per_winner": "6,50 €"
   },
   {
    "tier": "2+0",
-   "winners": 798207,
-   "prize_per_winner": "4,20 €"
+   "winners": 903097,
+   "prize_per_winner": "4,30 €"
   }
  ],
- "jackpot": "17 000 000,00 €",
- "next_draw_date": "2027-01-01",
- "scraped_at": "2026-12-29T20:35:35+00:00"
+ "jackpot": "25 000 000,00 €",
+ "next_draw_date": "2027-01-05",
+ "scraped_at": "2027-01-01T20:35:33+00:00"
 }
