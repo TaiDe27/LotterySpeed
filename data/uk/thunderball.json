@@ -1,28 +1,81 @@
 {
  "date": "2027-01-01",
  "draw_no": 4036,
- "extra_label": "Thunderball",
- "game": "thunderball",
- "game_name": "Thunderball",
- "jackpot": "£500,000",
- "next_draw_promo": "",
- "prize_breakdown": [],
- "provisional": true,
  "rounds": [
   {
-   "extra": [
-    3
-   ],
    "main": [
     1,
     7,
     17,
     26,
     36
+   ],
+   "extra": [
+    3
    ]
   }
  ],
- "scraped_at": "2027-01-01T20:56:23+00:00",
- "source": "live",
- "source_url": "https://www.youtube.com/watch?v=TrN7LPQemeI"
+ "game": "thunderball",
+ "game_name": "Thunderball",
+ "extra_label": "Thunderball",
+ "jackpot": "£500,000",
+ "prize_breakdown": [
+  {
+   "tier": "Match 5 + Thunderball",
+   "winners": 0,
+   "prize_per_winner": "£0",
+   "prize_fund": "£0"
+  },
+  {
+   "tier": "Match 5",
+   "winners": 4,
+   "prize_per_winner": "£5,000",
+   "prize_fund": "£20,000"
+  },
+  {
+   "tier": "Match 4 + Thunderball",
+   "winners": 24,
+   "prize_per_winner": "£250",
+   "prize_fund": "£6,000"
+  },
+  {
+   "tier": "Match 4",
+   "winners": 316,
+   "prize_per_winner": "£100",
+   "prize_fund": "£31,600"
+  },
+  {
+   "tier": "Match 3 + Thunderball",
+   "winners": 787,
+   "prize_per_winner": "£20",
+   "prize_fund": "£15,740"
+  },
+  {
+   "tier": "Match 3",
+   "winners": 10800,
+   "prize_per_winner": "£10",
+   "prize_fund": "£108,000"
+  },
+  {
+   "tier": "Match 2 + Thunderball",
+   "winners": 9195,
+   "prize_per_winner": "£10",
+   "prize_fund": "£91,950"
+  },
+  {
+   "tier": "Match 1 + Thunderball",
+   "winners": 37010,
+   "prize_per_winner": "£5",
+   "prize_fund": "£185,050"
+  },
+  {
+   "tier": "Match 0 + Thunderball",
+   "winners": 42901,
+   "prize_per_winner": "£3",
+   "prize_fund": "£128,703"
+  }
+ ],
+ "next_draw_promo": "This Saturday £1 could win you £500K",
+ "source_url": "https://www.national-lottery.co.uk/results/thunderball/draw-details?drawNo=4036",
+ "scraped_at": "2027-01-01T21:15:43+00:00"
 }

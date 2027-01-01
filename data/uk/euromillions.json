@@ -1,29 +1,98 @@
 {
  "date": "2027-01-01",
  "draw_no": 2012,
- "extra_label": "Lucky Stars",
- "game": "euromillions",
- "game_name": "EuroMillions",
- "jackpot": "",
- "next_draw_promo": "",
- "prize_breakdown": [],
- "provisional": true,
  "rounds": [
   {
-   "extra": [
-    1,
-    8
-   ],
    "main": [
     3,
     33,
     37,
     39,
     45
+   ],
+   "extra": [
+    1,
+    8
    ]
   }
  ],
- "scraped_at": "2027-01-01T20:56:23+00:00",
- "source": "live",
- "source_url": "https://www.youtube.com/watch?v=yrFtr6uEjqY"
+ "game": "euromillions",
+ "game_name": "EuroMillions",
+ "extra_label": "Lucky Stars",
+ "jackpot": "£24,182,050",
+ "prize_breakdown": [
+  {
+   "tier": "Match 5 + 2 Stars",
+   "winners": 0,
+   "uk_winners": 0,
+   "prize_per_winner": "£0.00",
+   "prize_fund": "£0.00"
+  },
+  {
+   "tier": "Match 5 + 1 Star",
+   "winners": 2,
+   "uk_winners": 0,
+   "prize_per_winner": "£0.00",
+   "prize_fund": "£0.00"
+  },
+  {
+   "tier": "Match 4 + 2 Stars",
+   "winners": 28,
+   "uk_winners": 9,
+   "prize_per_winner": "£1,158.20",
+   "prize_fund": "£10,423.80"
+  },
+  {
+   "tier": "Match 4 + 1 Star",
+   "winners": 512,
+   "uk_winners": 179,
+   "prize_per_winner": "£116.60",
+   "prize_fund": "£20,871.40"
+  },
+  {
+   "tier": "Match 3 + 2 Stars",
+   "winners": 1184,
+   "uk_winners": 404,
+   "prize_per_winner": "£53.30",
+   "prize_fund": "£21,533.20"
+  },
+  {
+   "tier": "Match 2 + 2 Stars",
+   "winners": 18068,
+   "uk_winners": 5866,
+   "prize_per_winner": "£12.20",
+   "prize_fund": "£71,565.20"
+  },
+  {
+   "tier": "Match 3 + 1 Star",
+   "winners": 24749,
+   "uk_winners": 8004,
+   "prize_per_winner": "£10.00",
+   "prize_fund": "£80,040.00"
+  },
+  {
+   "tier": "Match 1 + 2 Stars",
+   "winners": 101435,
+   "uk_winners": 32470,
+   "prize_per_winner": "£5.50",
+   "prize_fund": "£178,585.00"
+  },
+  {
+   "tier": "Match 2 + 1 Star",
+   "winners": 376793,
+   "uk_winners": 121743,
+   "prize_per_winner": "£4.60",
+   "prize_fund": "£560,017.80"
+  },
+  {
+   "tier": "UK Millionaire Maker",
+   "winners": 1,
+   "uk_winners": 1,
+   "prize_per_winner": "£1,000,000.00",
+   "prize_fund": "£1,000,000.00"
+  }
+ ],
+ "next_draw_promo": "This Tuesday £31M",
+ "source_url": "https://www.national-lottery.co.uk/results/euromillions/draw-details?drawNo=2012",
+ "scraped_at": "2027-01-01T21:15:40+00:00"
 }
