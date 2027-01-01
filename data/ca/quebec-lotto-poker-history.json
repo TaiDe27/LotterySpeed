@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     7,
+     15,
+     25,
+     30,
+     36
+    ]
+   }
+  ],
+  "extra_text": "Cards: Two of Hearts, Four of Diamonds, Seven of Spades, Ten of Diamonds, Queen of Hearts · Extra: 5193492",
+  "jackpot": "$100,000"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
   "rounds": [
