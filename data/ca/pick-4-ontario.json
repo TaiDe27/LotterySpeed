@@ -4,17 +4,17 @@
  "rounds": [
   {
    "main": [
-    6,
-    9,
-    4,
-    5
+    8,
+    5,
+    7,
+    6
    ]
   }
  ],
- "extra_text": "Midday draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
- "session": "midday",
+ "extra_text": "Evening draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+ "session": "evening",
  "game": "pick-4-ontario",
  "game_name": "Pick 4 (Ontario)",
  "source_url": "https://lottevo.com/lotteries/ontario-pick-4",
- "scraped_at": "2027-01-01T04:12:44+00:00"
+ "scraped_at": "2027-01-01T04:37:02+00:00"
 }

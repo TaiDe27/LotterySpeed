@@ -1,20 +1,20 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "megadice-lotto",
  "game_name": "MegaDice Lotto",
  "rounds": [
   {
    "main": [
-    1,
-    9,
-    16,
-    17,
-    27,
-    35
+    14,
+    18,
+    20,
+    23,
+    24,
+    25
    ],
    "extra": [
-    15
+    36
    ],
    "extra_labels": [
     "Bonus"
@@ -23,5 +23,5 @@
  ],
  "source_url": "https://lottevo.com/lotteries/ontario-megadice-lotto-6-39",
  "extra_text": "Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
- "scraped_at": "2027-01-01T04:12:44+00:00"
+ "scraped_at": "2027-01-01T04:37:02+00:00"
 }
