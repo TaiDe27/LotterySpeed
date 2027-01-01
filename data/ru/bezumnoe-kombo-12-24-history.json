@@ -1,7 +1,114 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 28286,
+  "rounds": [
+   {
+    "main": [
+     3,
+     6,
+     8,
+     9,
+     10,
+     12,
+     13,
+     16,
+     17,
+     20,
+     22,
+     24
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:15 (московское время)"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 28285,
+  "game": "bezumnoe-kombo-12-24",
+  "game_name": "Безумное комбо",
+  "source_url": "https://www.stoloto.ru/crazycombo/game",
+  "rounds": [
+   {
+    "main": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     14,
+     16,
+     17,
+     18,
+     19,
+     23
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 18:45 (московское время)",
+  "next_jackpot": "300 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 28284,
+  "game": "bezumnoe-kombo-12-24",
+  "game_name": "Безумное комбо",
+  "source_url": "https://www.stoloto.ru/crazycombo/game",
+  "rounds": [
+   {
+    "main": [
+     2,
+     3,
+     4,
+     5,
+     7,
+     9,
+     11,
+     13,
+     16,
+     19,
+     21,
+     23
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 18:15 (московское время)",
+  "next_jackpot": "300 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 28283,
+  "game": "bezumnoe-kombo-12-24",
+  "game_name": "Безумное комбо",
+  "source_url": "https://www.stoloto.ru/crazycombo/game",
+  "rounds": [
+   {
+    "main": [
+     1,
+     4,
+     8,
+     9,
+     10,
+     13,
+     14,
+     17,
+     18,
+     19,
+     23,
+     24
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 17:15 (московское время)",
+  "next_jackpot": "300 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 28282,
+  "game": "bezumnoe-kombo-12-24",
+  "game_name": "Безумное комбо",
+  "source_url": "https://www.stoloto.ru/crazycombo/game",
   "rounds": [
    {
     "main": [
@@ -20,7 +127,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 16:45 (московское время)"
+  "extra_text": "Время тиража: 16:45 (московское время)",
+  "next_jackpot": "300 000 ₽"
  },
  {
   "date": "2027-01-01",

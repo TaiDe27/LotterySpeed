@@ -1,6 +1,147 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 7871,
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     2,
+     6,
+     9,
+     12
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     4,
+     5,
+     6,
+     17
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:50 (московское время)"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 7870,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     4,
+     5,
+     6,
+     15
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     2,
+     4,
+     16,
+     20
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:20 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 7869,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     2,
+     3,
+     8,
+     11
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     6,
+     8,
+     13,
+     17
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 18:50 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 7868,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     9,
+     11,
+     18,
+     20
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     1,
+     5,
+     9,
+     15
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 18:20 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 7867,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     1,
+     2,
+     16,
+     18
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     4,
+     10,
+     17,
+     18
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 17:50 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 7865,
   "rounds": [
    {

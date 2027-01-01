@@ -1,6 +1,92 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 273269,
+  "rounds": [
+   {
+    "main": [
+     4,
+     8,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:55 (московское время) · Тур 1 (номер билета): 152366013"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 273268,
+  "game": "top-3",
+  "game_name": "Топ-3",
+  "source_url": "https://www.stoloto.ru/top3/archive",
+  "rounds": [
+   {
+    "main": [
+     4,
+     7,
+     3
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:25 (московское время) · Тур 1 (номер билета): 273118451",
+  "next_jackpot": "10 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 273267,
+  "game": "top-3",
+  "game_name": "Топ-3",
+  "source_url": "https://www.stoloto.ru/top3/archive",
+  "rounds": [
+   {
+    "main": [
+     0,
+     6,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 18:55 (московское время) · Тур 1 (номер билета): 275987189",
+  "next_jackpot": "10 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 273266,
+  "game": "top-3",
+  "game_name": "Топ-3",
+  "source_url": "https://www.stoloto.ru/top3/archive",
+  "rounds": [
+   {
+    "main": [
+     1,
+     1,
+     5
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 18:25 (московское время) · Тур 1 (номер билета): 496655129",
+  "next_jackpot": "10 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 273265,
+  "game": "top-3",
+  "game_name": "Топ-3",
+  "source_url": "https://www.stoloto.ru/top3/archive",
+  "rounds": [
+   {
+    "main": [
+     0,
+     2,
+     2
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 17:55 (московское время) · Тур 1 (номер билета): 384059652",
+  "next_jackpot": "10 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 273263,
   "rounds": [
    {
