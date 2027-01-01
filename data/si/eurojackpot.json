@@ -1,20 +1,20 @@
 {
- "date": "2026-12-29",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
  "rounds": [
   {
    "main": [
-    6,
-    7,
-    21,
-    35,
-    47
+    11,
+    20,
+    24,
+    40,
+    49
    ],
    "extra": [
-    4,
-    12
+    2,
+    10
    ],
    "extra_labels": [
     "Dodatna številka",
@@ -30,61 +30,61 @@
   },
   {
    "tier": "5+1",
-   "winners": 2,
-   "prize_per_winner": "1.116.813,50 €"
+   "winners": 1,
+   "prize_per_winner": "3.047.333,00 €"
   },
   {
    "tier": "5+0",
-   "winners": 7,
-   "prize_per_winner": "179.951,60 €"
+   "winners": 10,
+   "prize_per_winner": "171.855,40 €"
   },
   {
    "tier": "4+2",
-   "winners": 32,
-   "prize_per_winner": "6.493,10 €"
+   "winners": 47,
+   "prize_per_winner": "6.031,30 €"
   },
   {
    "tier": "4+1",
-   "winners": 888,
-   "prize_per_winner": "292,40 €"
+   "winners": 966,
+   "prize_per_winner": "366,80 €"
   },
   {
    "tier": "3+2",
-   "winners": 1587,
-   "prize_per_winner": "180,00 €"
+   "winners": 2321,
+   "prize_per_winner": "167,90 €"
   },
   {
    "tier": "4+0",
-   "winners": 2081,
-   "prize_per_winner": "99,80 €"
+   "winners": 2412,
+   "prize_per_winner": "117,50 €"
   },
   {
    "tier": "2+2",
-   "winners": 22429,
-   "prize_per_winner": "29,50 €"
+   "winners": 34627,
+   "prize_per_winner": "26,00 €"
   },
   {
    "tier": "3+1",
-   "winners": 36147,
-   "prize_per_winner": "20,40 €"
+   "winners": 45804,
+   "prize_per_winner": "22,00 €"
   },
   {
    "tier": "3+0",
-   "winners": 90289,
-   "prize_per_winner": "15,50 €"
+   "winners": 121209,
+   "prize_per_winner": "15,70 €"
   },
   {
    "tier": "1+2",
-   "winners": 116294,
-   "prize_per_winner": "15,00 €"
+   "winners": 186161,
+   "prize_per_winner": "12,80 €"
   },
   {
    "tier": "2+1",
-   "winners": 519470,
-   "prize_per_winner": "10,10 €"
+   "winners": 676004,
+   "prize_per_winner": "10,60 €"
   }
  ],
  "source_url": "https://www.loterija.si/eurojackpot/rezultati",
  "devretti": true,
- "scraped_at": "2026-12-31T01:40:19+00:00"
+ "scraped_at": "2027-01-01T19:22:05+00:00"
 }
