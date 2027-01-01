@@ -1,7 +1,122 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 191082,
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     9,
+     10,
+     14,
+     16,
+     17,
+     19
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 03:05 (московское время)"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 191081,
+  "game": "rapido-start-8-20",
+  "game_name": "Рапидо Старт",
+  "source_url": "https://www.stoloto.ru/rapido2/archive",
+  "rounds": [
+   {
+    "main": [
+     4,
+     7,
+     10,
+     13,
+     14,
+     15,
+     17,
+     19
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 02:35 (московское время)",
+  "next_jackpot": "1 439 710 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 191080,
+  "game": "rapido-start-8-20",
+  "game_name": "Рапидо Старт",
+  "source_url": "https://www.stoloto.ru/rapido2/archive",
+  "rounds": [
+   {
+    "main": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     16
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 02:05 (московское время)",
+  "next_jackpot": "1 436 870 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 191079,
+  "game": "rapido-start-8-20",
+  "game_name": "Рапидо Старт",
+  "source_url": "https://www.stoloto.ru/rapido2/archive",
+  "rounds": [
+   {
+    "main": [
+     4,
+     6,
+     7,
+     9,
+     14,
+     15,
+     17,
+     18
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 01:35 (московское время)",
+  "next_jackpot": "1 432 285 ₽"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 191078,
+  "game": "rapido-start-8-20",
+  "game_name": "Рапидо Старт",
+  "source_url": "https://www.stoloto.ru/rapido2/archive",
   "rounds": [
    {
     "main": [
@@ -22,7 +137,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 01:05 (московское время)"
+  "extra_text": "Время тиража: 01:05 (московское время)",
+  "next_jackpot": "1 419 680 ₽"
  },
  {
   "date": "2027-01-01",
