@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     6,
+     9,
+     4,
+     5
+    ]
+   }
+  ],
+  "extra_text": "Midday draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+  "session": "midday"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
   "rounds": [
@@ -12,7 +28,7 @@
     ]
    }
   ],
-  "extra_text": "Evening draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+  "extra_text": "Evening draw",
   "session": "evening"
  },
  {

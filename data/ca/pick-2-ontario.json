@@ -1,18 +1,18 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "rounds": [
   {
    "main": [
-    8,
-    7
+    3,
+    6
    ]
   }
  ],
- "extra_text": "Evening draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
- "session": "evening",
+ "extra_text": "Midday draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+ "session": "midday",
  "game": "pick-2-ontario",
  "game_name": "Pick 2 (Ontario)",
  "source_url": "https://lottevo.com/lotteries/ontario-pick-2",
- "scraped_at": "2026-12-31T12:02:45+00:00"
+ "scraped_at": "2027-01-01T03:36:54+00:00"
 }
