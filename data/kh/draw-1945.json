@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "draw-1945",
  "game_name": "Khmer Lottery 19:45 Draw",
@@ -7,44 +7,44 @@
   {
    "label": "Prize A",
    "main": [
-    3,
-    8,
-    8,
-    7,
-    6
+    6,
+    6,
+    5,
+    2,
+    3
    ]
   },
   {
    "label": "Prize B",
    "main": [
+    3,
     6,
-    8,
-    0,
-    8,
-    8
+    3,
+    5,
+    3
    ]
   },
   {
    "label": "Prize C",
    "main": [
-    0,
-    4,
+    1,
     2,
+    9,
     5,
-    8
+    3
    ]
   },
   {
    "label": "Prize D",
    "main": [
+    7,
+    9,
     1,
-    6,
-    6,
-    0,
-    4
+    3,
+    3
    ]
   }
  ],
  "source_url": "https://khmerlottery.net/",
- "scraped_at": "2026-12-31T12:53:47+00:00"
+ "scraped_at": "2027-01-01T12:51:33+00:00"
 }
