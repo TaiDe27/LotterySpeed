@@ -1,22 +1,22 @@
 {
- "date": "2026-12-31",
- "draw_no": 1436,
+ "date": "2027-01-01",
+ "draw_no": 1437,
  "game": "udacha-na-sdachu-6-36",
  "game_name": "Удача на сдачу",
  "source_url": "https://www.stoloto.ru/udachanasdachu/archive",
  "rounds": [
   {
    "main": [
-    4,
+    2,
     7,
-    13,
-    20,
-    22,
-    32
+    11,
+    15,
+    16,
+    28
    ]
   }
  ],
  "extra_text": "Время тиража: 21:00 (московское время)",
- "next_jackpot": "398 094 ₽",
- "scraped_at": "2026-12-31T19:07:37+00:00"
+ "next_jackpot": "408 390 ₽",
+ "scraped_at": "2027-01-01T19:07:07+00:00"
 }

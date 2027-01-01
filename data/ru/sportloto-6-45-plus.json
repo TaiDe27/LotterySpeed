@@ -1,28 +1,28 @@
 {
  "date": "2027-01-01",
- "draw_no": 14198,
+ "draw_no": 14204,
  "game": "sportloto-6-45-plus",
  "game_name": "Спортлото «6 из 45» Плюс",
  "source_url": "https://www.stoloto.ru/6x45plus/archive",
  "rounds": [
   {
    "main": [
+    1,
     5,
-    17,
-    20,
-    27,
-    28,
-    36
+    7,
+    10,
+    30,
+    39
    ],
    "extra": [
-    4
+    2
    ],
    "extra_labels": [
     "Бонус"
    ]
   }
  ],
- "extra_text": "Время тиража: 19:45 (московское время)",
+ "extra_text": "Время тиража: 22:00 (московское время)",
  "next_jackpot": "30 000 000 ₽",
- "scraped_at": "2027-01-01T17:08:07+00:00"
+ "scraped_at": "2027-01-01T19:07:07+00:00"
 }
