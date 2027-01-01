@@ -1,43 +1,43 @@
 {
- "date": "2026-12-29",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "loto-vert",
  "game_name": "Loto Vert",
  "rounds": [
   {
    "main": [
-    4,
+    3,
     5,
+    7,
     9,
-    13,
-    14,
-    23,
-    28
+    12,
+    16,
+    24
    ]
   }
  ],
  "prize_breakdown": [
   {
    "tier": "7 of 7",
-   "winners": 0,
-   "prize_per_winner": "Rs 0.00"
+   "winners": 1,
+   "prize_per_winner": "Rs 3,000,000.00"
   },
   {
    "tier": "6 of 7",
-   "winners": 19,
-   "prize_per_winner": "Rs 157,895.00"
+   "winners": 24,
+   "prize_per_winner": "Rs 7,049.00"
   },
   {
    "tier": "5 of 7",
-   "winners": 735,
-   "prize_per_winner": "Rs 710.00"
+   "winners": 813,
+   "prize_per_winner": "Rs 572.00"
   },
   {
    "tier": "4 of 7",
-   "winners": 8027,
+   "winners": 7525,
    "prize_per_winner": "Rs 100.00"
   }
  ],
  "source_url": "https://www.lottotech.mu/lotovert/",
- "scraped_at": "2026-12-30T15:24:25+00:00"
+ "scraped_at": "2027-01-01T16:03:21+00:00"
 }
