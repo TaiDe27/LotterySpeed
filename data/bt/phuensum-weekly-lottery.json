@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "draw_no": 63,
+ "date": "2027-01-01",
+ "draw_no": 64,
  "game": "phuensum-weekly-lottery",
  "game_name": "Phuensum Weekly Lottery",
  "rounds": [
@@ -8,9 +8,9 @@
    "label": "1st Prize",
    "main": [
     1,
+    4,
     5,
-    2,
-    7,
+    4,
     5,
     8
    ]
@@ -19,26 +19,26 @@
    "label": "2nd Prize",
    "main": [
     1,
-    1,
+    8,
+    5,
     6,
-    6,
-    2,
-    7
+    0,
+    8
    ]
   },
   {
    "label": "3rd Prize",
    "main": [
     1,
+    9,
     7,
-    1,
+    5,
     8,
-    8,
-    4
+    8
    ]
   }
  ],
- "extra_text": "Winning ticket numbers above. 4th Prize last 4 digits: 0015, 0078, 0417, 2829, 3789, 5328, 5964, 5996, 6963, 7241. 5th Prize last 3 digits: 041, 043, 053, 217, 219, 323, 327, 463, 491, 511, 602, 609, 651, 655, 748, 843, 845, 911, 919, 987. 6th Prize last 3 digits: 011, 013, 014, 055, 070, 086, 142, 161, 183, 189, 218, 250, 277, 311, 319, 337, 362, 363, 382, 389, 403, 454, 460, 481, 485, 496, 498, 520, 538, 552, 556, 708, 728, 745, 751, 752, 773, 781, 782, 799, 817, 822, 830, 838, 870, 947, 965, 983, 989, 997.",
+ "extra_text": "Winning ticket numbers above. 4th Prize last 4 digits: 0458, 0723, 2883, 3353, 3979, 4061, 4753, 7783, 8351, 8776. 5th Prize last 3 digits: 002, 016, 083, 101, 104, 124, 197, 226, 267, 285, 422, 469, 694, 778, 785, 855, 859, 874, 886, 916. 6th Prize last 3 digits: 092, 093, 110, 136, 140, 141, 154, 170, 216, 224, 261, 274, 294, 322, 332, 351, 355, 388, 425, 454, 493, 497, 513, 573, 580, 614, 640, 649, 664, 696, 699, 706, 709, 711, 718, 746, 752, 754, 782, 852, 862, 879, 892, 902, 914, 918, 957, 960, 979, 995.",
  "prize_breakdown": [
   {
    "tier": "1st Prize (all 6 digits)",
@@ -71,5 +71,5 @@
    "prize_per_winner": "Nu. 300"
   }
  ],
- "source_url": "https://corporate.bll.bt/downloads/lottery/1798196336Draw63.pdf"
+ "source_url": "https://corporate.bll.bt/downloads/lottery/1798801319PWL0064.pdf"
 }
