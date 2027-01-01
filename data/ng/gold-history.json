@@ -1,5 +1,43 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_time": "15:45",
+  "winning": [
+   84,
+   53,
+   31,
+   57,
+   42
+  ],
+  "machine": [
+   10,
+   45,
+   7,
+   16,
+   5
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     84,
+     53,
+     31,
+     57,
+     42
+    ],
+    "extra": [
+     10,
+     45,
+     7,
+     16,
+     5
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/gold-lotto"
+ },
+ {
   "date": "2026-12-29",
   "draw_time": "09:45",
   "winning": [

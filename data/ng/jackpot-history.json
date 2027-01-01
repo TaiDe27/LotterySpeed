@@ -1,5 +1,43 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_time": "20:15",
+  "winning": [
+   69,
+   54,
+   23,
+   62,
+   24
+  ],
+  "machine": [
+   29,
+   43,
+   4,
+   65,
+   84
+  ],
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     69,
+     54,
+     23,
+     62,
+     24
+    ],
+    "extra": [
+     29,
+     43,
+     4,
+     65,
+     84
+    ]
+   }
+  ],
+  "source_url": "https://babaijebu.live/jackpot-lotto"
+ },
+ {
   "date": "2026-12-29",
   "draw_time": "15:45",
   "winning": [
