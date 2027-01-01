@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "lotto-5-90",
  "game_name": "InteGo! Lotto 5/90",
@@ -7,14 +7,15 @@
  "rounds": [
   {
    "main": [
-    26,
-    48,
-    56,
-    67,
-    69
+    22,
+    38,
+    44,
+    63,
+    76
    ]
   }
  ],
- "extra_text": "Draw name: Ongera",
- "scraped_at": "2026-12-31T17:55:30+00:00"
+ "extra_text": "Draw name: Itemo",
+ "next_draw_date": "2027-01-02",
+ "scraped_at": "2027-01-01T17:45:29+00:00"
 }

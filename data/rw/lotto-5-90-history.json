@@ -1,7 +1,26 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     22,
+     38,
+     44,
+     63,
+     76
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Itemo"
+ },
+ {
   "date": "2026-12-31",
   "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
   "rounds": [
    {
     "main": [
