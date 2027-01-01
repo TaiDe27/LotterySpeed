@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 249,
+  "rounds": [
+   {
+    "main": [
+     5,
+     3,
+     2,
+     6,
+     7,
+     2
+    ],
+    "extra": []
+   }
+  ],
+  "provisional": true,
+  "game": "colorloto",
+  "game_name": "ColorLOTO",
+  "source_url": "https://www.facebook.com/BalotoRevancha/videos/1494331819352434/",
+  "extra_text": "Colores: 5 blanco, 3 rojo, 2 blanco, 6 azul, 7 negro, 2 amarillo"
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 248,
   "rounds": [
