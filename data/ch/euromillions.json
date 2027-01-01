@@ -1,20 +1,20 @@
 {
- "date": "2026-12-29",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "euromillions",
  "game_name": "EuroMillions",
  "rounds": [
   {
    "main": [
-    13,
-    26,
-    35,
-    36,
-    37
+    3,
+    33,
+    37,
+    39,
+    45
    ],
    "extra": [
-    6,
-    10
+    1,
+    8
    ],
    "extra_labels": [
     "Sterne",
@@ -31,66 +31,66 @@
   {
    "tier": "5 + 1 Sterne",
    "winners": 2,
-   "prize_per_winner": "CHF 246'441.45"
+   "prize_per_winner": "CHF 285'966.85"
   },
   {
    "tier": "5",
    "winners": 2,
-   "prize_per_winner": "CHF 57'597.45"
+   "prize_per_winner": "CHF 66'835.15"
   },
   {
    "tier": "4 + 2 Sterne",
-   "winners": 22,
-   "prize_per_winner": "CHF 1'630.95"
+   "winners": 28,
+   "prize_per_winner": "CHF 3'346.60"
   },
   {
    "tier": "4 + 1 Sterne",
-   "winners": 472,
-   "prize_per_winner": "CHF 325.60"
+   "winners": 512,
+   "prize_per_winner": "CHF 337.15"
   },
   {
    "tier": "3 + 2 Sterne",
-   "winners": 1089,
-   "prize_per_winner": "CHF 149.20"
+   "winners": 1184,
+   "prize_per_winner": "CHF 154.10"
   },
   {
    "tier": "4",
-   "winners": 1095,
-   "prize_per_winner": "CHF 104.25"
+   "winners": 1264,
+   "prize_per_winner": "CHF 101.45"
   },
   {
    "tier": "2 + 2 Sterne",
-   "winners": 16286,
-   "prize_per_winner": "CHF 35.05"
+   "winners": 18068,
+   "prize_per_winner": "CHF 35.50"
   },
   {
    "tier": "3 + 1 Sterne",
-   "winners": 22066,
-   "prize_per_winner": "CHF 28.85"
+   "winners": 24749,
+   "prize_per_winner": "CHF 28.90"
   },
   {
    "tier": "3",
-   "winners": 51358,
-   "prize_per_winner": "CHF 23.10"
+   "winners": 60549,
+   "prize_per_winner": "CHF 22.00"
   },
   {
    "tier": "1 + 2 Sterne",
-   "winners": 89580,
-   "prize_per_winner": "CHF 16.05"
+   "winners": 101435,
+   "prize_per_winner": "CHF 15.90"
   },
   {
    "tier": "2 + 1 Sterne",
-   "winners": 334913,
+   "winners": 376793,
    "prize_per_winner": "CHF 13.50"
   },
   {
    "tier": "2",
-   "winners": 798207,
-   "prize_per_winner": "CHF 9.15"
+   "winners": 903097,
+   "prize_per_winner": "CHF 9.05"
   }
  ],
  "source_url": "https://www.swisslos.ch/de/euromillions/information/gewinnzahlen/gewinnzahlen-quoten.html",
- "next_jackpot": "CHF 23'000'000",
+ "next_jackpot": "CHF 34'000'000",
  "devretti": true,
- "scraped_at": "2026-12-31T20:40:19+00:00"
+ "scraped_at": "2027-01-01T21:00:13+00:00"
 }
