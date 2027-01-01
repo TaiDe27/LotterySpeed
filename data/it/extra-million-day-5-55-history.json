@@ -1,5 +1,24 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 1,
+  "rounds": [
+   {
+    "label": "Extra",
+    "main": [
+     6,
+     7,
+     29,
+     34,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "100.000,00 €",
+  "extra_text": "Estrazione delle 13:00 · Numeri MillionDay: 04 05 23 32 38"
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 730,
   "rounds": [

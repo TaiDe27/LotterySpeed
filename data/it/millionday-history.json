@@ -1,5 +1,35 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 1,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     4,
+     5,
+     23,
+     32,
+     38
+    ],
+    "extra": []
+   },
+   {
+    "label": "Extra",
+    "main": [
+     6,
+     7,
+     29,
+     34,
+     41
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "1.000.000,00 €",
+  "extra_text": "Estrazione delle 13:00"
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 730,
   "rounds": [
