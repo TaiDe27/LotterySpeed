@@ -1,25 +1,27 @@
 {
- "date": "2026-12-29",
- "draw_no": 1785,
+ "date": "2027-01-01",
+ "draw_no": 1786,
  "game": "powerball-xtra",
  "game_name": "PowerBall XTRA",
  "rounds": [
   {
    "main": [
-    27,
+    2,
+    3,
+    21,
     30,
-    34,
-    41,
-    44
+    36
    ],
    "extra": [
-    4
+    7
    ],
    "extra_labels": [
     "PowerBall"
    ]
   }
  ],
- "source_url": "https://www.lottery.co.za/powerball-xtra/results",
- "scraped_at": "2026-12-31T20:01:35+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=Xav4Bw4qBBQ",
+ "scraped_at": "2027-01-01T19:46:01+00:00"
 }
