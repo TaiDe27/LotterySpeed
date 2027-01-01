@@ -23,8 +23,40 @@
    ]
   }
  ],
- "provisional": true,
- "source": "live",
- "source_url": "https://www.youtube.com/watch?v=NH5s55aOZJs",
- "scraped_at": "2027-01-01T10:29:33+00:00"
+ "prize_breakdown": [
+  {
+   "tier": "Division 1 — 6 Winning Numbers",
+   "winners": 1,
+   "prize_per_winner": "$1,000,000.00"
+  },
+  {
+   "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+   "winners": 13,
+   "prize_per_winner": "$2,902.80"
+  },
+  {
+   "tier": "Division 3 — 5 Winning Numbers",
+   "winners": 119,
+   "prize_per_winner": "$490.75"
+  },
+  {
+   "tier": "Division 4 — 4 Winning Numbers",
+   "winners": 6296,
+   "prize_per_winner": "$26.40"
+  },
+  {
+   "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+   "winners": 13656,
+   "prize_per_winner": "$17.30"
+  },
+  {
+   "tier": "Division 6 — 1 or 2 Winning Numbers + 2 Supplementary Numbers",
+   "winners": 25973,
+   "prize_per_winner": "$15.40"
+  }
+ ],
+ "source_url": "https://www.lotterywest.wa.gov.au/results",
+ "next_jackpot": "$1 million",
+ "next_draw_date": "2027-01-04",
+ "scraped_at": "2027-01-01T10:35:46+00:00"
 }
