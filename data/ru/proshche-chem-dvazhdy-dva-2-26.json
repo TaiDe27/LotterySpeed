@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "draw_no": 348572,
+ "draw_no": 348576,
  "game": "proshche-chem-dvazhdy-dva-2-26",
  "game_name": "Проще, чем дважды два",
  "source_url": "https://www.stoloto.ru/dvazhdydva/archive",
@@ -9,18 +9,18 @@
    "label": "Первое поле",
    "main": [
     7,
-    15
+    24
    ]
   },
   {
    "label": "Второе поле",
    "main": [
-    20,
-    25
+    9,
+    26
    ]
   }
  ],
- "extra_text": "Время тиража: 08:57 (московское время)",
+ "extra_text": "Время тиража: 09:57 (московское время)",
  "next_jackpot": "100 000 ₽",
- "scraped_at": "2027-01-01T06:07:31+00:00"
+ "scraped_at": "2027-01-01T07:06:14+00:00"
 }
