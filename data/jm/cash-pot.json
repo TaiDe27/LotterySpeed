@@ -1,46 +1,46 @@
 {
- "date": "2026-12-30",
- "draw_no": 38998,
+ "date": "2026-12-31",
+ "draw_no": 39004,
  "game": "cash-pot",
  "game_name": "Cash Pot",
  "rounds": [
   {
    "label": "Early Bird 8:30 AM",
    "main": [
-    21
+    14
    ]
   },
   {
    "label": "Morning 10:30 AM",
    "main": [
-    36
+    31
    ]
   },
   {
    "label": "Midday 1:00 PM",
    "main": [
-    21
+    10
    ]
   },
   {
    "label": "Mid-Afternoon 3:00 PM",
    "main": [
-    31
+    10
    ]
   },
   {
    "label": "Drivetime 5:00 PM",
    "main": [
-    13
+    27
    ]
   },
   {
    "label": "Evening 8:25 PM",
    "main": [
-    28
+    29
    ]
   }
  ],
  "source_url": "https://supremeventures.com/latest-results/",
- "scraped_at": "2026-12-31T04:12:11+00:00"
+ "scraped_at": "2027-01-01T02:56:08+00:00"
 }
