@@ -1,7 +1,33 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 27853,
+  "rounds": [
+   {
+    "label": "Evening 7:00 p.m.",
+    "main": [
+     31
+    ]
+   },
+   {
+    "label": "Play Whe Jackpot numbers",
+    "main": [
+     8,
+     10,
+     19,
+     21,
+     31
+    ]
+   }
+  ],
+  "extra_text": "Mega Mixx: MU"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 27852,
+  "game": "play-whe",
+  "game_name": "Play Whe",
+  "source_url": "https://www.nlcbgames.com/",
   "rounds": [
    {
     "label": "Afternoon 4:00 p.m.",
@@ -20,7 +46,8 @@
     ]
    }
   ],
-  "extra_text": "Mega Mixx: MU"
+  "extra_text": "Mega Mixx: MU",
+  "next_jackpot": "TT$44,741.18"
  },
  {
   "date": "2027-01-01",

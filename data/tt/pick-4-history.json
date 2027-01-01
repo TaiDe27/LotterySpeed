@@ -1,7 +1,25 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 16245,
+  "rounds": [
+   {
+    "label": "Evening 7:00 p.m.",
+    "main": [
+     6,
+     8,
+     7,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 16244,
+  "game": "pick-4",
+  "game_name": "Pick 4",
+  "source_url": "https://www.nlcbgames.com/",
   "rounds": [
    {
     "label": "Afternoon 4:00 p.m.",

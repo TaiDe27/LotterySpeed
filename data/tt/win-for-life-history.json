@@ -1,7 +1,32 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 494,
+  "rounds": [
+   {
+    "main": [
+     5,
+     9,
+     14,
+     18,
+     19,
+     24
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Cash Ball"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 493,
+  "game": "win-for-life",
+  "game_name": "Win for Life",
+  "source_url": "https://www.nlcbgames.com/",
   "rounds": [
    {
     "main": [
