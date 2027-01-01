@@ -1,21 +1,21 @@
 {
- "date": "2026-12-29",
- "draw_no": 259,
+ "date": "2027-01-01",
+ "draw_no": 727,
  "game": "eurojackpot",
  "source_url": "https://www.svenskaspel.se/eurojackpot/resultat",
  "game_name": "Eurojackpot",
  "rounds": [
   {
    "main": [
-    6,
-    7,
-    21,
-    35,
-    47
+    11,
+    20,
+    24,
+    40,
+    49
    ],
    "extra": [
-    4,
-    12
+    2,
+    10
    ],
    "extra_labels": [
     "Stjärnnummer",
@@ -32,58 +32,58 @@
   {
    "tier": "5 rätt + 1",
    "winners": 0,
-   "prize_per_winner": "12 634 511 kr"
+   "prize_per_winner": "34 442 481 kr"
   },
   {
    "tier": "5 rätt",
-   "winners": 0,
-   "prize_per_winner": "2 035 792 kr"
+   "winners": 1,
+   "prize_per_winner": "3 316 186 kr"
   },
   {
    "tier": "4 rätt + 2",
    "winners": 3,
-   "prize_per_winner": "140 298 kr"
+   "prize_per_winner": "169 473 kr"
   },
   {
    "tier": "4 rätt + 1",
-   "winners": 60,
-   "prize_per_winner": "9 384 kr"
+   "winners": 62,
+   "prize_per_winner": "13 058 kr"
   },
   {
    "tier": "3 rätt + 2",
-   "winners": 174,
-   "prize_per_winner": "3 922 kr"
+   "winners": 150,
+   "prize_per_winner": "5 213 kr"
   },
   {
    "tier": "4 rätt",
-   "winners": 129,
-   "prize_per_winner": "2 683 kr"
+   "winners": 172,
+   "prize_per_winner": "3 094 kr"
   },
   {
    "tier": "2 rätt + 2",
-   "winners": 1638,
-   "prize_per_winner": "333 kr"
+   "winners": 2244,
+   "prize_per_winner": "293 kr"
   },
   {
    "tier": "3 rätt + 1",
-   "winners": 2433,
-   "prize_per_winner": "230 kr"
+   "winners": 3072,
+   "prize_per_winner": "248 kr"
   },
   {
    "tier": "3 rätt",
-   "winners": 5935,
-   "prize_per_winner": "175 kr"
+   "winners": 7691,
+   "prize_per_winner": "177 kr"
   },
   {
    "tier": "1 rätt + 2",
-   "winners": 7683,
-   "prize_per_winner": "169 kr"
+   "winners": 12102,
+   "prize_per_winner": "144 kr"
   },
   {
    "tier": "2 rätt + 1",
-   "winners": 32803,
-   "prize_per_winner": "114 kr"
+   "winners": 45083,
+   "prize_per_winner": "119 kr"
   }
  ],
- "scraped_at": "2026-12-29T19:35:52+00:00"
+ "scraped_at": "2027-01-01T19:15:45+00:00"
 }
