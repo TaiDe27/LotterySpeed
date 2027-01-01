@@ -1,25 +1,25 @@
 {
- "date": "2026-12-30",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "loto",
  "game_name": "Loto",
  "prize_breakdown": [],
  "source_url": "https://www.tipos.sk/loterie/loto",
- "next_draw_date": "2027-01-01",
+ "next_draw_date": "2027-01-03",
  "next_jackpot": "500 000 €",
  "rounds": [
   {
    "label": "1. ťah",
    "main": [
-    5,
-    17,
-    23,
-    29,
-    41,
-    47
+    14,
+    21,
+    25,
+    26,
+    38,
+    44
    ],
    "extra": [
-    34
+    20
    ],
    "extra_labels": [
     "Dodatkové číslo"
@@ -28,21 +28,21 @@
   {
    "label": "2. ťah",
    "main": [
-    9,
-    20,
+    10,
+    11,
     23,
-    25,
-    39,
-    45
+    30,
+    48,
+    49
    ],
    "extra": [
-    48
+    37
    ],
    "extra_labels": [
     "Dodatkové číslo"
    ]
   }
  ],
- "extra_text": "JOKER: 1 6 4 2 0 5",
- "scraped_at": "2027-01-01T17:40:32+00:00"
+ "extra_text": "JOKER: 7 6 3 1 5 4",
+ "scraped_at": "2027-01-01T18:00:10+00:00"
 }
