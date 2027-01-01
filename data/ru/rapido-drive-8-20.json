@@ -1,30 +1,30 @@
 {
  "date": "2027-01-01",
- "draw_no": 29751,
+ "draw_no": 29753,
  "game": "rapido-drive-8-20",
  "game_name": "Рапидо Драйв",
  "source_url": "https://www.stoloto.ru/rapidodrive/archive",
  "rounds": [
   {
    "main": [
-    1,
-    3,
-    10,
+    2,
+    4,
+    6,
+    8,
     11,
-    13,
-    14,
-    19,
+    12,
+    17,
     20
    ],
    "extra": [
-    2
+    1
    ],
    "extra_labels": [
     "Бонус"
    ]
   }
  ],
- "extra_text": "Время тиража: 02:40 (московское время)",
- "next_jackpot": "1 255 245 ₽",
- "scraped_at": "2027-01-01T00:07:36+00:00"
+ "extra_text": "Время тиража: 03:40 (московское время)",
+ "next_jackpot": "1 264 800 ₽",
+ "scraped_at": "2027-01-01T01:07:31+00:00"
 }
