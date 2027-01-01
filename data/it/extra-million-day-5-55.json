@@ -2,27 +2,27 @@
  "date": "2027-01-01",
  "game": "extra-million-day-5-55",
  "game_name": "Extra MillionDay",
- "draw_no": 1,
+ "draw_no": 2,
  "rounds": [
   {
    "label": "Extra",
    "main": [
-    6,
-    7,
-    29,
-    34,
-    41
+    10,
+    22,
+    25,
+    30,
+    38
    ],
    "extra": []
   }
  ],
  "prize_breakdown": [],
- "next_draw_date": "2027-01-01",
+ "next_draw_date": "2027-01-02",
  "next_jackpot": "100.000,00 €",
  "next_draw_promo": null,
  "acumulado": false,
  "jackpot": "100.000,00 €",
  "source_url": "https://www.lotto-italia.it/millionday/come-giocare/extra-millionday",
- "extra_text": "Estrazione delle 13:00 · Numeri MillionDay: 04 05 23 32 38",
- "scraped_at": "2027-01-01T18:57:43+00:00"
+ "extra_text": "Estrazione delle 20:30 · Numeri MillionDay: 02 07 14 36 47",
+ "scraped_at": "2027-01-01T19:35:35+00:00"
 }
