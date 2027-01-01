@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 8818,
+  "rounds": [
+   {
+    "main": [
+     4,
+     15,
+     21,
+     23,
+     25,
+     30
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Papildomas"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 8817,
   "rounds": [

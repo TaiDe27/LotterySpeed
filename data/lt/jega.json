@@ -1,20 +1,20 @@
 {
- "date": "2026-12-30",
- "draw_no": 8817,
+ "date": "2026-12-31",
+ "draw_no": 8818,
  "game": "jega",
  "game_name": "Jėga",
  "rounds": [
   {
    "main": [
-    6,
-    8,
-    9,
-    11,
-    17,
-    28
+    4,
+    15,
+    21,
+    23,
+    25,
+    30
    ],
    "extra": [
-    1
+    9
    ],
    "extra_labels": [
     "Papildomas"
@@ -22,5 +22,5 @@
   }
  ],
  "source_url": "https://wgl-eu.com/lottery/europe/lithuania/jega",
- "scraped_at": "2026-12-31T05:58:36+00:00"
+ "scraped_at": "2027-01-01T03:10:41+00:00"
 }
