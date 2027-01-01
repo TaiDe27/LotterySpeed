@@ -1,5 +1,31 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 27001,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     3,
+     33,
+     37,
+     39,
+     45
+    ],
+    "extra": [
+     1,
+     8
+    ],
+    "extra_labels": [
+     "Étoile",
+     "Étoile"
+    ]
+   }
+  ],
+  "extra_text": "My Million : FR 691 3062",
+  "jackpot": "25 000 000 €"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 26104,
   "rounds": [

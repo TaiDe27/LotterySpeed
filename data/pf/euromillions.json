@@ -1,21 +1,21 @@
 {
- "date": "2026-12-29",
- "draw_no": 26104,
+ "date": "2027-01-01",
+ "draw_no": 27001,
  "game": "euromillions",
  "game_name": "EuroMillions",
  "rounds": [
   {
    "label": null,
    "main": [
-    13,
-    26,
-    35,
-    36,
-    37
+    3,
+    33,
+    37,
+    39,
+    45
    ],
    "extra": [
-    6,
-    10
+    1,
+    8
    ],
    "extra_labels": [
     "Étoile",
@@ -23,7 +23,7 @@
    ]
   }
  ],
- "extra_text": "My Million : LK 524 3054",
+ "extra_text": "My Million : FR 691 3062",
  "prize_breakdown": [
   {
    "tier": "5+2",
@@ -34,74 +34,74 @@
   {
    "tier": "5+1",
    "winners": 2,
-   "prize_per_winner": "266 405,90 €",
+   "prize_per_winner": "310 634,30 €",
    "france_winners": 0
   },
   {
    "tier": "5",
    "winners": 2,
-   "prize_per_winner": "62 263,40 €",
-   "france_winners": 1
+   "prize_per_winner": "72 600,30 €",
+   "france_winners": 0
   },
   {
    "tier": "4+2",
-   "winners": 22,
-   "prize_per_winner": "1 763 €",
-   "france_winners": 3
+   "winners": 28,
+   "prize_per_winner": "1 615,20 €",
+   "france_winners": 4
   },
   {
    "tier": "4+1",
-   "winners": 472,
-   "prize_per_winner": "151,30 €",
-   "france_winners": 96
+   "winners": 512,
+   "prize_per_winner": "162,70 €",
+   "france_winners": 107
   },
   {
    "tier": "3+2",
-   "winners": 1089,
-   "prize_per_winner": "69,30 €",
-   "france_winners": 189
+   "winners": 1184,
+   "prize_per_winner": "74,30 €",
+   "france_winners": 233
   },
   {
    "tier": "4",
-   "winners": 1095,
-   "prize_per_winner": "48,40 €",
-   "france_winners": 190
+   "winners": 1264,
+   "prize_per_winner": "48,90 €",
+   "france_winners": 254
   },
   {
    "tier": "2+2",
-   "winners": 16286,
-   "prize_per_winner": "16,20 €",
-   "france_winners": 3126
+   "winners": 18068,
+   "prize_per_winner": "17,10 €",
+   "france_winners": 3826
   },
   {
    "tier": "3+1",
-   "winners": 22066,
-   "prize_per_winner": "13,40 €",
-   "france_winners": 4220
+   "winners": 24749,
+   "prize_per_winner": "13,90 €",
+   "france_winners": 5138
   },
   {
    "tier": "3",
-   "winners": 51358,
-   "prize_per_winner": "10,70 €",
-   "france_winners": 9586
+   "winners": 60549,
+   "prize_per_winner": "10,60 €",
+   "france_winners": 12255
   },
   {
    "tier": "1+2",
-   "winners": 89580,
-   "prize_per_winner": "7,40 €",
-   "france_winners": 17639
+   "winners": 101435,
+   "prize_per_winner": "7,60 €",
+   "france_winners": 22666
   },
   {
    "tier": "2+1",
-   "winners": 334913,
-   "prize_per_winner": "6,20 €",
-   "france_winners": 66790
+   "winners": 376793,
+   "prize_per_winner": "6,50 €",
+   "france_winners": 77749
   },
   {
    "tier": "2",
-   "winners": 798207,
-   "prize_per_winner": "4,20 €",
-   "france_winners": 153821
+   "winners": 903097,
+   "prize_per_winner": "4,30 €",
+   "france_winners": 187604
   },
   {
    "tier": "My Million (France)",
@@ -109,9 +109,9 @@
    "prize_per_winner": "1 000 000 €"
   }
  ],
- "jackpot": "17 000 000 €",
+ "jackpot": "25 000 000 €",
  "next_draw_date": null,
  "next_jackpot": null,
  "source_url": "https://www.pdj.pf/resultats/resultats-de-leuro-millions-my-million/",
- "scraped_at": "2026-12-29T20:50:47+00:00"
+ "scraped_at": "2027-01-01T20:55:44+00:00"
 }
