@@ -26,8 +26,6 @@
   "jackpot": "13.507.922.500 đồng",
   "jackpot_ty": "≈13,5 tỷ đồng",
   "source_url": "https://vietlott.vn/vi/trung-thuong/ket-qua-trung-thuong/645",
-  "scraped_at": "live-2027-01-01-vietlott-facebook-verified-page",
-  "live_source_url": "https://www.facebook.com/vietlott.vn/live_videos",
-  "provisional": true,
-  "provisional_at": "2027-01-01T11:26:45+00:00"
+  "scraped_at": "official-2027-01-01-vietlott-facebook-verified-page",
+  "live_source_url": "https://www.facebook.com/vietlott.vn/live_videos"
 }
