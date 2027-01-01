@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-30",
  "draw_no": null,
  "game": "powerball",
  "game_name": "Powerball",
@@ -7,21 +7,21 @@
  "rounds": [
   {
    "main": [
-    12,
-    39,
-    40,
-    43,
-    53
+    8,
+    11,
+    22,
+    30,
+    58
    ],
    "extra": [
-    18
+    10
    ],
    "extra_labels": [
     "Powerball"
    ]
   }
  ],
- "extra_text": "Power Play: 2X",
- "next_jackpot": "$146,000,000",
- "scraped_at": "2026-12-29T05:53:11+00:00"
+ "extra_text": "Power Play: 3X",
+ "next_jackpot": "$165,000,000",
+ "scraped_at": "2027-01-01T02:05:53+00:00"
 }

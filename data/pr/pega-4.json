@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "draw_no": 4153,
+ "date": "2026-12-31",
+ "draw_no": 4154,
  "game": "pega-4",
  "game_name": "Pega 4",
  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
@@ -8,13 +8,13 @@
   {
    "label": "Día 2:00 p.m.",
    "main": [
-    0,
-    0,
-    8,
-    6
+    3,
+    1,
+    5,
+    4
    ],
    "extra": [
-    0
+    8
    ],
    "extra_labels": [
     "Wild Ball"
@@ -23,10 +23,10 @@
   {
    "label": "Noche 10:00 p.m.",
    "main": [
+    9,
+    6,
     2,
-    8,
-    4,
-    3
+    2
    ],
    "extra": [
     9
@@ -36,6 +36,6 @@
    ]
   }
  ],
- "extra_text": "Sorteo día #4153 · Sorteo noche #6942",
- "scraped_at": "2026-12-31T02:05:51+00:00"
+ "extra_text": "Sorteo día #4154 · Sorteo noche #6943",
+ "scraped_at": "2027-01-01T02:05:53+00:00"
 }

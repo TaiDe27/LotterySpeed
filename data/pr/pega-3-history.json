@@ -1,7 +1,45 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 4154,
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     8,
+     7,
+     4
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     2,
+     8,
+     0
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4154 · Sorteo noche #8679"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 4153,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
   "rounds": [
    {
     "label": "Día 2:00 p.m.",
@@ -413,5 +451,3349 @@
    }
   ],
   "extra_text": "Sorteo día #4143 · Sorteo noche #8668"
+ },
+ {
+  "date": "2026-12-16",
+  "draw_no": 4142,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     3,
+     4,
+     7
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     0,
+     0,
+     2
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4142 · Sorteo noche #8667"
+ },
+ {
+  "date": "2026-12-15",
+  "draw_no": 4141,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     4,
+     9,
+     8
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     8,
+     1,
+     4
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4141 · Sorteo noche #8666"
+ },
+ {
+  "date": "2026-12-14",
+  "draw_no": 4140,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     1,
+     6,
+     3
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     0,
+     0
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4140 · Sorteo noche #8665"
+ },
+ {
+  "date": "2026-12-12",
+  "draw_no": 4139,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     3,
+     7,
+     1
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     3,
+     9,
+     4
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4139 · Sorteo noche #8664"
+ },
+ {
+  "date": "2026-12-11",
+  "draw_no": 4138,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     5,
+     6,
+     2
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     9,
+     5,
+     1
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4138 · Sorteo noche #8663"
+ },
+ {
+  "date": "2026-12-10",
+  "draw_no": 4137,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     4,
+     9,
+     2
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     1,
+     7
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4137 · Sorteo noche #8662"
+ },
+ {
+  "date": "2026-12-09",
+  "draw_no": 4136,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     4,
+     8,
+     2
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     3,
+     5,
+     0
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4136 · Sorteo noche #8661"
+ },
+ {
+  "date": "2026-12-08",
+  "draw_no": 4135,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     8,
+     9,
+     2
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     3,
+     8,
+     3
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4135 · Sorteo noche #8660"
+ },
+ {
+  "date": "2026-12-07",
+  "draw_no": 4134,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     7,
+     6,
+     4
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     3,
+     6,
+     3
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4134 · Sorteo noche #8659"
+ },
+ {
+  "date": "2026-12-05",
+  "draw_no": 4133,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     5,
+     8,
+     1
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     3,
+     3,
+     3
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4133 · Sorteo noche #8658"
+ },
+ {
+  "date": "2026-12-04",
+  "draw_no": 4132,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     9,
+     2,
+     0
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     2,
+     3
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4132 · Sorteo noche #8657"
+ },
+ {
+  "date": "2026-12-03",
+  "draw_no": 4131,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     8,
+     4,
+     5
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     2,
+     6
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4131 · Sorteo noche #8656"
+ },
+ {
+  "date": "2026-12-02",
+  "draw_no": 4130,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     9,
+     6,
+     0
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     3,
+     2,
+     4
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4130 · Sorteo noche #8655"
+ },
+ {
+  "date": "2026-12-01",
+  "draw_no": 4129,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     1,
+     7,
+     0
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     6,
+     8
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4129 · Sorteo noche #8654"
+ },
+ {
+  "date": "2026-11-30",
+  "draw_no": 4128,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     3,
+     1,
+     5
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     2,
+     9,
+     8
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4128 · Sorteo noche #8653"
+ },
+ {
+  "date": "2026-11-28",
+  "draw_no": 4127,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     1,
+     3
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     0,
+     4,
+     0
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4127 · Sorteo noche #8652"
+ },
+ {
+  "date": "2026-11-27",
+  "draw_no": 4126,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     7,
+     8,
+     3
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     3,
+     6
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4126 · Sorteo noche #8651"
+ },
+ {
+  "date": "2026-11-25",
+  "draw_no": 4125,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     1,
+     0,
+     3
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     8,
+     3
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4125 · Sorteo noche #8650"
+ },
+ {
+  "date": "2026-11-24",
+  "draw_no": 4124,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     9,
+     9
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     1,
+     8,
+     4
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4124 · Sorteo noche #8649"
+ },
+ {
+  "date": "2026-11-23",
+  "draw_no": 4123,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     6,
+     2,
+     1
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     9,
+     7,
+     4
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4123 · Sorteo noche #8648"
+ },
+ {
+  "date": "2026-11-21",
+  "draw_no": 4122,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     9,
+     1,
+     5
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     5,
+     3,
+     3
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4122 · Sorteo noche #8647"
+ },
+ {
+  "date": "2026-11-20",
+  "draw_no": 4121,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     4,
+     7,
+     0
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     0,
+     7,
+     4
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4121 · Sorteo noche #8646"
+ },
+ {
+  "date": "2026-11-19",
+  "draw_no": 4120,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     4,
+     3,
+     9
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     0,
+     4
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4120 · Sorteo noche #8645"
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": 4119,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     3,
+     5,
+     9
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     3,
+     2,
+     7
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4119 · Sorteo noche #8644"
+ },
+ {
+  "date": "2026-11-17",
+  "draw_no": 4118,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     6,
+     4
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     3,
+     0,
+     9
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4118 · Sorteo noche #8643"
+ },
+ {
+  "date": "2026-11-16",
+  "draw_no": 4117,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     1,
+     6,
+     6
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     4,
+     1
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4117 · Sorteo noche #8642"
+ },
+ {
+  "date": "2026-11-14",
+  "draw_no": 4116,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     8,
+     6,
+     1
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     8,
+     1,
+     4
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4116 · Sorteo noche #8641"
+ },
+ {
+  "date": "2026-11-13",
+  "draw_no": 4115,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     2,
+     1
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     1,
+     6,
+     0
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4115 · Sorteo noche #8640"
+ },
+ {
+  "date": "2026-11-12",
+  "draw_no": 4114,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     9,
+     0,
+     6
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     1,
+     7,
+     1
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4114 · Sorteo noche #8639"
+ },
+ {
+  "date": "2026-11-11",
+  "draw_no": 4113,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     7,
+     6,
+     4
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     9,
+     9,
+     7
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4113 · Sorteo noche #8638"
+ },
+ {
+  "date": "2026-11-10",
+  "draw_no": 4112,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     7,
+     5,
+     1
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     0,
+     6,
+     2
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4112 · Sorteo noche #8637"
+ },
+ {
+  "date": "2026-11-09",
+  "draw_no": 4111,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     5,
+     1,
+     1
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     5,
+     4,
+     8
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4111 · Sorteo noche #8636"
+ },
+ {
+  "date": "2026-11-07",
+  "draw_no": 4110,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     5,
+     4,
+     3
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     8,
+     8
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4110 · Sorteo noche #8635"
+ },
+ {
+  "date": "2026-11-06",
+  "draw_no": 4109,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     1,
+     4,
+     2
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     8,
+     7,
+     7
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4109 · Sorteo noche #8634"
+ },
+ {
+  "date": "2026-11-05",
+  "draw_no": 4108,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     4,
+     2
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     4,
+     6
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4108 · Sorteo noche #8633"
+ },
+ {
+  "date": "2026-11-04",
+  "draw_no": 4107,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     8,
+     0,
+     0
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     7,
+     8
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4107 · Sorteo noche #8632"
+ },
+ {
+  "date": "2026-11-03",
+  "draw_no": 4106,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     3,
+     2,
+     2
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     3,
+     7
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4106 · Sorteo noche #8631"
+ },
+ {
+  "date": "2026-11-02",
+  "draw_no": 4105,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     9,
+     1,
+     2
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     9,
+     7,
+     7
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4105 · Sorteo noche #8630"
+ },
+ {
+  "date": "2026-10-31",
+  "draw_no": 4104,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     9,
+     0,
+     5
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     4,
+     6
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4104 · Sorteo noche #8629"
+ },
+ {
+  "date": "2026-10-30",
+  "draw_no": 4103,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     1,
+     5,
+     8
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     8,
+     5,
+     0
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4103 · Sorteo noche #8628"
+ },
+ {
+  "date": "2026-10-29",
+  "draw_no": 4102,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     5,
+     9,
+     9
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     4,
+     9
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4102 · Sorteo noche #8627"
+ },
+ {
+  "date": "2026-10-28",
+  "draw_no": 4101,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     2,
+     0,
+     4
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     0,
+     8,
+     3
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4101 · Sorteo noche #8626"
+ },
+ {
+  "date": "2026-10-27",
+  "draw_no": 4100,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     7,
+     4,
+     2
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     1,
+     2
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4100 · Sorteo noche #8625"
+ },
+ {
+  "date": "2026-10-26",
+  "draw_no": 4099,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     2,
+     3,
+     7
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     1,
+     2
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4099 · Sorteo noche #8624"
+ },
+ {
+  "date": "2026-10-24",
+  "draw_no": 4098,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     9,
+     5,
+     9
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     0,
+     4,
+     9
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4098 · Sorteo noche #8623"
+ },
+ {
+  "date": "2026-10-23",
+  "draw_no": 4097,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     5,
+     3,
+     5
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     7,
+     8,
+     9
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4097 · Sorteo noche #8622"
+ },
+ {
+  "date": "2026-10-22",
+  "draw_no": 4096,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     1,
+     2
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     9,
+     7,
+     0
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4096 · Sorteo noche #8621"
+ },
+ {
+  "date": "2026-10-21",
+  "draw_no": 4095,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     4,
+     2,
+     4
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     2,
+     1
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4095 · Sorteo noche #8620"
+ },
+ {
+  "date": "2026-10-20",
+  "draw_no": 4094,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     5,
+     6
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     9,
+     6,
+     8
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4094 · Sorteo noche #8619"
+ },
+ {
+  "date": "2026-10-19",
+  "draw_no": 4093,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     1,
+     0,
+     8
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     2,
+     3
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4093 · Sorteo noche #8618"
+ },
+ {
+  "date": "2026-10-17",
+  "draw_no": 4092,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     1,
+     5,
+     0
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     9,
+     2,
+     9
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4092 · Sorteo noche #8617"
+ },
+ {
+  "date": "2026-10-16",
+  "draw_no": 4091,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     2,
+     9,
+     1
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     1,
+     1
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4091 · Sorteo noche #8616"
+ },
+ {
+  "date": "2026-10-15",
+  "draw_no": 4090,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     7,
+     7,
+     5
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     8,
+     7,
+     3
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4090 · Sorteo noche #8615"
+ },
+ {
+  "date": "2026-10-14",
+  "draw_no": 4089,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     9,
+     4,
+     7
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     1,
+     1,
+     1
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4089 · Sorteo noche #8614"
+ },
+ {
+  "date": "2026-10-13",
+  "draw_no": 4088,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     6,
+     1,
+     6
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     2,
+     8,
+     1
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4088 · Sorteo noche #8613"
+ },
+ {
+  "date": "2026-10-12",
+  "draw_no": 4087,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     5,
+     3,
+     7
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     2,
+     0,
+     8
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4087 · Sorteo noche #8612"
+ },
+ {
+  "date": "2026-10-10",
+  "draw_no": 4086,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     8,
+     0
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     9,
+     2,
+     5
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4086 · Sorteo noche #8611"
+ },
+ {
+  "date": "2026-10-09",
+  "draw_no": 4085,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     1,
+     7
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     2,
+     1,
+     4
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4085 · Sorteo noche #8610"
+ },
+ {
+  "date": "2026-10-08",
+  "draw_no": 4084,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     5,
+     5,
+     9
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     7,
+     2,
+     8
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4084 · Sorteo noche #8609"
+ },
+ {
+  "date": "2026-10-07",
+  "draw_no": 4083,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     2,
+     6,
+     1
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     2,
+     8
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4083 · Sorteo noche #8608"
+ },
+ {
+  "date": "2026-10-06",
+  "draw_no": 4082,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     8,
+     0,
+     2
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     3,
+     8,
+     1
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4082 · Sorteo noche #8607"
+ },
+ {
+  "date": "2026-10-05",
+  "draw_no": 4081,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     1,
+     0,
+     2
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     7,
+     2,
+     3
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4081 · Sorteo noche #8606"
+ },
+ {
+  "date": "2026-10-03",
+  "draw_no": 4080,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     3,
+     6,
+     3
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     3,
+     6,
+     6
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4080 · Sorteo noche #8605"
+ },
+ {
+  "date": "2026-10-02",
+  "draw_no": 4079,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     1,
+     8
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     8,
+     5
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4079 · Sorteo noche #8604"
+ },
+ {
+  "date": "2026-10-01",
+  "draw_no": 4078,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     5,
+     1,
+     7
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     7,
+     9,
+     0
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4078 · Sorteo noche #8603"
+ },
+ {
+  "date": "2026-09-30",
+  "draw_no": 4077,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     3,
+     0,
+     0
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     9,
+     6,
+     0
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4077 · Sorteo noche #8602"
+ },
+ {
+  "date": "2026-09-29",
+  "draw_no": 4076,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     2,
+     5,
+     3
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     3,
+     0
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4076 · Sorteo noche #8601"
+ },
+ {
+  "date": "2026-09-28",
+  "draw_no": 4075,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     1,
+     6,
+     2
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     8,
+     4,
+     2
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4075 · Sorteo noche #8600"
+ },
+ {
+  "date": "2026-09-26",
+  "draw_no": 4074,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     3,
+     1
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     5,
+     5,
+     8
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4074 · Sorteo noche #8599"
+ },
+ {
+  "date": "2026-09-25",
+  "draw_no": 4073,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     9,
+     4,
+     5
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     7,
+     8,
+     9
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4073 · Sorteo noche #8598"
+ },
+ {
+  "date": "2026-09-24",
+  "draw_no": 4072,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     3,
+     9,
+     9
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     2,
+     8,
+     9
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4072 · Sorteo noche #8597"
+ },
+ {
+  "date": "2026-09-23",
+  "draw_no": 4071,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     6,
+     4,
+     0
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     5,
+     2,
+     6
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4071 · Sorteo noche #8596"
+ },
+ {
+  "date": "2026-09-22",
+  "draw_no": 4070,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     6,
+     2,
+     0
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     5,
+     5,
+     7
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4070 · Sorteo noche #8595"
+ },
+ {
+  "date": "2026-09-21",
+  "draw_no": 4069,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     5,
+     1,
+     1
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     6,
+     2,
+     7
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4069 · Sorteo noche #8594"
+ },
+ {
+  "date": "2026-09-19",
+  "draw_no": 4068,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     4,
+     3,
+     7
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     4,
+     9
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4068 · Sorteo noche #8593"
+ },
+ {
+  "date": "2026-09-18",
+  "draw_no": 4067,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     1,
+     0,
+     8
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     3,
+     1,
+     3
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4067 · Sorteo noche #8592"
+ },
+ {
+  "date": "2026-09-17",
+  "draw_no": 4066,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     7,
+     4,
+     3
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     1,
+     0,
+     4
+    ],
+    "extra": [
+     6
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4066 · Sorteo noche #8591"
+ },
+ {
+  "date": "2026-09-16",
+  "draw_no": 4065,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     2,
+     8,
+     8
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     4,
+     3,
+     5
+    ],
+    "extra": [
+     1
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4065 · Sorteo noche #8590"
+ },
+ {
+  "date": "2026-09-15",
+  "draw_no": 4064,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     0,
+     4,
+     0
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     1,
+     6,
+     3
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4064 · Sorteo noche #8589"
+ },
+ {
+  "date": "2026-09-14",
+  "draw_no": 4063,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     5,
+     8,
+     0
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     7,
+     6,
+     6
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4063 · Sorteo noche #8588"
+ },
+ {
+  "date": "2026-09-12",
+  "draw_no": 4062,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     6,
+     5,
+     8
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     8,
+     1,
+     0
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4062 · Sorteo noche #8587"
+ },
+ {
+  "date": "2026-09-11",
+  "draw_no": 4061,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     2,
+     8,
+     9
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     0,
+     9,
+     3
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4061 · Sorteo noche #8586"
+ },
+ {
+  "date": "2026-09-10",
+  "draw_no": 4060,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     4,
+     7,
+     4
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     2,
+     8,
+     9
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4060 · Sorteo noche #8585"
+ },
+ {
+  "date": "2026-09-09",
+  "draw_no": 4059,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     7,
+     8,
+     8
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     1,
+     2,
+     3
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4059 · Sorteo noche #8584"
+ },
+ {
+  "date": "2026-09-08",
+  "draw_no": 4058,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     8,
+     7,
+     6
+    ],
+    "extra": [
+     5
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     1,
+     1,
+     6
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4058 · Sorteo noche #8583"
+ },
+ {
+  "date": "2026-09-07",
+  "draw_no": 4057,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     7,
+     5,
+     1
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     5,
+     3,
+     0
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4057 · Sorteo noche #8582"
+ },
+ {
+  "date": "2026-09-05",
+  "draw_no": 4056,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     9,
+     2,
+     4
+    ],
+    "extra": [
+     0
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     1,
+     8,
+     0
+    ],
+    "extra": [
+     9
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4056 · Sorteo noche #8581"
+ },
+ {
+  "date": "2026-09-04",
+  "draw_no": 4055,
+  "game": "pega-3",
+  "game_name": "Pega 3",
+  "source_url": "https://loteriasdepuertorico.pr.gov/loteria-electronica/",
+  "rounds": [
+   {
+    "label": "Día 2:00 p.m.",
+    "main": [
+     8,
+     5,
+     6
+    ],
+    "extra": [
+     7
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   },
+   {
+    "label": "Noche 10:00 p.m.",
+    "main": [
+     2,
+     1,
+     9
+    ],
+    "extra": [
+     8
+    ],
+    "extra_labels": [
+     "Wild Ball"
+    ]
+   }
+  ],
+  "extra_text": "Sorteo día #4055 · Sorteo noche #8580"
  }
 ]
