@@ -1,21 +1,21 @@
 {
- "date": "2026-12-28",
+ "date": "2027-01-01",
  "game": "toto",
  "game_name": "TOTO",
- "draw_no": 4247,
+ "draw_no": 4248,
  "rounds": [
   {
    "label": null,
    "main": [
-    3,
-    17,
-    20,
-    24,
-    26,
-    29
+    1,
+    9,
+    23,
+    39,
+    41,
+    44
    ],
    "extra": [
-    32
+    38
    ],
    "extra_labels": [
     "Additional"
@@ -25,45 +25,45 @@
  "prize_breakdown": [
   {
    "tier": "Group 1",
-   "winners": 1,
-   "prize_per_winner": "$5,943,021"
+   "winners": 3,
+   "prize_per_winner": "$1,798,396"
   },
   {
    "tier": "Group 2",
-   "winners": 5,
-   "prize_per_winner": "$120,902"
+   "winners": 10,
+   "prize_per_winner": "$113,583"
   },
   {
    "tier": "Group 3",
-   "winners": 276,
-   "prize_per_winner": "$1,506"
+   "winners": 461,
+   "prize_per_winner": "$1,694"
   },
   {
    "tier": "Group 4",
-   "winners": 644,
-   "prize_per_winner": "$352"
+   "winners": 988,
+   "prize_per_winner": "$432"
   },
   {
    "tier": "Group 5",
-   "winners": 14785,
+   "winners": 24153,
    "prize_per_winner": "$50"
   },
   {
    "tier": "Group 6",
-   "winners": 16504,
+   "winners": 29961,
    "prize_per_winner": "$25"
   },
   {
    "tier": "Group 7",
-   "winners": 252795,
+   "winners": 436999,
    "prize_per_winner": "$10"
   }
  ],
- "jackpot": "$5,943,021",
+ "jackpot": "$5,395,188",
  "devretti": false,
- "next_draw_date": "2027-01-01",
- "next_jackpot": "$5,000,000 est.",
+ "next_draw_date": "2027-01-04",
+ "next_jackpot": "$1,000,000 est.",
  "next_draw_promo": null,
  "source_url": "https://www.singaporepools.com.sg/en/lottery",
- "scraped_at": "2026-12-30T17:11:09+00:00"
+ "scraped_at": "2027-01-01T14:35:43+00:00"
 }

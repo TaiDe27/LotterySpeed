@@ -1,5 +1,30 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 4248,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     9,
+     23,
+     39,
+     41,
+     44
+    ],
+    "extra": [
+     38
+    ],
+    "extra_labels": [
+     "Additional"
+    ]
+   }
+  ],
+  "jackpot": "$5,395,188",
+  "devretti": false
+ },
+ {
   "date": "2026-12-28",
   "draw_no": 4247,
   "rounds": [
