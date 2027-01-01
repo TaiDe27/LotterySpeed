@@ -1,75 +1,46 @@
 {
- "date": "2026-12-28",
+ "date": "2027-01-01",
  "game": "on-numara",
  "game_name": "On Numara",
- "draw_no": 104,
+ "draw_no": 1,
  "rounds": [
   {
    "label": null,
    "main": [
+    2,
     3,
-    6,
-    11,
+    7,
+    8,
+    10,
     16,
-    23,
-    30,
-    31,
-    32,
-    34,
-    37,
-    41,
-    42,
-    48,
-    49,
+    17,
+    18,
+    20,
+    21,
+    28,
+    33,
+    40,
+    45,
+    46,
     50,
-    51,
-    64,
-    65,
-    70,
-    71,
-    74,
-    75
+    52,
+    61,
+    63,
+    66,
+    78,
+    80
    ],
    "extra": []
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "10 bilen",
-   "winners": 0,
-   "prize_per_winner": "1.140.625,9 TL"
-  },
-  {
-   "tier": "9 bilen",
-   "winners": 14,
-   "prize_per_winner": "43.406,7 TL"
-  },
-  {
-   "tier": "8 bilen",
-   "winners": 339,
-   "prize_per_winner": "2.240,75 TL"
-  },
-  {
-   "tier": "7 bilen",
-   "winners": 3463,
-   "prize_per_winner": "416,75 TL"
-  },
-  {
-   "tier": "6 bilen",
-   "winners": 21521,
-   "prize_per_winner": "70,55 TL"
-  },
-  {
-   "tier": "Hiç bilen",
-   "winners": 44207,
-   "prize_per_winner": "48,1 TL"
-  }
- ],
- "jackpot": "1.140.625,9 TL",
- "devretti": true,
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
  "next_draw_date": null,
- "next_jackpot": "1.140.625,9 TL",
+ "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.millipiyangoonline.com/on-numara/cekilis-sonuclari",
- "scraped_at": "2026-12-28T21:53+03:00-official-millipiyangoonline-browser"
+ "provisional": true,
+ "source": "live",
+ "scraped_at": "2027-01-01T21:36+03:00-live-millipiyangotv-youtube-XI0g5NG7pks"
 }
