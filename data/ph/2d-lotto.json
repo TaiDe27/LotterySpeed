@@ -1,16 +1,16 @@
 {
- "date": "2026-12-31",
- "time": "21:00",
+ "date": "2027-01-01",
+ "time": "17:00",
  "game": "2d-lotto",
  "game_name": "2D Lotto (EZ2)",
- "draw_no": 2331,
- "draw_id": "2DLS0002331",
+ "draw_no": 2333,
+ "draw_id": "2DLS0002333",
  "rounds": [
   {
    "label": null,
    "main": [
-    11,
-    20
+    8,
+    15
    ],
    "extra": []
   }
@@ -21,5 +21,5 @@
  "next_draw_date": null,
  "next_jackpot": null,
  "source_url": "https://www.pcso.gov.ph/searchlottoresult.aspx",
- "scraped_at": "2026-12-31T13:25:34+00:00"
+ "scraped_at": "2027-01-01T13:10:33+00:00"
 }

@@ -1,20 +1,20 @@
 {
- "date": "2026-12-30",
+ "date": "2027-01-01",
  "time": "21:00",
  "game": "mega-lotto-6-45",
  "game_name": "Mega Lotto 6/45",
- "draw_no": 333,
- "draw_id": "ML45S0000333",
+ "draw_no": 334,
+ "draw_id": "ML45S0000334",
  "rounds": [
   {
    "label": null,
    "main": [
-    8,
-    11,
-    15,
-    18,
-    24,
-    27
+    9,
+    30,
+    32,
+    33,
+    39,
+    40
    ],
    "extra": []
   }
@@ -25,5 +25,5 @@
  "next_draw_date": null,
  "next_jackpot": null,
  "source_url": "https://www.pcso.gov.ph/searchlottoresult.aspx",
- "scraped_at": "2026-12-30T13:28:08+00:00"
+ "scraped_at": "2027-01-01T13:10:30+00:00"
 }

@@ -1,5 +1,26 @@
 [
  {
+  "date": "2027-01-01",
+  "time": "21:00",
+  "draw_no": 334,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     9,
+     30,
+     32,
+     33,
+     39,
+     40
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "winners": null
+ },
+ {
   "date": "2026-12-30",
   "time": "21:00",
   "draw_no": 333,
@@ -17,8 +38,8 @@
     "extra": []
    }
   ],
-  "jackpot": null,
-  "winners": null
+  "jackpot": "₱15,000,000.00",
+  "winners": 0
  },
  {
   "date": "2026-12-28",
