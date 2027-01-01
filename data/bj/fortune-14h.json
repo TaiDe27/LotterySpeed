@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "draw_no": 338,
+ "date": "2027-01-01",
+ "draw_no": 341,
  "game": "fortune-14h",
  "game_name": "Loto 5/90 Fortune 14H",
  "rounds": [
@@ -8,14 +8,14 @@
    "label": "Gagnants",
    "main": [
     2,
-    59,
-    62,
-    67,
-    88
+    11,
+    38,
+    58,
+    72
    ],
    "extra": []
   }
  ],
  "source_url": "https://lnbloto.bj/results",
- "scraped_at": "2026-12-31T13:35:16+00:00"
+ "scraped_at": "2027-01-01T13:50:17+00:00"
 }
