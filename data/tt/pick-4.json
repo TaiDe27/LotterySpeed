@@ -1,19 +1,19 @@
 {
- "date": "2026-12-31",
- "draw_no": 16241,
+ "date": "2027-01-01",
+ "draw_no": 16244,
  "game": "pick-4",
  "game_name": "Pick 4",
  "source_url": "https://www.nlcbgames.com/",
  "rounds": [
   {
-   "label": "Evening 7:00 p.m.",
+   "label": "Afternoon 4:00 p.m.",
    "main": [
-    3,
-    3,
-    0,
-    6
+    9,
+    6,
+    1,
+    7
    ]
   }
  ],
- "scraped_at": "2026-12-31T23:42:29+00:00"
+ "scraped_at": "2027-01-01T20:20:59+00:00"
 }
