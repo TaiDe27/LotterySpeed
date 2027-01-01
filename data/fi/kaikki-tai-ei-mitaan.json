@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "draw_no": 3640,
+ "date": "2027-01-01",
+ "draw_no": 3641,
  "game": "kaikki-tai-ei-mitaan",
  "game_name": "Kaikki tai ei mitään",
  "source_url": "https://www.veikkaus.fi/fi/tulokset",
@@ -8,20 +8,20 @@
   {
    "main": [
     1,
+    2,
     3,
-    4,
-    5,
     6,
+    8,
+    11,
     13,
-    14,
     15,
-    18,
-    19,
-    21,
-    22
+    16,
+    17,
+    22,
+    24
    ]
   }
  ],
- "extra_text": "Kerroin: ×2",
- "scraped_at": "2026-12-31T19:05:56+00:00"
+ "extra_text": "Kerroin: ×3",
+ "scraped_at": "2027-01-01T19:05:55+00:00"
 }
