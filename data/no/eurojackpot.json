@@ -1,20 +1,20 @@
 {
- "date": "2026-12-29",
- "draw_no": 249,
+ "date": "2027-01-01",
+ "draw_no": 250,
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
  "rounds": [
   {
    "main": [
-    6,
-    7,
-    21,
-    35,
-    47
+    11,
+    20,
+    24,
+    40,
+    49
    ],
    "extra": [
-    4,
-    12
+    2,
+    10
    ],
    "extra_labels": [
     "Stjernetall",
@@ -30,62 +30,62 @@
   },
   {
    "tier": "5+1",
-   "winners": 2,
-   "prize_per_winner": "29 300 800 kr"
+   "winners": 1,
+   "prize_per_winner": "32 280 395 kr"
   },
   {
    "tier": "5+0",
-   "winners": 7,
-   "prize_per_winner": "1 915 310 kr"
+   "winners": 10,
+   "prize_per_winner": "1 820 460 kr"
   },
   {
    "tier": "4+2",
-   "winners": 32,
-   "prize_per_winner": "69 105 kr"
+   "winners": 47,
+   "prize_per_winner": "63 885 kr"
   },
   {
    "tier": "4+1",
-   "winners": 888,
-   "prize_per_winner": "3 110 kr"
+   "winners": 966,
+   "prize_per_winner": "3 885 kr"
   },
   {
    "tier": "3+2",
-   "winners": 1587,
-   "prize_per_winner": "1 915 kr"
+   "winners": 2321,
+   "prize_per_winner": "1 775 kr"
   },
   {
    "tier": "4+0",
-   "winners": 2081,
-   "prize_per_winner": "1 060 kr"
+   "winners": 2412,
+   "prize_per_winner": "1 240 kr"
   },
   {
    "tier": "2+2",
-   "winners": 22429,
-   "prize_per_winner": "310 kr"
+   "winners": 34627,
+   "prize_per_winner": "275 kr"
   },
   {
    "tier": "3+1",
-   "winners": 36147,
-   "prize_per_winner": "215 kr"
+   "winners": 45804,
+   "prize_per_winner": "230 kr"
   },
   {
    "tier": "3+0",
-   "winners": 90289,
-   "prize_per_winner": "160 kr"
+   "winners": 121209,
+   "prize_per_winner": "165 kr"
   },
   {
    "tier": "1+2",
-   "winners": 116294,
-   "prize_per_winner": "155 kr"
+   "winners": 186161,
+   "prize_per_winner": "135 kr"
   },
   {
    "tier": "2+1",
-   "winners": 519470,
-   "prize_per_winner": "105 kr"
+   "winners": 676004,
+   "prize_per_winner": "110 kr"
   }
  ],
  "source_url": "https://www.norsk-tipping.no/lotteri/eurojackpot",
- "jackpot": "989 845 500 kr",
+ "jackpot": "1 144 044 000 kr",
  "devretti": true,
- "scraped_at": "2026-12-31T03:41:33+00:00"
+ "scraped_at": "2027-01-01T20:06:17+00:00"
 }
