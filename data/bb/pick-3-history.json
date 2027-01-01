@@ -1,7 +1,139 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 31062,
+  "rounds": [
+   {
+    "label": "Evening — 1st Prize",
+    "main": [
+     1,
+     7,
+     3
+    ]
+   },
+   {
+    "label": "Evening — 2nd Prize",
+    "main": [
+     9,
+     9,
+     5
+    ]
+   },
+   {
+    "label": "Evening — 3rd Prize",
+    "main": [
+     4,
+     8,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 31061,
+  "game": "pick-3",
+  "game_name": "Pick 3",
+  "source_url": "https://www.mybarbadoslottery.com/games/pick-3",
+  "rounds": [
+   {
+    "label": "Sunset — 1st Prize",
+    "main": [
+     8,
+     7,
+     2
+    ]
+   },
+   {
+    "label": "Sunset — 2nd Prize",
+    "main": [
+     3,
+     4,
+     4
+    ]
+   },
+   {
+    "label": "Sunset — 3rd Prize",
+    "main": [
+     6,
+     8,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 31060,
+  "game": "pick-3",
+  "game_name": "Pick 3",
+  "source_url": "https://www.mybarbadoslottery.com/games/pick-3",
+  "rounds": [
+   {
+    "label": "Midday — 1st Prize",
+    "main": [
+     6,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Midday — 2nd Prize",
+    "main": [
+     8,
+     3,
+     0
+    ]
+   },
+   {
+    "label": "Midday — 3rd Prize",
+    "main": [
+     4,
+     2,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "draw_no": 31059,
+  "game": "pick-3",
+  "game_name": "Pick 3",
+  "source_url": "https://www.mybarbadoslottery.com/games/pick-3",
+  "rounds": [
+   {
+    "label": "Morning — 1st Prize",
+    "main": [
+     6,
+     4,
+     9
+    ]
+   },
+   {
+    "label": "Morning — 2nd Prize",
+    "main": [
+     8,
+     0,
+     6
+    ]
+   },
+   {
+    "label": "Morning — 3rd Prize",
+    "main": [
+     9,
+     5,
+     8
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 31058,
+  "game": "pick-3",
+  "game_name": "Pick 3",
+  "source_url": "https://www.mybarbadoslottery.com/games/pick-3",
   "rounds": [
    {
     "label": "Evening — 1st Prize",

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "draw_no": 31058,
+ "date": "2026-12-31",
+ "draw_no": 31062,
  "game": "pick-3",
  "game_name": "Pick 3",
  "source_url": "https://www.mybarbadoslottery.com/games/pick-3",
@@ -8,27 +8,27 @@
   {
    "label": "Evening — 1st Prize",
    "main": [
-    9,
-    4,
-    8
+    1,
+    7,
+    3
    ]
   },
   {
    "label": "Evening — 2nd Prize",
    "main": [
-    6,
-    4,
-    6
+    9,
+    9,
+    5
    ]
   },
   {
    "label": "Evening — 3rd Prize",
    "main": [
     4,
-    1,
-    0
+    8,
+    7
    ]
   }
  ],
- "scraped_at": "2026-12-31T01:06:00+00:00"
+ "scraped_at": "2027-01-01T01:06:01+00:00"
 }
