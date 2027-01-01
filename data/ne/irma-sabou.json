@@ -1,21 +1,21 @@
 {
- "date": "2026-12-25",
- "draw_no": 5230,
+ "date": "2027-01-01",
+ "draw_no": 5231,
  "game": "irma-sabou",
  "game_name": "Loto Balsa Irma Sabou",
  "rounds": [
   {
    "label": "Gagnants",
    "main": [
-    14,
-    37,
-    67,
-    77,
-    80
+    20,
+    24,
+    40,
+    49,
+    62
    ],
    "extra": []
   }
  ],
  "source_url": "https://info.lonani.ne/resultats?tab=loto",
- "scraped_at": "2026-12-29T05:48:58+00:00"
+ "scraped_at": "2027-01-01T14:55:47+00:00"
 }
