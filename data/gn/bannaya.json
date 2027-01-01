@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "bannaya",
  "game_name": "Loto Fortune Bannaya",
@@ -7,15 +7,15 @@
   {
    "label": null,
    "main": [
-    25,
-    33,
-    53,
+    21,
+    57,
+    9,
     5,
-    77
+    3
    ],
    "extra": [
-    29,
-    19
+    42,
+    49
    ],
    "extra_labels": [
     "Bonus",
@@ -23,7 +23,7 @@
    ]
   }
  ],
- "extra_text": "Double Chance : 32 – 72 – 88 – 46 – 87 + bonus 35 – 70",
+ "extra_text": "Double Chance : 77 – 19 – 45 – 69 – 47 + bonus 74 – 14",
  "source_url": "https://lotolonagui.com/resultats-loto/",
- "scraped_at": "2027-01-01T04:41:30+00:00"
+ "scraped_at": "2027-01-01T21:42:32+00:00"
 }

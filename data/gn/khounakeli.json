@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "khounakeli",
  "game_name": "Loto Fortune Khounakeli",
@@ -7,15 +7,15 @@
   {
    "label": null,
    "main": [
-    28,
-    26,
-    90,
-    83,
-    10
+    30,
+    45,
+    85,
+    49,
+    68
    ],
    "extra": [
-    55,
-    61
+    23,
+    3
    ],
    "extra_labels": [
     "Bonus",
@@ -23,7 +23,7 @@
    ]
   }
  ],
- "extra_text": "Double Chance : 37 – 49 – 39 – 89 – 51 + bonus 30 – 11",
+ "extra_text": "Double Chance : 28 – 60 – 59 – 43 – 15 + bonus 79 – 58",
  "source_url": "https://lotolonagui.com/resultats-loto/",
- "scraped_at": "2027-01-01T04:41:30+00:00"
+ "scraped_at": "2027-01-01T21:42:32+00:00"
 }

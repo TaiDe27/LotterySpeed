@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "nafouli",
  "game_name": "Loto Fortune Nafouli",
@@ -7,15 +7,15 @@
   {
    "label": null,
    "main": [
-    17,
-    89,
+    48,
+    74,
+    9,
     3,
-    63,
-    71
+    7
    ],
    "extra": [
-    53,
-    46
+    1,
+    77
    ],
    "extra_labels": [
     "Bonus",
@@ -23,7 +23,7 @@
    ]
   }
  ],
- "extra_text": "Double Chance : 40 – 41 – 5 – 64 – 68 + bonus 86 – 10",
+ "extra_text": "Double Chance : 71 – 54 – 39 – 36 – 34 + bonus 52 – 19",
  "source_url": "https://lotolonagui.com/resultats-loto/",
- "scraped_at": "2027-01-01T04:41:30+00:00"
+ "scraped_at": "2027-01-01T21:42:32+00:00"
 }

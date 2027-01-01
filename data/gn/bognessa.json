@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "bognessa",
  "game_name": "Loto Fortune Bognessa",
@@ -7,15 +7,15 @@
   {
    "label": null,
    "main": [
-    54,
-    21,
-    66,
-    56,
-    86
+    26,
+    23,
+    45,
+    52,
+    64
    ],
    "extra": [
-    7,
-    36
+    53,
+    82
    ],
    "extra_labels": [
     "Bonus",
@@ -23,7 +23,7 @@
    ]
   }
  ],
- "extra_text": "Double Chance : 15 – 4 – 43 – 30 – 23 + bonus 90 – 20",
+ "extra_text": "Double Chance : 14 – 20 – 70 – 57 – 47 + bonus 80 – 89",
  "source_url": "https://lotolonagui.com/resultats-loto/",
- "scraped_at": "2027-01-01T04:41:30+00:00"
+ "scraped_at": "2027-01-01T21:42:32+00:00"
 }

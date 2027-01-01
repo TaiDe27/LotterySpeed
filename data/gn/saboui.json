@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "saboui",
  "game_name": "Loto Fortune Saboui",
@@ -7,15 +7,15 @@
   {
    "label": null,
    "main": [
-    4,
-    14,
-    49,
-    81,
-    78
+    35,
+    31,
+    56,
+    87,
+    18
    ],
    "extra": [
-    17,
-    85
+    20,
+    13
    ],
    "extra_labels": [
     "Bonus",
@@ -23,7 +23,7 @@
    ]
   }
  ],
- "extra_text": "Double Chance : 50 – 16 – 47 – 71 – 84 + bonus 28 – 88",
+ "extra_text": "Double Chance : 51 – 61 – 83 – 70 – 77 + bonus 81 – 74",
  "source_url": "https://lotolonagui.com/resultats-loto/",
- "scraped_at": "2027-01-01T04:41:30+00:00"
+ "scraped_at": "2027-01-01T21:42:32+00:00"
 }

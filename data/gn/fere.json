@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "fere",
  "game_name": "Loto Fortune Fere",
@@ -7,15 +7,15 @@
   {
    "label": null,
    "main": [
-    75,
-    55,
-    78,
-    60,
-    17
+    41,
+    26,
+    9,
+    12,
+    21
    ],
    "extra": [
-    58,
-    19
+    77,
+    7
    ],
    "extra_labels": [
     "Bonus",
@@ -23,7 +23,7 @@
    ]
   }
  ],
- "extra_text": "Double Chance : 5 – 23 – 36 – 24 – 62 + bonus 21 – 46",
+ "extra_text": "Double Chance : 54 – 29 – 81 – 39 – 60 + bonus 59 – 70",
  "source_url": "https://lotolonagui.com/resultats-loto/",
- "scraped_at": "2027-01-01T04:41:30+00:00"
+ "scraped_at": "2027-01-01T21:42:32+00:00"
 }

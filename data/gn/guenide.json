@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "guenide",
  "game_name": "Loto Fortune Guenide",
@@ -7,15 +7,15 @@
   {
    "label": null,
    "main": [
-    74,
-    21,
-    59,
-    45,
-    41
+    9,
+    73,
+    86,
+    18,
+    4
    ],
    "extra": [
-    67,
-    78
+    89,
+    27
    ],
    "extra_labels": [
     "Bonus",
@@ -23,7 +23,7 @@
    ]
   }
  ],
- "extra_text": "Double Chance : 44 – 58 – 84 – 30 – 55 + bonus 89 – 14",
+ "extra_text": "Double Chance : 74 – 60 – 75 – 43 – 55 + bonus 72 – 1",
  "source_url": "https://lotolonagui.com/resultats-loto/",
- "scraped_at": "2027-01-01T04:41:30+00:00"
+ "scraped_at": "2027-01-01T21:42:32+00:00"
 }

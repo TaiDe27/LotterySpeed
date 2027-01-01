@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "katade",
  "game_name": "Loto Fortune Katade",
@@ -7,15 +7,15 @@
   {
    "label": null,
    "main": [
-    16,
-    88,
-    42,
-    64,
-    5
+    75,
+    78,
+    70,
+    17,
+    37
    ],
    "extra": [
-    76,
-    3
+    80,
+    44
    ],
    "extra_labels": [
     "Bonus",
@@ -23,7 +23,8 @@
    ]
   }
  ],
- "extra_text": "Double Chance : 18 – 14 – 58 – 82 – 33 + bonus 50 – 21",
+ "extra_text": "Double Chance : 90 – 38 – 26 – 88 – 83 + bonus 28 – 84",
  "source_url": "https://lotolonagui.com/resultats-loto/",
- "scraped_at": "2027-01-01T04:41:30+00:00"
+ "provisional": true,
+ "scraped_at": "2027-01-01T21:42:32+00:00"
 }
