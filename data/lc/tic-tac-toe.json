@@ -1,21 +1,21 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "rounds": [
   {
    "main": [
+    1,
     2,
-    3,
     7,
-    10,
-    14,
+    11,
     15,
-    17
+    17,
+    18
    ]
   }
  ],
  "game": "tic-tac-toe",
  "game_name": "Tic Tac Toe",
  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=10",
- "scraped_at": "2026-12-31T01:10:44+00:00"
+ "scraped_at": "2027-01-01T01:10:44+00:00"
 }

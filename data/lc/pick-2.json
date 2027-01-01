@@ -1,32 +1,32 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "rounds": [
   {
    "label": "Morning",
    "main": [
-    7,
-    7
+    8,
+    6
    ]
   },
   {
    "label": "Mid-day",
    "main": [
-    8,
-    0
+    3,
+    3
    ]
   },
   {
    "label": "Evening",
    "main": [
-    4,
-    8
+    0,
+    0
    ]
   }
  ],
- "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: 2X · Evening Multi-X: 2X",
+ "extra_text": "Morning Multi-X: 3X · Mid-day Multi-X: 2X · Evening Multi-X: FP",
  "game": "pick-2",
  "game_name": "Pick 2",
  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=13",
- "scraped_at": "2026-12-31T01:10:44+00:00"
+ "scraped_at": "2027-01-01T01:10:44+00:00"
 }

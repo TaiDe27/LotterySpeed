@@ -1,38 +1,38 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "rounds": [
   {
    "label": "Morning",
    "main": [
+    3,
     5,
     6,
-    4,
-    4
+    1
    ]
   },
   {
    "label": "Mid-day",
    "main": [
-    2,
-    5,
+    1,
+    4,
     3,
-    9
+    5
    ]
   },
   {
    "label": "Evening",
    "main": [
-    2,
     4,
-    5,
-    7
+    8,
+    9,
+    4
    ]
   }
  ],
- "extra_text": "Morning Multi-X: 2X · Mid-day Multi-X: 3X · Evening Multi-X: 2X",
+ "extra_text": "Morning Multi-X: FP · Mid-day Multi-X: 3X · Evening Multi-X: 5X",
  "game": "big-4",
  "game_name": "Big 4",
  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=11",
- "scraped_at": "2026-12-31T01:10:44+00:00"
+ "scraped_at": "2027-01-01T01:10:44+00:00"
 }

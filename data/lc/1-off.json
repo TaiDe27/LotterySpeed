@@ -1,11 +1,11 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "rounds": [
   {
    "label": "Mid-day",
    "main": [
-    6,
+    2,
     5,
     0
    ]
@@ -13,14 +13,14 @@
   {
    "label": "Evening",
    "main": [
-    7,
-    8,
-    1
+    9,
+    4,
+    0
    ]
   }
  ],
  "game": "1-off",
  "game_name": "1-Off",
  "source_url": "https://www.stlucialotto.com/snl/statistics.php?s_GameID=12",
- "scraped_at": "2026-12-31T01:10:44+00:00"
+ "scraped_at": "2027-01-01T01:10:44+00:00"
 }
