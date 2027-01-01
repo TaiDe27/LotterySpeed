@@ -1,5 +1,120 @@
 [
  {
+  "date": "2026-12-31",
+  "draw_no": 30933,
+  "rounds": [
+   {
+    "label": "Morning — 1st Prize",
+    "main": [
+     5,
+     2,
+     8,
+     9
+    ]
+   },
+   {
+    "label": "Morning — 2nd Prize",
+    "main": [
+     0,
+     3,
+     7,
+     4
+    ]
+   },
+   {
+    "label": "Morning — 3rd Prize",
+    "main": [
+     7,
+     5,
+     1,
+     0
+    ]
+   },
+   {
+    "label": "Midday — 1st Prize",
+    "main": [
+     1,
+     0,
+     6,
+     2
+    ]
+   },
+   {
+    "label": "Midday — 2nd Prize",
+    "main": [
+     1,
+     9,
+     7,
+     8
+    ]
+   },
+   {
+    "label": "Midday — 3rd Prize",
+    "main": [
+     1,
+     2,
+     9,
+     2
+    ]
+   },
+   {
+    "label": "Sunset — 1st Prize",
+    "main": [
+     3,
+     9,
+     8,
+     2
+    ]
+   },
+   {
+    "label": "Sunset — 2nd Prize",
+    "main": [
+     6,
+     0,
+     4,
+     4
+    ]
+   },
+   {
+    "label": "Sunset — 3rd Prize",
+    "main": [
+     1,
+     4,
+     7,
+     1
+    ]
+   },
+   {
+    "label": "Evening — 1st Prize",
+    "main": [
+     1,
+     5,
+     9,
+     0
+    ]
+   },
+   {
+    "label": "Evening — 2nd Prize",
+    "main": [
+     8,
+     5,
+     1,
+     4
+    ]
+   },
+   {
+    "label": "Evening — 3rd Prize",
+    "main": [
+     9,
+     1,
+     8,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 30929,
   "rounds": [
@@ -112,6 +227,9 @@
     ]
    }
   ],
+  "game": "pick-4",
+  "game_name": "Pick 4",
+  "source_url": "https://www.thecaribbeanlottery.com/check-history/pick-4",
   "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua"
  },
  {
