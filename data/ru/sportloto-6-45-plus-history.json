@@ -1,7 +1,114 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 14208,
+  "rounds": [
+   {
+    "main": [
+     8,
+     11,
+     12,
+     32,
+     36,
+     42
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 23:00 (московское время)"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 14207,
+  "game": "sportloto-6-45-plus",
+  "game_name": "Спортлото «6 из 45» Плюс",
+  "source_url": "https://www.stoloto.ru/6x45plus/archive",
+  "rounds": [
+   {
+    "main": [
+     3,
+     10,
+     19,
+     21,
+     24,
+     28
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 22:45 (московское время)",
+  "next_jackpot": "30 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 14206,
+  "game": "sportloto-6-45-plus",
+  "game_name": "Спортлото «6 из 45» Плюс",
+  "source_url": "https://www.stoloto.ru/6x45plus/archive",
+  "rounds": [
+   {
+    "main": [
+     3,
+     13,
+     22,
+     23,
+     41,
+     43
+    ],
+    "extra": [
+     3
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 22:30 (московское время)",
+  "next_jackpot": "30 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 14205,
+  "game": "sportloto-6-45-plus",
+  "game_name": "Спортлото «6 из 45» Плюс",
+  "source_url": "https://www.stoloto.ru/6x45plus/archive",
+  "rounds": [
+   {
+    "main": [
+     7,
+     11,
+     16,
+     20,
+     39,
+     41
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Бонус"
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 22:15 (московское время)",
+  "next_jackpot": "30 000 000 ₽"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 14204,
+  "game": "sportloto-6-45-plus",
+  "game_name": "Спортлото «6 из 45» Плюс",
+  "source_url": "https://www.stoloto.ru/6x45plus/archive",
   "rounds": [
    {
     "main": [
@@ -20,7 +127,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 22:00 (московское время)"
+  "extra_text": "Время тиража: 22:00 (московское время)",
+  "next_jackpot": "30 000 000 ₽"
  },
  {
   "date": "2027-01-01",
