@@ -1,25 +1,27 @@
 {
- "date": "2026-12-30",
- "draw_no": 2513,
+ "date": "2027-01-01",
+ "draw_no": 2514,
  "game": "sportloto-5-36",
  "game_name": "Спортлото 5/36",
  "rounds": [
   {
    "main": [
-    11,
-    23,
+    14,
+    25,
+    26,
     27,
-    30,
-    34
+    36
    ],
    "extra": [
-    15
+    6
    ],
    "extra_labels": [
     "Bonus"
    ]
   }
  ],
- "source_url": "https://statlotto.com/lottery/by/sportloto-5x36/latest-result",
- "scraped_at": "2026-12-31T18:29:29+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=9ZgI2MV-gH0",
+ "scraped_at": "2027-01-01T18:20:41+00:00"
 }

@@ -1,34 +1,36 @@
 {
- "date": "2026-12-31",
- "draw_no": 6186,
+ "date": "2027-01-01",
+ "draw_no": 6187,
  "game": "keno",
  "game_name": "КЕНО",
  "rounds": [
   {
    "main": [
-    4,
-    7,
-    13,
-    18,
-    19,
-    22,
-    23,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    20,
+    24,
+    25,
     28,
-    29,
     30,
     38,
-    40,
-    41,
+    43,
     44,
-    45,
-    47,
     48,
-    49,
-    53,
-    55
+    50,
+    52,
+    55,
+    58,
+    59
    ]
   }
  ],
- "source_url": "https://statlotto.com/lottery/by/keno/latest-result",
- "scraped_at": "2026-12-31T18:29:29+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=9ZgI2MV-gH0",
+ "scraped_at": "2027-01-01T18:20:41+00:00"
 }
