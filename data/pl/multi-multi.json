@@ -1,40 +1,42 @@
 {
  "date": "2027-01-01",
- "draw_no": 17242,
+ "draw_no": 17243,
  "game": "multi-multi",
  "game_name": "Multi Multi",
+ "provisional": true,
  "rounds": [
   {
    "extra": [
-    60
+    33
    ],
    "extra_labels": [
     "Plus"
    ],
-   "label": "Multi Multi 14:00",
+   "label": "Multi Multi 22:00",
    "main": [
-    4,
-    6,
-    7,
-    10,
-    17,
-    24,
-    29,
-    32,
-    34,
+    2,
+    9,
+    14,
+    16,
+    22,
+    26,
+    31,
+    33,
+    35,
+    39,
+    40,
     45,
-    49,
+    46,
     60,
     61,
-    63,
-    66,
-    68,
-    70,
-    73,
-    78,
-    79
+    62,
+    65,
+    71,
+    74,
+    78
    ]
   }
  ],
+ "source": "live",
  "source_url": "https://www.lotto.pl/multi-multi/wyniki-i-wygrane"
 }

@@ -1,18 +1,20 @@
 {
- "date": "2026-12-31",
- "draw_no": 7550,
+ "date": "2027-01-01",
+ "draw_no": 7551,
  "game": "mini-lotto",
  "game_name": "Mini Lotto",
+ "provisional": true,
  "rounds": [
   {
    "main": [
-    2,
-    12,
-    20,
-    31,
-    36
+    1,
+    8,
+    25,
+    37,
+    40
    ]
   }
  ],
+ "source": "live",
  "source_url": "https://www.lotto.pl/mini-lotto/wyniki-i-wygrane"
 }
