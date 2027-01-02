@@ -1,39 +1,39 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "draw_no": null,
  "game": "keno-10",
  "game_name": "Keno 10",
  "prize_breakdown": [],
  "source_url": "https://www.tipos.sk/loterie/keno-10",
- "next_draw_date": "2027-01-02",
+ "next_draw_date": "2027-01-03",
  "rounds": [
   {
    "main": [
+    9,
+    11,
     12,
-    13,
-    14,
-    16,
-    17,
-    19,
-    22,
+    20,
+    21,
     25,
-    26,
     27,
-    28,
-    33,
+    29,
+    32,
+    36,
     39,
-    59,
+    40,
+    44,
+    51,
+    54,
     60,
-    64,
+    61,
+    65,
     66,
-    71,
-    72,
-    80
+    73
    ],
    "extra": [],
    "extra_labels": []
   }
  ],
- "extra_text": "Keno Plus číslo: 19",
- "scraped_at": "2027-01-01T23:40:41+00:00"
+ "extra_text": "Keno Plus číslo: 44",
+ "scraped_at": "2027-01-02T17:40:34+00:00"
 }
