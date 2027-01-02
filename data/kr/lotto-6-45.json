@@ -1,59 +1,34 @@
 {
- "date": "2026-12-26",
+ "date": "2027-01-02",
  "game": "lotto-6-45",
  "game_name": "로또 6/45 Lotto 6/45",
- "draw_no": 1256,
+ "draw_no": 1257,
  "rounds": [
   {
    "label": null,
    "main": [
-    9,
-    10,
+    3,
+    6,
     15,
-    21,
-    23,
-    40
+    25,
+    35,
+    42
    ],
    "extra": [
-    28
+    21
    ],
    "extra_labels": [
     "보너스"
    ]
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "1등",
-   "winners": 15,
-   "prize_per_winner": "2,011,547,200원"
-  },
-  {
-   "tier": "2등",
-   "winners": 76,
-   "prize_per_winner": "66,169,316원"
-  },
-  {
-   "tier": "3등",
-   "winners": 2980,
-   "prize_per_winner": "1,687,540원"
-  },
-  {
-   "tier": "4등",
-   "winners": 160184,
-   "prize_per_winner": "50,000원"
-  },
-  {
-   "tier": "5등",
-   "winners": 2729927,
-   "prize_per_winner": "5,000원"
-  }
- ],
- "jackpot": "30,173,208,000원",
- "devretti": false,
+ "prize_breakdown": [],
+ "jackpot": null,
+ "devretti": null,
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.dhlottery.co.kr/lt645/result",
- "scraped_at": "2026-12-31T10:25:54+00:00"
+ "scraped_at": "2027-01-02T11:42:58+00:00",
+ "provisional": true
 }
