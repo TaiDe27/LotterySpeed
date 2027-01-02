@@ -1,5 +1,42 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     9,
+     2,
+     3,
+     2
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     1,
+     7,
+     8,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     8,
+     1,
+     6,
+     4
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 1/27 · Special: 0646 2792 4145 5110 0299 9006 7016 3477 5721 6687 · Consolation: 8054 4702 3376 8158 8228 6794 9699 8169 9489 2449"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
   "rounds": [
