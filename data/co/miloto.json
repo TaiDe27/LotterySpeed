@@ -1,21 +1,21 @@
 {
- "date": "2026-12-31",
- "draw_no": 668,
+ "date": "2027-01-01",
+ "draw_no": 669,
  "game": "miloto",
  "game_name": "MiLoto",
  "rounds": [
   {
    "main": [
-    12,
+    3,
     13,
-    14,
-    35,
+    18,
+    21,
     37
    ],
    "extra": []
   }
  ],
- "source_url": "https://www.baloto.com/miloto/resultados/",
- "next_jackpot": "$450 millones",
- "scraped_at": "2027-01-01T11:01:24+00:00"
+ "source_url": "https://www.youtube.com/watch?v=WcxMKetNdCg",
+ "provisional": true,
+ "source": "live"
 }
