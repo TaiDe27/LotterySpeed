@@ -1,7 +1,26 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 505,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     11,
+     12,
+     23,
+     67,
+     85
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "draw_no": 502,
+  "game": "digital-8h",
+  "game_name": "Loto 5/90 Digital 8H",
   "rounds": [
    {
     "label": "Gagnants",
@@ -14,7 +33,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://lnbloto.bj/results"
  },
  {
   "date": "2026-12-31",
