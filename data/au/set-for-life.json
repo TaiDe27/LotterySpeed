@@ -1,22 +1,22 @@
 {
- "date": "2027-01-01",
- "draw_no": 4166,
+ "date": "2027-01-02",
+ "draw_no": 4167,
  "game": "set-for-life",
  "game_name": "Set for Life",
  "rounds": [
   {
    "main": [
-    1,
-    6,
-    15,
-    16,
-    27,
-    29,
-    36
+    8,
+    10,
+    12,
+    21,
+    24,
+    36,
+    44
    ],
    "extra": [
-    35,
-    43
+    28,
+    16
    ],
    "extra_labels": [
     "Supplementary",
@@ -24,50 +24,9 @@
    ]
   }
  ],
- "prize_breakdown": [
-  {
-   "tier": "Division 1 — 7 Winning Numbers",
-   "winners": 0,
-   "prize_per_winner": "No winner"
-  },
-  {
-   "tier": "Division 2 — 6 Winning Numbers + 1 or 2 Supplementary Numbers",
-   "winners": 0,
-   "prize_per_winner": "No winner"
-  },
-  {
-   "tier": "Division 3 — 6 Winning Numbers",
-   "winners": 12,
-   "prize_per_winner": "$830.00"
-  },
-  {
-   "tier": "Division 4 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
-   "winners": 56,
-   "prize_per_winner": "$161.70"
-  },
-  {
-   "tier": "Division 5 — 5 Winning Numbers",
-   "winners": 546,
-   "prize_per_winner": "$38.15"
-  },
-  {
-   "tier": "Division 6 — 4 Winning Numbers + 1 or 2 Supplementary Numbers",
-   "winners": 1700,
-   "prize_per_winner": "$28.25"
-  },
-  {
-   "tier": "Division 7 — 4 Winning Numbers",
-   "winners": 11162,
-   "prize_per_winner": "$11.45"
-  },
-  {
-   "tier": "Division 8 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
-   "winners": 19169,
-   "prize_per_winner": "$12.40"
-  }
- ],
+ "prize_breakdown": [],
  "source_url": "https://www.lotterywest.wa.gov.au/results",
  "next_jackpot": "$20K a mth for 20 yrs + $200K",
- "next_draw_date": "2027-01-02",
- "scraped_at": "2027-01-02T10:29:04+00:00"
+ "next_draw_date": "2027-01-03",
+ "scraped_at": "2027-01-02T11:40:11+00:00"
 }

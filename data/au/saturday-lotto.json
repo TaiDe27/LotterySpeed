@@ -23,9 +23,40 @@
    ]
   }
  ],
- "prize_breakdown": [],
+ "prize_breakdown": [
+  {
+   "tier": "Division 1 — 6 Winning Numbers",
+   "winners": 14,
+   "prize_per_winner": "$2,857,142.86"
+  },
+  {
+   "tier": "Division 2 — 5 Winning Numbers + 1 or 2 Supplementary Numbers",
+   "winners": 169,
+   "prize_per_winner": "$10,901.75"
+  },
+  {
+   "tier": "Division 3 — 5 Winning Numbers",
+   "winners": 3132,
+   "prize_per_winner": "$890.45"
+  },
+  {
+   "tier": "Division 4 — 4 Winning Numbers",
+   "winners": 162436,
+   "prize_per_winner": "$25.50"
+  },
+  {
+   "tier": "Division 5 — 3 Winning Numbers + 1 or 2 Supplementary Numbers",
+   "winners": 405658,
+   "prize_per_winner": "$15.95"
+  },
+  {
+   "tier": "Division 6 — 3 Winning Numbers",
+   "winners": 2272659,
+   "prize_per_winner": "$9.65"
+  }
+ ],
  "source_url": "https://www.lotterywest.wa.gov.au/results",
- "next_jackpot": "To be advised",
+ "next_jackpot": "$10 million",
  "next_draw_date": "2027-01-09",
- "scraped_at": "2027-01-02T10:29:04+00:00"
+ "scraped_at": "2027-01-02T11:40:11+00:00"
 }
