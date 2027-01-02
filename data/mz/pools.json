@@ -1,44 +1,44 @@
 {
- "date": "2027-01-01",
- "draw_no": 5625,
+ "date": "2027-01-02",
+ "draw_no": 5626,
  "game": "pools",
  "game_name": "Mozambique Pools",
  "rounds": [
   {
    "label": "1.º Prémio",
    "main": [
-    0,
+    6,
+    2,
     5,
-    1,
-    4,
-    9
+    9,
+    4
    ],
    "extra": []
   },
   {
    "label": "2.º Prémio",
    "main": [
+    2,
+    3,
     6,
-    8,
-    4,
-    9,
-    9
+    5,
+    5
    ],
    "extra": []
   },
   {
    "label": "3.º Prémio",
    "main": [
-    5,
-    2,
     8,
-    2,
-    7
+    6,
+    7,
+    3,
+    1
    ],
    "extra": []
   }
  ],
- "extra_text": "Starter / Consolation: 18913 10671 75100 57793 48412 92798 29920 19042 13747 60254 97600 86058",
+ "extra_text": "Starter / Consolation: 02873 10581 58158 49367 22123 98690 87812 15791 82734 33235 90677 70292",
  "source_url": "https://www.mozambiquepools.com/results",
- "scraped_at": "2027-01-01T18:05:33+00:00"
+ "scraped_at": "2027-01-02T18:05:33+00:00"
 }
