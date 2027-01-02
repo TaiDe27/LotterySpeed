@@ -1,18 +1,70 @@
 {
  "date": "2027-01-01",
+ "game": "tris",
+ "game_name": "Tris",
  "prize_breakdown": [],
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
- "source_url": "https://www.facebook.com/photo/?fbid=1671870484971482&set=pcb.1671873301637867",
- "provisional": true,
- "source": "live",
- "jackpot": null,
- "game": "tris",
- "game_name": "Tris",
+ "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
  "draw_no": 37182,
- "extra_label": null,
  "rounds": [
+  {
+   "label": "Medio día",
+   "time": "13:00",
+   "draw_no": 37178,
+   "main": [
+    8,
+    3,
+    0,
+    5,
+    7
+   ],
+   "extra": [],
+   "digits": "83057"
+  },
+  {
+   "label": "De las 3",
+   "time": "15:00",
+   "draw_no": 37179,
+   "main": [
+    0,
+    1,
+    0,
+    3,
+    5
+   ],
+   "extra": [],
+   "digits": "01035"
+  },
+  {
+   "label": "Extra",
+   "time": "17:00",
+   "draw_no": 37180,
+   "main": [
+    0,
+    0,
+    3,
+    9,
+    7
+   ],
+   "extra": [],
+   "digits": "00397"
+  },
+  {
+   "label": "De las 7",
+   "time": "19:00",
+   "draw_no": 37181,
+   "main": [
+    2,
+    3,
+    1,
+    4,
+    2
+   ],
+   "extra": [],
+   "digits": "23142"
+  },
   {
    "label": "Clásico",
    "time": "21:00",
@@ -27,5 +79,8 @@
    "extra": [],
    "digits": "25536"
   }
- ]
+ ],
+ "extra_label": null,
+ "jackpot": null,
+ "scraped_at": "2027-01-02T03:24:15+00:00"
 }

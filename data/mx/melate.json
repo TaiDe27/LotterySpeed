@@ -1,17 +1,13 @@
 {
  "date": "2027-01-01",
+ "game": "melate",
+ "game_name": "Melate",
  "prize_breakdown": [],
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
- "source_url": "https://www.facebook.com/photo/?fbid=1671870484971482&set=pcb.1671873301637867",
- "provisional": true,
- "source": "live",
- "jackpot": null,
- "game": "melate",
- "game_name": "Melate",
+ "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
  "draw_no": 4312,
- "extra_label": "Adicional",
  "rounds": [
   {
    "label": "Melate",
@@ -25,7 +21,8 @@
    ],
    "extra": [
     44
-   ]
+   ],
+   "bolsa_millones": 30.0
   },
   {
    "label": "Revancha",
@@ -37,7 +34,8 @@
     47,
     49
    ],
-   "extra": []
+   "extra": [],
+   "bolsa_millones": 54.0
   },
   {
    "label": "Revanchita",
@@ -49,7 +47,11 @@
     34,
     40
    ],
-   "extra": []
+   "extra": [],
+   "bolsa_millones": 10.4
   }
- ]
+ ],
+ "extra_label": "Adicional",
+ "jackpot": "$94.4 millones",
+ "scraped_at": "2027-01-02T03:24:15+00:00"
 }

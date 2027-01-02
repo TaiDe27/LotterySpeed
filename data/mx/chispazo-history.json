@@ -1,5 +1,38 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 12470,
+  "rounds": [
+   {
+    "label": "De las Tres",
+    "time": "15:00",
+    "draw_no": 12469,
+    "main": [
+     12,
+     14,
+     22,
+     27,
+     28
+    ],
+    "extra": []
+   },
+   {
+    "label": "Clásico",
+    "time": "21:00",
+    "draw_no": 12470,
+    "main": [
+     2,
+     4,
+     8,
+     9,
+     23
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 12468,
   "rounds": [

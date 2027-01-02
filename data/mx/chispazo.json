@@ -1,18 +1,27 @@
 {
  "date": "2027-01-01",
+ "game": "chispazo",
+ "game_name": "Chispazo",
  "prize_breakdown": [],
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
- "source_url": "https://www.facebook.com/photo/?fbid=1671870484971482&set=pcb.1671873301637867",
- "provisional": true,
- "source": "live",
- "jackpot": null,
- "game": "chispazo",
- "game_name": "Chispazo",
+ "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
  "draw_no": 12470,
- "extra_label": null,
  "rounds": [
+  {
+   "label": "De las Tres",
+   "time": "15:00",
+   "draw_no": 12469,
+   "main": [
+    12,
+    14,
+    22,
+    27,
+    28
+   ],
+   "extra": []
+  },
   {
    "label": "Clásico",
    "time": "21:00",
@@ -26,5 +35,8 @@
    ],
    "extra": []
   }
- ]
+ ],
+ "extra_label": null,
+ "jackpot": null,
+ "scraped_at": "2027-01-02T03:24:15+00:00"
 }
