@@ -1,17 +1,17 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "game": "besde-5",
  "game_name": "Beşdə 5",
- "draw_no": 26535,
+ "draw_no": 26536,
  "rounds": [
   {
    "label": null,
    "main": [
-    4,
-    12,
-    15,
-    18,
-    34
+    10,
+    13,
+    14,
+    32,
+    36
    ],
    "extra": []
   }
@@ -23,5 +23,5 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://azerlotereya.com/lotereya/results_info/",
- "scraped_at": "2027-01-01T16:03:07+00:00"
+ "scraped_at": "2027-01-02T16:03:44+00:00"
 }
