@@ -22,8 +22,33 @@
    ]
   }
  ],
- "prize_breakdown": [],
- "source_url": "https://www.norsk-tipping.no/lotteri/lotto/trekninger",
- "scraped_at": "2027-01-02T19:08:45+00:00",
- "provisional": true
+ "prize_breakdown": [
+  {
+   "tier": "7 rette",
+   "winners": 3,
+   "prize_per_winner": "4 846 605 kr"
+  },
+  {
+   "tier": "6 + 1 rette",
+   "winners": 21,
+   "prize_per_winner": "97 710 kr"
+  },
+  {
+   "tier": "6 rette",
+   "winners": 481,
+   "prize_per_winner": "4 465 kr"
+  },
+  {
+   "tier": "5 rette",
+   "winners": 20841,
+   "prize_per_winner": "110 kr"
+  },
+  {
+   "tier": "4 rette",
+   "winners": 301678,
+   "prize_per_winner": "50 kr"
+  }
+ ],
+ "source_url": "https://www.norsk-tipping.no/lotteri/lotto",
+ "scraped_at": "2027-01-02T19:19:47+00:00"
 }

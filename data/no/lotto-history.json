@@ -1,7 +1,32 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 1600,
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     6,
+     20,
+     21,
+     26,
+     28
+    ],
+    "extra": [
+     15
+    ],
+    "extra_labels": [
+     "Tilleggstall"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 1599,
+  "game": "lotto",
+  "game_name": "Lotto",
   "rounds": [
    {
     "main": [
@@ -20,7 +45,35 @@
      "Tilleggstall"
     ]
    }
-  ]
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "7 rette",
+    "winners": 1,
+    "prize_per_winner": "14 205 610 kr"
+   },
+   {
+    "tier": "6 + 1 rette",
+    "winners": 27,
+    "prize_per_winner": "74 250 kr"
+   },
+   {
+    "tier": "6 rette",
+    "winners": 611,
+    "prize_per_winner": "3 435 kr"
+   },
+   {
+    "tier": "5 rette",
+    "winners": 23223,
+    "prize_per_winner": "95 kr"
+   },
+   {
+    "tier": "4 rette",
+    "winners": 310954,
+    "prize_per_winner": "45 kr"
+   }
+  ],
+  "source_url": "https://www.norsk-tipping.no/lotteri/lotto"
  },
  {
   "date": "2026-12-19",
