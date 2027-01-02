@@ -3,7 +3,7 @@
  "draw_no": 13580,
  "game": "la-diaria",
  "game_name": "La Diaria",
- "source_url": "https://www.youtube.com/watch?v=8MgzUdn-99s",
+ "source_url": "https://loto.com.ni/",
  "rounds": [
   {
    "main": [
@@ -12,7 +12,6 @@
    "extra": []
   }
  ],
- "provisional": true,
- "source": "live",
- "extra_text": "Multi-X: 5x · Más 1: 7"
+ "extra_text": "Multi-X: 5x · Más 1: 7",
+ "scraped_at": "2027-01-02T03:27:59+00:00"
 }

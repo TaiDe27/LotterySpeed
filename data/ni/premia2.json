@@ -3,7 +3,7 @@
  "draw_no": 13267,
  "game": "premia2",
  "game_name": "Premia2",
- "source_url": "https://www.youtube.com/watch?v=8MgzUdn-99s",
+ "source_url": "https://loto.com.ni/",
  "rounds": [
   {
    "main": [
@@ -13,6 +13,5 @@
    "extra": []
   }
  ],
- "provisional": true,
- "source": "live"
+ "scraped_at": "2027-01-02T03:27:59+00:00"
 }
