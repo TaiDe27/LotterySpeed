@@ -1,20 +1,20 @@
 {
- "date": "2026-12-29",
+ "date": "2027-01-02",
  "draw_no": null,
  "game": "zahlenlotto",
  "game_name": "Zahlenlotto",
  "rounds": [
   {
    "main": [
-    21,
-    34,
-    42,
-    54,
-    79
+    18,
+    20,
+    44,
+    49,
+    75
    ],
    "extra": []
   }
  ],
- "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Zahlenlotto_2026.pdf",
- "scraped_at": "2026-12-29T19:15:51+00:00"
+ "source_url": "https://statics.win2day.at/media/NN_W2D_STAT_Zahlenlotto_2027.pdf",
+ "scraped_at": "2027-01-02T18:05:53+00:00"
 }
