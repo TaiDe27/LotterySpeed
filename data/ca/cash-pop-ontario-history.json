@@ -1,5 +1,57 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     12
+    ]
+   }
+  ],
+  "extra_text": "Prime Time 19:30 ET draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+  "session": "prime_time"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3
+    ]
+   }
+  ],
+  "extra_text": "Rush Hour 16:00 ET draw",
+  "session": "afternoon"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     8
+    ]
+   }
+  ],
+  "extra_text": "Matinee 13:30 ET draw",
+  "session": "matinee"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     14
+    ]
+   }
+  ],
+  "extra_text": "Morning 09:30 ET draw",
+  "session": "morning"
+ },
+ {
   "date": "2026-12-31",
   "draw_no": null,
   "rounds": [
@@ -9,7 +61,7 @@
     ]
    }
   ],
-  "extra_text": "Night Owl 23:30 ET draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+  "extra_text": "Night Owl 23:30 ET draw",
   "session": "night_owl"
  },
  {

@@ -1,36 +1,36 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "rounds": [
   {
    "main": [
     4,
-    5,
-    7,
-    9,
+    6,
     11,
-    13,
-    22,
+    12,
+    15,
+    19,
+    20,
     27,
+    28,
+    29,
     30,
-    31,
-    38,
-    40,
+    33,
+    35,
+    41,
     43,
-    44,
-    48,
-    56,
-    57,
-    64,
-    65,
-    69
+    50,
+    52,
+    60,
+    62,
+    63
    ]
   }
  ],
- "extra_text": "Evening draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
- "session": "evening",
+ "extra_text": "Midday draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+ "session": "midday",
  "game": "daily-keno-ontario",
  "game_name": "Daily Keno (Ontario)",
  "source_url": "https://lottevo.com/lotteries/ontario-daily-keno-20-70",
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "scraped_at": "2027-01-02T03:36:53+00:00"
 }

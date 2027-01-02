@@ -1,20 +1,20 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "rounds": [
   {
    "main": [
-    8,
     5,
-    7,
-    6
+    5,
+    9,
+    5
    ]
   }
  ],
- "extra_text": "Evening draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
- "session": "evening",
+ "extra_text": "Midday draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+ "session": "midday",
  "game": "pick-4-ontario",
  "game_name": "Pick 4 (Ontario)",
  "source_url": "https://lottevo.com/lotteries/ontario-pick-4",
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "scraped_at": "2027-01-02T03:36:53+00:00"
 }

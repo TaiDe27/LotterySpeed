@@ -1,19 +1,19 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "draw_no": null,
  "game": "bc-extra",
  "game_name": "Extra (BC)",
  "rounds": [
   {
    "main": [
-    2,
-    14,
-    21,
-    30
+    18,
+    41,
+    51,
+    68
    ]
   }
  ],
  "source_url": "https://lottevo.com/lotteries/british-columbia-extra-4-99",
  "extra_text": "Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "scraped_at": "2027-01-02T03:36:53+00:00"
 }

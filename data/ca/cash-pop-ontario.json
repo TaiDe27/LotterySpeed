@@ -1,17 +1,17 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "rounds": [
   {
    "main": [
-    3
+    12
    ]
   }
  ],
- "extra_text": "Night Owl 23:30 ET draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
- "session": "night_owl",
+ "extra_text": "Prime Time 19:30 ET draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+ "session": "prime_time",
  "game": "cash-pop-ontario",
  "game_name": "Cash Pop (Ontario)",
  "source_url": "https://lottevo.com/lotteries/ontario-cash-pop-1-15",
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "scraped_at": "2027-01-02T03:36:53+00:00"
 }
