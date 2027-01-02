@@ -1,57 +1,55 @@
 {
- "date": "2026-12-30",
- "game": "melate",
- "game_name": "Melate",
+ "date": "2027-01-01",
  "prize_breakdown": [],
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
- "source_url": "https://www.loterianacional.gob.mx/Home/Resultados",
- "draw_no": 4311,
+ "source_url": "https://www.facebook.com/photo/?fbid=1671870484971482&set=pcb.1671873301637867",
+ "provisional": true,
+ "source": "live",
+ "jackpot": null,
+ "game": "melate",
+ "game_name": "Melate",
+ "draw_no": 4312,
+ "extra_label": "Adicional",
  "rounds": [
   {
    "label": "Melate",
    "main": [
-    17,
-    18,
-    24,
-    34,
-    38,
-    45
+    16,
+    22,
+    26,
+    31,
+    39,
+    53
    ],
    "extra": [
-    35
-   ],
-   "bolsa_millones": 64.6
+    44
+   ]
   },
   {
    "label": "Revancha",
    "main": [
-    6,
-    12,
-    14,
-    36,
+    15,
+    16,
+    32,
     38,
+    47,
     49
    ],
-   "extra": [],
-   "bolsa_millones": 50.6
+   "extra": []
   },
   {
    "label": "Revanchita",
    "main": [
-    17,
+    7,
+    13,
+    18,
     25,
-    27,
-    28,
-    36,
-    43
+    34,
+    40
    ],
-   "extra": [],
-   "bolsa_millones": 10.3
+   "extra": []
   }
- ],
- "extra_label": "Adicional",
- "jackpot": "$125.5 millones",
- "scraped_at": "2026-12-31T09:41:22+00:00"
+ ]
 }
