@@ -1,5 +1,30 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 1122,
+  "rounds": [
+   {
+    "main": [
+     5,
+     7,
+     9,
+     15,
+     31,
+     40,
+     44
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Western Max million-dollar selections: 14 prizes of $1,000,000 (see official LottoSpot results for the selections)",
+  "jackpot": "$2,000,000"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": 1121,
   "rounds": [
