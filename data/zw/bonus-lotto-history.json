@@ -1,5 +1,28 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 202701021950,
+  "rounds": [
+   {
+    "main": [
+     1,
+     12,
+     25,
+     28,
+     32,
+     39
+    ],
+    "extra": [
+     29
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw time: 19:50 CAT"
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 202612261950,
   "rounds": [
