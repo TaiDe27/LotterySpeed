@@ -1,5 +1,93 @@
 [
  {
+  "date": "2027-01-02",
+  "buddhist_year": 2570,
+  "period": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     6,
+     6,
+     9,
+     9,
+     0,
+     6
+    ],
+    "extra": [],
+    "digits": "669906"
+   }
+  ],
+  "prizes": [
+   {
+    "key": "first",
+    "numbers": [
+     "669906"
+    ],
+    "prize_baht": 6000000
+   },
+   {
+    "key": "near1",
+    "numbers": [
+     "669905",
+     "669907"
+    ],
+    "prize_baht": 100000
+   },
+   {
+    "key": "second",
+    "numbers": [
+     "083561",
+     "478431",
+     "513379",
+     "544156",
+     "780136"
+    ],
+    "prize_baht": 200000
+   },
+   {
+    "key": "third",
+    "numbers": [
+     "021257",
+     "094302",
+     "152970",
+     "367127",
+     "492460",
+     "498934",
+     "589820",
+     "635920",
+     "762392",
+     "936904"
+    ],
+    "prize_baht": 80000
+   },
+   {
+    "key": "last3f",
+    "numbers": [
+     "540",
+     "585"
+    ],
+    "prize_baht": 4000
+   },
+   {
+    "key": "last3b",
+    "numbers": [
+     "190",
+     "270"
+    ],
+    "prize_baht": 4000
+   },
+   {
+    "key": "last2",
+    "numbers": [
+     "52"
+    ],
+    "prize_baht": 2000
+   }
+  ],
+  "pdf_url": null
+ },
+ {
   "date": "2026-12-17",
   "buddhist_year": 2569,
   "period": [
