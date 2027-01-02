@@ -1,7 +1,26 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     29,
+     50,
+     53,
+     55,
+     70
+    ]
+   }
+  ],
+  "extra_text": "Draw name: Sabana"
+ },
+ {
   "date": "2027-01-01",
   "draw_no": null,
+  "game": "lotto-5-90",
+  "game_name": "InteGo! Lotto 5/90",
+  "source_url": "https://www.intego.rw/",
   "rounds": [
    {
     "main": [
