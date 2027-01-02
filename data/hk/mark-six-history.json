@@ -1,5 +1,31 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 2027001,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     19,
+     20,
+     23,
+     26,
+     27,
+     40
+    ],
+    "extra": [
+     37
+    ],
+    "extra_labels": [
+     "特別號碼"
+    ]
+   }
+  ],
+  "extra_text": "第 27/1 期",
+  "jackpot": "HK$95,000,000",
+  "devretti": false
+ },
+ {
   "date": "2026-12-27",
   "draw_no": 2026137,
   "rounds": [
