@@ -1,16 +1,16 @@
 {
- "date": "2027-01-01",
- "draw_no": 14485,
+ "date": "2027-01-02",
+ "draw_no": 14487,
  "game": "extra-5",
  "game_name": "EXTRA 5",
  "rounds": [
   {
    "main": [
-    9,
-    10,
-    17,
-    26,
-    29
+    2,
+    6,
+    13,
+    21,
+    26
    ],
    "extra": [],
    "extra_labels": []
@@ -24,15 +24,15 @@
   },
   {
    "tier": "4",
-   "winners": 3,
+   "winners": 5,
    "prize_per_winner": "€125,00"
   },
   {
    "tier": "3",
-   "winners": 148,
+   "winners": 114,
    "prize_per_winner": "€5,00"
   }
  ],
  "source_url": "https://allwyn.cy/el/games/extra-5/",
- "scraped_at": "2027-01-01T18:06:08+00:00"
+ "scraped_at": "2027-01-02T18:06:08+00:00"
 }
