@@ -1,6 +1,43 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 202701012320,
+  "rounds": [
+   {
+    "label": "1 Ball",
+    "main": [
+     5
+    ]
+   },
+   {
+    "label": "2 Balls",
+    "main": [
+     2,
+     4
+    ]
+   },
+   {
+    "label": "3 Balls",
+    "main": [
+     7,
+     7,
+     9
+    ]
+   },
+   {
+    "label": "4 Balls",
+    "main": [
+     9,
+     3,
+     5,
+     7
+    ]
+   }
+  ],
+  "extra_text": "Draw #69 · 23:20 Turks and Caicos time · every 15 minutes"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 202701012305,
   "rounds": [
    {
