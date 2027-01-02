@@ -1,7 +1,61 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 7914,
+  "rounds": [
+   {
+    "label": "Kino5",
+    "main": [
+     1,
+     6,
+     16,
+     22,
+     23,
+     25,
+     32
+    ],
+    "extra": []
+   },
+   {
+    "label": "Agrandado Sorteo 1",
+    "main": [
+     3,
+     7,
+     17,
+     23,
+     31
+    ],
+    "extra": []
+   },
+   {
+    "label": "Agrandado Sorteo 2",
+    "main": [
+     5,
+     8,
+     18,
+     23,
+     27
+    ],
+    "extra": []
+   },
+   {
+    "label": "Agrandado Sorteo 3",
+    "main": [
+     8,
+     18,
+     27,
+     30,
+     32
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 7913,
+  "game": "kino5",
+  "game_name": "Kino5",
   "rounds": [
    {
     "label": "Kino5",
@@ -49,7 +103,45 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Kino5 — 5 aciertos",
+    "winners": 0,
+    "prize_per_winner": "$228.774"
+   },
+   {
+    "tier": "Kino5 — 4 aciertos",
+    "winners": 21,
+    "prize_per_winner": "$2.000"
+   },
+   {
+    "tier": "Kino5 — 3 aciertos",
+    "winners": 206,
+    "prize_per_winner": "$500"
+   },
+   {
+    "tier": "Kino5 — 2 aciertos",
+    "winners": 1032,
+    "prize_per_winner": "$250"
+   },
+   {
+    "tier": "Agrandado 1 — Agrandado Sorteo N°1",
+    "winners": 0,
+    "prize_per_winner": "$10.000.000"
+   },
+   {
+    "tier": "Agrandado 2 — Agrandado Sorteo N°2",
+    "winners": 0,
+    "prize_per_winner": "$10.000.000"
+   },
+   {
+    "tier": "Agrandado 3 — Agrandado Sorteo N°3",
+    "winners": 0,
+    "prize_per_winner": "$10.000.000"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
  },
  {
   "date": "2026-12-30",

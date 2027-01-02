@@ -1,29 +1,29 @@
 {
- "date": "2026-12-31",
- "draw_no": 7913,
+ "date": "2027-01-01",
+ "draw_no": 7914,
  "game": "kino5",
  "game_name": "Kino5",
  "rounds": [
   {
    "label": "Kino5",
    "main": [
+    1,
     6,
-    9,
-    18,
-    19,
-    20,
-    29,
-    35
+    16,
+    22,
+    23,
+    25,
+    32
    ],
    "extra": []
   },
   {
    "label": "Agrandado Sorteo 1",
    "main": [
+    3,
     7,
-    14,
-    26,
-    29,
+    17,
+    23,
     31
    ],
    "extra": []
@@ -32,10 +32,10 @@
    "label": "Agrandado Sorteo 2",
    "main": [
     5,
+    8,
     18,
-    21,
-    22,
-    25
+    23,
+    27
    ],
    "extra": []
   },
@@ -43,10 +43,10 @@
    "label": "Agrandado Sorteo 3",
    "main": [
     8,
-    9,
-    15,
-    32,
-    35
+    18,
+    27,
+    30,
+    32
    ],
    "extra": []
   }
@@ -55,21 +55,21 @@
   {
    "tier": "Kino5 — 5 aciertos",
    "winners": 0,
-   "prize_per_winner": "$228.774"
+   "prize_per_winner": "$330.909"
   },
   {
    "tier": "Kino5 — 4 aciertos",
-   "winners": 21,
+   "winners": 2,
    "prize_per_winner": "$2.000"
   },
   {
    "tier": "Kino5 — 3 aciertos",
-   "winners": 206,
+   "winners": 73,
    "prize_per_winner": "$500"
   },
   {
    "tier": "Kino5 — 2 aciertos",
-   "winners": 1032,
+   "winners": 510,
    "prize_per_winner": "$250"
   },
   {
@@ -89,5 +89,5 @@
   }
  ],
  "source_url": "https://www.loteria.cl/",
- "scraped_at": "2027-01-01T00:35:51+00:00"
+ "scraped_at": "2027-01-02T00:35:50+00:00"
 }
