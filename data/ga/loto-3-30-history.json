@@ -1,5 +1,21 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     7,
+     23,
+     24
+    ],
+    "extra": [],
+    "extra_labels": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "draw_no": null,
   "rounds": [

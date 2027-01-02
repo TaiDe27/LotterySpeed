@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-02",
  "game": "loto-3-30",
  "game_name": "Loto 3/30",
  "draw_no": null,
@@ -8,8 +8,8 @@
    "label": null,
    "main": [
     7,
-    14,
-    29
+    23,
+    24
    ],
    "extra": [],
    "extra_labels": []
@@ -18,8 +18,8 @@
  "prize_breakdown": [],
  "jackpot": null,
  "devretti": null,
- "next_draw_date": "2027-01-01",
+ "next_draw_date": "2027-01-03",
  "next_jackpot": null,
  "source_url": "https://www.pmug.ga/draw-games/results",
- "scraped_at": "2027-01-01T18:25:43+00:00"
+ "scraped_at": "2027-01-02T18:25:40+00:00"
 }

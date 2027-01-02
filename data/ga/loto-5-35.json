@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-02",
  "game": "loto-5-35",
  "game_name": "Loto 5/35",
  "draw_no": null,
@@ -7,11 +7,11 @@
   {
    "label": null,
    "main": [
-    1,
-    6,
-    7,
-    10,
-    18
+    2,
+    22,
+    23,
+    27,
+    30
    ],
    "extra": [],
    "extra_labels": []
@@ -20,8 +20,8 @@
  "prize_breakdown": [],
  "jackpot": null,
  "devretti": null,
- "next_draw_date": "2027-01-01",
+ "next_draw_date": "2027-01-03",
  "next_jackpot": null,
  "source_url": "https://www.pmug.ga/draw-games/results",
- "scraped_at": "2027-01-01T18:25:43+00:00"
+ "scraped_at": "2027-01-02T18:25:40+00:00"
 }
