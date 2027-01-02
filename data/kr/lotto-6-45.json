@@ -22,13 +22,38 @@
    ]
   }
  ],
- "prize_breakdown": [],
- "jackpot": null,
- "devretti": null,
+ "prize_breakdown": [
+  {
+   "tier": "1등",
+   "winners": 10,
+   "prize_per_winner": "3,171,148,650원"
+  },
+  {
+   "tier": "2등",
+   "winners": 76,
+   "prize_per_winner": "69,542,734원"
+  },
+  {
+   "tier": "3등",
+   "winners": 3927,
+   "prize_per_winner": "1,345,875원"
+  },
+  {
+   "tier": "4등",
+   "winners": 187138,
+   "prize_per_winner": "50,000원"
+  },
+  {
+   "tier": "5등",
+   "winners": 3028051,
+   "prize_per_winner": "5,000원"
+  }
+ ],
+ "jackpot": "31,711,486,500원",
+ "devretti": false,
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.dhlottery.co.kr/lt645/result",
- "scraped_at": "2027-01-02T11:42:58+00:00",
- "provisional": true
+ "scraped_at": "2027-01-02T11:50:46+00:00"
 }
