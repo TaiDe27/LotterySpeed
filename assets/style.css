@@ -61,3 +61,12 @@ footer.site{max-width:880px;margin:2rem auto 0;padding:1rem;color:var(--muted);f
 .flag-bar{height:24px;vertical-align:middle}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:640px){.country-bar{flex-direction:column}.cb-name{justify-content:center;white-space:normal;text-align:center}.cb-games{font-size:.98rem}}
+
+/* Homepage directory column-major (TD 2027-01-01, LE-style) */
+.countries{display:block;columns:4;column-gap:1.2rem}
+.country{break-inside:avoid;padding:.32rem .2rem}
+.country .cname{font-weight:700;color:var(--ink);text-decoration:underline}
+.country .flag{height:18px}
+.changelog{color:var(--muted);padding-left:1.2rem}
+@media(max-width:760px){.countries{columns:2}}
+@media(max-width:400px){.countries{columns:1}}
