@@ -1,25 +1,26 @@
 {
- "date": "2027-01-01",
- "draw_no": 619,
+ "date": "2027-01-02",
+ "draw_no": 620,
  "game": "lotto",
  "game_name": "LOTTO",
+ "provisional": true,
  "rounds": [
   {
    "extra": [
-    17
+    10
    ],
    "extra_labels": [
     "Mpira wa Bonasi"
    ],
    "main": [
-    8,
-    10,
-    27,
-    37,
-    40,
-    41
+    1,
+    3,
+    7,
+    13,
+    26,
+    28
    ]
   }
  ],
- "source_url": "https://www.instagram.com/nationallottery_tz/p/DhqZOhDDG2Z/"
+ "source_url": "https://www.instagram.com/p/Dhs9wkwF6F4/"
 }
