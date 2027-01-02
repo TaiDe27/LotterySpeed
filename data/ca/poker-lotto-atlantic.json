@@ -1,16 +1,16 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "poker-lotto-atlantic",
  "game_name": "Poker Lotto (Atlantic)",
  "rounds": [
   {
    "main": [
-    15,
-    17,
-    28,
-    29,
-    34
+    5,
+    37,
+    38,
+    41,
+    47
    ]
   }
  ],
@@ -25,7 +25,7 @@
   },
   {
    "tier": "okerLotto 4/5",
-   "winners": 1,
+   "winners": 0,
    "prize_per_winner": "$500"
   },
   {
@@ -35,7 +35,7 @@
   },
   {
    "tier": "okerLotto 2/5",
-   "winners": 310,
+   "winners": 233,
    "prize_per_winner": "$2"
   },
   {
@@ -55,35 +55,35 @@
   },
   {
    "tier": "okerLotto FullHouse",
-   "winners": 7,
+   "winners": 4,
    "prize_per_winner": "$50"
   },
   {
    "tier": "okerLotto Flush",
-   "winners": 10,
+   "winners": 8,
    "prize_per_winner": "$25"
   },
   {
    "tier": "okerLotto Straight",
-   "winners": 23,
+   "winners": 11,
    "prize_per_winner": "$15"
   },
   {
    "tier": "okerLotto 3ofAKind",
-   "winners": 105,
+   "winners": 87,
    "prize_per_winner": "$10"
   },
   {
    "tier": "okerLotto 2Pairs",
-   "winners": 238,
+   "winners": 207,
    "prize_per_winner": "$4"
   },
   {
    "tier": "okerLotto PairsOfTenOrBetter",
-   "winners": 794,
+   "winners": 689,
    "prize_per_winner": "$2"
   }
  ],
- "extra_text": "Cards: Two of Hearts, Four of Hearts, Two of Diamonds, Three of Diamonds, Eight of Diamonds",
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "extra_text": "Cards: Five of Spades, Jack of Diamonds, Queen of Diamonds, Two of Clubs, Eight of Clubs",
+ "scraped_at": "2027-01-02T04:12:30+00:00"
 }

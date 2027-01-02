@@ -1,17 +1,17 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "tag-atlantic",
  "game_name": "Tag (Atlantic)",
  "rounds": [
   {
    "main": [
-    5,
-    0,
-    5,
-    9,
+    2,
+    2,
+    8,
     1,
-    5
+    2,
+    4
    ]
   }
  ],
@@ -30,24 +30,24 @@
   },
   {
    "tier": "AG Last4",
-   "winners": 3,
+   "winners": 22,
    "prize_per_winner": "$100"
   },
   {
    "tier": "AG Last3",
-   "winners": 34,
+   "winners": 190,
    "prize_per_winner": "$20"
   },
   {
    "tier": "AG Last2",
-   "winners": 418,
+   "winners": 1890,
    "prize_per_winner": "$10"
   },
   {
    "tier": "AG Last1",
-   "winners": 4381,
+   "winners": 18847,
    "prize_per_winner": "$2"
   }
  ],
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "scraped_at": "2027-01-02T04:12:30+00:00"
 }

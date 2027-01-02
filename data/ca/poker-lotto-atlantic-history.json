@@ -1,5 +1,22 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     5,
+     37,
+     38,
+     41,
+     47
+    ]
+   }
+  ],
+  "extra_text": "Cards: Five of Spades, Jack of Diamonds, Queen of Diamonds, Two of Clubs, Eight of Clubs",
+  "jackpot": "$100,000"
+ },
+ {
   "date": "2026-12-31",
   "draw_no": null,
   "rounds": [

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "hit-or-miss",
  "game_name": "Hit or Miss",
@@ -9,15 +9,15 @@
     1,
     2,
     3,
-    5,
-    9,
-    10,
+    4,
+    6,
+    7,
+    11,
     13,
     14,
-    16,
-    17,
-    21,
-    22
+    15,
+    20,
+    21
    ]
   }
  ],
@@ -37,22 +37,22 @@
   },
   {
    "tier": "itorMiss10/12",
-   "winners": 7,
+   "winners": 4,
    "prize_per_winner": "$25"
   },
   {
    "tier": "itorMiss9/12",
-   "winners": 51,
+   "winners": 37,
    "prize_per_winner": "$5"
   },
   {
    "tier": "itorMiss3/12",
-   "winners": 50,
+   "winners": 24,
    "prize_per_winner": "$5"
   },
   {
    "tier": "itorMiss2/12",
-   "winners": 3,
+   "winners": 0,
    "prize_per_winner": "$25"
   },
   {
@@ -77,32 +77,32 @@
   },
   {
    "tier": "itorMissInstant10/12",
-   "winners": 4,
+   "winners": 1,
    "prize_per_winner": "$25"
   },
   {
    "tier": "itorMissInstant9/12",
-   "winners": 50,
+   "winners": 30,
    "prize_per_winner": "$5"
   },
   {
    "tier": "itorMissInstant8/12",
-   "winners": 260,
+   "winners": 134,
    "prize_per_winner": "$2"
   },
   {
    "tier": "itorMissInstant4/12",
-   "winners": 250,
+   "winners": 155,
    "prize_per_winner": "$2"
   },
   {
    "tier": "itorMissInstant3/12",
-   "winners": 48,
+   "winners": 19,
    "prize_per_winner": "$5"
   },
   {
    "tier": "itorMissInstant2/12",
-   "winners": 4,
+   "winners": 2,
    "prize_per_winner": "$25"
   },
   {
@@ -116,5 +116,5 @@
    "prize_per_winner": "$25,000"
   }
  ],
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "scraped_at": "2027-01-02T04:12:30+00:00"
 }
