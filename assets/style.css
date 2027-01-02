@@ -37,6 +37,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .country small{display:block;font-weight:400;color:var(--muted)}
 .country .local{display:inline}
 .country .en{display:block;font-weight:400;color:var(--muted);font-size:.85em;text-decoration:none;unicode-bidi:isolate}
+footer.site:empty{display:none}
 footer.site{max-width:880px;margin:2rem auto 0;padding:1rem;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
 .age{display:inline-block;border:2px solid #c0392b;color:#c0392b;border-radius:50%;width:2rem;height:2rem;line-height:1.85rem;text-align:center;font-weight:800;margin-right:.5rem;vertical-align:middle}
 .btn{display:inline-block;background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-weight:700;margin-top:.4rem}
