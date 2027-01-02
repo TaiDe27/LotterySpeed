@@ -1,18 +1,18 @@
 {
- "date": "2026-12-30",
- "draw_no": 2651,
+ "date": "2027-01-02",
+ "draw_no": 2652,
  "source_url": "https://mylotto.co.nz/results/lotto",
  "game": "lotto",
  "game_name": "Lotto",
  "rounds": [
   {
    "main": [
-    9,
-    12,
-    15,
-    16,
-    32,
-    35
+    2,
+    4,
+    5,
+    19,
+    20,
+    25
    ],
    "extra": [
     7
@@ -25,39 +25,39 @@
  "prize_breakdown": [
   {
    "tier": "Division 1",
-   "winners": 0,
-   "prize_per_winner": "No winner"
+   "winners": 6,
+   "prize_per_winner": "$166,667.00"
   },
   {
    "tier": "Division 2",
-   "winners": 11,
-   "prize_per_winner": "$28,255.00"
+   "winners": 31,
+   "prize_per_winner": "$12,336.00"
   },
   {
    "tier": "Division 3",
-   "winners": 438,
-   "prize_per_winner": "$704.00"
+   "winners": 696,
+   "prize_per_winner": "$545.00"
   },
   {
    "tier": "Division 4",
-   "winners": 1236,
-   "prize_per_winner": "$57.00"
+   "winners": 2096,
+   "prize_per_winner": "$42.00"
   },
   {
    "tier": "Division 5",
-   "winners": 18867,
-   "prize_per_winner": "$33.00"
+   "winners": 27403,
+   "prize_per_winner": "$28.00"
   },
   {
    "tier": "Division 6",
-   "winners": 26884,
-   "prize_per_winner": "$22.00"
+   "winners": 40604,
+   "prize_per_winner": "$18.00"
   },
   {
    "tier": "Division 7",
-   "winners": 269174,
+   "winners": 365822,
    "prize_per_winner": "Bonus Ticket"
   }
  ],
- "scraped_at": "2027-01-01T18:56:35+00:00"
+ "scraped_at": "2027-01-02T07:40:37+00:00"
 }

@@ -1,7 +1,32 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 2652,
+  "rounds": [
+   {
+    "main": [
+     2,
+     4,
+     5,
+     19,
+     20,
+     25
+    ],
+    "extra": [
+     10
+    ],
+    "extra_labels": [
+     "Powerball"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 2651,
+  "source_url": "https://mylotto.co.nz/results/lotto",
+  "game": "powerball",
+  "game_name": "Powerball",
   "rounds": [
    {
     "main": [
@@ -18,6 +43,48 @@
     "extra_labels": [
      "Powerball"
     ]
+   }
+  ],
+  "prize_breakdown": [
+   {
+    "tier": "Division 1",
+    "winners": 0,
+    "prize_per_winner": "Rollover"
+   },
+   {
+    "tier": "Division 2",
+    "winners": 0,
+    "prize_per_winner": "No winner"
+   },
+   {
+    "tier": "Division 3",
+    "winners": 19,
+    "prize_per_winner": "$2,431.00"
+   },
+   {
+    "tier": "Division 4",
+    "winners": 80,
+    "prize_per_winner": "$70.00"
+   },
+   {
+    "tier": "Division 5",
+    "winners": 969,
+    "prize_per_winner": "$49.00"
+   },
+   {
+    "tier": "Division 6",
+    "winners": 1314,
+    "prize_per_winner": "$34.00"
+   },
+   {
+    "tier": "Division 7",
+    "winners": 13905,
+    "prize_per_winner": "$20.00"
+   },
+   {
+    "tier": "Division 8",
+    "winners": 10620,
+    "prize_per_winner": "$12.00"
    }
   ]
  },

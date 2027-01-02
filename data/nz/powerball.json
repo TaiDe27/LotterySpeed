@@ -1,21 +1,21 @@
 {
- "date": "2026-12-30",
- "draw_no": 2651,
+ "date": "2027-01-02",
+ "draw_no": 2652,
  "source_url": "https://mylotto.co.nz/results/lotto",
  "game": "powerball",
  "game_name": "Powerball",
  "rounds": [
   {
    "main": [
-    9,
-    12,
-    15,
-    16,
-    32,
-    35
+    2,
+    4,
+    5,
+    19,
+    20,
+    25
    ],
    "extra": [
-    13
+    10
    ],
    "extra_labels": [
     "Powerball"
@@ -35,34 +35,34 @@
   },
   {
    "tier": "Division 3",
-   "winners": 19,
-   "prize_per_winner": "$2,431.00"
+   "winners": 41,
+   "prize_per_winner": "$1,428.00"
   },
   {
    "tier": "Division 4",
-   "winners": 80,
-   "prize_per_winner": "$70.00"
+   "winners": 113,
+   "prize_per_winner": "$63.00"
   },
   {
    "tier": "Division 5",
-   "winners": 969,
-   "prize_per_winner": "$49.00"
+   "winners": 1617,
+   "prize_per_winner": "$37.00"
   },
   {
    "tier": "Division 6",
-   "winners": 1314,
-   "prize_per_winner": "$34.00"
+   "winners": 2346,
+   "prize_per_winner": "$24.00"
   },
   {
    "tier": "Division 7",
-   "winners": 13905,
+   "winners": 21311,
    "prize_per_winner": "$20.00"
   },
   {
    "tier": "Division 8",
-   "winners": 10620,
+   "winners": 17179,
    "prize_per_winner": "$12.00"
   }
  ],
- "scraped_at": "2027-01-01T18:56:35+00:00"
+ "scraped_at": "2027-01-02T07:40:37+00:00"
 }
