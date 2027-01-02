@@ -1,21 +1,21 @@
 {
- "date": "2026-12-30",
- "draw_no": 285,
+ "date": "2027-01-02",
+ "draw_no": 288,
  "game": "star-18h",
  "game_name": "Loto 5/90 Star 18H",
  "rounds": [
   {
    "label": "Gagnants",
    "main": [
-    6,
-    9,
-    14,
-    34,
-    82
+    4,
+    17,
+    45,
+    56,
+    60
    ],
    "extra": []
   }
  ],
  "source_url": "https://lnbloto.bj/results",
- "scraped_at": "2026-12-30T17:35:16+00:00"
+ "scraped_at": "2027-01-02T17:35:18+00:00"
 }
