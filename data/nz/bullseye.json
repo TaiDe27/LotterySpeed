@@ -1,22 +1,22 @@
 {
- "date": "2027-01-01",
- "draw_no": 6273,
+ "date": "2027-01-02",
+ "draw_no": 6274,
  "game": "bullseye",
  "game_name": "Bullseye",
  "rounds": [
   {
    "main": [
-    3,
     9,
-    8,
-    1,
-    1,
-    4
+    2,
+    5,
+    6,
+    5,
+    6
    ],
    "extra": []
   }
  ],
- "extra_text": "Bullseye number: 398114",
+ "extra_text": "Bullseye number: 925656",
  "prize_breakdown": [
   {
    "tier": "Division 1",
@@ -30,25 +30,25 @@
   },
   {
    "tier": "Division 3",
-   "winners": 2,
-   "prize_per_winner": "$455.00"
+   "winners": 1,
+   "prize_per_winner": "$1,153.00"
   },
   {
    "tier": "Division 4",
-   "winners": 14,
-   "prize_per_winner": "$130.00"
+   "winners": 16,
+   "prize_per_winner": "$144.00"
   },
   {
    "tier": "Division 5",
-   "winners": 131,
-   "prize_per_winner": "$35.00"
+   "winners": 154,
+   "prize_per_winner": "$37.00"
   },
   {
    "tier": "Division 6",
-   "winners": 1525,
+   "winners": 1567,
    "prize_per_winner": "Bonus Ticket"
   }
  ],
  "source_url": "https://mylotto.co.nz/results/bullseye",
- "scraped_at": "2027-01-01T18:56:35+00:00"
+ "scraped_at": "2027-01-02T07:05:44+00:00"
 }
