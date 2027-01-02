@@ -1,5 +1,27 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     1,
+     16,
+     23,
+     29,
+     45
+    ],
+    "extra": [
+     26
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails."
+ },
+ {
   "date": "2027-01-01",
   "draw_no": null,
   "rounds": [

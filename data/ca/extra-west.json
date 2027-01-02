@@ -1,18 +1,18 @@
 {
- "date": "2026-12-31",
- "draw_no": 7929,
+ "date": "2027-01-01",
+ "draw_no": 7930,
  "game": "extra-west",
  "game_name": "Extra (West)",
  "rounds": [
   {
    "main": [
-    3,
-    5,
+    1,
+    6,
     7,
-    2,
-    2,
-    5,
-    1
+    6,
+    0,
+    4,
+    4
    ]
   }
  ],
@@ -36,24 +36,24 @@
   },
   {
    "tier": "Last 4 digits",
-   "winners": 0,
+   "winners": 2,
    "prize_per_winner": "$100"
   },
   {
    "tier": "Last 3 digits",
-   "winners": 15,
+   "winners": 14,
    "prize_per_winner": "$50"
   },
   {
    "tier": "Last 2 digits",
-   "winners": 189,
+   "winners": 128,
    "prize_per_winner": "$10"
   },
   {
    "tier": "Last digit",
-   "winners": 2073,
+   "winners": 1338,
    "prize_per_winner": "$2"
   }
  ],
- "scraped_at": "2027-01-02T04:29:10+00:00"
+ "scraped_at": "2027-01-02T10:14:56+00:00"
 }

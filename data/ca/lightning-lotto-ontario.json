@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "draw_no": null,
  "game": "lightning-lotto-ontario",
  "game_name": "Lightning Lotto (Ontario)",
@@ -7,13 +7,13 @@
   {
    "main": [
     1,
-    5,
-    7,
+    16,
+    23,
     29,
-    31
+    45
    ],
    "extra": [
-    49
+    26
    ],
    "extra_labels": [
     "Bonus"
@@ -22,5 +22,5 @@
  ],
  "source_url": "https://lottevo.com/lotteries/ontario-lightning-lotto-5-49",
  "extra_text": "Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
- "scraped_at": "2027-01-02T04:29:10+00:00"
+ "scraped_at": "2027-01-02T10:14:56+00:00"
 }

@@ -1,14 +1,14 @@
 {
- "date": "2026-12-31",
- "draw_no": 13393,
+ "date": "2027-01-01",
+ "draw_no": 13394,
  "game": "pick-3-west",
  "game_name": "Pick 3 (West)",
  "rounds": [
   {
    "main": [
-    7,
-    2,
-    5
+    3,
+    6,
+    7
    ]
   }
  ],
@@ -17,7 +17,7 @@
  "prize_breakdown": [
   {
    "tier": "Straight (exact order) ",
-   "winners": 20,
+   "winners": 4,
    "prize_per_winner": "$500"
   },
   {
@@ -27,17 +27,17 @@
   },
   {
    "tier": "Box: 6-Way Box (any order)",
-   "winners": 84,
+   "winners": 27,
    "prize_per_winner": "$80"
   },
   {
    "tier": "Straight/Box: 6-Way Straight (exact order)",
-   "winners": 21,
+   "winners": 41,
    "prize_per_winner": "$290"
   },
   {
    "tier": "Straight/Box: 6-Way Box (any order) ",
-   "winners": 175,
+   "winners": 82,
    "prize_per_winner": "$40"
   },
   {
@@ -51,5 +51,5 @@
    "prize_per_winner": "$80"
   }
  ],
- "scraped_at": "2027-01-02T04:29:10+00:00"
+ "scraped_at": "2027-01-02T10:14:56+00:00"
 }

@@ -1,36 +1,36 @@
 {
  "date": "2027-01-02",
- "draw_no": 100817,
+ "draw_no": 100866,
  "game": "keno-west",
  "game_name": "Keno (West)",
  "rounds": [
   {
    "main": [
-    1,
     6,
-    13,
-    19,
-    21,
-    26,
+    9,
+    10,
+    24,
+    29,
     30,
-    39,
-    41,
-    48,
+    32,
+    35,
+    36,
+    44,
+    45,
+    47,
+    49,
+    50,
     51,
-    54,
-    58,
-    71,
-    74,
-    76,
-    77,
-    78,
-    79,
-    80
+    56,
+    57,
+    63,
+    65,
+    66
    ]
   }
  ],
  "source_url": "https://lottospot.ca/draw-games/results",
- "session": "04:25 UTC",
+ "session": "08:30 UTC",
  "jackpot": "$100,000",
  "prize_breakdown": [
   {
@@ -219,5 +219,5 @@
    "prize_per_winner": "$2"
   }
  ],
- "scraped_at": "2027-01-02T04:29:10+00:00"
+ "scraped_at": "2027-01-02T10:14:56+00:00"
 }

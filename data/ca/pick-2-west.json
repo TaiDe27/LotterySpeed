@@ -1,13 +1,13 @@
 {
- "date": "2026-12-31",
- "draw_no": 3182,
+ "date": "2027-01-01",
+ "draw_no": 3183,
  "game": "pick-2-west",
  "game_name": "Pick 2 (West)",
  "rounds": [
   {
    "main": [
-    6,
-    2
+    0,
+    0
    ]
   }
  ],
@@ -16,14 +16,14 @@
  "prize_breakdown": [
   {
    "tier": "Both digits (exact order)",
-   "winners": 22,
+   "winners": 41,
    "prize_per_winner": "$99"
   },
   {
    "tier": "First digit (exact order) ",
-   "winners": 311,
+   "winners": 241,
    "prize_per_winner": "$2"
   }
  ],
- "scraped_at": "2027-01-02T04:29:10+00:00"
+ "scraped_at": "2027-01-02T10:14:56+00:00"
 }

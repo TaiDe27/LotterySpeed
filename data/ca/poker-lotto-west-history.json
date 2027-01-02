@@ -1,5 +1,22 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 3575,
+  "rounds": [
+   {
+    "main": [
+     12,
+     25,
+     26,
+     29,
+     45
+    ]
+   }
+  ],
+  "extra_text": "Cards: Queen of Spades, Queen of Hearts, King of Hearts, Three of Diamonds, Six of Clubs",
+  "jackpot": "$100,000"
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 3574,
   "rounds": [

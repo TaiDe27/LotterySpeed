@@ -1,16 +1,16 @@
 {
- "date": "2026-12-31",
- "draw_no": 3574,
+ "date": "2027-01-01",
+ "draw_no": 3575,
  "game": "poker-lotto-west",
  "game_name": "Poker Lotto (West)",
  "rounds": [
   {
    "main": [
-    5,
-    23,
-    30,
-    37,
-    50
+    12,
+    25,
+    26,
+    29,
+    45
    ]
   }
  ],
@@ -24,17 +24,17 @@
   },
   {
    "tier": "4 of 5",
-   "winners": 4,
+   "winners": 2,
    "prize_per_winner": "$100"
   },
   {
    "tier": "3 of 5",
-   "winners": 68,
+   "winners": 54,
    "prize_per_winner": "$10"
   },
   {
    "tier": "2 of 5",
-   "winners": 1191,
+   "winners": 673,
    "prize_per_winner": "$2"
   },
   {
@@ -44,42 +44,42 @@
   },
   {
    "tier": "Straight Flush",
-   "winners": 1,
+   "winners": 0,
    "prize_per_winner": "$1,000"
   },
   {
    "tier": "4 of a Kind",
-   "winners": 6,
+   "winners": 1,
    "prize_per_winner": "$100"
   },
   {
    "tier": "Full House",
-   "winners": 34,
+   "winners": 20,
    "prize_per_winner": "$50"
   },
   {
    "tier": "Flush",
-   "winners": 33,
+   "winners": 24,
    "prize_per_winner": "$30"
   },
   {
    "tier": "Straight",
-   "winners": 87,
+   "winners": 44,
    "prize_per_winner": "$20"
   },
   {
    "tier": "3 of a Kind",
-   "winners": 382,
+   "winners": 226,
    "prize_per_winner": "$10"
   },
   {
    "tier": "2 Pair",
-   "winners": 879,
+   "winners": 527,
    "prize_per_winner": "$4"
   },
   {
    "tier": "Pair of Jacks or better",
-   "winners": 2505,
+   "winners": 1514,
    "prize_per_winner": "$2"
   },
   {
@@ -89,25 +89,25 @@
   },
   {
    "tier": "ALL IN Straight Flush",
-   "winners": 1,
+   "winners": 0,
    "prize_per_winner": "$0"
   },
   {
    "tier": "ALL IN 4 of a Kind",
-   "winners": 6,
+   "winners": 1,
    "prize_per_winner": "$175"
   },
   {
    "tier": "ALL IN Full House",
-   "winners": 31,
+   "winners": 19,
    "prize_per_winner": "$75"
   },
   {
    "tier": "ALL IN Flush",
-   "winners": 31,
+   "winners": 23,
    "prize_per_winner": "$50"
   }
  ],
- "extra_text": "Cards: Five of Spades, Ten of Hearts, Four of Diamonds, Jack of Diamonds, Jack of Clubs",
- "scraped_at": "2027-01-02T04:29:10+00:00"
+ "extra_text": "Cards: Queen of Spades, Queen of Hearts, King of Hearts, Three of Diamonds, Six of Clubs",
+ "scraped_at": "2027-01-02T10:14:56+00:00"
 }

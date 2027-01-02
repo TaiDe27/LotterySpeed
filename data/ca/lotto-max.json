@@ -1,76 +1,76 @@
 {
- "date": "2026-12-29",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "lotto-max",
  "game_name": "Lotto Max",
  "rounds": [
   {
    "main": [
+    2,
     3,
-    4,
-    10,
-    12,
-    34,
-    35,
-    37
+    14,
+    19,
+    29,
+    30,
+    48
    ],
    "extra": [
-    33
+    6
    ],
    "extra_labels": [
     "Bonus"
    ]
   }
  ],
- "jackpot": "$90,000,000.00",
+ "jackpot": "$20,000,000.00",
  "prize_breakdown": [
   {
    "tier": "7/7",
    "winners": 1,
-   "prize_per_winner": "$90,000,000.00"
+   "prize_per_winner": "$20,000,000.00"
   },
   {
    "tier": "6/7+B",
-   "winners": 2,
-   "prize_per_winner": "$260,903.00"
+   "winners": 1,
+   "prize_per_winner": "$174,460.40"
   },
   {
    "tier": "6/7",
-   "winners": 126,
-   "prize_per_winner": "$4,219.70"
+   "winners": 52,
+   "prize_per_winner": "$3,418.50"
   },
   {
    "tier": "5/7+B",
-   "winners": 323,
-   "prize_per_winner": "$1,069.70"
+   "winners": 120,
+   "prize_per_winner": "$962.70"
   },
   {
    "tier": "5/7",
-   "winners": 7231,
-   "prize_per_winner": "$107.30"
+   "winners": 2678,
+   "prize_per_winner": "$96.80"
   },
   {
    "tier": "4/7+B",
-   "winners": 12087,
-   "prize_per_winner": "$53.40"
+   "winners": 4826,
+   "prize_per_winner": "$44.70"
   },
   {
    "tier": "4/7",
-   "winners": 169315,
+   "winners": 64945,
    "prize_per_winner": "$20.00"
   },
   {
    "tier": "3/7+B",
-   "winners": 168773,
+   "winners": 67610,
    "prize_per_winner": "$20.00"
   },
   {
    "tier": "3/7",
-   "winners": 1750920,
+   "winners": 667031,
    "prize_per_winner": "Free Play"
   }
  ],
- "extra_text": "Maxplus: 90 prizes of $100,000 (see official Loto-Québec results for the Maxplus selections)",
+ "extra_text": "Maxplus: 20 prizes of $100,000 (see official Loto-Québec results for the Maxplus selections)",
  "source_url": "https://loteries.lotoquebec.com/en/lotteries/lotto-max-resultats",
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "scraped_at": "2027-01-02T10:14:56+00:00"
 }
