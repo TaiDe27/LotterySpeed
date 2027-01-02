@@ -1,5 +1,18 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 20270102,
+  "rounds": [
+   {
+    "label": null,
+    "main": [],
+    "extra": [],
+    "digits": "8458840"
+   }
+  ],
+  "jackpot": null
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 20261230,
   "rounds": [

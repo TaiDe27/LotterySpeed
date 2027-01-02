@@ -1,31 +1,31 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-02",
  "game": "keno",
  "game_name": "KENO",
- "draw_no": 20261231,
+ "draw_no": 20270102,
  "rounds": [
   {
    "label": null,
    "main": [
-    3,
-    7,
+    2,
+    4,
     15,
-    19,
+    16,
+    17,
     20,
-    21,
-    22,
     23,
-    27,
-    29,
-    38,
-    39,
-    47,
-    50,
-    57,
-    62,
+    26,
+    31,
+    32,
+    33,
+    43,
+    45,
+    46,
+    52,
+    54,
+    55,
     66,
     67,
-    69,
     70
    ],
    "extra": []
@@ -36,7 +36,8 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.lotto.de/keno/zahlen",
- "extra_text": "72224",
+ "extra_text": "49199",
  "jackpot": null,
- "scraped_at": "2026-12-31T18:25:49+00:00"
+ "scraped_at": "2027-01-02T18:29:32+00:00",
+ "provisional": false
 }

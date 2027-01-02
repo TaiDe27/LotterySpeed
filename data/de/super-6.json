@@ -1,14 +1,14 @@
 {
- "date": "2026-12-30",
+ "date": "2027-01-02",
  "game": "super-6",
  "game_name": "SUPER 6",
- "draw_no": 20261230,
+ "draw_no": 20270102,
  "rounds": [
   {
    "label": null,
    "main": [],
    "extra": [],
-   "digits": "983114"
+   "digits": "405294"
   }
  ],
  "prize_breakdown": [],
@@ -17,5 +17,6 @@
  "next_draw_promo": null,
  "source_url": "https://www.lotto.de/lotto-6aus49/spiel77-super6/zahlen",
  "jackpot": null,
- "scraped_at": "2026-12-30T17:43:37+00:00"
+ "scraped_at": "2027-01-02T18:29:32+00:00",
+ "provisional": true
 }
