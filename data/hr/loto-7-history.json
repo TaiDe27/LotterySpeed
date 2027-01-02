@@ -319,5 +319,221 @@
   ],
   "source_url": "https://www.lotteryextreme.com/croatia/loto7-results",
   "extra_text": "Joker: 608363"
+ },
+ {
+  "date": "2026-11-18",
+  "draw_no": 92,
+  "game": "loto-7",
+  "game_name": "Loto 7",
+  "rounds": [
+   {
+    "main": [
+     7,
+     11,
+     15,
+     21,
+     22,
+     23,
+     27
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Dopunski broj"
+    ]
+   }
+  ],
+  "source_url": "https://www.lotteryextreme.com/croatia/loto7-results",
+  "extra_text": "Joker: 874180"
+ },
+ {
+  "date": "2026-11-14",
+  "draw_no": 91,
+  "game": "loto-7",
+  "game_name": "Loto 7",
+  "rounds": [
+   {
+    "main": [
+     10,
+     11,
+     14,
+     15,
+     17,
+     20,
+     29
+    ],
+    "extra": [
+     31
+    ],
+    "extra_labels": [
+     "Dopunski broj"
+    ]
+   }
+  ],
+  "source_url": "https://www.lotteryextreme.com/croatia/loto7-results",
+  "extra_text": "Joker: 102410"
+ },
+ {
+  "date": "2026-11-11",
+  "draw_no": 90,
+  "game": "loto-7",
+  "game_name": "Loto 7",
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     17,
+     20,
+     27,
+     34,
+     35
+    ],
+    "extra": [
+     13
+    ],
+    "extra_labels": [
+     "Dopunski broj"
+    ]
+   }
+  ],
+  "source_url": "https://www.lotteryextreme.com/croatia/loto7-results",
+  "extra_text": "Joker: 972266"
+ },
+ {
+  "date": "2026-11-07",
+  "draw_no": 89,
+  "game": "loto-7",
+  "game_name": "Loto 7",
+  "rounds": [
+   {
+    "main": [
+     1,
+     5,
+     15,
+     18,
+     24,
+     32,
+     33
+    ],
+    "extra": [
+     25
+    ],
+    "extra_labels": [
+     "Dopunski broj"
+    ]
+   }
+  ],
+  "source_url": "https://www.lotteryextreme.com/croatia/loto7-results",
+  "extra_text": "Joker: 203820"
+ },
+ {
+  "date": "2026-11-04",
+  "draw_no": 88,
+  "game": "loto-7",
+  "game_name": "Loto 7",
+  "rounds": [
+   {
+    "main": [
+     3,
+     4,
+     8,
+     28,
+     29,
+     30,
+     33
+    ],
+    "extra": [
+     11
+    ],
+    "extra_labels": [
+     "Dopunski broj"
+    ]
+   }
+  ],
+  "source_url": "https://www.lotteryextreme.com/croatia/loto7-results",
+  "extra_text": "Joker: 548394"
+ },
+ {
+  "date": "2026-10-31",
+  "draw_no": 87,
+  "game": "loto-7",
+  "game_name": "Loto 7",
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     9,
+     14,
+     18,
+     20,
+     28
+    ],
+    "extra": [
+     24
+    ],
+    "extra_labels": [
+     "Dopunski broj"
+    ]
+   }
+  ],
+  "source_url": "https://www.lotteryextreme.com/croatia/loto7-results",
+  "extra_text": "Joker: 276967"
+ },
+ {
+  "date": "2026-10-28",
+  "draw_no": 86,
+  "game": "loto-7",
+  "game_name": "Loto 7",
+  "rounds": [
+   {
+    "main": [
+     7,
+     8,
+     11,
+     21,
+     22,
+     23,
+     32
+    ],
+    "extra": [
+     4
+    ],
+    "extra_labels": [
+     "Dopunski broj"
+    ]
+   }
+  ],
+  "source_url": "https://www.lotteryextreme.com/croatia/loto7-results",
+  "extra_text": "Joker: 599210"
+ },
+ {
+  "date": "2026-10-24",
+  "draw_no": 85,
+  "game": "loto-7",
+  "game_name": "Loto 7",
+  "rounds": [
+   {
+    "main": [
+     3,
+     5,
+     7,
+     17,
+     27,
+     29,
+     33
+    ],
+    "extra": [
+     22
+    ],
+    "extra_labels": [
+     "Dopunski broj"
+    ]
+   }
+  ],
+  "source_url": "https://www.lotteryextreme.com/croatia/loto7-results",
+  "extra_text": "Joker: 148855"
  }
 ]
