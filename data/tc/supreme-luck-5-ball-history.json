@@ -1,6 +1,24 @@
 [
  {
   "date": "2027-01-02",
+  "draw_no": 202701020600,
+  "rounds": [
+   {
+    "label": "5 Ball",
+    "main": [
+     6,
+     6,
+     8,
+     5,
+     2
+    ]
+   }
+  ],
+  "extra_text": "06:00 Turks and Caicos time · hourly draw",
+  "jackpot": "$200,000"
+ },
+ {
+  "date": "2027-01-02",
   "draw_no": 202701020500,
   "rounds": [
    {
