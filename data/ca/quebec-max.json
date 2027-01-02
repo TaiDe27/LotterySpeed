@@ -1,21 +1,21 @@
 {
- "date": "2026-12-29",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "quebec-max",
  "game_name": "Québec Max",
  "rounds": [
   {
    "main": [
-    2,
-    25,
-    27,
-    28,
-    32,
-    41,
-    51
+    3,
+    8,
+    17,
+    19,
+    30,
+    38,
+    42
    ],
    "extra": [
-    37
+    40
    ],
    "extra_labels": [
     "Bonus"
@@ -42,40 +42,40 @@
   },
   {
    "tier": "5/7+B",
-   "winners": 16,
+   "winners": 13,
    "prize_per_winner": "$850.00"
   },
   {
    "tier": "5/7",
-   "winners": 436,
+   "winners": 305,
    "prize_per_winner": "$125.00"
   },
   {
    "tier": "4/7+B",
-   "winners": 752,
+   "winners": 465,
    "prize_per_winner": "$50.00"
   },
   {
    "tier": "4/7",
-   "winners": 10760,
+   "winners": 6363,
    "prize_per_winner": "$15.00"
   },
   {
    "tier": "3/7+B",
-   "winners": 10734,
+   "winners": 6181,
    "prize_per_winner": "$15.00"
   },
   {
    "tier": "3/7",
-   "winners": 111462,
+   "winners": 64818,
    "prize_per_winner": "Free Play"
   },
   {
    "tier": "2/7+B",
-   "winners": 66360,
+   "winners": 37359,
    "prize_per_winner": "Free Play"
   }
  ],
  "extra_text": "Québec Max million-dollar selections: 10 prizes of $1,000,000 (see official Loto-Québec results for the selections)",
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "scraped_at": "2027-01-02T04:29:10+00:00"
 }

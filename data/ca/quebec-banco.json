@@ -1,35 +1,35 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "quebec-banco",
  "game_name": "Banco (Québec)",
  "rounds": [
   {
    "main": [
-    2,
-    3,
-    8,
+    6,
     10,
-    15,
-    17,
-    20,
-    21,
-    22,
+    13,
+    18,
+    19,
+    24,
+    26,
+    29,
     33,
-    37,
-    42,
-    46,
-    48,
-    49,
-    61,
+    39,
+    45,
+    47,
+    53,
+    56,
+    57,
+    60,
+    63,
     64,
-    67,
-    68,
-    70
+    65,
+    66
    ]
   }
  ],
  "source_url": "https://loteries.lotoquebec.com/en/lotteries/banco-resultats",
  "jackpot": "$200,000",
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "scraped_at": "2027-01-02T04:29:10+00:00"
 }

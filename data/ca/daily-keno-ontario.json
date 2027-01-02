@@ -4,33 +4,33 @@
  "rounds": [
   {
    "main": [
-    4,
-    6,
-    11,
+    5,
+    7,
+    9,
+    10,
     12,
-    15,
-    19,
-    20,
+    16,
+    18,
+    21,
     27,
-    28,
-    29,
-    30,
-    33,
-    35,
-    41,
-    43,
+    31,
+    39,
     50,
     52,
-    60,
-    62,
-    63
+    56,
+    58,
+    59,
+    61,
+    64,
+    68,
+    69
    ]
   }
  ],
- "extra_text": "Midday draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
- "session": "midday",
+ "extra_text": "Evening draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+ "session": "evening",
  "game": "daily-keno-ontario",
  "game_name": "Daily Keno (Ontario)",
  "source_url": "https://lottevo.com/lotteries/ontario-daily-keno-20-70",
- "scraped_at": "2027-01-02T04:12:30+00:00"
+ "scraped_at": "2027-01-02T04:29:10+00:00"
 }

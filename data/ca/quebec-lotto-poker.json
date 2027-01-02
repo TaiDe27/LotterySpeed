@@ -1,21 +1,21 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "quebec-lotto-poker",
  "game_name": "Lotto Poker (Québec)",
  "rounds": [
   {
    "main": [
-    7,
-    15,
-    25,
-    30,
-    36
+    4,
+    9,
+    26,
+    33,
+    43
    ]
   }
  ],
  "source_url": "https://loteries.lotoquebec.com/en/lotteries/lotto-poker-resultats",
  "jackpot": "$100,000",
- "extra_text": "Cards: Two of Hearts, Four of Diamonds, Seven of Spades, Ten of Diamonds, Queen of Hearts · Extra: 5193492",
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "extra_text": "Cards: Four of Clubs, Four of Spades, Seven of Diamonds, Nine of Spades, King of Hearts · Extra: 6588335",
+ "scraped_at": "2027-01-02T04:29:10+00:00"
 }

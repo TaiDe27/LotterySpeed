@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "tout-ou-rien",
  "game_name": "Tout ou rien (Québec)",
@@ -7,21 +7,21 @@
   {
    "main": [
     1,
-    2,
+    3,
+    4,
     6,
-    7,
     9,
-    12,
+    10,
+    13,
+    14,
+    15,
     17,
-    18,
-    19,
     20,
-    21,
     23
    ]
   }
  ],
  "source_url": "https://loteries.lotoquebec.com/en/lotteries/tout-ou-rien-resultats",
  "jackpot": "$250,000",
- "scraped_at": "2027-01-01T10:12:46+00:00"
+ "scraped_at": "2027-01-02T04:29:10+00:00"
 }

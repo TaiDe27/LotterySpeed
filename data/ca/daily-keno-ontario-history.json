@@ -5,6 +5,38 @@
   "rounds": [
    {
     "main": [
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18,
+     21,
+     27,
+     31,
+     39,
+     50,
+     52,
+     56,
+     58,
+     59,
+     61,
+     64,
+     68,
+     69
+    ]
+   }
+  ],
+  "extra_text": "Evening draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+  "session": "evening"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
      4,
      6,
      11,
@@ -28,7 +60,7 @@
     ]
    }
   ],
-  "extra_text": "Midday draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+  "extra_text": "Midday draw",
   "session": "midday"
  },
  {

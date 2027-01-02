@@ -1,21 +1,21 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "draw_no": null,
  "game": "powerbucks-watch-n-win",
  "game_name": "Powerbucks Watch 'n Win",
  "rounds": [
   {
    "main": [
-    3,
-    14,
-    16,
+    5,
     17,
-    23,
-    35
+    19,
+    20,
+    29,
+    30
    ]
   }
  ],
  "source_url": "https://lottevo.com/lotteries/ontario-powerbucks-watch-n-win-6-36",
  "extra_text": "Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
- "scraped_at": "2027-01-02T04:12:30+00:00"
+ "scraped_at": "2027-01-02T04:29:10+00:00"
 }

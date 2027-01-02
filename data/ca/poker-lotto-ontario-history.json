@@ -1,5 +1,21 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     9,
+     18,
+     19,
+     31,
+     41
+    ]
+   }
+  ],
+  "extra_text": "Cards: Nine of Spades, Five of Hearts, Six of Hearts, Five of Diamonds, Two of Clubs · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails."
+ },
+ {
   "date": "2026-12-31",
   "draw_no": null,
   "rounds": [
@@ -13,7 +29,7 @@
     ]
    }
   ],
-  "extra_text": "Cards: Eight of Spades, King of Hearts, Ten of Diamonds, Ace of Clubs, Ten of Clubs · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails."
+  "extra_text": "Cards: Eight of Spades, King of Hearts, Ten of Diamonds, Ace of Clubs, Ten of Clubs"
  },
  {
   "date": "2026-12-30",

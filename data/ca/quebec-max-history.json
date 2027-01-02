@@ -1,5 +1,30 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     17,
+     19,
+     30,
+     38,
+     42
+    ],
+    "extra": [
+     40
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Québec Max million-dollar selections: 10 prizes of $1,000,000 (see official Loto-Québec results for the selections)",
+  "jackpot": "$2,000,000.00"
+ },
+ {
   "date": "2026-12-29",
   "draw_no": null,
   "rounds": [

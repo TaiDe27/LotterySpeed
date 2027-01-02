@@ -1,5 +1,22 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     4,
+     9,
+     26,
+     33,
+     43
+    ]
+   }
+  ],
+  "extra_text": "Cards: Four of Clubs, Four of Spades, Seven of Diamonds, Nine of Spades, King of Hearts · Extra: 6588335",
+  "jackpot": "$100,000"
+ },
+ {
   "date": "2026-12-31",
   "draw_no": null,
   "rounds": [
