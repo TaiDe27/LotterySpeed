@@ -1,5 +1,43 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     4,
+     1,
+     1,
+     1
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     3,
+     7,
+     1,
+     0
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     5,
+     5,
+     6,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 5393/27 · Special: 5067 8014 2354 8247 7027 4927 3313 3611 6516 0223 · Consolation: 8365 0674 9366 8116 6689 7840 2110 8317 1460 8932",
+  "jackpot": "RM 2,528,229.82"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
   "rounds": [
