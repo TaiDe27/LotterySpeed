@@ -1,22 +1,22 @@
 {
- "date": "2027-01-01",
- "draw_no": 46744,
+ "date": "2027-01-02",
+ "draw_no": 46745,
  "game": "daily-draw",
  "game_name": "Daily Draw",
  "rounds": [
   {
    "main": [
-    13,
-    16,
-    19,
-    22,
-    28,
-    38
+    3,
+    14,
+    21,
+    25,
+    30,
+    35
    ],
    "extra": []
   }
  ],
  "source_url": "https://mylottokenya.co.ke/results",
  "next_draw_date": "2027-01-02",
- "scraped_at": "2027-01-01T20:05:08+00:00"
+ "scraped_at": "2027-01-02T19:05:09+00:00"
 }
