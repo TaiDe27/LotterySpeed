@@ -1,17 +1,17 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "game": "kapruka",
  "game_name": "Kapruka",
- "draw_no": 2569,
+ "draw_no": 2570,
  "rounds": [
   {
    "label": null,
    "main": [
-    4,
-    6,
-    8,
-    53,
-    8
+    27,
+    43,
+    47,
+    56,
+    9
    ],
    "extra": []
   }
@@ -23,6 +23,6 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
- "extra_text": "Letter W",
- "scraped_at": "2027-01-01T16:10:10+00:00"
+ "extra_text": "Letter B",
+ "scraped_at": "2027-01-02T16:05:37+00:00"
 }

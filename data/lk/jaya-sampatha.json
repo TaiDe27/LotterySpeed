@@ -1,16 +1,16 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "game": "jaya-sampatha",
  "game_name": "Jaya Sampatha",
- "draw_no": 601,
+ "draw_no": 602,
  "rounds": [
   {
    "label": null,
    "main": [
-    2,
-    7,
     5,
-    9
+    3,
+    4,
+    5
    ],
    "extra": []
   }
@@ -22,6 +22,6 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
- "extra_text": "Letter J",
- "scraped_at": "2027-01-01T16:10:10+00:00"
+ "extra_text": "Letter C",
+ "scraped_at": "2027-01-02T16:05:37+00:00"
 }

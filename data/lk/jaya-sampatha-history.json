@@ -1,5 +1,22 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 602,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     5,
+     3,
+     4,
+     5
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Letter C"
+ },
+ {
   "date": "2027-01-01",
   "draw_no": 601,
   "rounds": [

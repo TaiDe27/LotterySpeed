@@ -1,16 +1,16 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "game": "super-ball",
  "game_name": "Super Ball",
- "draw_no": 3393,
+ "draw_no": 3394,
  "rounds": [
   {
    "label": null,
    "main": [
-    3,
     6,
-    19,
-    51
+    36,
+    72,
+    78
    ],
    "extra": []
   }
@@ -22,6 +22,6 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://dlb.lk/result/en",
- "extra_text": "Letter W",
- "scraped_at": "2027-01-01T16:10:10+00:00"
+ "extra_text": "Letter V",
+ "scraped_at": "2027-01-02T16:05:37+00:00"
 }
