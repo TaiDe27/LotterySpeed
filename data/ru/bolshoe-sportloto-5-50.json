@@ -1,21 +1,21 @@
 {
  "date": "2027-01-02",
- "draw_no": 3608,
+ "draw_no": 3609,
  "game": "bolshoe-sportloto-5-50",
  "game_name": "Большое Спортлото",
  "source_url": "https://www.stoloto.ru/5x2/archive",
  "rounds": [
   {
    "main": [
-    4,
-    6,
     15,
-    29,
-    44
+    19,
+    21,
+    24,
+    27
    ],
    "extra": [
-    1,
-    3
+    4,
+    10
    ],
    "extra_labels": [
     "Второе поле",
@@ -23,7 +23,7 @@
    ]
   }
  ],
- "extra_text": "Время тиража: 15:00 (московское время)",
- "next_jackpot": "35 680 652 ₽",
- "scraped_at": "2027-01-02T12:07:42+00:00"
+ "extra_text": "Время тиража: 20:00 (московское время)",
+ "next_jackpot": "35 552 228 ₽",
+ "scraped_at": "2027-01-02T17:07:58+00:00"
 }

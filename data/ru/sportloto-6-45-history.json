@@ -1,7 +1,69 @@
 [
  {
   "date": "2027-01-02",
+  "draw_no": 19962,
+  "rounds": [
+   {
+    "main": [
+     2,
+     7,
+     12,
+     25,
+     31,
+     38
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:55 (московское время)"
+ },
+ {
+  "date": "2027-01-02",
+  "draw_no": 19961,
+  "game": "sportloto-6-45",
+  "game_name": "Спортлото «6 из 45»",
+  "source_url": "https://www.stoloto.ru/6x45/archive",
+  "rounds": [
+   {
+    "main": [
+     6,
+     15,
+     18,
+     23,
+     25,
+     28
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:40 (московское время)",
+  "next_jackpot": "23 390 066 ₽"
+ },
+ {
+  "date": "2027-01-02",
+  "draw_no": 19960,
+  "game": "sportloto-6-45",
+  "game_name": "Спортлото «6 из 45»",
+  "source_url": "https://www.stoloto.ru/6x45/archive",
+  "rounds": [
+   {
+    "main": [
+     10,
+     24,
+     29,
+     33,
+     34,
+     44
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 19:25 (московское время)",
+  "next_jackpot": "23 128 686 ₽"
+ },
+ {
+  "date": "2027-01-02",
   "draw_no": 19959,
+  "game": "sportloto-6-45",
+  "game_name": "Спортлото «6 из 45»",
+  "source_url": "https://www.stoloto.ru/6x45/archive",
   "rounds": [
    {
     "main": [
@@ -14,7 +76,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 17:30 (московское время)"
+  "extra_text": "Время тиража: 17:30 (московское время)",
+  "next_jackpot": "22 941 994 ₽"
  },
  {
   "date": "2027-01-02",
