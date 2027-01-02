@@ -1,113 +1,113 @@
 {
- "date": "2026-12-31",
- "draw_no": 30933,
+ "date": "2027-01-01",
+ "draw_no": 30937,
  "rounds": [
   {
    "label": "Morning — 1st Prize",
    "main": [
-    5,
-    2,
-    8,
-    9
+    1,
+    4,
+    6,
+    0
    ]
   },
   {
    "label": "Morning — 2nd Prize",
    "main": [
-    0,
-    3,
     7,
-    4
+    0,
+    7,
+    7
    ]
   },
   {
    "label": "Morning — 3rd Prize",
    "main": [
-    7,
-    5,
     1,
-    0
+    4,
+    1,
+    9
    ]
   },
   {
    "label": "Midday — 1st Prize",
    "main": [
-    1,
-    0,
-    6,
-    2
+    5,
+    5,
+    2,
+    4
    ]
   },
   {
    "label": "Midday — 2nd Prize",
    "main": [
-    1,
+    5,
     9,
-    7,
-    8
+    3,
+    9
    ]
   },
   {
    "label": "Midday — 3rd Prize",
    "main": [
-    1,
-    2,
-    9,
-    2
+    5,
+    5,
+    5,
+    8
    ]
   },
   {
    "label": "Sunset — 1st Prize",
    "main": [
     3,
-    9,
-    8,
-    2
+    4,
+    7,
+    4
    ]
   },
   {
    "label": "Sunset — 2nd Prize",
    "main": [
-    6,
-    0,
-    4,
-    4
+    9,
+    8,
+    1,
+    2
    ]
   },
   {
    "label": "Sunset — 3rd Prize",
    "main": [
-    1,
-    4,
-    7,
-    1
+    9,
+    8,
+    2,
+    5
    ]
   },
   {
    "label": "Evening — 1st Prize",
    "main": [
-    1,
-    5,
-    9,
-    0
+    3,
+    7,
+    3,
+    6
    ]
   },
   {
    "label": "Evening — 2nd Prize",
    "main": [
-    8,
+    3,
     5,
-    1,
-    4
+    5,
+    2
    ]
   },
   {
    "label": "Evening — 3rd Prize",
    "main": [
+    5,
+    4,
     9,
-    1,
-    8,
-    7
+    2
    ]
   }
  ],
@@ -115,5 +115,5 @@
  "game_name": "Pick 4",
  "source_url": "https://www.thecaribbeanlottery.com/check-history/pick-4",
  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua",
- "scraped_at": "2027-01-01T01:11:48+00:00"
+ "scraped_at": "2027-01-02T01:11:46+00:00"
 }
