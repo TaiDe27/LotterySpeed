@@ -1,21 +1,21 @@
 {
- "date": "2027-01-01",
- "draw_no": 1743,
+ "date": "2027-01-02",
+ "draw_no": 1744,
  "game": "4-20",
  "game_name": "4/20",
  "rounds": [
   {
    "main": [
-    9,
-    10,
-    12,
-    19
-   ],
-   "extra": [
     4,
     7,
-    11,
-    13
+    13,
+    18
+   ],
+   "extra": [
+    1,
+    4,
+    13,
+    19
    ],
    "extra_labels": [
     "Field 2",
@@ -25,10 +25,8 @@
    ]
   }
  ],
- "source": "live+lottevo",
- "source_url": "https://www.youtube.com/watch?v=ffUxIeIGahA",
- "scraped_at": "2027-01-01T17:07:11+00:00",
- "confirmed_by": "lottevo+live-read per TD rule 2026-12-30",
- "confirmed_source_url": "https://lottevo.com/lotteries/kazakhstan-4-20",
- "confirmed_at": "2027-01-01T23:41:20+00:00"
+ "provisional": true,
+ "source": "live",
+ "source_url": "https://www.youtube.com/watch?v=ZeP7F1WflCg",
+ "scraped_at": "2027-01-02T17:07:57+00:00"
 }
