@@ -1,5 +1,60 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 20270102,
+  "rounds": [
+   {
+    "label": "Klasse 1",
+    "main": [],
+    "extra": [],
+    "digits": "3"
+   },
+   {
+    "label": "Klasse 2",
+    "main": [],
+    "extra": [],
+    "digits": "70"
+   },
+   {
+    "label": "Klasse 3",
+    "main": [],
+    "extra": [],
+    "digits": "405"
+   },
+   {
+    "label": "Klasse 4",
+    "main": [],
+    "extra": [],
+    "digits": "6430"
+   },
+   {
+    "label": "Klasse 5",
+    "main": [],
+    "extra": [],
+    "digits": "12664"
+   },
+   {
+    "label": "Klasse 6",
+    "main": [],
+    "extra": [],
+    "digits": "976111"
+   },
+   {
+    "label": "Klasse 6 · 2. Gewinnzahl",
+    "main": [],
+    "extra": [],
+    "digits": "279721"
+   },
+   {
+    "label": "Klasse 7",
+    "main": [],
+    "extra": [],
+    "digits": "2429743"
+   }
+  ],
+  "jackpot": null
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 20261226,
   "rounds": [

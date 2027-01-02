@@ -1,93 +1,93 @@
 {
- "date": "2026-12-26",
+ "date": "2027-01-02",
  "game": "gluecksspirale",
  "game_name": "GlücksSpirale",
- "draw_no": 20261226,
+ "draw_no": 20270102,
  "rounds": [
   {
    "label": "Klasse 1",
    "main": [],
    "extra": [],
-   "digits": "1"
+   "digits": "3"
   },
   {
    "label": "Klasse 2",
    "main": [],
    "extra": [],
-   "digits": "61"
+   "digits": "70"
   },
   {
    "label": "Klasse 3",
    "main": [],
    "extra": [],
-   "digits": "215"
+   "digits": "405"
   },
   {
    "label": "Klasse 4",
    "main": [],
    "extra": [],
-   "digits": "3413"
+   "digits": "6430"
   },
   {
    "label": "Klasse 5",
    "main": [],
    "extra": [],
-   "digits": "84347"
+   "digits": "12664"
   },
   {
    "label": "Klasse 6",
    "main": [],
    "extra": [],
-   "digits": "323188"
+   "digits": "976111"
   },
   {
    "label": "Klasse 6 · 2. Gewinnzahl",
    "main": [],
    "extra": [],
-   "digits": "757561"
+   "digits": "279721"
   },
   {
    "label": "Klasse 7",
    "main": [],
    "extra": [],
-   "digits": "4929351"
+   "digits": "2429743"
   }
  ],
  "prize_breakdown": [
   {
-   "tier": "Klasse 1: 1 richtige Endziffern",
-   "winners": 73113,
-   "prize_per_winner": "10,00 €"
-  },
-  {
-   "tier": "Klasse 2: 2 richtige Endziffern",
-   "winners": 8479,
-   "prize_per_winner": "25,00 €"
-  },
-  {
-   "tier": "Klasse 3: 3 richtige Endziffern",
-   "winners": 1012,
-   "prize_per_winner": "100,00 €"
-  },
-  {
-   "tier": "Klasse 4: 4 richtige Endziffern",
-   "winners": 96,
-   "prize_per_winner": "1.000,00 €"
-  },
-  {
-   "tier": "Klasse 5: 5 richtige Endziffern",
-   "winners": 9,
-   "prize_per_winner": "10.000,00 €"
-  },
-  {
-   "tier": "Klasse 6: 6 richtige Endziffern",
-   "winners": 1,
-   "prize_per_winner": "100.000,00 €"
-  },
-  {
-   "tier": "Klasse 7: 7 richtige Endziffern",
+   "tier": "Klasse 1",
    "winners": 0,
-   "prize_per_winner": "1,2 Mio. Euro sofort und 20 Jahre 5.000,00 Euro monatlich"
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "Klasse 2",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "Klasse 3",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "Klasse 4",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "Klasse 5",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "Klasse 6",
+   "winners": 0,
+   "prize_per_winner": "—"
+  },
+  {
+   "tier": "Klasse 7",
+   "winners": 0,
+   "prize_per_winner": "—"
   }
  ],
  "next_draw_date": null,
@@ -95,5 +95,6 @@
  "next_draw_promo": null,
  "source_url": "https://www.lotto.de/gluecksspirale/gewinnzahlen",
  "jackpot": null,
- "scraped_at": "2026-12-30T17:43:35+00:00"
+ "scraped_at": "2027-01-02T18:34:28+00:00",
+ "provisional": false
 }
