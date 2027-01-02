@@ -1,5 +1,32 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 1,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     1,
+     12,
+     18,
+     34,
+     41,
+     87
+    ],
+    "extra": [
+     56,
+     15
+    ],
+    "extra_labels": [
+     "Joker",
+     "SüperStar"
+    ]
+   }
+  ],
+  "jackpot": "390.674.251 TL",
+  "devretti": null
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 156,
   "rounds": [
