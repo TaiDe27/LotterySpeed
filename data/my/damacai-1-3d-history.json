@@ -1,5 +1,42 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [
+     1,
+     5,
+     4,
+     5
+    ],
+    "extra": []
+   },
+   {
+    "label": "2nd Prize",
+    "main": [
+     4,
+     6,
+     0,
+     4
+    ],
+    "extra": []
+   },
+   {
+    "label": "3rd Prize",
+    "main": [
+     7,
+     4,
+     1,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Draw 6181/27 · Starter: 1753 2446 7245 4906 3315 9539 9805 3658 9476 1991 · Consolation: 2982 3191 2239 2369 7312 6108 8159 9848 0883 7905"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
   "rounds": [

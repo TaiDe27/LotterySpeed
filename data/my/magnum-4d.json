@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2027-01-02",
  "game": "magnum-4d",
  "game_name": "Magnum 4D",
  "draw_no": null,
@@ -7,41 +7,42 @@
   {
    "label": "1st Prize",
    "main": [
-    8,
-    5,
     7,
-    2
+    2,
+    6,
+    4
    ],
    "extra": []
   },
   {
    "label": "2nd Prize",
    "main": [
+    5,
+    0,
     3,
-    6,
-    2,
-    2
+    9
    ],
    "extra": []
   },
   {
    "label": "3rd Prize",
    "main": [
-    9,
-    2,
-    8,
-    5
+    6,
+    5,
+    4,
+    1
    ],
    "extra": []
   }
  ],
- "extra_text": "Draw 470/26 · Special: 9970 7731 7328 7838 4080 0110 6962 9751 8071 2851 · Consolation: 5220 3082 7158 9949 0500 4324 5601 1513 2070 3508",
+ "extra_text": "Draw 471/27 · Special: 9463 4540 8228 5000 8014 4225 7616 0627 8580 5918 · Consolation: 6423 3131 2641 4018 6288 2348 4052 3133 2831 5612",
  "prize_breakdown": [],
- "jackpot": "RM 7,404,785.97",
+ "jackpot": "RM 8,119,713.76",
  "devretti": null,
  "next_draw_date": null,
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.magnum4d.my/results",
- "scraped_at": "2026-12-31T11:51:52+00:00"
+ "provisional": true,
+ "scraped_at": "2027-01-02T11:52:11+00:00"
 }
