@@ -1,17 +1,18 @@
 {
- "date": "2026-12-31",
- "draw_no": 13264,
+ "date": "2027-01-01",
+ "draw_no": 13267,
  "game": "premia2",
  "game_name": "Premia2",
- "source_url": "https://loto.com.ni/",
+ "source_url": "https://www.youtube.com/watch?v=8MgzUdn-99s",
  "rounds": [
   {
    "main": [
-    50,
-    8
+    82,
+    19
    ],
    "extra": []
   }
  ],
- "scraped_at": "2027-01-01T03:25:23+00:00"
+ "provisional": true,
+ "source": "live"
 }

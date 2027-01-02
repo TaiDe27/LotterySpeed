@@ -1,18 +1,19 @@
 {
- "date": "2026-12-31",
- "draw_no": 10248,
+ "date": "2027-01-01",
+ "draw_no": 10251,
  "game": "juga-3",
  "game_name": "Jugá 3",
- "source_url": "https://loto.com.ni/",
+ "source_url": "https://www.youtube.com/watch?v=8MgzUdn-99s",
  "rounds": [
   {
    "main": [
+    9,
     3,
-    2,
-    8
+    9
    ],
    "extra": []
   }
  ],
- "scraped_at": "2027-01-01T03:25:23+00:00"
+ "provisional": true,
+ "source": "live"
 }

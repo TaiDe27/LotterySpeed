@@ -1,19 +1,20 @@
 {
- "date": "2026-12-31",
- "draw_no": 595,
+ "date": "2027-01-01",
+ "draw_no": 598,
  "game": "juga-4",
  "game_name": "Jugá 4",
- "source_url": "https://loto.com.ni/",
+ "source_url": "https://www.youtube.com/watch?v=8MgzUdn-99s",
  "rounds": [
   {
    "main": [
-    4,
-    9,
+    0,
     2,
-    0
+    6,
+    5
    ],
    "extra": []
   }
  ],
- "scraped_at": "2027-01-01T03:25:23+00:00"
+ "provisional": true,
+ "source": "live"
 }

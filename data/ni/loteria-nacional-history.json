@@ -216,5 +216,77 @@
    }
   ],
   "extra_text": "Sucursal: Juigalpa"
+ },
+ {
+  "date": "2026-10-13",
+  "draw_no": 2300,
+  "rounds": [
+   {
+    "label": "Premio mayor",
+    "main": [
+     4,
+     5,
+     3,
+     3,
+     8
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Sucursal: Tipitapa"
+ },
+ {
+  "date": "2026-10-06",
+  "draw_no": 2299,
+  "rounds": [
+   {
+    "label": "Premio mayor",
+    "main": [
+     3,
+     5,
+     1,
+     6,
+     1
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Sucursal: Masaya"
+ },
+ {
+  "date": "2026-09-29",
+  "draw_no": 2298,
+  "rounds": [
+   {
+    "label": "Premio mayor",
+    "main": [
+     0,
+     5,
+     7,
+     6,
+     0
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Sucursal: Jinotepe"
+ },
+ {
+  "date": "2026-09-22",
+  "draw_no": 2297,
+  "rounds": [
+   {
+    "label": "Premio mayor",
+    "main": [
+     2,
+     0,
+     7,
+     8,
+     2
+    ],
+    "extra": []
+   }
+  ],
+  "extra_text": "Sucursal: Managua"
  }
 ]
