@@ -1,7 +1,30 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 34860,
+  "rounds": [
+   {
+    "label": "Night",
+    "main": [
+     10,
+     11,
+     12,
+     13,
+     16,
+     18,
+     22
+    ]
+   }
+  ],
+  "extra_text": "Bullseye: 13",
+  "jackpot": "BDS $46,000"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 34859,
+  "game": "double-draw",
+  "game_name": "Double Draw",
+  "source_url": "https://www.mybarbadoslottery.com/games/double-draw",
   "rounds": [
    {
     "label": "Evening",
