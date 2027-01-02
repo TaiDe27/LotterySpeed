@@ -1,5 +1,39 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 782,
+  "draw_code": "KR-782",
+  "draw_time": "15:00",
+  "rounds": [
+   {
+    "label": "1st Prize",
+    "main": [],
+    "extra": [],
+    "digits": "KM 680959"
+   }
+  ],
+  "jackpot": "₹1,00,00,000",
+  "first_prize": {
+   "ticket": "KM 680959",
+   "place": "Palakkad",
+   "amount_inr": 10000000,
+   "amount": "₹1,00,00,000"
+  },
+  "second_prize": {
+   "ticket": "KF 259867",
+   "place": "Kollam",
+   "amount_inr": 2500000,
+   "amount": "₹25,00,000"
+  },
+  "third_prize": {
+   "ticket": "KK 856735",
+   "place": "Vaikkom",
+   "amount_inr": 1000000,
+   "amount": "₹10,00,000"
+  },
+  "document_url": "https://www.lotteryagent.kerala.gov.in/results/32bd56fd-c190-9a2e-b081-c193b6929a96"
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 781,
   "draw_code": "KR-781",
