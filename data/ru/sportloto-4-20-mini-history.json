@@ -1,7 +1,64 @@
 [
  {
   "date": "2027-01-02",
+  "draw_no": 7901,
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     14,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     7,
+     11,
+     13,
+     18
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 10:50 (московское время)"
+ },
+ {
+  "date": "2027-01-02",
+  "draw_no": 7900,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
+  "rounds": [
+   {
+    "label": "Первое поле",
+    "main": [
+     3,
+     7,
+     13,
+     16
+    ]
+   },
+   {
+    "label": "Второе поле",
+    "main": [
+     1,
+     2,
+     8,
+     9
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 10:20 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
+ },
+ {
+  "date": "2027-01-02",
   "draw_no": 7899,
+  "game": "sportloto-4-20-mini",
+  "game_name": "Мини «4 из 20»",
+  "source_url": "https://www.stoloto.ru/4x20mini/archive",
   "rounds": [
    {
     "label": "Первое поле",
@@ -22,7 +79,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 09:50 (московское время)"
+  "extra_text": "Время тиража: 09:50 (московское время)",
+  "next_jackpot": "20 000 000 ₽"
  },
  {
   "date": "2027-01-02",
