@@ -1,7 +1,38 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 415,
+  "rounds": [
+   {
+    "label": "Super5",
+    "main": [
+     18,
+     24,
+     31,
+     36,
+     48
+    ],
+    "extra": []
+   },
+   {
+    "label": "Super5 PLUS",
+    "main": [
+     10,
+     17,
+     23,
+     24,
+     46
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": "€700,000"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 414,
+  "game": "super5",
+  "game_name": "Super5",
   "rounds": [
    {
     "label": "Super5",
@@ -26,6 +57,8 @@
     "extra": []
    }
   ],
+  "prize_breakdown": [],
+  "source_url": "https://instore.lottery.mt/",
   "jackpot": "€680,000"
  },
  {

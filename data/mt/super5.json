@@ -1,28 +1,28 @@
 {
- "date": "2026-12-30",
- "draw_no": 414,
+ "date": "2027-01-02",
+ "draw_no": 415,
  "game": "super5",
  "game_name": "Super5",
  "rounds": [
   {
    "label": "Super5",
    "main": [
-    9,
-    14,
-    27,
-    37,
-    40
+    18,
+    24,
+    31,
+    36,
+    48
    ],
    "extra": []
   },
   {
    "label": "Super5 PLUS",
    "main": [
-    1,
-    7,
-    14,
-    32,
-    44
+    10,
+    17,
+    23,
+    24,
+    46
    ],
    "extra": []
   }
@@ -35,18 +35,18 @@
   },
   {
    "tier": "4 correct",
-   "winners": 9,
-   "prize_per_winner": "€1,360.31"
+   "winners": 3,
+   "prize_per_winner": "€2,378.73"
   },
   {
    "tier": "3 correct",
-   "winners": 300,
-   "prize_per_winner": "€58.08"
+   "winners": 124,
+   "prize_per_winner": "€81.90"
   }
  ],
  "source_url": "https://instore.lottery.mt/",
- "jackpot": "€680,000",
- "next_jackpot": "€700,000",
- "next_draw_date": "2027-01-02",
- "scraped_at": "2026-12-30T20:08:21+00:00"
+ "jackpot": "€700,000",
+ "next_jackpot": "€730,000",
+ "next_draw_date": "2027-01-06",
+ "scraped_at": "2027-01-02T19:05:14+00:00"
 }
