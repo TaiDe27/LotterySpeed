@@ -1,7 +1,33 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 3642,
+  "rounds": [
+   {
+    "main": [
+     1,
+     3,
+     5,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     21,
+     24
+    ]
+   }
+  ],
+  "extra_text": "Kerroin: ×1"
+ },
+ {
   "date": "2027-01-01",
   "draw_no": 3641,
+  "game": "kaikki-tai-ei-mitaan",
+  "game_name": "Kaikki tai ei mitään",
+  "source_url": "https://www.veikkaus.fi/fi/tulokset",
   "rounds": [
    {
     "main": [
