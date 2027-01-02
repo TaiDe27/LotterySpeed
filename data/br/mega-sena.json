@@ -1,18 +1,18 @@
 {
- "date": "2026-12-15",
+ "date": "2027-01-01",
  "game": "mega-sena",
  "game_name": "Mega-Sena",
- "draw_no": 3099,
+ "draw_no": 3100,
  "rounds": [
   {
    "label": null,
    "main": [
-    28,
-    30,
-    33,
-    43,
-    51,
-    57
+    5,
+    15,
+    35,
+    49,
+    54,
+    59
    ],
    "extra": []
   }
@@ -20,15 +20,25 @@
  "prize_breakdown": [
   {
    "tier": "6 acertos",
-   "winners": 1,
-   "prize_per_winner": "R$ 15.317.036,35"
+   "winners": 7,
+   "prize_per_winner": "R$ 129.299.651,00"
+  },
+  {
+   "tier": "5 acertos",
+   "winners": 1927,
+   "prize_per_winner": "R$ 20.358,90"
+  },
+  {
+   "tier": "4 acertos",
+   "winners": 137101,
+   "prize_per_winner": "R$ 408,78"
   }
  ],
- "next_draw_date": "2027-01-01",
- "next_jackpot": "R$ 1.000.000.000,00",
+ "next_draw_date": "2027-01-05",
+ "next_jackpot": "R$ 3.500.000,00",
  "next_draw_promo": null,
  "acumulado": false,
- "jackpot": "R$ 1.000.000.000,00",
+ "jackpot": "R$ 905.097.557,01",
  "source_url": "https://loterias.caixa.gov.br/",
- "scraped_at": "seed-2026-12-26-cross-checked-official-reports"
+ "scraped_at": "third-party-dual-source-2027-01-01-uol+oganhador"
 }
