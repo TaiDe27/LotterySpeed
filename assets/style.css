@@ -51,3 +51,13 @@ footer.site{max-width:880px;margin:2rem auto 0;padding:1rem;color:var(--muted);f
 .lede.intro{background:#eef3f8;border-radius:8px;padding:.7rem .9rem}
 @media(max-width:640px){.countries{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:400px){.countries{grid-template-columns:1fr}}
+
+/* Country bar (TD 2027-01-01, LotteryExtreme-style) */
+.country-bar{display:flex;align-items:stretch;margin:.6rem 0 .8rem;border:1px solid #e5c15c;border-radius:6px;overflow:hidden}
+.cb-name{flex:0 1 auto;display:flex;align-items:center;gap:.1rem;background:var(--brand2);color:var(--ink);font-size:1.35rem;margin:0;padding:.55rem 1rem;border-bottom:none;border-radius:0;white-space:nowrap}
+.cb-name a{color:var(--ink);font-weight:800;text-decoration:underline}
+.cb-games{flex:1 1 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.15rem .45rem;background:#fff8dc;color:var(--ink);padding:.55rem 1rem;font-size:1.05rem;text-align:center}
+.cb-games a{color:var(--ink)}
+.flag-bar{height:24px;vertical-align:middle}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:640px){.country-bar{flex-direction:column}.cb-name{justify-content:center;white-space:normal;text-align:center}.cb-games{font-size:.98rem}}
