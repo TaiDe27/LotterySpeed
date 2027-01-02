@@ -1,25 +1,25 @@
 {
- "date": "2026-12-31",
- "draw_no": 4657,
+ "date": "2027-01-01",
+ "draw_no": 4658,
  "rounds": [
   {
    "label": "Lucky Pick",
    "main": [
-    1,
-    4,
-    11,
-    16,
+    2,
+    7,
+    10,
+    14,
     28
    ]
   },
   {
    "label": "Double Play",
    "main": [
-    2,
     4,
-    13,
-    14,
-    19
+    9,
+    16,
+    18,
+    20
    ]
   }
  ],
@@ -27,6 +27,6 @@
  "game_name": "Lucky Pick",
  "source_url": "https://www.thecaribbeanlottery.com/check-history/lucky-pick",
  "extra_text": "Regional Caribbean Lottery draw — same result in St. Maarten, USVI, Anguilla, St. Kitts & Antigua",
- "jackpot": "USD $71,200",
- "scraped_at": "2027-01-01T01:21:15+00:00"
+ "jackpot": "USD $71,800",
+ "scraped_at": "2027-01-02T01:21:13+00:00"
 }
