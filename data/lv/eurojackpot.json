@@ -1,20 +1,20 @@
 {
- "date": "2026-12-29",
- "draw_no": 554,
+ "date": "2027-01-01",
+ "draw_no": 555,
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
  "rounds": [
   {
    "main": [
-    6,
-    7,
-    21,
-    35,
-    47
+    11,
+    20,
+    24,
+    40,
+    49
    ],
    "extra": [
-    4,
-    12
+    2,
+    10
    ],
    "extra_labels": [
     "Papildskaitlis",
