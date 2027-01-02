@@ -1,20 +1,20 @@
 {
  "date": "2027-01-01",
- "draw_no": 8369,
+ "draw_no": 8370,
  "game": "multiplica-tus-lucas-4",
  "game_name": "Multiplica tus Lucas (4 números)",
- "session": "sunset",
+ "session": "night",
  "rounds": [
   {
-   "label": "18:00",
+   "label": "21:00",
    "main": [
     2,
-    0,
-    2,
-    6
+    4,
+    5,
+    0
    ],
    "extra": [],
-   "digits": "2026"
+   "digits": "2450"
   }
  ],
  "prize_breakdown": [
@@ -30,20 +30,20 @@
   },
   {
    "tier": "TRIO: Inicial o Final",
-   "winners": 4,
-   "prize_per_winner": "-"
-  },
-  {
-   "tier": "PAR: Inicial o Final",
    "winners": 0,
    "prize_per_winner": "-"
   },
   {
+   "tier": "PAR: Inicial o Final",
+   "winners": 5,
+   "prize_per_winner": "-"
+  },
+  {
    "tier": "TERMINACIÓN",
-   "winners": 2,
+   "winners": 4,
    "prize_per_winner": "-"
   }
  ],
  "source_url": "https://www.loteria.cl/",
- "scraped_at": "2027-01-01T23:05:51+00:00"
+ "scraped_at": "2027-01-02T00:05:50+00:00"
 }

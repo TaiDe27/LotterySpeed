@@ -1,7 +1,27 @@
 [
  {
   "date": "2027-01-01",
+  "draw_no": 8370,
+  "rounds": [
+   {
+    "label": "21:00",
+    "main": [
+     0,
+     4,
+     1
+    ],
+    "extra": [],
+    "digits": "041"
+   }
+  ],
+  "session": "night"
+ },
+ {
+  "date": "2027-01-01",
   "draw_no": 8369,
+  "game": "multiplica-tus-lucas-3",
+  "game_name": "Multiplica tus Lucas (3 números)",
+  "session": "sunset",
   "rounds": [
    {
     "label": "18:00",
@@ -14,7 +34,29 @@
     "digits": "040"
    }
   ],
-  "session": "sunset"
+  "prize_breakdown": [
+   {
+    "tier": "EXACTA",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "3 AZAR",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "PAR: Inicial o Final",
+    "winners": 0,
+    "prize_per_winner": "-"
+   },
+   {
+    "tier": "TERMINACIÓN",
+    "winners": 3,
+    "prize_per_winner": "-"
+   }
+  ],
+  "source_url": "https://www.loteria.cl/"
  },
  {
   "date": "2027-01-01",

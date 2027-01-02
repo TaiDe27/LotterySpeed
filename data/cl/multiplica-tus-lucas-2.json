@@ -1,29 +1,29 @@
 {
  "date": "2027-01-01",
- "draw_no": 8369,
+ "draw_no": 8370,
  "game": "multiplica-tus-lucas-2",
  "game_name": "Multiplica tus Lucas (2 números)",
- "session": "sunset",
+ "session": "night",
  "rounds": [
   {
-   "label": "18:00",
+   "label": "21:00",
    "main": [
-    2,
-    7
+    1,
+    1
    ],
    "extra": [],
-   "digits": "27"
+   "digits": "11"
   }
  ],
  "prize_breakdown": [
   {
    "tier": "EXACTA",
-   "winners": 2,
+   "winners": 1,
    "prize_per_winner": "-"
   },
   {
    "tier": "2 AZAR",
-   "winners": 1,
+   "winners": 0,
    "prize_per_winner": "-"
   },
   {
@@ -33,5 +33,5 @@
   }
  ],
  "source_url": "https://www.loteria.cl/",
- "scraped_at": "2027-01-01T23:05:51+00:00"
+ "scraped_at": "2027-01-02T00:05:50+00:00"
 }
