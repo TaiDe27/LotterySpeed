@@ -1,20 +1,20 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-02",
  "time": "21:00",
  "game": "lotto-6-42",
  "game_name": "Lotto 6/42",
- "draw_no": 332,
- "draw_id": "LOTTO42S0000332",
+ "draw_no": 333,
+ "draw_id": "LOTTO42S0000333",
  "rounds": [
   {
    "label": null,
    "main": [
-    10,
-    17,
-    22,
-    27,
-    28,
-    34
+    2,
+    4,
+    12,
+    20,
+    30,
+    37
    ],
    "extra": []
   }
@@ -25,5 +25,5 @@
  "next_draw_date": null,
  "next_jackpot": null,
  "source_url": "https://www.pcso.gov.ph/searchlottoresult.aspx",
- "scraped_at": "2026-12-31T13:25:32+00:00"
+ "scraped_at": "2027-01-02T13:10:32+00:00"
 }
