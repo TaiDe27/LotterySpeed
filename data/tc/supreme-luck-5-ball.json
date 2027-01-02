@@ -1,23 +1,23 @@
 {
- "date": "2027-01-01",
- "draw_no": 202701012300,
+ "date": "2027-01-02",
+ "draw_no": 202701020200,
  "game": "supreme-luck-5-ball",
  "game_name": "Supreme Luck 5 Ball",
  "rounds": [
   {
    "label": "5 Ball",
    "main": [
-    4,
-    0,
-    8,
-    0,
-    3
+    7,
+    3,
+    9,
+    9,
+    2
    ]
   }
  ],
- "extra_text": "23:00 Turks and Caicos time · hourly draw",
+ "extra_text": "02:00 Turks and Caicos time · hourly draw",
  "source_url": "https://supremelucktci.com/results/pick-5-tci",
  "next_draw_date": "2027-01-02",
  "jackpot": "$200,000",
- "scraped_at": "2027-01-02T04:12:12+00:00"
+ "scraped_at": "2027-01-02T07:42:14+00:00"
 }
