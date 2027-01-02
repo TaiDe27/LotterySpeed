@@ -1,7 +1,26 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 6242,
+  "rounds": [
+   {
+    "label": "Gagnants",
+    "main": [
+     5,
+     13,
+     21,
+     22,
+     41
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 6241,
+  "game": "faraha",
+  "game_name": "Loto Balsa Faraha",
   "rounds": [
    {
     "label": "Gagnants",
@@ -14,7 +33,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://info.lonani.ne/resultats?tab=loto"
  },
  {
   "date": "2026-12-19",
