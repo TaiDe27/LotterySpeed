@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "draw_no": 49164,
+ "draw_no": 49168,
  "game": "rapido-ultra-8-20",
  "game_name": "Рапидо Ультра",
  "source_url": "https://www.stoloto.ru/rapidoultra/archive",
@@ -9,22 +9,22 @@
    "main": [
     1,
     3,
-    5,
     7,
-    11,
+    12,
     15,
+    16,
     18,
-    19
+    20
    ],
    "extra": [
-    3
+    2
    ],
    "extra_labels": [
     "Бонус"
    ]
   }
  ],
- "extra_text": "Время тиража: 09:03 (московское время)",
- "next_jackpot": "35 781 677 ₽",
- "scraped_at": "2027-01-02T06:08:10+00:00"
+ "extra_text": "Время тиража: 10:03 (московское время)",
+ "next_jackpot": "35 936 477 ₽",
+ "scraped_at": "2027-01-02T07:06:35+00:00"
 }

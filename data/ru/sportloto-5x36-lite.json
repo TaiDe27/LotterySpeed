@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "draw_no": 59,
+ "date": "2027-01-02",
+ "draw_no": 60,
  "game": "sportloto-5x36-lite",
  "game_name": "«5x36»",
  "source_url": "https://www.stoloto.ru/5x36lite/archive",
@@ -8,14 +8,14 @@
   {
    "main": [
     1,
-    2,
-    11,
-    15,
-    29
+    3,
+    5,
+    7,
+    22
    ]
   }
  ],
  "extra_text": "Время тиража: 10:00 (московское время)",
- "next_jackpot": "9 205 900 ₽",
- "scraped_at": "2027-01-01T07:06:14+00:00"
+ "next_jackpot": "9 134 100 ₽",
+ "scraped_at": "2027-01-02T07:06:35+00:00"
 }
