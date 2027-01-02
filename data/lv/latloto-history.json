@@ -1,5 +1,26 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 224,
+  "rounds": [
+   {
+    "main": [
+     2,
+     18,
+     19,
+     30,
+     31
+    ],
+    "extra": [
+     2
+    ],
+    "extra_labels": [
+     "Papildskaitlis"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 223,
   "rounds": [

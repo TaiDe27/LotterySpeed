@@ -1,19 +1,19 @@
 {
- "date": "2026-12-30",
- "draw_no": 223,
+ "date": "2027-01-02",
+ "draw_no": 224,
  "game": "latloto",
  "game_name": "Latloto",
  "rounds": [
   {
    "main": [
-    11,
-    13,
-    20,
-    22,
-    27
+    2,
+    18,
+    19,
+    30,
+    31
    ],
    "extra": [
-    8
+    2
    ],
    "extra_labels": [
     "Papildskaitlis"
