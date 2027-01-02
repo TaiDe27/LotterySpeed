@@ -1,7 +1,25 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     17,
+     37,
+     52,
+     74,
+     77
+    ],
+    "extra": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "draw_no": null,
+  "game": "fezada",
+  "game_name": "Loto 5/90 Fezada",
   "rounds": [
    {
     "main": [
@@ -13,7 +31,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "source_url": "https://www.lotarianacional.co.ao/"
  },
  {
   "date": "2026-12-30",
