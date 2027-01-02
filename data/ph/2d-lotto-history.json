@@ -1,6 +1,23 @@
 [
  {
   "date": "2027-01-02",
+  "time": "21:00",
+  "draw_no": 2337,
+  "rounds": [
+   {
+    "label": null,
+    "main": [
+     22,
+     14
+    ],
+    "extra": []
+   }
+  ],
+  "jackpot": null,
+  "winners": null
+ },
+ {
+  "date": "2027-01-02",
   "time": "17:00",
   "draw_no": 2336,
   "rounds": [
