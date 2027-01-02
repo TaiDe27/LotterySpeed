@@ -1,7 +1,50 @@
 [
  {
   "date": "2027-01-02",
+  "draw_no": 25102,
+  "rounds": [
+   {
+    "main": [
+     19,
+     29,
+     32,
+     37,
+     42,
+     44,
+     49
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 13:30 (московское время)"
+ },
+ {
+  "date": "2027-01-02",
+  "draw_no": 25101,
+  "game": "sportloto-7-49",
+  "game_name": "Спортлото «7 из 49»",
+  "source_url": "https://www.stoloto.ru/7x49new/archive",
+  "rounds": [
+   {
+    "main": [
+     1,
+     10,
+     27,
+     34,
+     39,
+     42,
+     43
+    ]
+   }
+  ],
+  "extra_text": "Время тиража: 12:30 (московское время)",
+  "next_jackpot": "12 043 820 ₽"
+ },
+ {
+  "date": "2027-01-02",
   "draw_no": 25100,
+  "game": "sportloto-7-49",
+  "game_name": "Спортлото «7 из 49»",
+  "source_url": "https://www.stoloto.ru/7x49new/archive",
   "rounds": [
    {
     "main": [
@@ -15,7 +58,8 @@
     ]
    }
   ],
-  "extra_text": "Время тиража: 11:30 (московское время)"
+  "extra_text": "Время тиража: 11:30 (московское время)",
+  "next_jackpot": "12 001 540 ₽"
  },
  {
   "date": "2027-01-02",
