@@ -1,18 +1,18 @@
 {
  "date": "2027-01-02",
- "draw_no": 1902645,
+ "draw_no": 1902646,
  "game": "pick-3",
  "game_name": "Pick 3",
  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
  "rounds": [
   {
    "main": [
+    3,
     1,
-    0,
-    1
+    9
    ]
   }
  ],
- "extra_text": "Draw time 16:30 (Eswatini time)",
- "scraped_at": "2027-01-02T17:35:42+00:00"
+ "extra_text": "Draw time 19:30 (Eswatini time)",
+ "scraped_at": "2027-01-02T18:45:41+00:00"
 }
