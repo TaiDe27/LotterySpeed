@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2027-01-02",
  "game": "sabah-3d",
  "game_name": "Sabah 88 3D",
  "draw_no": null,
@@ -7,18 +7,18 @@
   {
    "label": "1st Prize",
    "main": [
-    3,
-    8,
-    6
+    4,
+    0,
+    7
    ],
    "extra": []
   },
   {
    "label": "2nd Prize",
    "main": [
-    8,
     0,
-    2
+    2,
+    5
    ],
    "extra": []
   },
@@ -26,13 +26,13 @@
    "label": "3rd Prize",
    "main": [
     2,
-    5,
-    9
+    4,
+    3
    ],
    "extra": []
   }
  ],
- "extra_text": "Draw 4299/26",
+ "extra_text": "Draw 4300/27",
  "prize_breakdown": [],
  "jackpot": null,
  "devretti": null,
@@ -40,5 +40,5 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.diriwan88.com/",
- "scraped_at": "2026-12-31T11:51:52+00:00"
+ "scraped_at": "2027-01-02T11:41:03+00:00"
 }

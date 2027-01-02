@@ -1,5 +1,30 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": null,
+  "rounds": [
+   {
+    "label": "Winning numbers",
+    "main": [
+     1,
+     4,
+     13,
+     15,
+     20,
+     31
+    ],
+    "extra": [
+     12
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "extra_text": "Draw 4300/27",
+  "jackpot": "RM 504,995.43"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
   "rounds": [
