@@ -1,0 +1,82 @@
+{
+ "date": "2027-01-01",
+ "draw_no": null,
+ "rounds": [
+  {
+   "label": "Brunchtime",
+   "main": [
+    21,
+    29,
+    39,
+    42,
+    46,
+    47
+   ],
+   "extra": [
+    26
+   ],
+   "extra_labels": [
+    "Booster"
+   ]
+  },
+  {
+   "label": "Lunchtime",
+   "main": [
+    4,
+    6,
+    13,
+    16,
+    29,
+    39
+   ],
+   "extra": [
+    1
+   ],
+   "extra_labels": [
+    "Booster"
+   ]
+  },
+  {
+   "label": "Drivetime",
+   "main": [
+    3,
+    7,
+    9,
+    14,
+    44,
+    48
+   ],
+   "extra": [
+    17
+   ],
+   "extra_labels": [
+    "Booster"
+   ]
+  },
+  {
+   "label": "Teatime",
+   "main": [
+    3,
+    15,
+    23,
+    24,
+    25,
+    29
+   ],
+   "extra": [
+    26
+   ],
+   "extra_labels": [
+    "Booster"
+   ]
+  }
+ ],
+ "game": "uk-49s",
+ "game_name": "UK 49's",
+ "extra_label": "Booster",
+ "jackpot": null,
+ "prize_breakdown": [],
+ "next_draw_promo": null,
+ "source_url": "https://49s.co.uk/49s/results",
+ "source_name": "Dual-source cross-checked (LottoNumbers + 49s.live); official: 49s.co.uk"
+}
