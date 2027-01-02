@@ -9,7 +9,20 @@
     ]
    }
   ],
-  "extra_text": "Prime Time 19:30 ET draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+  "extra_text": "Night Owl 23:30 ET draw · Official operator results are not directly accessible from our host; numbers are published only when two independent result sources agree. The official result prevails.",
+  "session": "night_owl"
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     12
+    ]
+   }
+  ],
+  "extra_text": "Prime Time 19:30 ET draw",
   "session": "prime_time"
  },
  {
