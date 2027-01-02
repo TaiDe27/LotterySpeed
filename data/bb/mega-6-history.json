@@ -1,7 +1,27 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 5890,
+  "rounds": [
+   {
+    "main": [
+     5,
+     6,
+     19,
+     23,
+     32,
+     33
+    ]
+   }
+  ],
+  "jackpot": "BDS $960,000"
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 5889,
+  "game": "mega-6",
+  "game_name": "Mega 6",
+  "source_url": "https://www.mybarbadoslottery.com/games/mega-6",
   "rounds": [
    {
     "main": [

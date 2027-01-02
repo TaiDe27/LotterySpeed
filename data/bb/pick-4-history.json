@@ -1,7 +1,151 @@
 [
  {
+  "date": "2027-01-01",
+  "draw_no": 30937,
+  "rounds": [
+   {
+    "label": "Evening — 1st Prize",
+    "main": [
+     3,
+     7,
+     3,
+     6
+    ]
+   },
+   {
+    "label": "Evening — 2nd Prize",
+    "main": [
+     3,
+     5,
+     5,
+     2
+    ]
+   },
+   {
+    "label": "Evening — 3rd Prize",
+    "main": [
+     5,
+     4,
+     9,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 30936,
+  "game": "pick-4",
+  "game_name": "Pick 4",
+  "source_url": "https://www.mybarbadoslottery.com/games/pick-4",
+  "rounds": [
+   {
+    "label": "Sunset — 1st Prize",
+    "main": [
+     3,
+     4,
+     7,
+     4
+    ]
+   },
+   {
+    "label": "Sunset — 2nd Prize",
+    "main": [
+     9,
+     8,
+     1,
+     2
+    ]
+   },
+   {
+    "label": "Sunset — 3rd Prize",
+    "main": [
+     9,
+     8,
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 30935,
+  "game": "pick-4",
+  "game_name": "Pick 4",
+  "source_url": "https://www.mybarbadoslottery.com/games/pick-4",
+  "rounds": [
+   {
+    "label": "Midday — 1st Prize",
+    "main": [
+     5,
+     5,
+     2,
+     4
+    ]
+   },
+   {
+    "label": "Midday — 2nd Prize",
+    "main": [
+     5,
+     9,
+     3,
+     9
+    ]
+   },
+   {
+    "label": "Midday — 3rd Prize",
+    "main": [
+     5,
+     5,
+     5,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "draw_no": 30934,
+  "game": "pick-4",
+  "game_name": "Pick 4",
+  "source_url": "https://www.mybarbadoslottery.com/games/pick-4",
+  "rounds": [
+   {
+    "label": "Morning — 1st Prize",
+    "main": [
+     1,
+     4,
+     6,
+     0
+    ]
+   },
+   {
+    "label": "Morning — 2nd Prize",
+    "main": [
+     7,
+     0,
+     7,
+     7
+    ]
+   },
+   {
+    "label": "Morning — 3rd Prize",
+    "main": [
+     1,
+     4,
+     1,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 30933,
+  "game": "pick-4",
+  "game_name": "Pick 4",
+  "source_url": "https://www.mybarbadoslottery.com/games/pick-4",
   "rounds": [
    {
     "label": "Evening — 1st Prize",
