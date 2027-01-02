@@ -1,5 +1,35 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 15727,
+  "rounds": [
+   {
+    "label": "Morning — Big D",
+    "main": [
+     9,
+     6,
+     6
+    ]
+   },
+   {
+    "label": "Morning — Mid D",
+    "main": [
+     3,
+     9,
+     9
+    ]
+   },
+   {
+    "label": "Morning — Little D",
+    "main": [
+     5,
+     8,
+     7
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "draw_no": 15726,
   "rounds": [
