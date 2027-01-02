@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "draw_no": 1890802,
+ "date": "2027-01-02",
+ "draw_no": 1890803,
  "game": "lotto-6-42",
  "game_name": "Lotto 6/42",
  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
@@ -8,13 +8,13 @@
   {
    "main": [
     3,
-    12,
-    20,
-    26,
-    30,
-    40
+    8,
+    11,
+    32,
+    33,
+    38
    ]
   }
  ],
- "scraped_at": "2026-12-29T05:52:31+00:00"
+ "scraped_at": "2027-01-02T18:35:42+00:00"
 }

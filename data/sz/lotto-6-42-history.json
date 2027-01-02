@@ -1,7 +1,26 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 1890803,
+  "rounds": [
+   {
+    "main": [
+     3,
+     8,
+     11,
+     32,
+     33,
+     38
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 1890802,
+  "game": "lotto-6-42",
+  "game_name": "Lotto 6/42",
+  "source_url": "https://lotto.co.sz/reallotto/result-dashboard",
   "rounds": [
    {
     "main": [
