@@ -2,7 +2,7 @@
  "date": "2027-01-01",
  "game": "eurojackpot",
  "game_name": "Eurojackpot",
- "draw_no": null,
+ "draw_no": 2026535,
  "rounds": [
   {
    "label": null,
@@ -23,14 +23,74 @@
    ]
   }
  ],
- "extra_text": null,
- "prize_breakdown": [],
+ "extra_text": "Extra 6: 9 0 4 0 1 9",
+ "prize_breakdown": [
+  {
+   "tier": "1. pořadí (5+2)",
+   "winners": 0,
+   "prize_per_winner": "0 Kč"
+  },
+  {
+   "tier": "2. pořadí (5+1)",
+   "winners": 0,
+   "prize_per_winner": "74 659 658 Kč"
+  },
+  {
+   "tier": "3. pořadí (5+0)",
+   "winners": 0,
+   "prize_per_winner": "4 210 457 Kč"
+  },
+  {
+   "tier": "4. pořadí (4+2)",
+   "winners": 2,
+   "prize_per_winner": "147 766 Kč"
+  },
+  {
+   "tier": "5. pořadí (4+1)",
+   "winners": 28,
+   "prize_per_winner": "8 986 Kč"
+  },
+  {
+   "tier": "6. pořadí (3+2)",
+   "winners": 49,
+   "prize_per_winner": "4 113 Kč"
+  },
+  {
+   "tier": "7. pořadí (4+0)",
+   "winners": 44,
+   "prize_per_winner": "2 878 Kč"
+  },
+  {
+   "tier": "8. pořadí (2+2)",
+   "winners": 684,
+   "prize_per_winner": "637 Kč"
+  },
+  {
+   "tier": "9. pořadí (3+1)",
+   "winners": 828,
+   "prize_per_winner": "539 Kč"
+  },
+  {
+   "tier": "10. pořadí (3+0)",
+   "winners": 2120,
+   "prize_per_winner": "384 Kč"
+  },
+  {
+   "tier": "11. pořadí (1+2)",
+   "winners": 3422,
+   "prize_per_winner": "313 Kč"
+  },
+  {
+   "tier": "12. pořadí (2+1)",
+   "winners": 12754,
+   "prize_per_winner": "259 Kč"
+  }
+ ],
  "jackpot": null,
  "devretti": null,
  "next_draw_date": "2027-01-05",
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.allwyn.cz/loterie/sportka/kontrola-a-vysledky",
- "scraped_at": "2027-01-01T19:18:51+00:00",
- "provisional": true
+ "scraped_at": "2027-01-02T01:40:41+00:00"
 }

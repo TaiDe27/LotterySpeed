@@ -2,7 +2,7 @@
  "date": "2027-01-01",
  "game": "stastnych-10",
  "game_name": "Šťastných 10",
- "draw_no": null,
+ "draw_no": 20265352,
  "rounds": [
   {
    "label": null,
@@ -31,7 +31,7 @@
    "extra": []
   }
  ],
- "extra_text": null,
+ "extra_text": "Šance: 2 8 2 7 8 9",
  "prize_breakdown": [],
  "jackpot": null,
  "devretti": null,
@@ -39,6 +39,5 @@
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.allwyn.cz/loterie/sportka/kontrola-a-vysledky",
- "scraped_at": "2027-01-01T19:18:51+00:00",
- "provisional": true
+ "scraped_at": "2027-01-02T01:40:41+00:00"
 }

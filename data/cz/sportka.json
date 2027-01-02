@@ -2,7 +2,7 @@
  "date": "2027-01-01",
  "game": "sportka",
  "game_name": "Sportka",
- "draw_no": null,
+ "draw_no": 2026535,
  "rounds": [
   {
    "label": "1. tah",
@@ -39,14 +39,74 @@
    ]
   }
  ],
- "extra_text": null,
- "prize_breakdown": [],
+ "extra_text": "Šance: 9 5 1 4 1 2",
+ "prize_breakdown": [
+  {
+   "tier": "Bonus (1. tah)",
+   "winners": 0,
+   "prize_per_winner": "0 Kč"
+  },
+  {
+   "tier": "Bonus (2. tah)",
+   "winners": 0,
+   "prize_per_winner": "0 Kč"
+  },
+  {
+   "tier": "1. pořadí (1. tah)",
+   "winners": 0,
+   "prize_per_winner": "0 Kč"
+  },
+  {
+   "tier": "1. pořadí (2. tah)",
+   "winners": 1,
+   "prize_per_winner": "69 205 563 Kč"
+  },
+  {
+   "tier": "2. pořadí (1. tah)",
+   "winners": 3,
+   "prize_per_winner": "221 086 Kč"
+  },
+  {
+   "tier": "2. pořadí (2. tah)",
+   "winners": 1,
+   "prize_per_winner": "663 259 Kč"
+  },
+  {
+   "tier": "3. pořadí (1. tah)",
+   "winners": 16,
+   "prize_per_winner": "50 000 Kč"
+  },
+  {
+   "tier": "3. pořadí (2. tah)",
+   "winners": 23,
+   "prize_per_winner": "40 372 Kč"
+  },
+  {
+   "tier": "4. pořadí (1. tah)",
+   "winners": 1617,
+   "prize_per_winner": "984 Kč"
+  },
+  {
+   "tier": "4. pořadí (2. tah)",
+   "winners": 1638,
+   "prize_per_winner": "971 Kč"
+  },
+  {
+   "tier": "5. pořadí (1. tah)",
+   "winners": 30124,
+   "prize_per_winner": "212 Kč"
+  },
+  {
+   "tier": "5. pořadí (2. tah)",
+   "winners": 31016,
+   "prize_per_winner": "206 Kč"
+  }
+ ],
  "jackpot": null,
  "devretti": null,
  "next_draw_date": "2027-01-03",
  "next_jackpot": null,
  "next_draw_promo": null,
  "source_url": "https://www.allwyn.cz/loterie/sportka/kontrola-a-vysledky",
- "scraped_at": "2027-01-01T19:18:51+00:00",
- "provisional": true
+ "scraped_at": "2027-01-02T01:40:41+00:00"
 }

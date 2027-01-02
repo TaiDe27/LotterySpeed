@@ -1,7 +1,7 @@
 [
  {
   "date": "2027-01-01",
-  "draw_no": null,
+  "draw_no": 2026535,
   "rounds": [
    {
     "label": null,
@@ -21,7 +21,8 @@
      "Euročíslo"
     ]
    }
-  ]
+  ],
+  "extra_text": "Extra 6: 9 0 4 0 1 9"
  },
  {
   "date": "2026-12-29",

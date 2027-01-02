@@ -1,7 +1,7 @@
 [
  {
   "date": "2027-01-01",
-  "draw_no": null,
+  "draw_no": 20265352,
   "rounds": [
    {
     "label": null,
@@ -29,11 +29,12 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "extra_text": "Šance: 2 8 2 7 8 9"
  },
  {
   "date": "2027-01-01",
-  "draw_no": null,
+  "draw_no": 20265351,
   "rounds": [
    {
     "label": null,
@@ -61,7 +62,8 @@
     ],
     "extra": []
    }
-  ]
+  ],
+  "extra_text": "Šance: 0 4 2 3 2 6"
  },
  {
   "date": "2026-12-31",
