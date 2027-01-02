@@ -1,22 +1,22 @@
 {
  "date": "2027-01-02",
- "draw_no": 202701022030,
+ "draw_no": 202701022045,
  "game": "chance-5",
  "game_name": "5/90 Chance 5",
  "rounds": [
   {
    "main": [
-    3,
-    9,
-    22,
-    61,
-    71
+    11,
+    28,
+    43,
+    59,
+    74
    ],
    "extra": []
   }
  ],
- "extra_text": "Draw time: 20:30 CAT",
+ "extra_text": "Draw time: 20:45 CAT",
  "source_url": "https://lotto.com.zm/results/chance-5-zambia",
  "next_jackpot": "K500,000",
- "scraped_at": "2027-01-02T18:35:49+00:00"
+ "scraped_at": "2027-01-02T18:50:50+00:00"
 }
