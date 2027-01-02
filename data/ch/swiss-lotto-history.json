@@ -1,5 +1,29 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": null,
+  "rounds": [
+   {
+    "main": [
+     2,
+     5,
+     11,
+     23,
+     41,
+     42
+    ],
+    "extra": [
+     5,
+     3
+    ],
+    "extra_labels": [
+     "Glückszahl",
+     "Replay"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "draw_no": null,
   "rounds": [

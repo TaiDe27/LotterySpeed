@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2027-01-02",
  "draw_no": null,
  "game": "swiss-lotto",
  "game_name": "Swiss Lotto",
@@ -7,15 +7,15 @@
   {
    "main": [
     2,
-    12,
-    14,
-    27,
-    30,
-    33
+    5,
+    11,
+    23,
+    41,
+    42
    ],
    "extra": [
-    6,
-    13
+    5,
+    3
    ],
    "extra_labels": [
     "Glückszahl",
@@ -26,8 +26,8 @@
  "prize_breakdown": [
   {
    "tier": "6 + 1",
-   "winners": 1,
-   "prize_per_winner": "CHF 8'924'314.40"
+   "winners": 0,
+   "prize_per_winner": "CHF 0.00"
   },
   {
    "tier": "6",
@@ -36,36 +36,37 @@
   },
   {
    "tier": "5 + 1",
-   "winners": 13,
-   "prize_per_winner": "CHF 4'448.70"
+   "winners": 10,
+   "prize_per_winner": "CHF 5'708.70"
   },
   {
    "tier": "5",
-   "winners": 59,
+   "winners": 30,
    "prize_per_winner": "CHF 1'000.00"
   },
   {
    "tier": "4 + 1",
-   "winners": 390,
-   "prize_per_winner": "CHF 138.45"
+   "winners": 365,
+   "prize_per_winner": "CHF 114.20"
   },
   {
    "tier": "4",
-   "winners": 2059,
-   "prize_per_winner": "CHF 68.10"
+   "winners": 1496,
+   "prize_per_winner": "CHF 72.35"
   },
   {
    "tier": "3 + 1",
-   "winners": 5788,
-   "prize_per_winner": "CHF 23.45"
+   "winners": 5379,
+   "prize_per_winner": "CHF 19.50"
   },
   {
    "tier": "3",
-   "winners": 30188,
-   "prize_per_winner": "CHF 9.60"
+   "winners": 23179,
+   "prize_per_winner": "CHF 9.65"
   }
  ],
  "source_url": "https://www.swisslos.ch/de/swisslotto/information/gewinnzahlen/gewinnzahlen-quoten.html",
- "next_jackpot": "CHF 1'500'000",
- "scraped_at": "2027-01-01T21:00:13+00:00"
+ "next_jackpot": "CHF 2'200'000",
+ "scraped_at": "2027-01-02T17:59:22+00:00",
+ "provisional": false
 }
