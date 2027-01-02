@@ -11,7 +11,7 @@ nav.lang{font-size:.9rem}
 nav.lang a{color:#cbd5e1;margin-left:.6rem}
 nav.lang a[aria-current]{color:#fff;font-weight:700;text-decoration:underline}
 main{max-width:880px;margin:0 auto;padding:1rem}
-h1{font-size:1.7rem;margin:.6rem 0 .3rem}
+h1{font-size:1.45rem;margin:.6rem 0 .8rem;background:var(--ink);color:#fff;padding:.55rem .8rem;border-bottom:3px solid var(--brand2);border-radius:6px}
 h2{font-size:1.25rem;margin:1.6rem 0 .6rem}
 .lede{color:var(--muted);margin:.2rem 0 1rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;margin:.8rem 0;box-shadow:0 1px 3px rgba(20,33,61,.06)}
@@ -28,8 +28,11 @@ th,td{padding:.5rem .6rem;border-bottom:1px solid var(--line);text-align:left}
 th{background:#eef3f8}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
-.countries{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.7rem;margin:1rem 0}
-.country{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem;font-weight:700}
+.countries{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:.2rem 1.2rem;margin:1rem 0}
+.country{padding:.45rem .2rem;border-bottom:1px solid var(--line)}
+.country .cname{font-weight:700;color:var(--ink)}
+.country .cname:hover{color:var(--brand)}
+.cgames{display:block;font-size:.82rem;color:var(--muted);margin-top:.15rem;line-height:1.45}
 .country.soon{color:var(--muted);font-weight:400}
 .country small{display:block;font-weight:400;color:var(--muted)}
 .country .local{display:inline}
@@ -39,3 +42,12 @@ footer.site{max-width:880px;margin:2rem auto 0;padding:1rem;color:var(--muted);f
 .btn{display:inline-block;background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-weight:700;margin-top:.4rem}
 .btn:hover{text-decoration:none;opacity:.92}
 @media(max-width:560px){.ball{width:2.3rem;height:2.3rem}h1{font-size:1.45rem}}
+
+.flag{height:16px;width:auto;border-radius:2px;vertical-align:-2px;margin-inline-end:.45rem;box-shadow:0 0 0 1px rgba(20,33,61,.18)}
+.flag-h1{height:22px;vertical-align:-3px;margin-inline-end:.55rem}
+.popular{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;margin:.8rem 0}
+.popular span{font-weight:800;color:var(--ink)}
+.popular a{font-weight:700}
+.lede.intro{background:#eef3f8;border-radius:8px;padding:.7rem .9rem}
+@media(max-width:640px){.countries{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:400px){.countries{grid-template-columns:1fr}}
