@@ -1,5 +1,28 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 900,
+  "rounds": [
+   {
+    "main": [
+     6,
+     22,
+     25,
+     15,
+     7,
+     5
+    ],
+    "extra": [
+     23
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "jackpot": "WST 104,223.00"
+ },
+ {
   "date": "2026-12-26",
   "draw_no": 899,
   "rounds": [
