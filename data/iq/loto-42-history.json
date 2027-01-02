@@ -1,5 +1,28 @@
 [
  {
+  "date": "2027-01-02",
+  "draw_no": 50,
+  "rounds": [
+   {
+    "main": [
+     17,
+     23,
+     28,
+     31,
+     33,
+     39
+    ],
+    "extra": [
+     34
+    ],
+    "extra_labels": [
+     "Bonus"
+    ]
+   }
+  ],
+  "jackpot": "119,049,260 IQD"
+ },
+ {
   "date": "2026-12-30",
   "draw_no": 49,
   "rounds": [
